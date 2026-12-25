@@ -1,0 +1,38 @@
+RIFTLOOM — FIVE LEAGUE IDEAS
+Design sketches only. Release one league at a time. When it ends, move its heroes
+to Eternal and let its encounters return in Rifts.
+
+THE ROOTWAKE
+A fallen monster leaves a seed. Burn it for Heartwood now, or let its roots
+join neighbouring packs. Intertwined roots spread enemy powers through the
+grove, but the resulting fruit inherits those powers too. Graft the fruit onto
+a living passive tree. The Orchard Widow fights beneath the canopy you grew.
+
+RIMEGLASS
+Two guardians share a frozen reflection. Wounding one stores a delayed echo
+on the other. Break both within six seconds or the ice restores the first.
+Set Blue Shards into a mirror to echo one chosen skill at reduced strength.
+The Last Twin turns your strongest echo against you.
+
+THE RED RELAY
+Intercept a courier and decide whether to open the dispatch or carry it to
+another post. Each sealed letter adds a pursuit modifier and reveals a route
+on a branching map. Let heroes follow a chosen risk limit automatically.
+Deliver the last letter to learn why the Last Rider was running.
+
+THE NIGHT TITHE
+The Collector spends your prospective reward to hire guards. Killing the
+Collector early saves the money. Letting the guards arrive gives you a chance
+to loot their contracts instead. Buy unusual services with Black Obols or
+take on a debt with a deadline. The Auditor collects overdue debts in person.
+
+THE STARWATCH
+Feed a dying beacon with light stolen from dusk creatures. Spend Stardust to
+connect distant beacons into constellations. The shape determines the boon,
+and the order of its stars determines when it triggers. The Nightkeeper
+extinguishes stars in reverse order, changing your build throughout the fight.
+
+Shared design goals
+Give each league its own reward system and distinctive visual language.
+Make choices legible during automatic play. Test low-level and endgame pacing,
+save migration, and interaction with other Rift encounters before release.

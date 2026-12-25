@@ -138,3 +138,102 @@ button:focus-visible{outline:2px solid #ffdb8c;outline-offset:2px}
   box-shadow:0 0 0 2px #0b0913a8,0 0 0 3px #c7995444,inset 0 0 14px #02020abd,0 4px 14px #0005;
 }
 @media(forced-colors:active){#create h1{-webkit-text-fill-color:currentColor}}
+
+/* Illustrated equipment and comparison sheets */
+.item-art { display:block; width:100%; height:100%; object-fit:contain; pointer-events:none }
+.it > span:has(.item-art) { display:block; position:absolute; inset:1px }
+.it .up { right:0; bottom:0; padding:1px 3px; border-radius:5px 0 0; background:#061813ed; font:700 10.5px/1.2 system-ui }
+.it .fv, .it .nw { filter:drop-shadow(0 1px 2px #000) }
+.it:hover { border-color:#ffe3aa; box-shadow:inset 0 0 9px #ffdb833d }
+.it.sel { outline:2px solid #fff1c8; outline-offset:-2px }
+:where(button,select,input,a,[tabindex]):focus-visible { outline:2px solid #ffda90; outline-offset:-2px }
+@media(prefers-reduced-motion:no-preference) {
+  .it .item-art { transition:transform .15s ease-out }
+  .it:hover .item-art { transform:translateY(-1px) scale(1.045) }
+}
+.itemSheet { max-width:330px; line-height:1.45; overflow-wrap:anywhere }
+.tip .itemSheet { min-width:min(226px,40vw) }
+.tip .cmp > * { min-width:0; flex:1 1 0 }
+.itemHeading { display:flex; align-items:center; gap:9px; padding-bottom:8px; margin-bottom:7px; border-bottom:1px solid #ccabff33 }
+.itemHeading > span { flex:0 0 44px; height:44px; background:#100c1b; border:1px solid #58496e; border-radius:7px }
+.itemHeading h3 { line-height:1.15; margin:0 0 3px }
+.itemHeading .dim { font-size:12px; line-height:1.35; color:#c6bbda }
+.gearLayout,.forgeLayout { display:grid; align-items:start; gap:12px; margin:12px 0; grid-template-columns:262px minmax(0,1fr) }
+.forgeLayout { grid-template-columns:minmax(0,1fr) minmax(0,1.25fr) }
+.gearStats { padding:10px 12px; gap:0; border:1px solid #564467; background:linear-gradient(145deg,#251e36,#100f1d); border-radius:9px }
+.gearStats > :is(span,b) { padding:3px 0; border-bottom:1px solid #b698e518 }
+.gearStats > span.dim { color:#c8bddb }
+.gearStats > div { gap:5px 10px!important; padding:6px 0 }
+.gearStats > div b { font-size:12px; font-variant-numeric:tabular-nums }
+.doll .it.empty { background:linear-gradient(135deg,#171322,#0d0a17); border-color:#473952 }
+.bagpage .bag { gap:6px; grid-template-columns:repeat(auto-fill,minmax(49px,1fr)) }
+.bag .ty { color:#fae5bc; letter-spacing:.035em; font-weight:600; border:0; padding:0; margin-top:10px; align-items:center }
+.bag .ty:after { content:""; flex:1; height:1px; background:linear-gradient(90deg,#665273,#45375240) }
+.bag .ty small { color:#c8bce0; background:#2c233f; border-radius:10px; padding:1px 6px; font:600 11px system-ui }
+.types button { padding:4px 7px; font-variant-numeric:tabular-nums }
+.seg.tabgrid { grid-template-columns:repeat(auto-fit,minmax(95px,1fr)) }
+.seg.tabgrid button { white-space:normal; overflow-wrap:anywhere; padding:7px 3px; font-size:12px }
+.forgeLayout .row,.forgeTitle { flex-wrap:wrap }
+#nav { overflow-x:auto; scrollbar-width:thin }
+#nav button { justify-content:center }
+@container (max-width:739px) {
+  #app #nav button { padding-inline:4px; flex:1 0 auto }
+  #nav .gap { display:none }
+}
+@container (max-width:539.99px) {
+  #app #nav button { padding-inline:3px; flex:1 0 auto; min-width:0 }
+  #app #nav button svg { display:block; width:18px; height:18px }
+  #nav .nm { position:absolute; width:1px; height:1px; overflow:hidden; clip-path:inset(50%) }
+  #nav em { right:2px; width:6px; height:6px }
+}
+@container (max-width:500px) {
+  .forgeLayout,.gearLayout { grid-template-columns:minmax(0,1fr) }
+  .gearStats { grid-template-columns:1fr auto 1fr auto; column-gap:8px; padding:6px 10px }
+  .gearStats > span:nth-child(4n+3) { padding-left:8px }
+  .gearStats > div { justify-content:space-between }
+  .gearStats > span[style] { margin-top:1px!important; padding-left:0 }
+  .forgeLayout .itemSheet { max-width:none }
+  .seg.tabgrid { grid-template-columns:repeat(auto-fit,minmax(89px,1fr)) }
+}
+@container (max-width:338px) {
+  .gearStats { grid-template-columns:1fr auto }
+  .gearStats > span:nth-child(4n+3) { padding-left:0 }
+  .doll { grid-template-columns:repeat(4,minmax(0,58px)); gap:4px }
+  .doll .it { width:100%; height:auto }
+}
+.bagSearch { flex:1 1 116px; min-width:100px; max-width:100%; padding:5px 9px; color-scheme:dark; border:1px solid #55466d; border-radius:5px; background:#100d19; color:#f5edff }
+.bagSearch::placeholder { color:#b6a7cc }
+.types { flex:1 0 100%; display:grid; grid-template-columns:repeat(auto-fit,minmax(45px,1fr)); width:100% }
+.types button { padding-inline:2px; justify-content:center }
+.searchInfo { display:flex; align-items:center; justify-content:space-between; gap:6px; margin-top:8px; font-size:12px; color:#efce98 }
+.slot .sk { box-shadow:inset 0 0 12px #61478055,0 2px 5px #0005 }
+.slot .th { box-shadow:inset 0 0 0 3px #171323,inset 0 0 12px #514174 }
+.slot .th:hover,.slot .sk:hover { border-color:#f4cf87; box-shadow:0 0 8px #ffdc833d }
+@container (max-width:539.99px) {
+  #app #nav button:not(.ico) svg { display:none }
+  .bagActions .seg { flex-basis:100% }
+  .bagActions .seg button,.bagActions > button { flex:auto }
+  .bagActions .sp { display:none }
+  .types { grid-template-columns:repeat(6,1fr) }
+}
+@container (max-width:454px) {
+  #app #nav button { flex:1 0 25px }
+  #app #nav button:not(.ico) svg { display:block }
+  #nav .navMain { display:none }
+}
+.settingLine { display:grid; grid-template-columns:145px minmax(0,1fr); gap:10px; align-items:center; padding:6px 0; border-bottom:1px solid #a78ad315 }
+.settingLine:last-child { border:0 }
+.settingLine .row,.settingLine .seg,.guideFilters,.guideTitle { flex-wrap:wrap }
+.settingLine .seg button { flex-grow:1 }
+.guideFind,.guideList { margin-top:10px }
+.guideList { grid-template-columns:repeat(auto-fill,minmax(min(100%,265px),1fr)) }
+.guideList:empty::before { content:"No Uniques match these filters."; color:var(--dim) }
+.guideList .card { content-visibility:auto; contain-intrinsic-size:auto 200px }
+@container (max-width:530px) {
+  .guideTitle .seg { flex:1 0 100%; display:grid; grid-template-columns:repeat(3,1fr) }
+  .guideTitle .seg button { padding-inline:3px }
+  .settingLine:has(.seg) { grid-template-columns:1fr; gap:5px }
+  .settingLine .seg { width:100% }
+  .settingLine .seg button { padding-inline:5px }
+  .settingLine { grid-template-columns:110px minmax(0,1fr) }
+}

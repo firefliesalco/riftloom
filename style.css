@@ -237,3 +237,13 @@ button:focus-visible{outline:2px solid #ffdb8c;outline-offset:2px}
   .settingLine .seg button { padding-inline:5px }
   .settingLine { grid-template-columns:110px minmax(0,1fr) }
 }
+
+.collectionPanel {padding:12px;max-width:980px;margin:auto;line-height:1.48}
+.collectionPanel h2,.collectionPiece b {color:var(--collection)}
+.collectionPanel .row svg {width:100%;height:100%}
+.collectionPanel .card {border-left:3px solid var(--collection);margin:12px 0}
+.collectionGrid {display:grid;gap:8px;grid-template-columns:repeat(auto-fit,minmax(min(195px,100%),1fr))}
+.collectionPiece {display:flex;flex-direction:column;text-align:left;gap:6px;padding:11px;white-space:normal}
+.collectionPiece small {color:#cec1df}
+.collectionPiece.selected {border-color:var(--collection);background:linear-gradient(135deg,#30243f,#181729)}
+.collectionPiece:disabled {opacity:.72}

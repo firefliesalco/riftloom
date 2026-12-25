@@ -256,6 +256,7 @@ See bottom.
 
 ## Leagues (from 0.2.0; user asked on 2026-12-24 for 20 in all (was 10), one after another, each complete with patch notes before the next)
 User's rule (2026-12-24): include build, crafting and endgame depth in each league if possible, but FOCUS each on one of the three. Rotation: 7 build, 8 crafting, 9 endgame, 10 build, 11 crafting, 12 endgame, ... Say the focus in the patch notes.
+- **`LEAGUES.md` is the guide for making one**, `scripts/depth.mjs` counts whether it is deep enough.
 - `src/data/leagues.ts`: `NOW` is the last entry. The newest league's thing stands in every zone (`isNow(id)`); older ones move into Rifts, a Chart branch and a Calling. Local only until the user says to publish.
 - Per league: mechanic + new interaction, balance pass, skills, Threads, Uniques, Boss with own Uniques, a home for the previous mechanic, sometimes new endgame, `changelogs/<version>-<name>.txt` in PoE patch-note style, source backup in `dist/source-backups`.
 - `node scripts/notes.mjs dist/source-backups/<old>.tgz` lists every changed number and every new thing between two versions. Write patch notes from it, never from memory.

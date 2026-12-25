@@ -9,6 +9,9 @@ Read `NOTES.md` first: it explains every system, with a bullet per version. `cha
 - `npm run check` checks the types.
 - Browser checks use Chrome at `C:/Program Files/Google/Chrome/Application/chrome.exe`. Elsewhere, change that path in the scripts.
 
+## New leagues
+- Follow `LEAGUES.md` completely. `node scripts/depth.mjs <commit before the league>` counts what a league brings and fails if it is thin.
+
 ## Checks
 - `node scripts/all.mjs` runs the short core (about a minute). Add the areas touched: `craft fight party ui draw endgame league`. `full` is for big changes to the fight or the rules only.
 - One test: `node scripts/t.mjs scripts/<name>.test.ts`.

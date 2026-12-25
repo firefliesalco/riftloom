@@ -1,0 +1,6 @@
+{
+  "name": "Riftloom Expanded",
+  "description": "An incremental 3D action RPG in the browser, expanded with three full leagues: The Bellfoundry (0.23.0), The Salt Meridian (0.24.0), and The Waxwork Archive (0.25.0).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

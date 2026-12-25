@@ -75,8 +75,8 @@ export function migrate(s: Save): Save { dropStab(s); dropLocks(s); s.auras = (s
 }
 export const passivePoints = (s: Save) => s.level - 1 + s.bonusPts + Math.max(0, Math.floor((s.level - 45) / 5));
 export const passiveSpent = (s: Save) => s.passives.length - 1;
-export const specPoints = (s: Save, id: string) => (s.skills[id]?.lvl || 0) + (s.level >= 30 ? 1 : 0) + (s.level >= 50 ? 2 : 0) + (s.level >= 75 ? 2 : 0) - 1;
+export const specPoints = (s: Save, id: string) => (s.skills[id]?.lvl || 0) + (s.level >= 30 ? 1 : 0) + (s.level >= 50 ? 2 : 0) + (s.level >= 75 ? 2 : 0) + (s.level >= 120 ? 2 : 0) + (s.level >= 160 ? 2 : 0) + (s.level >= 200 ? 2 : 0) - 1;
 export const specSpent = (s: Save, id: string) => Object.values(s.skills[id]?.spec || {}).reduce((a, b) => a + b, 0);
 export const skillXp = (l: number) => Math.round(40 * Math.pow(1.52, l - 1));
-export const maxSkillLvl = (heroLvl: number) => Math.min(20, 2 + Math.floor(heroLvl / 3.4));
+export const maxSkillLvl = (heroLvl: number) => Math.min(40, 2 + Math.floor(heroLvl / 3.4));
 export const stat = (s: Save, k: string, n = 1) => { s.stats[k] = (s.stats[k] || 0) + n; };

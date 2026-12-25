@@ -1,4 +1,4 @@
-import { ECHO_DEFS, ECHO_KINDS } from '../sim/echoes.ts'; import '../sim/echoes2.ts'; import '../sim/myths.ts'; import { AURAS } from '../sim/chase.ts'; import '../sim/bonds.ts'; import '../sim/turns.ts'; import '../sim/glass.ts';
+import { EXT } from '../leagues/index.ts'; import { ECHO_DEFS, ECHO_KINDS } from '../sim/echoes.ts'; import '../sim/echoes2.ts'; import '../sim/myths.ts'; import { AURAS } from '../sim/chase.ts'; import '../sim/bonds.ts'; import '../sim/turns.ts'; import '../sim/glass.ts';
 import './skills.ts'; import { M } from '../core/stats.ts';
 import type { EqSlot, Slot } from './items.ts';
 export interface Unique { id: string; name: string; base: string; lvl: number; mods: string; lore: string; w: number; boss?: string; /** 0 Unique, 1 Fabled, 2 Mythic */ g: 0 | 1 | 2; /** Rift Tier and Peril it needs before it can drop */ tier?: number; peril?: number; /** the lines it may carry besides its own, and the chance of a third. A copy remembers its own in Item.var, joined by + */ pool?: { id: string; mods: string; /** the group or suit it belongs to */ g?: string }[]; third?: number; /** how many it draws, two unless said otherwise */ lines?: number; /** it draws one from every group instead */ each?: boolean }
@@ -675,3 +675,4 @@ C('organ', 'everystop', 'Every Stop Pulled Out', 'amulet_str', 'flat spirit 22~3
   usury | inc cost -35~-50 ?au_usury
   panehalo | inc wardregen 100~150 ?au_panehalo`);
 { const got = [...UNIQUES.thefirsteye.pool!, ...UNIQUES.everystop.pool!].map(p => p.id); for (const a of AURAS) if (got.filter(q => q === a).length !== 1) throw new Error('an Aura without a line of its own: ' + a); }
+EXT.registerUniques({ Z: U, mr: F, Ar: Y, Ce: UNIQUES });

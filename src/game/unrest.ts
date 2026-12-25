@@ -19,7 +19,7 @@ export interface Stir { id: string; zone: number; twist: string; pay: PayKind; g
 export interface Unrest { offers: Stir[]; on: Stir | null; want: PayKind | 'any'; done: number; /** levels it holds back after deaths; below zero after a run of wins */ ease: number; streak: number; home?: number; /** sent here from the Rifts, and going back */ rift?: boolean }
 export const unrest = (s: Save): Unrest => s.x.unrest ||= { offers: [], on: null, want: 'any', done: 0, ease: 0, streak: 0 };
 /** a little ahead of the hero, less after deaths. Never below the land itself */
-export const stirLvl = (s: Save, o: Stir) => Math.min(100, Math.max(ZONES[o.zone].lvl, s.level - unrest(s).ease));
+export const stirLvl = (s: Save, o: Stir) => Math.min(200, Math.max(ZONES[o.zone].lvl, s.level - unrest(s).ease));
 /** three offers that differ in twist and in pay. The land itself is any that was cleared, however long ago */
 export function stirUp(s: Save): Stir[] {
   const u = unrest(s); const land = ZONES.filter(z => z.idx < s.maxZone && !z.boss && z.idx !== s.zone && z.lvl <= s.level + 1); if (!land.length) return u.offers = []; const tw = R.shuffle(Object.values(TWISTS).filter(t => t.lvl <= s.level)); const last = u.on?.twist; const grand = (u.done + (stirOf(s) ? 1 : 0)) % GRAND_EVERY === GRAND_EVERY - 1; const o: Stir[] = []; const used: string[] = [];

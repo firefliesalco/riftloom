@@ -1,4 +1,4 @@
-import '../sim/customs.ts'; import '../sim/fevers.ts'; import '../sim/hymn.ts'; import '../sim/owed.ts'; import '../sim/moult.ts'; import '../sim/seams.ts'; import '../sim/feasts.ts'; import '../sim/figures.ts'; import '../sim/household.ts'; import '../sim/steam.ts'; import '../sim/cards.ts'; import '../sim/lines.ts'; import { STAT, SKN, COUNTS, M, type El } from '../core/stats.ts'; import { DEALS, EL0 } from '../sim/echoes.ts'; import '../sim/words.ts'; import '../sim/knacks.ts'; import '../sim/glass.ts'; import '../sim/beasts.ts'; import '../sim/eclipse.ts'; import '../sim/oldwar.ts'; import '../sim/crowns.ts'; import '../sim/reef.ts'; import '../sim/cogs.ts'; import '../sim/tempers.ts';
+import '../sim/customs.ts'; import '../leagues/laws.ts'; import '../sim/fevers.ts'; import '../sim/hymn.ts'; import '../sim/owed.ts'; import '../sim/moult.ts'; import '../sim/seams.ts'; import '../sim/feasts.ts'; import '../sim/figures.ts'; import '../sim/household.ts'; import '../sim/steam.ts'; import '../sim/cards.ts'; import '../sim/lines.ts'; import { STAT, SKN, COUNTS, M, type El } from '../core/stats.ts'; import { DEALS, EL0 } from '../sim/echoes.ts'; import '../sim/words.ts'; import '../sim/knacks.ts'; import '../sim/glass.ts'; import '../sim/beasts.ts'; import '../sim/eclipse.ts'; import '../sim/oldwar.ts'; import '../sim/crowns.ts'; import '../sim/reef.ts'; import '../sim/cogs.ts'; import '../sim/tempers.ts';
 export type Act = 'proj' | 'chain' | 'meteor' | 'nova' | 'orb' | 'vortex' | 'rain' | 'beam' | 'rot' | 'minion' | 'slash' | 'spin' | 'slam' | 'strike' | 'halo' | 'wave' | 'dash' | 'aura' | 'hex' | 'brand' | 'glaive' | 'cry' | 'tether' | 'prism' | 'corpse' | 'sentry' | 'wall' | 'storm' | 'reap' | 'leap' | 'snipe' | 'snare' | 'lash' | 'pillar' | 'barrage' | 'spray' | 'swarm' | 'spear' | 'hew' | 'pin' | 'flicker' | 'mill' | 'tide' | 'coil' | 'lensray' | 'splinter' | 'antler' | 'blacksun' | 'phalanx' | 'shatterpoint' | 'marionette' | 'finale' | 'ship' | 'anchor' | 'pend' | 'hand' | 'letter' | 'cross' | 'deal' | 'tower' | 'express' | 'piston' | 'doors' | 'haunt' | 'comet' | 'ebb' | 'silver' | 'chalice' | 'urn' | 'tile' | 'lantern' | 'shed' | 'coins' | 'balance' | 'fork' | 'arpeggio' | 'vial' | 'letting' | 'enclose' | 'upheave' | 'pour' | 'chorus';
 export interface SkillDef {
   id: string; name: string; act: Act; el: El; tags: string[]; desc: string; icon: string;
@@ -15,7 +15,7 @@ export interface SkillDef {
   spirit?: number; aura?: string; hex?: string;
   start?: boolean; lvl: number;
 }
-const T = (id: string, txt: string) => { /* two skills sharing one name would show each other's words */ if (STAT[id]) throw new Error('named twice: ' + id); STAT[id] = { n: '', txt }; };
+export const T = (id: string, txt: string) => { /* two skills sharing one name would show each other's words */ if (STAT[id]) throw new Error('named twice: ' + id); STAT[id] = { n: '', txt }; };
 T('tw_embers', 'Explosions scatter # embers that burst nearby');
 T('tw_wall', 'Leaves a burning trail along its flight path (# seconds)');
 T('tw_orbspawn', '#% chance for the final target to spawn a Tempest Orb');
@@ -95,7 +95,7 @@ T('tw_feast', 'Your giant deals #% more Damage for each corpse it has eaten, up 
 T('tw_pack', 'Bites deal #% more Damage for each other wolf at the same throat');
 
 export const SKILLS: Record<string, SkillDef> = {};
-const S = (d: SkillDef) => { SKILLS[d.id] = d; SKN[d.id] = d.name; DEALS[d.id] = d.dmg > 0; EL0[d.id] = d.el; if (d.base) M(d.base); };
+export const S = (d: SkillDef) => { SKILLS[d.id] = d; SKN[d.id] = d.name; DEALS[d.id] = d.dmg > 0; EL0[d.id] = d.el; if (d.base) M(d.base); };
 
 // ------------------------------------------------ spells: projectile
 S({ id: 'emberlance', name: 'Emberlance', act: 'proj', el: 'fire', tags: ['spell', 'projectile', 'area', 'fire'], icon: 'fireball', start: true, lvl: 1, desc: 'Hurl a lance of living flame that explodes on impact.', use: .75, cd: 0, cost: 6, dmg: 10.7, crit: 6, p: { count: 1, spread: .22, speed: 15, r: .35, boom: 1.9, life: 1.5 }, base: 'flat ignite 20', ai: { range: 9, keep: 5, pick: 'dense', note: 'Aims at the thickest cluster in range and backs off from melee.' } });

@@ -1,4 +1,4 @@
-/** Leagues. Each brings one new thing to every zone while it is the newest. When the next one comes it moves out of the zones and into Rifts,
+import { EXT } from '../leagues/index.ts'; /** Leagues. Each brings one new thing to every zone while it is the newest. When the next one comes it moves out of the zones and into Rifts,
  *  rarer, where the Chart, a Calling or a Decree brings it back for whoever builds toward it */
 import type { Save } from '../game/state.ts';
 export interface League { id: string; ver: string; name: string; icon: string; col: string; line: string }
@@ -23,6 +23,7 @@ export const LEAGUES: League[] = [
   { id: 'train', ver: '0.19.0', name: 'The Night Train', icon: 'loco', col: '#ffb648', line: 'It stops in every zone for a little over half a minute, and one of its Carriages could be yours. Couple them together in the right order, keep the Steam up, and see how far down the line you get.' },
   { id: 'cards', ver: '0.20.0', name: 'The Long Game', icon: 'cards', col: '#ff6a80', line: 'There is a table in every zone, with three cards on it. Win them, put them into a deck, and it plays poker for you while you fight. The better the hand, the better you are.' },
   { id: 'draft', ver: '0.21.0', name: 'The Final Draft', icon: 'quill', col: '#a8c8ff', line: 'A Pen writes on the ground in every zone. Strike out its Words, and write your own on what you wear. Whatever it says there comes true.' },
+  ...EXT.getLeagues(),
 ];
 export const NOW = LEAGUES[LEAGUES.length - 1];
 /** Heroes are made either in the current league or in Eternal, and share nothing with those of the other. `s.x.lg` says where one was made. Once its

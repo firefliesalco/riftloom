@@ -1,4 +1,4 @@
-import { FORE_TIER, foreFx, rollFore } from './fore.ts'; import { endFx } from './endgame.ts'; import { M, type Mod } from '../core/stats.ts';
+import { EXT } from '../leagues/index.ts'; import { FORE_TIER, foreFx, rollFore } from './fore.ts'; import { endFx } from './endgame.ts'; import { M, type Mod } from '../core/stats.ts';
 import { R, Rng, uid } from '../core/rng.ts';
 import type { RiftMap, Save } from '../game/state.ts';
 import { perilLoot } from './treasure.ts'; import { BOSSES, type Theme } from './world.ts';
@@ -17,10 +17,10 @@ export const riftText = (m: { id: string; r: number }) => { const d = RMODS[m.id
 export const riftVal = (m: { id: string; r: number }) => { const d = RMODS[m.id]; return d.a + (d.b - d.a) * m.r; };
 const TN: Record<Theme, string[]> = { moor: ['Gallows', 'Heath', 'Barrow'], crypt: ['Ossuary', 'Vault', 'Reliquary'], ember: ['Caldera', 'Foundry', 'Furnace'], frost: ['Glacier', 'Floe', 'Hollow'], mire: ['Fen', 'Rootwell', 'Garden'], storm: ['Spire', 'Causeway', 'Eyrie'], rift: ['Tear', 'Seam', 'Wound'] };
 const ADJ = ['Forgotten', 'Weeping', 'Sundered', 'Ashen', 'Drowned', 'Blind', 'Starless', 'Hungering', 'Silent', 'Broken', 'Gilded', 'Unwoven'];
-export const MAXT = 100;
+export const MAXT = 200;
 /** seconds a Rift holds together. Past this it unravels, unless its Boss is nearly dead */
 export const RIFT_TIME = 480;
-export const riftLvl = (t: number) => Math.min(100, 72 + t);
+export const riftLvl = (t: number) => Math.min(200, 72 + t);
 /** on top of monster level, every tier multiplies: a tier is worth roughly a third more damage */
 /** the first tiers start gently, for heroes fresh from the campaign, and meet the full curve at Tier 8 */
 export const riftHp = (t: number) => Math.pow(1.3, t - 1) * (.35 + .65 * Math.min(1, (t - 1) / 7)); export const riftDmg = (t: number) => Math.pow(1.06, t - 1);
@@ -160,5 +160,6 @@ OLD(18, `Another Table|cards|dealer:30|30% more chance for a Dealer’s table
 High Stakes|dice|dealer:30|30% more chance for a Dealer’s table
 Marked Deck|inkpot|marks:60,ink:50|Cards are 60% more likely to be marked, and there is a 50% chance for one more Ink with each card
 The Back Room|joker|dealer:40,jokers:60,aces:50|40% more chance for a Dealer’s table, Jokers are 60% more likely, and Torn Aces 50%`);
+EXT.registerLoomNodes({ ko: OLD, zl: ATLAS, S3: ATLAS_BY });
 export function atlasMods(_s: Save): Mod[] { return []; }
 export { M };

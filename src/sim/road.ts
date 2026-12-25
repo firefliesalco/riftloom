@@ -24,7 +24,7 @@ function ambush(w: World, r: Road) {
 }
 /** a waystation's thanks. The same for everyone in a party */
 export function payCargo(w: World, id: string, leg: number, x: number, y: number) {
-  const k = 1 + leg * .4, L = Math.min(100, w.lvl + 2), n = (v: number) => Math.floor(v) + (R.chance(v % 1) ? 1 : 0); treasure(w, x, y, legWorth(leg), L);
+  const k = 1 + leg * .4, L = Math.min(200, w.lvl + 2), n = (v: number) => Math.floor(v) + (R.chance(v % 1) ? 1 : 0); treasure(w, x, y, legWorth(leg), L);
   switch (id) { case 'relics': bierLoot(w, x, y, Math.min(4, k)); break; case 'stones': for (let i = n(k); i > 0; i--) cofferLoot(w, x, y, 'rune'); break; case 'tools': anchorLoot(w, x, y, k * 1.3, Math.min(3, k)); break; case 'songs': for (let i = n(1 + k); i > 0; i--) putItem(w, x, y, makeItem(L, 2, R, { echo: true })); break; case 'scars': dropScars(w, 5 + leg * 1.3); break;
     case 'wax': for (let i = n(.7 + leg * .25); i > 0; i--) put(w, x, y, { kind: 'cur', key: 'candle', n: 1, col: CANDLE.col, name: CANDLE.name, tier: 5, beam: true, sound: 1 }); for (let i = n(.5 + leg * .2); i > 0; i--) { const p = R.pick(COMMON_PINS); put(w, x, y, { kind: 'cur', key: 'omen_' + p.id, n: 1, col: p.col, name: p.omen, tier: 5, beam: true }); } break;
     case 'spools': cofferLoot(w, x, y, 'thread'); for (let i = n(k); i > 0; i--) { const m = makeRift(Math.max(1, Math.min(MAXT, w.s.riftBest + 1, (w.s.rift?.tier || 1) + 2))); put(w, x, y, { kind: 'map', map: m, col: '#c0a0ff', name: `Tier ${m.tier} ${m.name}`, tier: 3, beam: true }); } break;

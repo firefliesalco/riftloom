@@ -19,7 +19,7 @@ Read `NOTES.md` first: it explains every system, with a bullet per version. `cha
 - Pictures: `node scripts/_bagshot.mjs scripts/fixtures/whole_90.json` and the other `*shot*.mjs` write to `shots/`. Run `node scripts/t.mjs scripts/_items.ts` first for `_bagshot`.
 
 ## Branches and release
-- `main` is the website: only the packaged game. `dev` is the source.
+- **`dev` is the workplace, `main` only hosts the finished game.** Every change starts in `src` on `dev`. Never edit `game.js` or anything else on `main` by hand, and never patch the minified game: it gets lost with the next release.
 - Release only when the owner says so. Raise the version in `package.json`, add `changelogs/<version>-<name>.txt` (Path of Exile style, lines of at most 92 characters, checked against the code) and a bullet in `NOTES.md`, run the checks, then `node scripts/package.mjs`. Copy `index.html`, `game.js`, `style.css` and `THIRD-PARTY-LICENSES.txt` from `dist/riftloom-<version>/` to `main` and push. Afterwards `node scripts/shapes.mjs chrome https://firefliesalco.github.io/riftloom/` checks the live site.
 - Browsers may hold the old version for ten minutes: Ctrl+F5.
 
@@ -31,7 +31,7 @@ Read `NOTES.md` first: it explains every system, with a bullet per version. `cha
 - No cap on the number of auras. No boss phases of invulnerability. Few travel nodes on the passive tree.
 - Never lock a player into high Convergence difficulty.
 - Only the player locks items. Fabled and Mythic Uniques live in the Treasury, outside the bag limit.
-- Every league brings Knots and Echoes. All 20 planned leagues are done.
+- Every league brings Knots and Echoes. All 20 planned leagues are done; 23 to 25 (Bellfoundry, Salt Meridian, Waxwork Archive) came later, in `src/leagues/`.
 - Progress only while the game is open, a hidden tab included. Death is a setback. Respec is cheap. The endgame lasts weeks.
 - Dark, vivid magic look: flashy but smooth. The interface is as intuitive and uncluttered as possible, in three layouts.
 - Every feature must also show properly in the graphics.

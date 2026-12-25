@@ -1,6 +1,6 @@
-/** What the hero wears, seen. Every helm, chest, glove, boot and weapon base has its own shape by armour type
+import { RiftArt, RiftRig } from './riftart.ts'; /** What the hero wears, seen. Every helm, chest, glove, boot and weapon base has its own shape by armour type
  *  (s = plate, d = hide, i = cloth) and tier 0 to 4, so the hero visibly grows from rags to legend. */
-import * as T from 'three'; import type { Save } from '../game/state.ts'; import { BASES } from '../data/items.ts'; import { CLASSES } from '../data/classes.ts'; import { GL, M, P, S, box, cone, cyl, eyes, ico, part, weaponGeo, type Part } from './models.ts';
+import * as T from 'three'; import type { Save } from '../game/state.ts'; import { BASES } from '../data/items.ts'; import { CLASSES } from '../data/classes.ts'; import { KIT, GL, M, P, S, box, cone, cyl, eyes, ico, part, weaponGeo, type Part } from './models.ts';
 type Ar = 's' | 'd' | 'i'; type G = T.BufferGeometry[]; const DEF: Record<string, Ar> = { arcanist: 'i', reaver: 'i', ranger: 'd', duelist: 'd', juggernaut: 's', templar: 's' };
 const at = (id: string | undefined, cls: string): string => { const m = id && /_(str|dex|int)_(\d)$/.exec(id); return m ? m[1][0] + m[2] : DEF[cls] + '0'; };
 /** a short key for the whole outfit: helm, body, gloves, boots, then u if the chest is a Unique */
@@ -34,8 +34,8 @@ function arm(s: number, b: string, gl: string): G {
 }
 function leg(k: string): G { const a = k[0], t = +k[1]; const g: G = [cyl(.095, .075, .36, [0, -.18, 0], P), cyl(.075, .085 + (a === 's' ? .012 : 0), .34, [0, -.5, 0], S), box(.13 + (a === 's' ? .02 : 0), .1, .26, [0, -.7, .05], S)]; if (a === 's') { g.push(box(.11, .24, .04, [0, -.49, .085], S)); if (t >= 1) g.push(ico(.07, [0, -.32, .07], S, [1, 1, .7])); if (t >= 3) g.push(cone(.03, .13, [0, -.3, .14], S, [1.1, 0, 0], 4)); } if (a === 'd' && t >= 1) g.push(cyl(.095, .1, .05, [0, -.36, 0], P, undefined, 7)); if (t >= 2) g.push(cyl(.098, .1, .025, [0, a === 'd' ? -.42 : -.6, 0], GL, undefined, 8)); if (t >= 4) for (const s of [1, -1]) g.push(cone(.03, .2, [.07 * s, -.58, -.08], a === 's' ? S : GL, [-1.1, 0, -.5 * s], 3)); return g; }
 export function dressed(look: string): Part[] {
-  const [, h, b, gl, f, u] = look.split('|'); const t = +b[1], w = b[0] === 's' ? 1.22 + t * .05 : 1; const cape: G = []; const n = 5 + (t >= 3 ? 1 : 0); for (let i = 0; i < n; i++) cape.push(box(.36 + i * (.06 + t * .006), .24, .025, [0, -.1 - i * .19, -.03 - i * .035], P, [.14, 0, 0], .9 - i * .07)); if (t >= 2) cape.push(box(.3 + n * (.06 + t * .006), .028, .03, [0, -.1 - n * .19 + .08, -.045 - n * .035], t >= 3 ? GL : S)); if (t >= 3) cape.push(ico(.07, [0, -.32, -.1], GL, [1, 1.3, .3], 0));
-  return [part('body', 0, .82, 0, ...torso(b, u === 'u')), part('head', 0, 1.36, 0, ...helm(h)), part('armL', .27 * w, 1.28, 0, ...arm(1, b, gl)), part('armR', -.27 * w, 1.28, 0, ...arm(-1, b, gl)), part('legL', .11, .8, 0, ...leg(f)), part('legR', -.11, .8, 0, ...leg(f)), part('cape', 0, 1.3, -.17 * w, ...cape)];
+  const [, h, b, gl, f, u] = look.split('|'); const t = +b[1], w = b[0] === 's' ? 1.22 + t * .05 : 1; const cls = look.split('|')[0], ra = RiftArt.regalia(KIT, cls, w), make = RiftRig.build(KIT, cls, t) as (...a: any[]) => Part | Part[];
+  return [make('body', 0, .82, 0, ...torso(b, u === 'u'), ...ra.body), make('head', 0, 1.36, 0, ...helm(h), ...ra.head), make('armL', .27 * w, 1.28, 0, ...arm(1, b, gl)), make('armR', -.27 * w, 1.28, 0, ...arm(-1, b, gl)), make('legL', .11, .8, 0, ...leg(f)), make('legR', -.11, .8, 0, ...leg(f)), make('cape', 0, 1.3, -.17 * w)].flat();
 }
 /** weapons grow in the hand too. key: class, colon, tier, and u for Uniques */
 export const WMET: [string, string][] = [['#7d828c', '#4e3c2a'], ['#a09882', '#5a4030'], ['#8a6c3c', '#4a2a22'], ['#56507c', '#2c2844'], ['#b89c5c', '#5e441e']];

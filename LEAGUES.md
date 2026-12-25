@@ -1,6 +1,6 @@
 # How to make a league
 
-This guide is for whoever makes league 21 and later. It says what the first twenty leagues contained, how they were designed, every place in the code a league has to reach, and how to tell that one is finished.
+This guide is for whoever makes the next league (26 and later). Work on the branch `dev`, in `src`; `main` only hosts the finished game. Leagues 23 to 25 are in `src/leagues/` and are thinner than this guide asks for: do not take them as a model. It says what the first twenty leagues contained, how they were designed, every place in the code a league has to reach, and how to tell that one is finished.
 
 The usual failure is a league that is a name, a few numbers and one event. **A league is a new system that players build around, with an encounter that feeds it, and then everything that makes it part of the game.** Work through the whole of this file. Do not shorten it.
 
@@ -91,7 +91,7 @@ Remember the commit before you start: `git rev-parse HEAD`. `depth.mjs` and `not
 **Step 1. The previous league moves out.** Nothing may still depend on it being the newest.
 - `src/data/leagues.ts`: add yours as the last entry. `NOW` is always the last. `isNow(id, s)` says whether a hero has it in every zone.
 - The old encounter now appears in 10% of Rifts. `src/sim/events.ts` does that already through `isNow('<old>', w.s) ? 1 : rift ? .1 : 0`: check it.
-- `src/data/atlas.ts`: the next Rift Chart branch, `OLD(19, ...)`, four rows `Name|icon|key:number|text`. Each key must be read with `atlasFx(s, 'key')` where it takes effect. A key nobody reads is a lie in the interface. League 20 has none prepared: add the reads in `src/sim/pen.ts` and `events.ts`.
+- `src/data/atlas.ts`: the next Rift Chart branch, `OLD(22, ...)` (19 to 21 are taken by the leagues in `src/leagues/`), four rows `Name|icon|key:number|text`. Each key must be read with `atlasFx(s, 'key')` where it takes effect. A key nobody reads is a lie in the interface. League 20 has none prepared: add the reads in `src/sim/pen.ts` and `events.ts`.
 - `src/data/endgame.ts`: a Calling with `K(...)`, and its Deed. For league 20 the id must be `reader`, which `src/sim/pen.ts` already looks for.
 - `node scripts/tagfix.mjs` marks the test heroes as belonging to the new league.
 - `scripts/leagues.test.ts` counts `w.quills`, the list of league 20. Change it to your list.
@@ -211,7 +211,7 @@ If you have to stop earlier, say so plainly and list what is open. Half a league
 
 ## 9. A prompt to start with
 
-> Make league 21 of Riftloom. Read AGENTS.md, CLAUDE.md, NOTES.md and LEAGUES.md completely, then changelogs/0.18.0, 0.19.0 and 0.20.0 to see how deep a league goes, and src/data/cards.ts, src/game/cards.ts, src/sim/cards.ts, src/sim/dealer.ts and src/ui/p_cards.ts to see how one is built. First write only the design file of LEAGUES.md section 2, with three different ideas in short and the best one in full, and show it to me. Do not write code yet.
+> Make the next league of Riftloom, on the branch dev. Read AGENTS.md, CLAUDE.md, NOTES.md and LEAGUES.md completely, then changelogs/0.18.0, 0.19.0 and 0.20.0 to see how deep a league goes, and src/data/cards.ts, src/game/cards.ts, src/sim/cards.ts, src/sim/dealer.ts and src/ui/p_cards.ts to see how one is built. First write only the design file of LEAGUES.md section 2, with three different ideas in short and the best one in full, and show it to me. Do not write code yet.
 
 Then, when the design is good:
 

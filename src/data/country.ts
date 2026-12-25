@@ -50,7 +50,7 @@ export function placeOf(s: Save, k: string, c: Parcel & { st?: number } = countr
   const p = country(s), ring = ringOf(k), cnt: Record<string, number> = {}; let same = 0, light = 0; for (const n of around(k)) { const o = p.cells[n]; if (!live(o)) continue; if (o.f === 'beacon') light++; if (c.f === 'common' || o.f === 'common') { same++; continue; } if (o.l === c.l) same++; else { const id = pair(c.l, o.l); cnt[id] = (cnt[id] || 0) + 1; } }
   const twice = c.f === 'market' ? 2 : 1, fx: Record<string, number> = {}, borders = Object.keys(cnt).map(id => ({ b: BORDERS[id], n: Math.min(2, cnt[id]) * twice })); for (const q of borders) for (const f in q.b.fx) fx[f] = (fx[f] || 0) + q.b.fx[f] * q.n; const why: string[] = [];
   let tier = baseTier(p.ed) + ring - 1, pay = 1 + same * .12 + light * .2 + ring * .06; if (same) why.push(`${same} of the same land beside it, ${same * 12}% more pay`); if (light) why.push(`Lit by a Beacon, ${light * 20}% more pay`); if (c.f === 'toll') { tier += 2; pay += .6; } if (c.st === 2) { tier += 2; pay += .5; why.push('Taken by the White: 2 Tiers harder, 50% more pay'); } if (lord) { tier += 3; pay += 1.5; }
-  const r = Math.min(1, ring / RADIUS + (p.ed - 1) * .1), mods = [{ id: LANDS[c.l].mod, r }]; if (ring >= 3) mods.push({ id: 'dmg', r }); if (ring >= 5) mods.push({ id: 'life', r }); return { k, tier: Math.min(100, tier), pay, borders, same, fx, mods, why, lord: lord ? c.l : undefined, den: c.f === 'den' };
+  const r = Math.min(1, ring / RADIUS + (p.ed - 1) * .1), mods = [{ id: LANDS[c.l].mod, r }]; if (ring >= 3) mods.push({ id: 'dmg', r }); if (ring >= 5) mods.push({ id: 'life', r }); return { k, tier: Math.min(200, tier), pay, borders, same, fx, mods, why, lord: lord ? c.l : undefined, den: c.f === 'den' };
 }
 export const nameOf = (k: string, l: Land) => { const [q, r] = at(k), N = LANDS[l].names, h = Math.abs(q * 7 + r * 13); return ['North', 'Little', 'Far', 'Saint', 'Old', 'Low', 'Long'][h % 7] + ' ' + N[h % N.length]; };
 // ------------------------------------------------------------ laying land
@@ -68,7 +68,7 @@ export function suggest(s: Save): { i: number; k: string; v: number } | null {
 }
 // ------------------------------------------------------------ going there
 export function makePlace(s: Save, k: string): RiftMap | null {
-  const p = country(s); if (k === 'margin') { if (!marginOpen(s)) return null; return { id: 'land' + Math.floor(R.next() * 1e9), tier: Math.min(100, baseTier(p.ed) + 9), theme: 'rift', mods: [], name: 'The Margin', boss: 'blankhand', rar: 3, pin: 'country', cell: { k, l: 'ruin', pay: 3, fx: {}, hand: 1 } }; }
+  const p = country(s); if (k === 'margin') { if (!marginOpen(s)) return null; return { id: 'land' + Math.floor(R.next() * 1e9), tier: Math.min(200, baseTier(p.ed) + 9), theme: 'rift', mods: [], name: 'The Margin', boss: 'blankhand', rar: 3, pin: 'country', cell: { k, l: 'ruin', pay: 3, fx: {}, hand: 1 } }; }
   const c = p.cells[k]; if (!c) return null; const lord = lordAt(s, c.l) === k; if (!lord && !reach(s).includes(k)) return null; const q = placeOf(s, k, c, lord), D = LANDS[c.l];
   return { id: 'land' + Math.floor(R.next() * 1e9), tier: q.tier, theme: D.theme, mods: q.mods, name: nameOf(k, c.l), boss: lord ? D.lord : q.den ? R.pick(['warden', 'hollowking', 'pyrelord', 'seer', 'rootmother', 'stormherald']) : D.lord, rar: 2, pin: 'country', cell: { k, l: c.l, pay: q.pay, fx: q.fx, f: c.f, ...(lord ? { lord: 1 as const } : {}), ...(q.den ? { den: 1 as const } : {}), ...(c.st === 2 ? { white: 1 as const } : {}) } };
 }

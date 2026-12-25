@@ -1,6 +1,6 @@
 {
   "name": "riftloom",
-  "version": "0.22.2",
+  "version": "0.25.0",
   "private": true,
   "type": "module",
   "scripts": {

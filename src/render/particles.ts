@@ -16,9 +16,9 @@ export class Particles {
   update(t: number, scale: number) { this.t = t; this.m.uniforms.uT.value = t; this.m.uniforms.uS.value = scale; if (this.hi >= 0) { for (const k of ['aP', 'aV', 'aC', 'aL', 'aG']) { const a = this.g.getAttribute(k) as T.BufferAttribute; a.clearUpdateRanges(); a.addUpdateRange(this.lo * a.itemSize, (this.hi - this.lo + 1) * a.itemSize); a.needsUpdate = true; } this.lo = 1e9; this.hi = -1; } }
 }
 export function softTex(kind: 'glow' | 'smoke' | 'spark' | 'star' | 'ring' = 'glow'): T.Texture {
-  const c = document.createElement('canvas'); c.width = c.height = 64; const x = c.getContext('2d')!; x.fillStyle = '#000'; x.fillRect(0, 0, 64, 64);
+  const c = document.createElement('canvas'); c.width = c.height = 128; const x = c.getContext('2d')!; x.scale(2, 2); x.fillStyle = '#000'; x.fillRect(0, 0, 64, 64);
   if (kind === 'smoke') { for (let i = 0; i < 26; i++) { const a = Math.random() * 6.28, r = Math.random() * 15, s = 8 + Math.random() * 12; const X = 32 + Math.cos(a) * r, Y = 32 + Math.sin(a) * r; const g = x.createRadialGradient(X, Y, 0, X, Y, s); g.addColorStop(0, 'rgba(255,255,255,.16)'); g.addColorStop(1, 'rgba(255,255,255,0)'); x.fillStyle = g; x.fillRect(0, 0, 64, 64); } }
   else if (kind === 'star') { const g = x.createRadialGradient(32, 32, 0, 32, 32, 14); g.addColorStop(0, '#fff'); g.addColorStop(1, '#000'); x.fillStyle = g; x.fillRect(0, 0, 64, 64); x.globalCompositeOperation = 'lighter'; for (const [w, h] of [[30, 2.2], [2.2, 30]]) { x.save(); x.translate(32, 32); x.scale(w, h); const q = x.createRadialGradient(0, 0, 0, 0, 0, 1); q.addColorStop(0, '#fff'); q.addColorStop(1, 'rgba(255,255,255,0)'); x.fillStyle = q; x.fillRect(-1, -1, 2, 2); x.restore(); } }
-  else { const g = x.createRadialGradient(32, 32, 0, 32, 32, 32); g.addColorStop(0, '#fff'); g.addColorStop(kind === 'spark' ? .12 : .25, kind === 'spark' ? '#bbb' : '#999'); g.addColorStop(.6, '#1c1c1c'); g.addColorStop(1, '#000'); x.fillStyle = g; x.fillRect(0, 0, 64, 64); }
+  else { const g = x.createRadialGradient(32, 32, 0, 32, 32, 32); g.addColorStop(0, '#fff'); g.addColorStop(kind === 'spark' ? .095 : .2, kind === 'spark' ? '#eee' : '#aaa'); g.addColorStop(.6, '#1c1c1c'); g.addColorStop(1, '#000'); x.fillStyle = g; x.fillRect(0, 0, 64, 64); }
   const t = new T.CanvasTexture(c); return t;
 }

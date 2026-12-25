@@ -1,0 +1,26 @@
+RIFTLOOM 0.25.0: EXPANDED
+=========================
+
+Three leagues, a bigger passive tree and a new look. What the leagues contain in
+detail is in the game: Guide > Patch Notes.
+
+Leagues
+- The Bellfoundry (0.23.0), The Salt Meridian (0.24.0) and The Waxwork Archive (0.25.0),
+  each with an encounter in the zones, a page in the Forge, Uniques, skills, a
+  Convergence and points on the Rift Chart.
+
+Progression
+- The highest level is now 200. So are the highest item level and Rift Tier.
+- Skill and aura levels can reach 40. Trees gain 2 points each at 120, 160 and 200.
+- A Thread or skill is certain from four more early kill counts: 125, 150, 175 and 200.
+- The passive tree is much larger.
+
+Graphics
+- New figures with elbows, clothes and trim, richer ground, light and shadows.
+- Every item has its own picture.
+
+Interface
+- Search in the bag, in the Guide's Uniques, and in the passive tree. There, Enter goes to
+  the next match and Shift+Enter to the previous one.
+- "Select all" and "Select none" when you clear the bag by your filter.
+- Item sheets, the Forge, the character page and narrow windows are laid out better.

@@ -1,4 +1,4 @@
-import { sweep } from './seam.ts'; import { R, clamp } from '../core/rng.ts';
+import { EXT } from '../leagues/index.ts'; import { sweep } from './seam.ts'; import { R, clamp } from '../core/rng.ts';
 import { AFFIX, AFFIX_LIST, BASES, MAX_CRAFT_TIER, TIER_LVL } from '../data/items.ts';
 import { ECHOES, UNIQUES } from '../data/uniques.ts';
 import { M } from '../core/stats.ts';
@@ -18,6 +18,7 @@ C('latch', 'Latchkey', 0, 30, '#7fe0b0', 'latchkey', 'Opens one door inside an i
 C('coal', 'Coal', 0, 38, '#ffb648', 'coal', 'The Night Train burns two for each Carriage. From the halts where it stops. See World > The Night Train.');
 C('ink', 'Ink', 0, 26, '#c8b8ff', 'inkpot', 'Marks a card in your deck. Comes with every card you win. See Passives > Deck.');
 C('lead', 'Lead', 0, 28, '#a8c8ff', 'quill', 'Writes a Line on an item. Comes with every Word you win. See Forge > Lines.');
+EXT.registerCurrencies({ Ca: C, $n: CUR });
 C('tally', 'Tally', 0, 34, '#e8c070', 'tallystick', 'What the House counts in. Pays back what you have borrowed, and buys what others owe. From Counting Tables.');
 C('silk', 'Silk', 0, 22, '#d8b8ff', 'silk', 'What a Cocoon is made of. A skill is wrapped in it to change its Nature, and gives it back. See Skills > Natures.');
 C('peg', 'Tuning Peg', 0, 30, '#b8c8ff', 'peg', 'Tunes an item to the next Note. From Choir Stones.');
@@ -122,7 +123,7 @@ export function useWonder(s: Save, i: Item, k: string, arg?: string): Res {
   switch (k) {
     case 'w_truth': if (i.rolls) i.rolls = i.rolls.map(up); for (const a of i.affs) a.r = up(a.r); if (i.echo) i.echo.r = up(i.echo.r); if (i.echo2) i.echo2.r = up(i.echo2.r); spend(s, k); return yes('Every number is as good as it was, or better');
     case 'w_salt': delete i.cor; delete i.cor2; spend(s, k); return yes('The corruption drains away, and it can be crafted again');
-    case 'w_seed': { const g = gradeOf(i), lv = Math.max(i.ilvl, Math.min(100, s.level)), o = { lvl: lv, tier: s.riftBest, peril: 10 }; const pool = (q: number) => (q ? openUniques(q, o) : Object.values(UNIQUES).filter(u => !u.g && !u.boss && u.lvl <= lv)).filter(u => u.id !== i.uniq && slotOfBase(u.base) === slot); let p = R.chance(g ? .04 : .12) ? pool(g + 1) : []; const rose = p.length > 0; if (!p.length) p = pool(g); if (!p.length) return no('Nothing else grows in this slot'); spend(s, k); const n = makeUnique(R.weighted(p, u => u.w), lv); n.pot = Math.max(n.pot || 0, i.pot || 0); swap(s, i, n); return { ...yes(rose ? `It comes up as ${n.name}, and it is ${rose && g ? 'Mythic' : 'Fabled'}` : `It comes up as ${n.name}`), to: n }; }
+    case 'w_seed': { const g = gradeOf(i), lv = Math.max(i.ilvl, Math.min(200, s.level)), o = { lvl: lv, tier: s.riftBest, peril: 10 }; const pool = (q: number) => (q ? openUniques(q, o) : Object.values(UNIQUES).filter(u => !u.g && !u.boss && u.lvl <= lv)).filter(u => u.id !== i.uniq && slotOfBase(u.base) === slot); let p = R.chance(g ? .04 : .12) ? pool(g + 1) : []; const rose = p.length > 0; if (!p.length) p = pool(g); if (!p.length) return no('Nothing else grows in this slot'); spend(s, k); const n = makeUnique(R.weighted(p, u => u.w), lv); n.pot = Math.max(n.pot || 0, i.pot || 0); swap(s, i, n); return { ...yes(rose ? `It comes up as ${n.name}, and it is ${rose && g ? 'Mythic' : 'Fabled'}` : `It comes up as ${n.name}`), to: n }; }
     case 'w_fate': i.pot = (i.pot || 0) + 1; spend(s, k); return yes(`Potential ${i.pot}`);
     case 'w_ascend': { const a = i.affs.filter(q => (q.t === 8 || q.t === 9) && !AFFIX[q.id].step).sort((p, q) => q.t - p.t)[0]; a.t++; spend(s, k); return yes(`${AFFIX[a.id].name} reaches tier ${a.t}`); }
     case 'w_black': { spend(s, k); const r = R.next(); i.cor2 = true; if (r < .22) { swap(s, i, null); return { ...yes(`${i.name || BASES[i.base].name} is unmade`), gone: true }; } if (r < .7) { const pool = (slot === 'jewel' ? ['inc damage 12', 'inc speed 5', 'flat res_all 6'] : IMPL).filter(q => !i.cor?.includes(q)); i.cor = [i.cor, R.pick(pool)].filter(Boolean).join('; '); return yes('A second power seeps in'); } if (i.uniq && i.rolls) i.rolls = i.rolls.map(x => Math.max(x, 1) + .2); else for (const a of i.affs) a.t = Math.min(10, a.t + 1); return yes('Everything it does grows stronger'); }
@@ -132,7 +133,7 @@ export function useWonder(s: Save, i: Item, k: string, arg?: string): Res {
   } return no('That does nothing here');
 }
 /** Splinters of Myth: a Mythic at last, whatever the luck */
-export function callMyth(s: Save, slot = ''): Res { const n = slot ? MYTH_SLOT : MYTH_NEED; if ((s.cur.myth || 0) < n) return no(`Needs ${n} Splinters of Myth`); const p = mythsFor(s, slot); if (!p.length) return no('No Mythic you could find yet is worn there'); spend(s, 'myth', n); const i = makeUnique(R.weighted(p, u => u.w), Math.max(75, Math.min(100, s.level))); s.inv.push(i); s.uniqSeen[i.uniq!] = (s.uniqSeen[i.uniq!] || 0) + 1; return { ...yes(`${i.name} answers`), to: i }; }
+export function callMyth(s: Save, slot = ''): Res { const n = slot ? MYTH_SLOT : MYTH_NEED; if ((s.cur.myth || 0) < n) return no(`Needs ${n} Splinters of Myth`); const p = mythsFor(s, slot); if (!p.length) return no('No Mythic you could find yet is worn there'); spend(s, 'myth', n); const i = makeUnique(R.weighted(p, u => u.w), Math.max(75, Math.min(200, s.level))); s.inv.push(i); s.uniqSeen[i.uniq!] = (s.uniqSeen[i.uniq!] || 0) + 1; return { ...yes(`${i.name} answers`), to: i }; }
 /** the Mythics a hero has gone deep enough to find */ export const mythsFor = (s: Save, slot = '') => openUniques(2, { lvl: Math.max(s.level, 72 + s.riftBest), tier: s.riftBest, peril: 10 }).filter(u => !slot || slotOfBase(u.base) === slot);
 export const slotOfBase = (b: string) => Object.values(BASES).find(q => q.id.startsWith(b))!.slot; void uniqMods;
 void nPre; void nSuf; void rollTier; void echoMods;

@@ -6,7 +6,7 @@ const told = (w: World, x: number, y: number, n: number) => { for (let i = 0; i 
 const splint = (w: World, x: number, y: number, n: number) => put(w, x, y, { kind: 'cur', key: MYTH.id, n, col: MYTH.col, name: MYTH.name, tier: 6, beam: true, sound: 2, grand: 1, rest: 1.6 });
 /** the Boss of a foretold Rift has fallen */
 export function foreLoot(w: World, m: Mon) {
-  const s = w.s, r = s.rift, f = r?.fore && !r.floor && !r.pin ? FORES[r.fore] : null; if (!f || r!.told) return; r!.told = true; const L = Math.min(100, w.lvl), x = m.x, y = m.y; w.say(`${f.name}: as it was foretold.`, f.col); w.emit({ t: 'foretold', x, y, c: f.col, name: f.name }); s.stats.foretold = (s.stats.foretold || 0) + 1;
+  const s = w.s, r = s.rift, f = r?.fore && !r.floor && !r.pin ? FORES[r.fore] : null; if (!f || r!.told) return; r!.told = true; const L = Math.min(200, w.lvl), x = m.x, y = m.y; w.say(`${f.name}: as it was foretold.`, f.col); w.emit({ t: 'foretold', x, y, c: f.col, name: f.name }); s.stats.foretold = (s.stats.foretold || 0) + 1;
   switch (f.pay) {
     case 'own': { const id = m.boss!.id === 'thirst' ? 'hunger' : m.boss!.id, own = Object.values(UNIQUES).filter(u => u.boss === id && !u.g); if (own.length) putItem(w, x, y, makeItem(Math.max(L, 60), 3, R, { uniq: R.pick(own).id })); break; }
     case 'echoes': for (let i = 0; i < 5; i++) putItem(w, x, y, makeItem(L, 2, R, { echo: true })); break; case 'runes': runes(w, x, y, 6, 3); break; case 'stones': for (let i = 0; i < 3; i++) putItem(w, x, y, makeItem(L, 3, R, { uniq: R.pick(['lodestar', 'kinstone']) })); break;
@@ -15,7 +15,7 @@ export function foreLoot(w: World, m: Mon) {
 }
 /** what each Piece promised */
 export function wholeLoot(w: World, m: Mon) {
-  const s = w.s, L = Math.min(100, w.lvl), x = m.x, y = m.y, P = s.rift?.pieces || [], n = (g: string) => P.filter(p => p.g === g).length; const own = Object.values(UNIQUES).filter(u => u.boss === 'whole'), more = n('deep') * 2; let last = '';
+  const s = w.s, L = Math.min(200, w.lvl), x = m.x, y = m.y, P = s.rift?.pieces || [], n = (g: string) => P.filter(p => p.g === g).length; const own = Object.values(UNIQUES).filter(u => u.boss === 'whole'), more = n('deep') * 2; let last = '';
   for (let i = 1 + n('heir'); i > 0; i--) { const u = R.pick(own.filter(q => q.id !== last)) || own[0]; last = u.id; const it = makeItem(L, 3, R, { uniq: u.id }); if (more && !u.base.startsWith('jewel')) it.pot = Math.min(4, (it.pot || 0) + more); putItem(w, x, y, it); }
   for (let i = n('fable'); i > 0; i--) grade(w, x, y, 1, huntOf(w, L, m), L); if (n('splint')) splint(w, x, y, 3 * n('splint')); for (let i = n('wonder'); i > 0; i--) wonder(w, x, y, huntOf(w, L, m)); for (let i = 6 * n('voice'); i > 0; i--) { const it = makeItem(L, 2, R, { echo: true }); if (it.echo) it.echo.r = R.range(.85, 1); putItem(w, x, y, it); }
   if (n('motes')) { const pool = Object.values(CUR).filter(c => c.w > 0 && c.w < 20 && c.lvl <= L); for (let i = 0; i < 6; i++) { const c = R.pick(pool); put(w, x, y, { kind: 'cur', key: c.id, n: 5 * n('motes'), col: c.col, name: `${5 * n('motes')} × ${c.name}`, tier: 4, beam: true }); } }

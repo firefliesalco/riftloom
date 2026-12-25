@@ -1,0 +1,403 @@
+================================================================================
+RIFTLOOM 0.13.0
+WHAT IS OWED
+Patch Notes
+================================================================================
+
+"It was never mine either, dear."
+
+This League is about ENDGAME DEPTH. You can borrow what you have not found yet, and you can
+buy what others owe and decide how long to let it grow.
+
+
+CONTENTS
+
+  1.  The What Is Owed League
+  2.  New System: Borrowing
+  3.  The Ten Rules You Can Borrow
+  4.  Credit
+  5.  New Endgame: Papers
+  6.  New Boss: Bailiff-General Hester Grange
+  7.  New Convergence: The Creditor
+  8.  New Skills
+  9.  New Threads
+  10. New Unique Items
+  11. New Monsters
+  12. The Unfinished Hymn Joins the Core Game
+  13. Skill Balance
+  14. Rules, Interface and Other Changes
+
+
+================================================================================
+1. THE WHAT IS OWED LEAGUE
+================================================================================
+
+- There is a COUNTING TABLE in every zone from monster level 34 onwards: a great pair of
+  scales, and three Clerks who look after it.
+
+- Come close and the count begins. DEBTORS come from one side and PENNYMEN from the other,
+  and never evenly. Whoever falls is weighed: Debtors on the left pan, Pennymen on the
+  right.
+
+- There are three counts of 9 seconds each. If the pans are as good as even when a count
+  ends, that count is SETTLED. The more there is on them, the more they may differ.
+
+- After the third count the TALLYMAN closes the book and gets up. Defeat him within 40
+  seconds.
+
+- The Table pays in TALLIES, the money of the House: 4, one for every four on the lighter
+  pan up to 8, and 4 more for each settled count. Motes and sometimes a Rare item as well.
+
+- Your hero goes for the lighter side by themself. Builds that hit one Enemy at a time have
+  it easier here than builds that hit everything.
+
+
+================================================================================
+2. NEW SYSTEM: BORROWING
+================================================================================
+
+- The House lends anything to anyone. Under World there is a new page, DEBTS, with three
+  offers at a time. New ones come every four runs, or at once for 6 Tallies. A run is any
+  zone or Rift you finish.
+
+- Who lends what:
+
+      Mother Penny          A Unique, to wear for 12 runs or more
+      The Quiet Partner     A rule of the fight, for 10 runs or more
+      The Brothers Quill    Materials, at once: Motes, Dust, Pegs and Rosin, Omens
+
+- What you owe grows by 4% of the price with every run. When the time is up it is paid by
+  itself, if you have the Tallies. You can pay back earlier, and pay less.
+
+- A borrowed Unique is worn at once, and what it replaces is kept safe for you. When it goes
+  back, your old item is put on again. It cannot be changed, copied, salvaged or given away.
+
+- If a borrowed Unique has grown on you, you can keep it for five times its price.
+
+- If you cannot pay, the thing goes back (materials cannot, they are spent), your Credit
+  falls, and BAILIFFS come for you in one of your next zones or Rifts, up to three times.
+  Nobody lends you anything until then. Beat them and the matter is closed. They carry what
+  they took from others: the more you owed, the more they drop.
+
+- You may also decide never to pay. There is a switch for that.
+
+
+================================================================================
+3. THE TEN RULES YOU CAN BORROW
+================================================================================
+
+- Only the Quiet Partner has these. No item, tree or Thread grants any of them. The values
+  are for a hero with middling Credit: a stranger gets 80% of them, and Family 120%.
+
+THE ADVANCE
+    Enemies take 34% more Damage from you in the first 2 seconds after you first Hit them
+
+COMPOUND INTEREST
+    Each Hit on the same Enemy deals 4% more Damage than your last one on it, up to 32%
+
+LEVERAGE
+    You deal 26% more Damage, and take 15% more
+
+MARGIN CALL
+    Enemies with less than 35% of their Life take 44% more Damage from you
+
+THE SPREAD
+    Your Hits also strike another Enemy within 5 metres for 30% Damage
+
+LIFE INSURANCE
+    A blow that would kill you leaves you with 45% of your Life instead. Once every 40
+    seconds
+
+THE DIVIDEND
+    Every tenth Enemy you kill pays out: 260% Damage to everyone within 7 metres
+
+FUTURES
+    Skills with a Cooldown deal 36% more Damage
+
+JOINT ACCOUNT
+    Minions and Totems deal 34% more Damage, and you deal 10% less yourself
+
+THE ANNUITY
+    Damage over Time is 8% stronger for each second that the Enemy has been suffering it, up
+    to 5
+
+
+================================================================================
+4. CREDIT
+================================================================================
+
+- Every loan that you pay back in time adds to your Credit. Every one that you do not takes
+  two away. Buying a borrowed item for good counts twice.
+
+      A stranger        One loan at a time
+      Known, 2          Two loans at a time. Pegs and Rosin on loan
+      Good for it, 5    Uniques that only Bosses carry. Omens on loan
+      Trusted, 10       Three loans at a time
+      Respected, 18     Uniques of Convergences that you have beaten yourself
+      Family, 30        The strongest terms there are
+
+- Each step also means better prices, longer terms, stronger rules, and room for one more
+  Paper.
+
+- Credit never makes you stronger by itself. It widens what you can choose from.
+
+
+================================================================================
+5. NEW ENDGAME: PAPERS
+================================================================================
+
+- From Rift Tier 2 on you can also be the one who is owed. A PAPER is what some old Boss
+  owes the House, and the House would like to be rid of it. Counting Tables give them out,
+  the likelier the more counts were settled, and the House has two for sale whenever its
+  offers change.
+
+- Every Paper says who owes, and in what: Rare gear, Runes, Crafting Motes, Threads, Omens
+  or Uniques.
+
+- LEFT ALONE, IT GROWS. With every run you finish, a Paper pays 15% more, up to 20 runs and
+  four times its worth. And with every run its debtor grows by two fifths of a Tier. When to
+  collect is up to you.
+
+- Collecting means fighting them, in a place of their own. They pay an instalment at two
+  thirds and at one third of their Life and call for help each time. The rest is paid when
+  they fall, and Tallies on top.
+
+- If you lose, they have paid somebody else in the meantime: the Paper is only half as old.
+  You keep the instalments.
+
+- You can hold three Papers, and one more for each step of Credit.
+
+- Papers are a stop on the ITINERARY. Tick "Collect by yourself", say how old they should
+  be, and your hero goes whenever one is ripe and its Tier is within reach.
+
+
+================================================================================
+6. NEW BOSS: BAILIFF-GENERAL HESTER GRANGE
+================================================================================
+
+- She has all the keys, and a door on her back that she liked. She can be met in Rifts from
+  Tier 17, and as a debtor.
+
+- WRIT: she serves you where you stand, again and again, and each seal is larger than the
+  last. Keep walking.
+
+- CHAINS from every side, and all of them cross where you are standing.
+
+- She has two Uniques that only she carries.
+
+
+================================================================================
+7. NEW CONVERGENCE: THE CREDITOR
+================================================================================
+
+- The House belongs to somebody. Every loan anyone ever took ends up in the same pair of
+  hands.
+
+- INTEREST: marks on the floor that come back twice in the same places, larger and harder
+  each time.
+
+- FORECLOSURE: the room is taken away from the outside in. One way out is left, and it
+  closes too.
+
+- It opens with FINAL DEMANDS. They come from Papers that were at least 8 runs old when you
+  collected them. The older, the likelier.
+
+- Three Uniques are only found here.
+
+
+================================================================================
+8. NEW SKILLS
+================================================================================
+
+LARGESSE  (level 21, spell, phys)
+  Throw five coins at Enemies in reach. They lie where they fall. Every third use calls all
+  of them back to you, through whoever is in the way.
+    19 base Damage, 0.7s to use, 8 Mana, 6% Critical Strike Chance
+
+COUNTERWEIGHT  (level 29, spell, area, void)
+  Two weights on one beam. The first falls on your target. The second falls on the Enemy
+  furthest from it within 9 metres for 70% Damage, and 6% more for each metre between them.
+    52 base Damage, 0.85s to use, 12 Mana, 6% Critical Strike Chance
+
+USURY  (level 47, aura, spell)
+  It is only a little. It is only until Thursday.
+    14–24% of the Damage your Hits deal is owed on top, and taken 3 seconds later
+    3–8% increased Attack and Cast Speed
+    Reserves 35 Spirit
+
+- Largesse and Counterweight have a tree of 34 nodes each, and Usury one of 20. Largesse can
+  be about how many coins there are, or about what they do on their way back. Counterweight
+  can reach further, or learn to drop both weights in one place.
+
+
+================================================================================
+9. NEW THREADS
+================================================================================
+
+INSTALMENTS  (level 24, 116% cost)
+    Hits deal 30% less Damage, and 56–76% of what they dealt again 2 seconds later
+    4–14% increased Damage
+
+DOWN PAYMENT  (level 18, 115% cost)
+    The first Hit of this skill on each Enemy deals 45–70% more Damage
+    5–18% increased Damage
+
+BALLOON  (level 28, 116% cost)
+    Every fifth use deals 90–140% more Damage
+    4–16% increased Damage
+
+JOINT STOCK  (level 34, 118% cost)
+    Deals 7–11% more Damage for each other skill you have used in the last 3 seconds, up to
+      3
+    4–14% increased Damage
+
+
+================================================================================
+10. NEW UNIQUE ITEMS
+================================================================================
+
+FOUND ANYWHERE
+
+THE RED COLUMN  (amulet, level 42)
+    You deal 1% more Damage for every 6 Tallies you owe, up to 26–38%
+    20–34% increased Critical Strike Chance
+    +20–35 to Dexterity
+
+PAID IN FULL  (ring, level 40)
+    While you owe nothing you deal 12–18% more Damage and take 8% less
+    +40–65 to maximum Life
+    +6–10% to all Elemental Resistances
+
+HAND TO MOUTH  (belt, level 38)
+    Each kill makes one of your next Hits deal 34–50% more Damage. Up to 8 are saved
+    +40–70 to maximum Life
+    5–9% increased Movement Speed
+
+THE LONG COAT  (body, level 50)
+    32–46% of the Damage you take from Hits is owed, and paid over the next 5 seconds
+    90–130% increased Evasion
+    +50–80 to maximum Life
+
+DOORSTEP  (boots, level 44)
+    An Enemy that you come within 2 metres of for the first time takes 90–140% Damage
+    20–28% increased Movement Speed
+    50–80% increased Armour
+
+THE SPLIT STICK  (axe, level 52)
+    Your Hits deal 30% less Damage, and 62–82% of what they dealt again 1.5 seconds later
+    90–130% increased Physical Damage
+    8–14% increased Attack Speed
+
+BLIND AUCTION  (helm, level 54)
+    Every 6 seconds one of your skills goes to the highest bidder: it deals 38–54% more
+      Damage until the next
+    60–90% increased maximum Ward
+    +20–35 to Intelligence
+
+ONLY FROM HESTER GRANGE
+
+GRANGE'S WARRANT  (shield, level 63)
+    The strongest Enemy near you is served with a warrant and takes 26–38% more Damage. When
+      it dies the warrant passes on
+    100–140% increased Armour
+    +5–8% to Block Chance
+
+THE REPOSSESSOR  (gloves, level 62)
+    Each kill takes 0.3–0.6 seconds off the Cooldown of the skill that made it
+    6–10% increased Attack and Cast Speed
+    60–90% increased Evasion
+
+ONLY FROM THE CREDITOR
+
+FINAL DEMAND  (amulet, level 76)
+    Everything your Hits deal is noted down. Every 5 seconds each Enemy takes 20–30% of its
+      account at once
+    18–30% increased Damage
+    +25–40 to Intelligence
+
+THE BOTTOMLESS PURSE  (belt, level 74)
+    You can owe for one more thing at a time, and rules you have borrowed are 25–45%
+      stronger
+    6–10% increased maximum Life
+    +8–12% to all Elemental Resistances
+
+TO WHOM IT MAY CONCERN  (ring, level 75)
+    Whatever your Hits deal, the Enemy furthest from you within 9 metres takes 34–50% of it
+      as well
+    14–24% increased Damage
+    20–35% increased Critical Strike Chance
+
+- The Red Column and Paid in Full want opposite things. One of them is for people who read
+  the end of a contract.
+
+
+================================================================================
+11. NEW MONSTERS
+================================================================================
+
+  Debtor         He has nothing left but the coat, and it is heavy with coins.
+  Pennyman       Collects what is small enough to be ashamed of.
+  Clerk          Writes down everything you do. The writing is what hurts.
+  Bailiff        He takes the door as well, if it is a good one.
+  Tallyman       He has never been wrong. He has been disliked.
+
+
+================================================================================
+12. THE UNFINISHED HYMN JOINS THE CORE GAME
+================================================================================
+
+- Choir Stones are no longer in every zone. They now stand in 10% of Rifts.
+
+- Notes, Phrases, tuning, Modulation and Unison stay as they were.
+
+- New branch on the RIFT CHART:
+
+      The Loft             30% more chance for Choir Stones
+      A Seventh Voice      30% more chance for Choir Stones
+      Loose Leaves         50% more Last Pages
+      Evensong             40% more chance for Choir Stones, and 50% more Last Pages
+
+- New Calling, THE CANTOR. Choir Stones stand in every Rift, and with rank a second ring of
+  them. Pages of the Phrases you want, and Pegs to play them.
+
+
+================================================================================
+13. SKILL BALANCE
+================================================================================
+
+- The three heaviest blows come down a little further, and skills that keep running or need
+  setting up go up.
+
+- Raised, base Damage:
+
+      Cinderbeam           6.4 to 7.2  (+12%)
+      Bloodlash            36 to 40  (+11%)
+      Plague of Locusts    46 to 52  (+13%)
+      Blacktide            106 to 114  (+8%)
+      Twincoils            11.5 to 12.4  (+8%)
+      Marionette           26 to 28  (+8%)
+      Grand Finale         21.1 to 23  (+9%)
+      Pendulum             18.5 to 21.1  (+14%)
+
+- Lowered, base Damage:
+
+      Rend Arc             2.08 to 1.96  (-6%)
+      Anvil Chorus         0.59 to 0.55  (-7%)
+      Upheaval             0.93 to 0.88  (-5%)
+
+
+================================================================================
+14. RULES, INTERFACE AND OTHER CHANGES
+================================================================================
+
+- New condition for skill rules: YOU OWE SOMETHING.
+
+- While a count runs, the two pans are shown under the name of the zone, with the time left
+  and how the counts before went.
+
+- You are told two runs ahead when a loan falls due and you are short of Tallies.
+
+- Clearing the bag, salvaging and the Forge know what is borrowed, and what waits for its
+  place.
+
+- In a party, the Counting Table and Papers pay everyone. Loans are everyone's own business.

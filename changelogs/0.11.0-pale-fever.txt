@@ -1,0 +1,427 @@
+================================================================================
+RIFTLOOM 0.11.0
+THE PALE FEVER
+Patch Notes
+================================================================================
+
+"It is not contagious. Everybody just happens to have it."
+
+This League is about BUILD DEPTH. Ailments no longer keep to themselves: two of them on one
+Enemy make a third thing, and you decide what that third thing is good for.
+
+
+CONTENTS
+
+  1.  The Pale Fever League
+  2.  Major Rework: Ailments Now React With Each Other
+  3.  The Ten Compounds
+  4.  Tinctures and the Medicine Chest
+  5.  The Twenty Tinctures
+  6.  New Boss: Doctor Emeric Vail
+  7.  New Convergence: The Pale Fever
+  8.  New Skills
+  9.  New Threads
+  10. New Unique Items
+  11. New Monsters
+  12. The Blank Country Joins the Core Game
+  13. Skill Balance
+  14. How Heroes Fight
+  15. Interface
+  16. Bug Fixes and Other Changes
+
+
+================================================================================
+1. THE PALE FEVER LEAGUE
+================================================================================
+
+- There is a PATIENT in every zone from monster level 28 onwards. It is large, it lies in
+  an iron bed, and four Orderlies make sure that it stays there.
+
+- Come close and it wakes. For 32 seconds feverish Enemies and Leeches arrive from all
+  sides, and each of them brings an Ailment along.
+
+- Whenever two different Ailments meet on an Enemy within 8.5 metres of the bed, they make
+  a COMPOUND, and the Compound fills one of the Patient's five boils. Four of the same
+  kind fill it.
+
+- The breath of the bed gives everybody within 6 metres a random Ailment every 2.6
+  seconds. A build without any Ailments of its own can take part. A build with three of
+  them is done much sooner.
+
+- When all five boils are full the fever breaks, and THE CRISIS gets up. Defeat it.
+
+- The reward is drams of TINCTURES. What was in the boils decides which:
+    Each full boil               one dram of a Tincture for that Compound
+    The Crisis                   two more, of those you have marked as Wanted if it can
+  The Patient also pays Crafting Motes and sometimes a Rare item for your class.
+
+- If time runs out, the boils that are full still pay.
+
+- Your hero does all of this without being told. They stay near the bed while it lasts,
+  and do not leave a zone while a Patient still lies there.
+
+
+================================================================================
+2. MAJOR REWORK: AILMENTS NOW REACT WITH EACH OTHER
+================================================================================
+
+- Until now each Ailment kept to itself. An Enemy that burned and bled took the damage of
+  both and that was that, so nearly every build picked one Ailment and ignored the rest.
+
+- Now any two different Ailments on one Enemy make a Compound as soon as one of them is
+  caused anew. There are five Ailments and so TEN COMPOUNDS, listed below.
+
+- This is for everybody. It needs no item, no Tincture and no passive.
+
+- The same Compound can happen to the same Enemy once every 4 seconds. Different ones
+  do not wait for each other, so a third Ailment is worth more than the second: two
+  Ailments make one Compound, three make three, four make six, and all five make ten.
+
+- Which skill causes which Ailment is up to you. A Bleeding melee skill and an Aura that
+  Chills already make Brittle Blood.
+
+
+================================================================================
+3. THE TEN COMPOUNDS
+================================================================================
+
+  STEAM            Ignite and Chill
+    Everyone within 2.6 metres deals 25% less Damage for 3 seconds.
+  FLASH            Ignite and Shock
+    An explosion for 70% Damage as Fire within 2.6 metres.
+  SWAMP FIRE       Ignite and Poison
+    Half of the Poison still to come burns off at once.
+  BOILING BLOOD    Ignite and Bleeding
+    The burning and the Bleeding leap to the 2 nearest Enemies.
+  FROST ARC        Chill and Shock
+    Lightning leaps to the 3 nearest Enemies for 45% Damage.
+  CRYSTAL VENOM    Chill and Poison
+    All Poison lasts 2 seconds longer.
+  BRITTLE BLOOD    Chill and Bleeding
+    The next Hit deals 40% more Damage.
+  SPASM            Shock and Poison
+    Stuns for 0.8 seconds.
+  OPEN WOUND       Shock and Bleeding
+    Lowers all Resistances by 10% for 4 seconds.
+  SEPSIS           Poison and Bleeding
+    Damage over Time is 15% higher for 4 seconds.
+
+
+================================================================================
+4. TINCTURES AND THE MEDICINE CHEST
+================================================================================
+
+- New page: Skills, Medicine Chest. It shows the five Ailments, the ten Compounds between
+  them, and which of them your build already causes.
+
+- There are 20 Tinctures, two for each Compound. A Tincture does not make you stronger by
+  itself. It changes what one Compound does, and is worth as much as your build makes of
+  that Compound.
+
+- Refine a Tincture up to Potency 5:
+    Potency 1    1 dram
+    Potency 2    3 drams
+    Potency 3    6 drams
+    Potency 4    11 drams
+    Potency 5    18 drams
+
+- The chest holds five kinds. Each point of Potency in it uses one point of TOLERANCE, and
+  your hero has 10. Two Tinctures at full strength, or five at Potency 2: that is the
+  question, and there is no right answer for everybody.
+
+- You can put a Tincture in below its full Potency, take it out, and change your mind as
+  often as you like. It costs nothing.
+
+- Three drams of others can be poured together for one of the kind you want.
+
+- Mark a Tincture as Wanted, and it is found before the other one of its Compound.
+
+- Pack It For Me fills the chest for the Ailments that your skills cause.
+
+
+================================================================================
+5. THE TWENTY TINCTURES
+================================================================================
+
+Numbers are for Potency 1 and Potency 5.
+
+  STEAM
+    Scalding Steam    Steam also deals 14% / 52% Damage as Fire a second for 3 seconds
+    White-out         6.6% / 24% more Damage to Enemies that are lost in Steam
+  FLASH
+    Second Flash      Each Flash is followed by another for 33% / 119% Damage
+    Short Fuse        Each Flash takes 0.12 / 0.43 seconds off all of your Cooldowns, at
+                      most twice a second
+  SWAMP FIRE
+    Tar               Deals 18% / 65% of what it burns off to everyone else within 3
+                      metres
+    Green Embers      19% / 67% chance to leave the Poison as it was
+  BOILING BLOOD
+    Blood Rain        Leaps to 1 / 5 more Enemies
+    Transfusion       Restores 0.48% / 1.73% of maximum Life, and half as much Ward
+  FROST ARC
+    Rimewire          14% / 49% chance to Freeze
+    Closed Circuit    An arc for which there is nobody left strikes the Enemy it came from
+                      for 39% / 140% Damage. This is the one for Bosses.
+  CRYSTAL VENOM
+    Shards            Enemies burst when they die, dealing 36% / 130% Damage as Cold within
+                      3 metres
+    Purity            Also makes the Poison 5.4% / 19% stronger
+  BRITTLE BLOOD
+    Glass Bones       The Hit that breaks it deals a further 26% / 92% more Damage
+    Cracks            Breaks outwards as well, for 27% / 97% Damage as Cold within 3 metres
+  SPASM
+    Grand Fit         Enemies take 9% / 32% more Damage for 2 seconds after it
+    Catching          Passes on to 1 / 4 Enemies within 4 metres, with Shock and Poison
+  OPEN WOUND
+    Raw Nerve         Critical Strikes deal 9.6% / 35% more Damage to such Enemies
+    Salt              Lowers Resistances by a further 4.2% / 15%
+  SEPSIS
+    Deep Rot          Raises Damage over Time by a further 7.2% / 26%
+    Abscess           Septic Enemies burst when they die, dealing 39% / 140% Damage as Void
+                      within 3 metres
+
+
+================================================================================
+6. NEW BOSS: DOCTOR EMERIC VAIL
+================================================================================
+
+- Physician to the King, and the only one who knew what was wrong with him. He waits at
+  the end of Rifts from Tier 15.
+
+- FUMES. Clouds drift outwards from him in a slow spiral. Walk with them, not through.
+- LANCETS. They come in fives, and always where you are.
+- He calls Leeches, and calls the wounded back to him.
+
+- Only he carries:
+
+  VAIL'S BEAK (Helmet, level 60)
+    60-90% increased maximum Ward
+    +8-14% to all Elemental Resistances
+    Enemies with two or more Ailments deal 14-21% less Damage to you
+
+  THE SECOND OPINION (Gloves, level 61)
+    7-11% increased Attack and Cast Speed
+    30-50% increased Critical Strike Chance
+    When you cause a Compound, your next Hit with another skill deals 26-38% more Damage
+
+
+================================================================================
+7. NEW CONVERGENCE: THE PALE FEVER
+================================================================================
+
+- The King lay in this bed for eleven years, and nobody could say of what. The King is
+  gone. The rest of it got up, and it brought the bed.
+
+- Its Omen is the FEVER CHART. A Crisis in a Rift of Tier 4 or higher has a 34% chance to
+  leave one. Four of them open the way.
+
+- HEARTBEAT. One beat strikes everything further out, the next strikes everything close
+  to it. Stand near for the first, and step away for the second.
+- DELIRIUM. What falls on you falls on the other side of the room as well, and on both
+  sides between.
+- It also knows both of Vail's tricks, and calls the feverish.
+
+- Only it carries:
+
+  MOTHER TINCTURE (Amulet, level 74)
+    20-32% increased Damage
+    10-16% increased maximum Mana
+    Every Compound also deals 45-70% Damage as the element of your main skill within 3
+    metres
+
+  THE LAST DOSE (Ring, level 73)
+    +10-15% to all Elemental Resistances
+    Your two strongest Tinctures are 24-38% stronger
+
+  NIGHT SWEAT (Body Armour, level 75)
+    110-150% increased Evasion
+    8-12% increased maximum Life
+    You deal 2.4-3.6% more Damage for each Compound you have caused in the last 4 seconds,
+    up to 10
+
+
+================================================================================
+8. NEW SKILLS
+================================================================================
+
+- VITRIOL (Spell, Area, Void, Damage over Time)
+  Throw a flask. What was in it stays on the ground and causes another Ailment every half
+  second: Ignite, Chill, Shock, Poison and Bleeding in turn. The only skill that can make
+  all ten Compounds by itself. Its tree makes it boil faster, makes the Ailments stronger,
+  or throws the whole shelf.
+
+- BLOODLETTING (Attack, Melee, Physical)
+  Three quick cuts at one Enemy, each 14% stronger for every Ailment that it has. With all
+  five that is 70%. Its tree adds cuts, raises what each Ailment is worth, or drinks what
+  comes out.
+
+- TURNING POINT (Aura, 40 Spirit)
+  Enemies with two different Ailments take 9-15% more Damage from you, and those with
+  three or more twice that. 8-20% increased Damage over Time. It has a tree of 20
+  nodes.
+
+- Vitriol and Bloodletting have trees of 34 nodes each.
+
+
+================================================================================
+9. NEW THREADS
+================================================================================
+
+- COMPOUNDING: Compounds the skill causes are 45-75% stronger. 5-20% increased Damage.
+- RELAPSE: Compounds the skill causes can happen again 30-50% sooner. 5-18% increased
+  Damage.
+- IMPURITY: Hits have a 18-32% chance to cause an Ailment that the Enemy does not have
+  yet. 4-16% increased Damage.
+- QUARANTINE: 32-52% more Damage to Enemies without any Ailment. 5-15% increased Damage.
+  For everybody who wants nothing to do with any of this.
+
+
+================================================================================
+10. NEW UNIQUE ITEMS
+================================================================================
+
+Besides the five that belong to Bosses there are seven that anybody can drop.
+
+  MASK OF THE CARRIER (Helmet, level 36)
+    60-90% increased Evasion
+    +40-60 to maximum Life
+    Every 1.5 seconds an Enemy within 5 metres of you catches an Ailment at random. Enemies
+    within 5 metres of you that have an Ailment take 12-19% more Damage
+
+  APOTHECARY'S GIRDLE (Belt, level 40)
+    +60-90 to maximum Life
+    10-16% increased maximum Mana
+    +3-4 to your Tolerance for Tinctures
+
+  UNWASHED HANDS (Gloves, level 42)
+    40-70% increased Evasion
+    6-10% increased Attack and Cast Speed
+    Whenever you cause a Compound, there is a 28-44% chance that the Enemy nearest to it
+    catches both Ailments
+
+  PANACEA (Amulet, level 44)
+    6-9% increased maximum Life
+    +20-35 to Strength
+    Every tenth Compound you cause restores 7-12% of your maximum Life and Ward
+
+  THE FIRST SIGN (Boots, level 46)
+    50-70% increased maximum Ward
+    18-26% increased Movement Speed
+    A Compound that you have not caused for 6 seconds makes you deal 18-27% more Damage for
+    3 seconds
+
+  INHERITANCE (Staff, level 50)
+    90-130% increased Spell Damage
+    20-35% increased Damage over Time
+    When an Enemy with three or more Ailments dies, the nearest Enemy inherits all of them
+    and takes 70-110% Damage as Void
+
+  THE FIVE SIGNS (Ring, level 52)
+    20-34% increased Damage over Time
+    Enemies with all five Ailments take 45-68% more Damage
+
+
+================================================================================
+11. NEW MONSTERS
+================================================================================
+
+- FEVERISH: they say that they are feeling much better.
+- LEECH: quick, leaps, and has been applied to the wrong patient.
+- ORDERLY: heavy, and holds people down for their own good.
+- THE CRISIS: the part of an illness after which it is decided.
+
+
+================================================================================
+12. THE BLANK COUNTRY JOINS THE CORE GAME
+================================================================================
+
+- White Patches are no longer in every zone. They now lie in 10% of Rifts.
+
+- New branch on the Rift Chart:
+    White Edges         30% more chance for a White Patch
+    Fraying Paper       30% more chance for a White Patch
+    A Clean Copy        White Patches give a second Parcel 40% more often
+    The Survey Office   40% more chance for a White Patch, and they give a second Parcel
+                        70% more often
+
+- New Calling: THE SURVEYOR. A White Patch lies in every Rift, and with rank a second one.
+  Its Deed is to finish White Patches.
+
+- Your Country, its Borders, Lords and Customs, and the Itinerary all stay as they are.
+
+
+================================================================================
+13. SKILL BALANCE
+================================================================================
+
+Ailments used to be a bonus on top of a build. With Compounds they are a direction of
+their own, so the two that need a big Hit to be worth anything have been raised.
+
+- Ignite deals 11% more Damage.
+- Bleeding deals 14% more Damage.
+
+Damage raised:
+  Marionette      23.4 to 26
+  Stormweb        9.5 to 10.6
+  Shatterpoint    2.92 to 3.21
+  Grim Reaping    2.68 to 2.89
+  Carrion Kites   18.4 to 19.9
+  Razor Halo      6.7 to 7.2
+  Splinterblow    2.53 to 2.68
+  Creeping Rot    44 to 46
+
+Damage lowered:
+  Upheaval        1.12 to 1.03
+  Leapfall        2.77 to 2.6
+  Anvil Chorus    0.7 to 0.66
+  Hailspine       5.9 to 5.6
+  Riftprism       6.6 to 6.3
+
+- Life of Enemies is unchanged. In our tests Compounds alone changed how fast a build
+  clears by only a few percent. The rest is in the Tinctures, Threads and Uniques, and has
+  to be built for.
+
+
+================================================================================
+14. HOW HEROES FIGHT
+================================================================================
+
+- Heroes who both summon and strike now stand where their own skill reaches. Before, as
+  soon as Raise Boneguard was a little stronger than the skill in the first slot, a melee
+  hero would step back six metres and let the bones do it all. A level 45 Bladedancer with
+  Rend Arc and Boneguard now kills about a third more.
+
+- Pure summoners still keep their distance.
+
+
+================================================================================
+15. INTERFACE
+================================================================================
+
+- Added the Medicine Chest to the Skills page.
+
+- You are reminded when a Tincture can be refined or Tolerance is left over, and told which
+  drams a Patient gave.
+
+- Added Compounds, Tinctures and The Pale Fever to the Guide.
+
+
+================================================================================
+16. BUG FIXES AND OTHER CHANGES
+================================================================================
+
+- White Patches: your hero now really goes to the land you want and stays there. The
+  patch waits for them, the Enemies come up there, and only Blots, Sketches and Draughtsmen
+  count. Wandering Enemies no longer spoil the drawing. In tests the wanted land came out
+  74 times of 75. It used to be about half of the time.
+
+- Heroes no longer walk out of a zone while a White Patch or a Patient is unfinished.
+
+- The Proving Ground and all trials that compare skills no longer have Kilns, Clocks,
+  Forges and other League mechanics standing about in the yard.
+
+- Each Compound can be seen and heard. The Patient, its boils, the flasks, the changing
+  pools, Doctor Vail and the bed that walks are real models.
+
+- Patients work in a party. Everybody gets the drams.

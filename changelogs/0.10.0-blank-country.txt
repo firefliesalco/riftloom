@@ -1,0 +1,475 @@
+================================================================================
+RIFTLOOM 0.10.0
+THE BLANK COUNTRY
+Patch Notes
+================================================================================
+
+"There is nothing there. That is not the same as saying that nothing is there."
+
+This League is about ENDGAME DEPTH. You draw a map of your own, one piece of land at a
+time. What you lay beside what decides what you will find there.
+
+
+CONTENTS
+
+  1.  The Blank Country League
+  2.  Your Own Map
+  3.  The Six Lands
+  4.  The Fifteen Borders
+  5.  The Eight Features
+  6.  Lords and Customs
+  7.  The Margin, and Who Is Working There
+  8.  The Itinerary: Who Goes Where, and When
+  9.  New Boss: Idony Marl
+  10. New Skills
+  11. New Threads
+  12. New Unique Items
+  13. New Monsters
+  14. The Cold Forge Joins the Core Game
+  15. Skill Balance
+  16. Interface
+  17. Bug Fixes and Other Changes
+
+
+================================================================================
+1. THE BLANK COUNTRY LEAGUE
+================================================================================
+
+- There is a White Patch in every zone from monster level 26 onwards: a round place that
+  nobody has drawn yet. It is parted in three, and each third can become another land.
+
+- Come close, and Blots and Sketches climb out of the paper. WHERE THEY DIE DECIDES
+  WHAT IT BECOMES. Each kill fills in the third it happens on, and Rare Enemies count
+  three times.
+
+- Most of them come up where your hero stands, and your hero stands on the land you
+  want. Choose which lands those are under World, Blank Country, What to look for.
+
+- With 24 kills in 26 seconds the patch is finished. It becomes the land that has the
+  most of it, and you get a PARCEL of that land.
+
+- The cleaner the work, the better the chance that the Parcel has a Feature:
+    70% or more of one land     55%
+    50% or more                 25%
+    Less                        10%
+
+- A finished patch has a 40% chance to give a second Parcel of the same land.
+
+- Half of the kills are enough for a plain Parcel. With fewer it stays empty.
+
+- White Patches also pay Crafting Motes, and sometimes a Rare item for your class.
+
+
+================================================================================
+2. YOUR OWN MAP
+================================================================================
+
+- Added the Blank Country, a new page under World. It is a map of hexagons with your
+  home in the middle and nothing else on it.
+
+- Lay a Parcel anywhere next to home or to other land. Up to six steps out from home,
+  that is room for 126 places.
+
+- After you have won a Tier 5 Rift, your hero can go there. You can enter any place that
+  touches home or a place that is already yours. Clear your way through it, and it is yours.
+
+- What a place holds, pays and does to you is written on it before you go.
+
+HOW HARD IT IS
+
+- Places beside home are Tier 5. Each step further out adds 1 Tier.
+
+- Places further than two steps out also raise the Damage of monsters, and from five
+  steps out their Life.
+
+WHAT IT PAYS
+
+- Every land pays in something of its own. See section 3. How much depends on where you
+  laid it:
+    Each place of the same land beside it    12% more
+    Each step out from home                  6% more
+    Each Beacon beside it                    20% more
+    A Toll House on it                       60% more
+    Taken back from the White                50% more
+    Its Lord is there                        150% more
+  60% of that is added to the quantity and rarity of all that drops there as well.
+
+- Each place you win has a 60% chance to give another Parcel.
+
+THE WHITE
+
+- With every third place you win, the White takes one back at the edge of your map. It
+  never holds more than a third of what is yours, and never your home.
+
+- A place that the White has taken is 2 Tiers harder and pays 50% more. It is a reason to
+  go back, not a punishment.
+
+- If a place beats you, nothing is lost. It is still there. A place that is not cleared
+  within 7 minutes counts as lost as well. After two losses in a row your hero goes back
+  to Rifts for a while.
+
+PARCELS
+
+- You can carry 60.
+
+- Three plain Parcels of other lands can be drawn again as one of a land you choose.
+
+- Land can be taken off the map, as long as nothing else hangs on it. You get the Parcel
+  back.
+
+- The surveyor can lay Parcels for you, and does so from the start. They keep five places
+  waiting for you, look for the borders you want, and otherwise put land of a kind side
+  by side until its Lord comes out. Turn it off to lay everything yourself.
+
+
+================================================================================
+3. THE SIX LANDS
+================================================================================
+
+  Land       Pays in                 What it does to you
+  Woodland   Threads                 More monsters
+  Marsh      Essences                Your Life and Ward come back more slowly
+  Peaks      Crafting Motes          Monsters take less Damage from afar
+  Ruins      Gear with Echoes        Some of the slain rise once more
+  Shore      Uniques                 You move more slowly
+  Ashland    Rift Maps and Runes     Monsters deal extra Fire Damage
+
+
+================================================================================
+4. THE FIFTEEN BORDERS
+================================================================================
+
+- Where two different lands touch, something stands on the border. A place holds whatever
+  its borders bring, up to two of a kind.
+
+- This is where the mechanics of old Leagues meet. If there is one you want to farm, you
+  can now build a country full of it.
+
+  Woodland and Marsh     Rookery             A pale beast
+  Woodland and Peaks     Old Stockade        A Battlefield of the Old War
+  Woodland and Ruins     Overgrown Theatre   A Stage
+  Woodland and Shore     Hunters' Camp       Two Magpies, and three times as many
+                                             Rare Monsters
+  Woodland and Ashland   Charcoal Burners    A Cold Forge
+  Marsh and Peaks        Cold Spring         An Anchor
+  Marsh and Ruins        Drowned Graves      A Bier
+  Marsh and Shore        Ship Graveyard      A wreck
+  Marsh and Ashland      Glassworks          A Kiln
+  Peaks and Ruins        Bell Tower          A Bell
+  Peaks and Shore        Dark Lighthouse     An Umbra
+  Peaks and Ashland      Old Mine            Two sealed Coffers
+  Ruins and Shore        Harbour Clock       A dead clock
+  Ruins and Ashland      Burnt Library       Twice as many Runes and Echoes
+  Shore and Ashland      Broken Coast        A Fracture
+
+- Your Rift Chart and your Calling count here as well.
+
+
+================================================================================
+5. THE EIGHT FEATURES
+================================================================================
+
+  Clean Well          The White never takes this place or the ones around it.
+  Standing Stone      Counts as two places of its land.
+  Toll House          Pays 60% more, and is 2 Tiers harder.
+  Market              Everything its borders bring comes twice.
+  Surveyor's Cellar   Two Parcels are always found here.
+  Beacon              The places around it pay 20% more.
+  Common Land         Counts as every land when lands are counted, and as none at its
+                      borders.
+  Den                 A Rift Boss lives here.
+
+
+================================================================================
+6. LORDS AND CUSTOMS
+================================================================================
+
+- When five places of one land that are yours hang together, the LORD of that land comes
+  out. You find them on the place of theirs that is furthest from home, 3 Tiers harder
+  than it would be otherwise.
+
+    Lord of the Woods         Orlok Gallowhand
+    Lady of the Marshes       Rootmother Vael
+    Lord of the Peaks         Kharun
+    King of the Ruins         The Hollow King
+    Lady of the Shores        Ysolde the Unthawed
+    Lord of the Ashlands      Ashkarra
+
+- Lords pay a bounty, have an even chance of a Unique, and give two Parcels that both
+  have a Feature.
+
+- The first time you beat one, you may live by the CUSTOM of their land. It is a rule for
+  your build, and it holds everywhere, not only in the Country.
+
+- You live by one Custom at a time, and can change it whenever you like for free.
+
+- A Custom grows with the most places of its land that hang together, up to 12. The
+  figures below are for 12 places. With 5 you have 65% of them.
+
+    Woods       Every 4 seconds roots take hold of the nearest pack for a second.
+                Enemies held by them take 34% more Damage.
+    Marshes     You deal 26% more Damage to Enemies that have not moved a step for a
+                second.
+    Peaks       Every 6 seconds a rock falls on the target of the skill you use, for 260%
+                Damage as Physical.
+    Ruins       The first use of a skill after a different one happens once more by
+                itself for 85% Damage, at most every 1.5 seconds.
+    Shores      For every 120 Mana you spend, a wave goes out from you and deals 210%
+                Damage as Cold.
+    Ashlands    With 12 kills' worth of ash on you, your next Hit bursts for 320% Damage
+                as Fire within 4 metres.
+
+- So the shape of your map is part of your build. Twelve places of one land make the
+  strongest Custom and have hardly any borders. Many small lands have all the borders and
+  no Custom to speak of.
+
+
+================================================================================
+7. THE MARGIN, AND WHO IS WORKING THERE
+================================================================================
+
+- Once you have beaten three Lords, and hold a place at least four steps from home, the
+  edge of the map opens. It is 9 Tiers harder than the places beside home.
+
+- Added a new pinnacle Boss, THE HAND THAT DRAWS. There is a hand, and a pen, and nobody
+  behind them.
+    The pen goes where you go. Whoever stands still is crossed out.
+    It rubs the ground out strip by strip, and leaves one strip to stand on. Later in
+    the fight it does so twice, and the second time it is another strip.
+    It rules a grid across the ground, and then again half a square further on.
+    It draws Enemies that you have met before, and rings you in with them.
+
+- It always drops one of its own Uniques the first time, and has a 60% chance to do so
+  after that. It also has a chance at everything else that only the hardest Bosses carry.
+
+- When it is beaten, the map is drawn again. THIS IS A NEW EDITION:
+    Everything in the Country is 4 Tiers harder, without end.
+    All six Lords are back.
+    The White takes every place more than two steps from home.
+  Your Parcels and Customs stay with you.
+
+
+================================================================================
+8. THE ITINERARY: WHO GOES WHERE, AND WHEN
+================================================================================
+
+- Until now the game had a fixed order for everything your hero could go to by themself.
+  You could turn a place on or off, and that was all.
+
+- Added the Itinerary, a new page under World. It lists all seven: Convergences, The
+  Whole, The Vigil, The Drowned Sea, The Penumbra, The Long Road and The Blank Country.
+    Put them in the order you like.
+    Tick those your hero may go to by themself.
+    See at a glance what each still needs, and which one is next.
+    Choose how many Rifts to do in between, from none to ten.
+
+- Convergences and The Whole can now be turned on separately.
+
+- What you had switched on stays on, and the order is the old one until you change it.
+
+- In the Country your hero goes to the easiest place first, and leaves alone what is too
+  hard for now. Lords and The Hand That Draws come before other places as soon as your
+  hero is a match for them.
+
+
+================================================================================
+9. NEW BOSS: IDONY MARL, THE KING'S LAST SURVEYOR
+================================================================================
+
+- Found in Rifts of Tier 14 and above.
+    She rules lines across the ground and then moves them by half a square. Stand in a
+    square, then step into the next.
+    She swings her chain around herself, and where it has been, there is a line.
+    She calls Sketches to help her.
+
+- She drops the Plumb Line and The Marchwarden. Nobody else does.
+
+
+================================================================================
+10. NEW SKILLS
+================================================================================
+
+ENCLOSURE  (Spell, Area, Void, level 23)
+  Draws a border around a crowd. It is pulled tight, dragging everyone inside to the
+  middle, and then it snaps shut.
+  - It Hits those it drags as it closes, and all inside when it snaps.
+  - A tree of 34 nodes: more corners that Hit once more each, two or three fences at
+    once, a snap that grows with the number of Enemies inside, and four elements.
+
+UPHEAVAL  (Attack, Melee, Slam, Area, Physical, level 32)
+  The ground around you rises in plates, ring after ring, and comes down again. Whoever
+  stands on it is struck both times.
+  - A tree of 34 nodes: more rings, plates that come down harder than they went up, and
+    an upheaval around your target instead of around you.
+
+SURVEYOR'S EYE  (Aura, level 47, reserves 40 Spirit)
+  You deal 5 to 9% more Damage for each distance at which an Enemy stands: within 3
+  metres, within 7, and beyond. It also increases your Area of Effect.
+  - A tree of 20 nodes.
+
+
+================================================================================
+11. NEW THREADS
+================================================================================
+
+  Trespass      Deals 34 to 58% more Damage to Enemies that the skill has not Hit for 4
+                seconds.
+  Landmark      Used within 2 metres of where you last used it, the skill deals 11 to 18%
+                more Damage, up to 3 times over.
+  Shortcut      If the target is further than 6 metres away, you take a step of 3 metres
+                towards it first and deal 18 to 30% more Damage.
+  Larger Scale  30 to 48% increased Area of Effect, 4 to 8% less Damage.
+
+
+================================================================================
+12. NEW UNIQUE ITEMS
+================================================================================
+
+FOUND ANYWHERE
+
+  Boundary Stones            Strength boots
+    Enemies cannot come closer than 3 metres to you for 2 seconds after you use a skill
+    with a Cooldown. You deal 22 to 34% more Damage while they cannot.
+
+  Shoes for New Ground       Dexterity boots
+    You deal 18 to 28% more Damage while you stand where you have not stood in this place
+    before.
+
+  The Overturned Inkwell     Intelligence focus
+    Every eighth Hit spills ink: a pool that deals 60 to 95% Damage as Void a second for
+    4 seconds.
+
+  Ruler of Two Scales        Wand
+    Your areas are 22 to 34% larger while no Enemy stands within 4 metres of you, and
+    that much smaller while one does.
+
+  The Last Place on the Map  Intelligence helmet
+    The more of a place you have cleared, the more Damage you deal: up to 32 to 46%.
+
+  Ring of Six Seals          Void ring
+    Each Custom you have ever won is worth 3.5 to 5% more Damage, whichever you live by.
+
+ONLY FROM IDONY MARL
+
+  Plumb Line                 Dexterity amulet
+    Enemies directly between you and your target take 34 to 50% more Damage.
+
+  The Marchwarden            Strength shield
+    Enemies that stand within 2 metres of a wall take 26 to 38% more Damage.
+
+ONLY FROM THE HAND THAT DRAWS
+
+  The Quill                  Staff
+    Your main skill draws a line of ink from where you last used it to where you use it
+    now, dealing 180 to 270% Damage as Void to all it crosses.
+
+  First Draft                Intelligence gloves
+    Every fifth skill you use is only a draft: it deals no Damage, and the next one
+    happens 55 to 75% as hard two more times.
+
+  What Was Rubbed Out        Intelligence ring
+    Hits that leave an Enemy that is no Boss below 9 to 14% Life rub it out.
+
+  Treaty of Two Lands        Intelligence amulet
+    You live by the Custom of a second land as well, the one of which you hold the most,
+    at 60 to 100% of its strength.
+
+
+================================================================================
+13. NEW MONSTERS
+================================================================================
+
+  Blot          Somebody was careless with the ink.
+  Sketch        Three lines and an intention.
+  Draughtsman   Draws what it needs as it goes.
+
+
+================================================================================
+14. THE COLD FORGE JOINS THE CORE GAME
+================================================================================
+
+- Cold Forges no longer stand in every zone. They now appear in 10% of Rifts, on the
+  border of Woodland and Ashland, and more often if you build towards them.
+
+- Metals, Masterworks, Tempers, Finishes, Berthe Ninefingers and The First Casting are
+  unchanged.
+
+- Added a branch to the Rift Chart for forges:
+    Ore Veins        30% more chance for a Cold Forge
+    Warm Ash         30% more chance for a Cold Forge
+    The Coin Tray    Unstruck Coins are 40% more likely
+    The Guild Road   40% more chance for a Cold Forge, and Unstruck Coins are 70% more
+                     likely
+
+- Added a new Calling, The Founder. A Cold Forge stands in every Rift, and with rank a
+  second one. Unstruck Coins become more likely as well.
+
+
+================================================================================
+15. SKILL BALANCE
+================================================================================
+
+- All figures are the base Damage of the skill.
+
+- The skills that led at every level come down a little, and those that were rarely worth
+  a slot go up. What lingers, and what swings close to you, gains the most.
+
+WEAKER
+
+  Leapfall        3.08 to 2.77
+  Starfall        10.1 to 9.1
+  Anvil Chorus    0.78 to 0.7
+  Emberlance      13.4 to 12.3
+  Thunderstep     0.55 to 0.51
+  Kindlebrand     19.2 to 17.9
+  Blightshot      0.21 to 0.2
+
+STRONGER
+
+  Soultether      25 to 30
+  Antlerburst     32 to 38
+  Bloodlash       31 to 36
+  Creeping Rot    39 to 44
+  Dawnpillar      17.4 to 19.5
+  Slagfall        13 to 14.6
+  Spirit Choir    12.1 to 13.6
+  Raise Boneguard 20 to 22
+  Pendulum        16.8 to 18.5
+  Gravebloom      40 to 44
+  Burning Glass   31 to 34
+  Rimewave        22.9 to 25
+  Shatterpoint    2.7 to 2.92
+
+- The larger shift is in what a build is paid for. Customs, the new Threads and most of
+  the new Uniques ask where you stand, where your Enemies stand, and whether either of
+  you has moved.
+
+
+================================================================================
+16. INTERFACE
+================================================================================
+
+- Added the Blank Country page. Gold borders mark a Lord, striped places belong to the
+  White, and a green or red dot shows whether your hero is a match for a place.
+
+- The World menu had outgrown its line. The places you can go to now have a row of their
+  own beneath it.
+
+- You are reminded when there are Parcels to lay and a Custom to choose.
+
+- Added The Blank Country, and Borders, Lords and Customs, to the Guide.
+
+- Added Deeds for the 2nd, 4th and 7th Edition, and for winning all six Customs.
+
+
+================================================================================
+17. BUG FIXES AND OTHER CHANGES
+================================================================================
+
+- White Patches fill with colour as they are drawn. The plates of Upheaval, the fences of
+  Enclosure and The Hand That Draws are real models.
+
+- New sounds for paper, ink, fences and moving ground.
+
+- White Patches work in a party. Everybody gets the Parcel. When the host goes to a place
+  in their Country, everybody is paid for it.

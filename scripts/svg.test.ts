@@ -1,0 +1,1 @@
+import { icon, I } from '../src/ui/icons.ts'; let bad = 0; for (const k in I) { const s = icon(k); for (const m of s.matchAll(/ d="([^"]*)"/g)) if (!/^\s*[Mm]/.test(m[1]) || /[<>]/.test(m[1])) { bad++; console.log(k, m[1].slice(0, 60)); } } console.log('icons', Object.keys(I).length, 'bad', bad);

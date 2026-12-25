@@ -1,0 +1,496 @@
+================================================================================
+RIFTLOOM 0.14.0
+THE LONG MOULT
+Patch Notes
+================================================================================
+
+"What were you, before this?"
+
+This League is about BUILD DEPTH. Your skills can take on the Nature of an insect, grow with
+what they kill, and end up as something that nobody else is using.
+
+
+CONTENTS
+
+  1.  The Long Moult League
+  2.  New System: Natures
+  3.  All Fourteen Natures
+  4.  New Boss: Lepida, the Lamp-Eater
+  5.  New Convergence: The Last Instar
+  6.  New Skills
+  7.  New Threads
+  8.  New Unique Items
+  9.  New Monsters
+  10. What Is Owed Joins the Core Game
+  11. Skill Balance
+  12. Rules, Interface and Other Changes
+
+
+================================================================================
+1. THE LONG MOULT LEAGUE
+================================================================================
+
+- Great COCOONS hang in every zone from monster level 22 onwards. Come close and one wakes
+  up. For 26 seconds Grubs, Silkworms, Hornets and Huskers come out of the ground around it.
+
+- Whatever dies within 9 metres is WOUND IN. At 30 the Cocoon is ripe and hatches at once.
+  Magic and Rare Enemies count twice.
+
+- The Cocoon remembers HOW they died. There are six manners:
+
+      Claw      Blows with a melee weapon
+      Quill     Projectiles
+      Bloom     Spells over an area
+      Venom     Damage over Time, Ailments and explosions
+      Swarm     Minions, Beasts and Totems
+      Spark     All other spells and movement skills
+
+- The most common one decides what hatches: an IMAGO in the likeness of that death. The
+  riper the Cocoon, the more Life it has and the more it is worth. You have 45 seconds.
+
+- Beat it and it may teach you a NATURE of its manner. The first two are certain. After that
+  the chance is 35%, 60% when at least half full, and 100% when ripe.
+
+- You also get 5 to 13 SILK, 3 more if there was nothing to learn, Motes, and sometimes a
+  Rare item.
+
+
+================================================================================
+2. NEW SYSTEM: NATURES
+================================================================================
+
+- Under Skills there is a new page, NATURES. Give one to a skill, and that skill has
+  MOULTED: it is still the same skill, but it is used in another way. Every Nature also
+  costs it something, except the Chimera, which is only as good as the company it keeps.
+
+- Moulting takes 10 Silk. You get all of it back when the skill sheds its skin, or leaves
+  your skill bar. Changing one Nature for another is free.
+
+- From level 22 one skill can be Moulted, from level 42 two, and from level 62 three.
+
+- A Moulted skill GROWS with everything it kills: 1 for a normal Enemy, 2 for Magic, 6 for
+  Rare. Every Moulted skill gets 25 from a Boss, whichever of them killed it. At 60, 400 and
+  1,500 it reaches its next INSTAR.
+
+- At each Instar it takes one of two ADAPTATIONS. You can change your mind at any time, for
+  nothing.
+
+- Growth is remembered for each skill and each Nature. Try another, come back, and nothing
+  is lost.
+
+- Natures you have not met can be learned for 45 Silk. The two that Bosses teach cannot.
+
+
+================================================================================
+3. ALL FOURTEEN NATURES
+================================================================================
+
+- The first lines are what the Nature does by itself. Below are the two Adaptations of each
+  Instar.
+
+MANTIS  (Claw)
+    Used from behind its target instead of from where you stand
+    Can be used from 4 metres further away
+    6% less Damage
+      I   Raptorial: Deals 36% more Damage to Enemies it has not Hit for 4 seconds
+      I   Both Arms: Also used from your own side, for 42% Damage
+      II  Patience: 11% more Damage for each second since it was last used, up to 4
+      II  Quick Hands: 18% more Attack and Cast Speed. 4% less Damage
+      III Eats the Head First: Kills Enemies left below 12% Life. 8% more Damage
+      III At Prayer: 70% increased Critical Strike Chance. +35% to Critical Strike
+        Multiplier
+
+DRAGONFLY  (Claw)
+    Each use carries you 2 metres to the side of your target
+    4% more Damage for each metre you have moved in the last 2 seconds, up to 8 metres
+    10% less Damage
+      I   Four Wings: 2% more Damage on top for each metre you have moved
+      I   Downdraught: Where you land a gust Hits everyone within 2.5 metres for 34% Damage
+      II  Never There: After each use you take 16% less Damage from Hits for 1.5 seconds
+      II  Hawking: 22% increased Attack and Cast Speed
+      III Loop: Every third use goes off a second time for 70% Damage
+      III The Long Way Round: Counts 5 more metres of what you have moved
+
+ICHNEUMON  (Quill)
+    Hits lay an Egg in the Enemy, up to 8. A Wasp hatches from each after 4 seconds or when
+      the Enemy dies, and stings somebody for 58% Damage
+    10% less Damage
+      I   Large Clutch: Up to 6 more Eggs in each Enemy. Wasps sting for 4% more of the
+        Damage
+      I   Large Eggs: Wasps sting for 12% more of the Damage
+      II  Two Stings: Each Wasp stings a second Enemy as well, for 60% of the Damage
+      II  Early Spring: Eggs hatch 2 seconds sooner. Wasps sting for 5% more of the Damage
+      III Paper Nest: A Wasp that kills lays an Egg in another Enemy. Wasps sting for 6%
+        more of the Damage
+      III Hornets: Every eighth Wasp is a Hornet and deals 250% more Damage
+
+FIREFLY  (Quill)
+    Each Hit lights a Firefly around you. When 12 are lit they all fly at your target for
+      42% Damage each
+    12% less Damage
+      I   More Lamps: 6 more Fireflies before they fly. Fireflies deal 6% more of the Damage
+        each
+      I   Brighter Lamps: Fireflies deal 14% more of the Damage each
+      II  Night Light: 1.7% more Damage for each Firefly that is lit
+      II  Short Summer: 4 fewer Fireflies before they fly
+      III Scattering: Fireflies fly at different Enemies, and each also deals half its
+        Damage to everyone within 1.6 metres
+      III They Come Back: 35% of the Fireflies come back to you lit
+
+CICADA  (Bloom)
+    Sleeps for 5 seconds after each use, and then does 40% of the work of all the uses it
+      slept through at once
+    What it does after its sleep deals 14% more Damage
+      I   Seventeen Years: Sleeps 4 seconds longer. Deals 14% more Damage on top after its
+        sleep
+      I   Light Sleeper: Sleeps 2 seconds less. Deals 6% more Damage on top after its sleep
+      II  Loud: 45% more Area of Effect. Deals 5% more Damage on top after its sleep
+      II  Shrill: 24% more Damage against Rare and Unique Enemies. 20% less Area of Effect
+      III Underground: While it sleeps your other skills deal 14% more Damage
+      III After-Song: Goes off again a second later for 26% Damage
+
+PAINTED LADY  (Bloom)
+    Each use deals all its Damage as the next Element: Fire, Cold, Lightning, Void. 34% more
+      Damage to Enemies that this skill last Hit with another one
+    10% less Damage
+      I   Broad Wings: 14% more Damage on top to Enemies last Hit with another Element
+      I   Two Colours: Goes back and forth between Fire and Cold only. +25% to Ignite
+        Chance. +14% to Freeze Chance. 8% more Damage
+      II  Wing Dust: +20% to Ignite Chance. +20% to Shock Chance. +10% to Freeze Chance.
+        +20% to Poison Chance
+      II  Warning Colours: Cannot inflict Ailments. 14% more Damage
+      III Full Circle: Every fourth use deals 60% more Damage
+      III Migration: 14% more Attack and Cast Speed
+
+ASSASSIN BUG  (Venom)
+    Hits deal 65% less Damage, but leave Venom that deals 84% of the whole Hit over 4
+      seconds. It adds up, and counts as Poison
+      I   Slow Venom: Venom lasts 1 second longer and deals its Damage all that time
+      I   Quick Venom: Venom does all its work 2 seconds sooner. Venom deals 14% more of the
+        whole Hit
+      II  Numbness: 18% more Damage to Enemies with at least 5 Venoms or Poisons
+      II  Contagion: On death, your Damage over Time spreads to 2 nearby Enemies. 5% more
+        Damage
+      III Proboscis: 0.4% of Damage Leeched as Life. Venom deals 12% more of the whole Hit
+      III Rupture: Every tenth Hit on the same Enemy deals 30% of all the Venom and Poison
+        that is left in it on top
+
+TICK  (Venom)
+    Skills cost Life instead of Mana
+    Deals up to 45% more Damage, the less Life you have
+    80% more Mana Cost
+      I   Engorged: Above 80% of your Life it takes twice the Life and deals 34% more Damage
+      I   Starved: Up to 28% more Damage on top for missing Life. 40% more Mana Cost
+      II  Hold Fast: Each Hit in a row on the same Enemy deals 5% more Damage, up to 6 times
+        over
+      II  Let Go and Drop: Can be used from 3 metres further away. 24% more Area of Effect.
+        5% more Damage
+      III Transfusion: 0.5% of Damage Leeched as Life. 5% more Damage
+      III Rust in the Blood: +45% to Bleed Chance. 24% more Bleed Damage
+
+LOCUST  (Swarm)
+    Goes off 3 times at once, each time at another Enemy within 7 metres and in a smaller
+      Area
+    Each of them deals 46% Damage
+    30% less Area of Effect
+      I   Plague Year: Goes off 2 more times. Each of them deals 8% less of the Damage
+      I   Fat Year: Each of them deals 9% more of the Damage
+      II  Nothing Left Over: Those that find no Enemy of their own go for the target, for
+        65% of their Damage
+      II  Gregarious: 4% more Damage for each Enemy within 5 metres of the target, up to 8
+      III Long Legs: 16% more Attack and Cast Speed
+      III Stripped Bare: 16% chance for slain Enemies to Explode for 10% of their Life. 5%
+        more Damage
+
+PHASMID  (Swarm)
+    You leave a Skin behind where you use it, up to 2 for 6 seconds. Whenever you use this
+      skill again, every Skin does the same for 32% Damage
+    14% less Damage
+      I   One More Twig: 1 more Skin. Skins deal 3% less of the Damage
+      I   Heartwood: Skins deal 9% more of the Damage
+      II  Among the Leaves: A Skin is left on the far side of the target. Skins deal 5% more
+        of the Damage
+      II  Evergreen: Skins last 5 seconds longer. Skins deal 5% more of the Damage
+      III Brittle: A Skin bursts when its time is up, for 130% Damage within 3 metres
+      III Hard to See: You take 7% less Damage from Hits for each Skin that stands
+
+STAG BEETLE  (Spark)
+    The more you have of Armour, Evasion or Ward, the more Damage it deals: up to 48% more
+    14% less Attack and Cast Speed
+      I   Longer Horns: Up to 20% more Damage on top for Armour, Evasion or Ward
+      I   Under the Wings: After each use you take 14% less Damage from Hits for 1.5
+        seconds. 5% more Damage
+      II  Toss: Hits knock Enemies back (strength 0.8). 18% more Damage against Close
+        Enemies
+      II  Wrestler: 70% increased Poise Damage. 6% more Damage
+      III Dung Ball: Each use deals 4% more Damage than the last, up to 10 times over. A Hit
+        that you take starts it over
+      III Rhinoceros: Penetrates 16% Resistances
+
+LAMP MOTH  (Spark)
+    Every Enemy takes its Damage as if all Resistances were as low as its lowest
+    12% less Damage
+      I   Into the Fire: 22% more Damage against Ignited Enemies
+      I   Into the Dark: 22% more Damage against Hexed Enemies
+      II  Powdered: Hits lower Resistances by 7% for 4 seconds. 3% more Damage
+      II  False Eyes: 34% more Damage against Enemies about to strike. 5% more Damage
+      III Round the Lamp: 3% more Damage for each second that you have been fighting the
+        same Enemy, up to 6
+      III Singed: Penetrates 14% Resistances
+
+SPHINX  (only from Lepida)
+    70% less Damage
+    Whoever it Hits takes 30% more Damage from your other skills for 4 seconds
+    30% less Mana Cost
+      I   Harder Question: Whoever it Hits takes 8% more Damage on top from your other
+        skills
+      I   Long Pause: That lasts 4 seconds longer
+      II  Asked of Everyone: It also goes for everyone within 3 metres of whoever is Hit
+      II  Asked Quickly: 35% more Attack and Cast Speed
+      III What Goes on Four Legs: The first Hit of each other skill on an Enemy under a
+        Riddle deals 45% more Damage
+      III Afraid of the Answer: Hits lower Resistances by 12% for 4 seconds
+
+CHIMERA  (only from The Last Instar)
+    Has the first rule of every Nature that your other Moulted skills have, at 75% of its
+      strength
+      I   Two Heads: And their first Adaptation as well
+      I   Thick Skin: The rules of other Natures have 15% more of their strength
+      II  Three Heads: And their second Adaptation as well
+      II  Thicker Skin: The rules of other Natures have 15% more of their strength
+      III Four Heads: And their third Adaptation as well
+      III One Mind: 14% more Damage
+
+
+================================================================================
+4. NEW BOSS: LEPIDA, THE LAMP-EATER
+================================================================================
+
+- A moth as tall as a house who put out the stars. She can be met in Rifts from Tier 18.
+
+- DUSTFALL: dust comes off her wings in three fans, one after the other. Late in the fight
+  there are four.
+
+- LAMP OUT: the light goes out, and only one small place stays lit. Go there.
+
+- The first time you beat her she teaches you the Nature of the SPHINX. She has two Uniques
+  that only she carries.
+
+
+================================================================================
+5. NEW CONVERGENCE: THE LAST INSTAR
+================================================================================
+
+- It has moulted more often than anybody can count, and it does so twice more while you
+  fight it.
+
+- ABOVE TWO THIRDS of its Life it crawls, and runs you down three times in a row.
+
+- BELOW THAT it spins itself in and fills the room with thread. The threads turn between one
+  volley and the next.
+
+- IN ITS LAST THIRD it unfolds. Rings go outwards, each with a gap that is a little further
+  round than the one before.
+
+- It opens with EMPTY SKINS, which Imagoes leave behind in Rifts from Tier 10. Riper Cocoons
+  leave them more often.
+
+- The first time you beat it, it teaches you the Nature of the CHIMERA. Three Uniques are
+  only found here.
+
+
+================================================================================
+6. NEW SKILLS
+================================================================================
+
+MOTH LANTERN  (level 18, spell, light)
+  Set down a lantern for 5 seconds. Moths leave it two at a time and fly at Enemies within 7
+  metres. You can have two lanterns.
+    15.3 base Damage, 0.7s to use, 10 Mana, 6% Critical Strike Chance
+
+CAST SKIN  (level 23, spell, area, phys)
+  Your skin gets up and walks at the Enemy without you. It draws whoever is near it, and
+  after 0.9 seconds it bursts.
+    62 base Damage, 0.75s to use, 11 Mana, 6% Critical Strike Chance
+
+SWARM MIND  (level 35, aura, spell)
+  None of them knows where it is going. All of them do.
+    Every different Enemy that you have Hit in the last 2 seconds adds 3% more Damage to
+      your Hits, up to 16–26%
+    4–10% increased Area of Effect
+    Reserves 35 Spirit
+
+- Moth Lantern and Cast Skin have a tree of 34 nodes each, and Swarm Mind one of 20.
+
+
+================================================================================
+7. NEW THREADS
+================================================================================
+
+COCOONED  (level 13, 115% cost)
+    24–38% more Damage while nothing has Hit you for 3 seconds
+    4–14% increased Damage
+
+ANTENNAE  (level 20, 116% cost)
+    26–40% more Damage to Enemies within 3 metres of the last one that another of your
+      skills has Hit
+    4–14% increased Damage
+
+COMPOUND EYE  (level 30, 116% cost)
+    Critical Strikes also Hit another Enemy within 5 metres for 45–70% Damage
+    10–30% increased Critical Strike Chance
+
+METAMORPHOSIS  (level 35, 117% cost)
+    24–36% more Damage to an Enemy from the sixth Hit on
+    4–14% increased Damage
+
+
+================================================================================
+8. NEW UNIQUE ITEMS
+================================================================================
+
+FOUND ANYWHERE
+
+SKIN-DEEP  (body, level 46)
+    Moulted skills deal 14–22% more Damage, and all others 10% less
+    70–110% increased maximum Ward
+    +40–70 to maximum Life
+
+THE SOFT HOUR  (ring, level 38)
+    After you use a skill without a Nature, the next use of a Moulted one deals 34–50% more
+      Damage
+    +30–50 to maximum Mana
+    12–22% increased Damage
+
+SIX JOINTS  (gloves, level 48)
+    5–8% increased Attack and Cast Speed for each different Nature that your skills have
+    60–90% increased Armour
+    +40–65 to maximum Life
+
+THE LAMP THAT DRAWS  (amulet, level 44)
+    Every 5 seconds all Enemies within 8 metres are drawn towards you, and take 24–36% more
+      Damage from you for 2 seconds
+    16–28% increased Damage
+    +20–35 to Intelligence
+
+YESTERDAY'S SKIN  (boots, level 50)
+    You step out of your skin when a Hit would take more than 15% of your Life: it takes
+      50–70% less. Once every 6 seconds
+    20–28% increased Movement Speed
+    60–90% increased Evasion
+
+SPINNERET  (gloves, level 52)
+    Every fifteenth Hit wraps an Enemy in silk. It takes 30–44% more Damage for 3 seconds,
+      and all but Rare Enemies and Bosses cannot move
+    6–10% increased Attack and Cast Speed
+    40–70% increased maximum Ward
+
+MAYFLY  (dagger, level 54)
+    You deal up to 44–62% more Damage at the start of a fight. It wears off over 8 seconds,
+      and is back after a kill of a Rare Enemy or a Boss
+    80–120% increased Damage
+    40–60% increased Critical Strike Chance
+
+ONLY FROM LEPIDA
+
+LEPIDA'S MANTLE  (body, level 64)
+    Enemies within 5 metres of you take 5–8% more Damage from you for each second that they
+      have been there, up to 5
+    100–140% increased Evasion
+    6–10% increased Movement Speed
+
+FALSE EYES  (helm, level 63)
+    14–20% of the Hits meant for you go for the eyes on your wings instead, and do nothing
+    80–120% increased Evasion
+    +8–12% to all Elemental Resistances
+
+ONLY FROM THE LAST INSTAR
+
+EVERYTHING AT ONCE  (staff, level 77)
+    Moulted skills have both Adaptations of their first Instar
+    110–150% increased Spell Damage
+    10–16% increased Cast Speed
+    6–12% more Damage
+
+THE EMPTY CHRYSALIS  (amulet, level 75)
+    You can have one more Moulted skill at a time, and Moulted skills deal 8–14% more Damage
+    18–30% increased Damage
+    +15–25 to all Attributes
+
+THE SEVENTEENTH YEAR  (ring, level 76)
+    Every 17 seconds all your Cooldowns are over, and you deal 40–56% more Damage for 5
+      seconds
+    6–10% increased Cooldown Recovery Rate
+    20–35% increased Critical Strike Chance
+
+- The Empty Chrysalis allows a fourth Moulted skill. Taken off, the one furthest to the
+  right on your bar sheds its skin, and you get the Silk back.
+
+
+================================================================================
+9. NEW MONSTERS
+================================================================================
+
+  Grub           It has never seen anything. It bites until it knows what it is.
+  Silkworm       It is already spinning. It is not particular about whom.
+  Hornet         It is not angry. This is how it flies.
+  Husker         It wears three of its own old skins, one over the other.
+  Imago          This is what it was all for. It has no mouth. It has only today.
+
+
+================================================================================
+10. WHAT IS OWED JOINS THE CORE GAME
+================================================================================
+
+- Counting Tables are no longer in every zone. They now stand in 10% of Rifts.
+
+- Loans, Credit and Papers stay as they were.
+
+- New branch on the RIFT CHART:
+
+      A Second Table       30% more chance for a Counting Table
+      Long Columns         30% more chance for a Counting Table
+      Red Ink              50% more Final Demands
+      The Head Office      40% more chance for a Counting Table, and 50% more Final Demands
+
+- New Calling, THE USURER. A Counting Table stands in every Rift, and with rank a second
+  one. Tallies to borrow with, and Papers on old Bosses.
+
+
+================================================================================
+11. SKILL BALANCE
+================================================================================
+
+- Maelstrom and Leapfall were the strongest skills of the late game by some distance and
+  come down. Skills that need time to do their work go up, because many of them were not
+  worth the wait.
+
+- Raised, base Damage:
+
+      Hailspine            5.6 to 5.9  (+5%)
+      Stormweb             10.6 to 11.9  (+12%)
+      Rimewave             25 to 29  (+16%)
+      Gravebloom           44 to 53  (+20%)
+      Largesse             19 to 23.2  (+22%)
+      Vitriol              34 to 39  (+15%)
+
+- Lowered, base Damage:
+
+      Maelstrom            0.79 to 0.7  (-11%)
+      Leapfall             2.34 to 2.06  (-12%)
+      Grand Finale         23 to 21  (-9%)
+
+
+================================================================================
+12. RULES, INTERFACE AND OTHER CHANGES
+================================================================================
+
+- Two new conditions for skill rules: FIREFLIES LIT, and SKINS STANDING.
+
+- While a Cocoon is being wound, the manners are shown as a coloured bar under the name of
+  the zone, with the time left.
+
+- Each skill on the Skills page has a button that shows its Nature, and stands out when
+  there is an Adaptation to choose.
+
+- In a party, everyone gets Silk and the chance of a Nature from an Imago.

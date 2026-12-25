@@ -1,0 +1,38 @@
+/** what a Foretelling hands over, what The Whole pays, and the Unpicker who brings frayed Threads */
+import { R, dist, uid } from '../core/rng.ts'; import type { World } from './world.ts'; import type { Mon } from './types.ts'; import { FORES, rollFore } from '../data/fore.ts'; import { BOONS, gainPiece, pieceName } from '../data/whole.ts'; import { UNIQUES } from '../data/uniques.ts'; import { makeItem } from '../game/item.ts'; import { put, putItem, grade, wonder, huntOf } from './loot.ts'; import { MYTH } from '../data/treasure.ts'; import { RUNES } from '../data/runes.ts'; import { PINS, COMMON_PINS } from '../data/pinnacle.ts'; import { makeRift, MAXT } from '../data/atlas.ts'; import { CUR } from '../game/craft.ts'; import { COLC, PATCHES } from '../data/tapestry.ts'; import { rollPatch } from '../game/tapestry.ts'; import { gainFray } from '../data/frays.ts'; import { SUPPORTS } from '../data/supports.ts';
+const runes = (w: World, x: number, y: number, n: number, deep: number) => { const L = Object.values(RUNES).filter(r => r.lvl <= w.lvl + 12).sort((a, b) => a.w - b.w); for (let i = 0; i < n; i++) { const k = i < deep ? R.pick(L.slice(0, Math.max(3, L.length >> 2))) : R.weighted(L, r => r.w); put(w, x, y, { kind: 'rune', key: k.id, col: k.col, name: k.name + ' Rune', tier: k.w < 30 ? 4 : 2, beam: k.w < 30 }); } };
+const omen = (w: World, x: number, y: number, n: number) => { const p = PINS[w.s.x.omenWant] || R.pick(COMMON_PINS); for (let i = 0; i < n; i++) put(w, x, y, { kind: 'cur', key: 'omen_' + p.id, n: 1, col: p.col, name: p.omen, tier: 5, beam: true, sound: 1 }); };
+const told = (w: World, x: number, y: number, n: number) => { for (let i = 0; i < n; i++) { const t = Math.max(3, Math.min(MAXT, w.s.riftBest + 1, (w.s.rift?.tier || 3) + R.int(0, 1))), m = makeRift(t, R, 2); m.fore = rollFore(t, R, 'charts'); put(w, x, y, { kind: 'map', map: m, col: '#c0a0ff', name: `Tier ${m.tier} ${m.name}`, tier: 4, beam: true }); } };
+const splint = (w: World, x: number, y: number, n: number) => put(w, x, y, { kind: 'cur', key: MYTH.id, n, col: MYTH.col, name: MYTH.name, tier: 6, beam: true, sound: 2, grand: 1, rest: 1.6 });
+/** the Boss of a foretold Rift has fallen */
+export function foreLoot(w: World, m: Mon) {
+  const s = w.s, r = s.rift, f = r?.fore && !r.floor && !r.pin ? FORES[r.fore] : null; if (!f || r!.told) return; r!.told = true; const L = Math.min(100, w.lvl), x = m.x, y = m.y; w.say(`${f.name}: as it was foretold.`, f.col); w.emit({ t: 'foretold', x, y, c: f.col, name: f.name }); s.stats.foretold = (s.stats.foretold || 0) + 1;
+  switch (f.pay) {
+    case 'own': { const id = m.boss!.id === 'thirst' ? 'hunger' : m.boss!.id, own = Object.values(UNIQUES).filter(u => u.boss === id && !u.g); if (own.length) putItem(w, x, y, makeItem(Math.max(L, 60), 3, R, { uniq: R.pick(own).id })); break; }
+    case 'echoes': for (let i = 0; i < 5; i++) putItem(w, x, y, makeItem(L, 2, R, { echo: true })); break; case 'runes': runes(w, x, y, 6, 3); break; case 'stones': for (let i = 0; i < 3; i++) putItem(w, x, y, makeItem(L, 3, R, { uniq: R.pick(['lodestar', 'kinstone']) })); break;
+    case 'omens': omen(w, x, y, 2); break; case 'maps': told(w, x, y, 3); break; case 'splinter': splint(w, x, y, 2); break; case 'wonder': wonder(w, x, y, huntOf(w, L, m)); break; case 'fabled': grade(w, x, y, 1, huntOf(w, L, m), L); break;
+  }
+}
+/** what each Piece promised */
+export function wholeLoot(w: World, m: Mon) {
+  const s = w.s, L = Math.min(100, w.lvl), x = m.x, y = m.y, P = s.rift?.pieces || [], n = (g: string) => P.filter(p => p.g === g).length; const own = Object.values(UNIQUES).filter(u => u.boss === 'whole'), more = n('deep') * 2; let last = '';
+  for (let i = 1 + n('heir'); i > 0; i--) { const u = R.pick(own.filter(q => q.id !== last)) || own[0]; last = u.id; const it = makeItem(L, 3, R, { uniq: u.id }); if (more && !u.base.startsWith('jewel')) it.pot = Math.min(4, (it.pot || 0) + more); putItem(w, x, y, it); }
+  for (let i = n('fable'); i > 0; i--) grade(w, x, y, 1, huntOf(w, L, m), L); if (n('splint')) splint(w, x, y, 3 * n('splint')); for (let i = n('wonder'); i > 0; i--) wonder(w, x, y, huntOf(w, L, m)); for (let i = 6 * n('voice'); i > 0; i--) { const it = makeItem(L, 2, R, { echo: true }); if (it.echo) it.echo.r = R.range(.85, 1); putItem(w, x, y, it); }
+  if (n('motes')) { const pool = Object.values(CUR).filter(c => c.w > 0 && c.w < 20 && c.lvl <= L); for (let i = 0; i < 6; i++) { const c = R.pick(pool); put(w, x, y, { kind: 'cur', key: c.id, n: 5 * n('motes'), col: c.col, name: `${5 * n('motes')} × ${c.name}`, tier: 4, beam: true }); } }
+  for (let i = 4 * n('cloth'); i > 0; i--) { const q = rollPatch(); q.rank = 3; put(w, x, y, { kind: 'patch', patch: q, col: COLC[PATCHES[q.k].col], name: PATCHES[q.k].name, tier: 4, beam: true }); } if (n('letters')) runes(w, x, y, 8 * n('letters'), 8 * n('letters')); for (let i = 2 * n('ends'); i > 0; i--) fray(w, x, y); if (n('told')) told(w, x, y, 4 * n('told')); if (n('again')) omen(w, x, y, 4 * n('again')); void BOONS;
+}
+/** one of the five has fallen */
+export function leavePiece(w: World, from: string) { const p = gainPiece(w.s, from, R, w.s.rift?.tier); w.say(`It leaves a Piece behind: ${pieceName(p)}.`, PINS[from].col); w.emit({ t: 'piece', from, name: pieceName(p), c: PINS[from].col }); }
+/** The Whole stood: one Piece is lost for good, the rest can be used again */
+export function backPieces(w: World) { const r = w.s.rift, L = r?.pieces || []; if (!L.length || w.guest) return; const out = R.int(0, L.length - 1); (w.s.x.pieces ||= []).push(...L.filter((_, i) => i !== out).map(p => ({ id: uid(), from: p.from, b: p.b, g: p.g, t: p.t || 8 }))); r!.pieces = []; w.say(`Four Pieces are left. ${pieceName(L[out] as any)} is gone.`, '#fff2c8'); }
+/** one of the hero's Threads comes apart in a new way */
+export function fray(w: World, x: number, y: number) { const g = gainFray(w.s, R); if (!g) { splint(w, x, y, 1); return; } w.emit({ t: 'fray', x, y, sup: g.sup, id: g.fray.id, c: '#8affc8' }); w.say(`${SUPPORTS[g.sup].name} can now be tied ${g.fray.name}.`, '#8affc8'); w.dirty = true; }
+// ---- the Unpicker
+export function placeUnpicker(w: World, x: number, y: number, pack: number) { const m = w.mk('unpicker', x, y, 2, pack); m.name = 'The Unpicker'; m.mods = []; m.col = '#8affc8'; m.max = m.hp = m.max * 3.4; m.cd = 1.5; return m; }
+/** it stitches the ground through where the hero stands, three seams one after another, then is somewhere else */
+export function unpickTick(w: World, m: Mon, dt: number, td: number): boolean {
+  if (!m.told) { m.told = true; w.emit({ t: 'unpicker', x: m.x, y: m.y }); w.say('The Unpicker. It has hold of one of your Threads.', '#8affc8'); } m.fxT -= dt; if (m.fxT <= 0) { m.fxT = .5; if (td < 12 && !w.h.dead) w.emit({ t: 'link', x0: m.x, y0: m.y, x1: w.h.x, y1: w.h.y, el: 'void', s: 1 }); }
+  if (m.wind > 0) { m.wind -= dt; m.moving = false; return true; } if (m.cd > 0 || td > 13 || w.h.dead) return false; m.cd = R.range(4.2, 5.4); m.wind = m.windMax = 1.5; m.atk = 'boss'; const a0 = R.range(0, 3.14);
+  for (let i = 0; i < 3; i++) w.after(i * .42, () => { if (m.dead) return; const a = a0 + i * 1.05, h = w.h, L = 11; w.tele(h.x - Math.cos(a) * L / 2, h.y - Math.sin(a) * L / 2, 0, .85, m.el, m.dmg * 1.25, m, { shape: 'line', ang: a, len: L, w: .55 }); });
+  w.after(1.6, () => { if (m.dead || w.h.dead) return; const q = R.range(0, 6.28), p = w.map.near(w.h.x + Math.cos(q) * 5, w.h.y + Math.sin(q) * 5); if (dist(p.x, p.y, w.h.x, w.h.y) < 9) { w.emit({ t: 'dash', x0: m.x, y0: m.y, x1: p.x, y1: p.y, el: 'void', blink: 1 }); m.x = p.x; m.y = p.y; } }); return true;
+}

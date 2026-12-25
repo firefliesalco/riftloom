@@ -1,0 +1,545 @@
+================================================================================
+RIFTLOOM 0.5.0
+THE OLD WAR
+Patch Notes
+================================================================================
+
+"There were five Houses. I could tell you what it was about, if you like. It
+would not help. They are all dead, and they are all still at it."
+
+
+CONTENTS
+
+  1.  The Old War League
+  2.  Standards: Conquering the Passive Tree
+  3.  The Five Houses
+  4.  Combat Rework: Stun Becomes Poise
+  5.  New Boss: Corvane
+  6.  New Convergence: The Armistice
+  7.  New Skills
+  8.  New Threads
+  9.  New Unique Items
+  10. New Monsters
+  11. The Long Eclipse Joins the Core Game
+  12. Skill Balance
+  13. Poise Values: Items, Threads, Passives, Ascendancies
+  14. Interface
+  15. Bug Fixes and Other Changes
+
+
+================================================================================
+1. THE OLD WAR LEAGUE
+================================================================================
+
+- A Battlefield now lies in every zone from monster level 14 onwards. Two of five
+  dead Houses stand on it in their ranks, eight soldiers a side, as still as stone.
+
+- Step between them, or strike one of them, and the stillness breaks. You have 24
+  seconds until the sand runs out. The shrinking ring on the ground shows the time
+  that is left.
+
+- The soldiers were enemies long before you came. Those of opposite Houses who
+  stand close together keep striking at each other. They wear each other down to
+  15% of their Life, but never kill each other.
+
+- For the first 18 seconds the fallen are replaced, up to 6 on each side.
+
+- When the sand runs out, everyone still standing crumbles to dust.
+
+- If you have killed at least 9 soldiers of one House by then, the General of that
+  House steps out to answer for it. If both reached 9, the General comes from the
+  House that lost more.
+
+- A General always leaves 3 or 4 Shards of his House and two crafting Motes. In
+  Rifts he leaves one Shard more.
+
+- A General has a 40% chance to leave his Standard, and 50% in Rifts. See section
+  2.
+
+- A General has a 35% chance to leave a Rare item.
+
+- In Rifts of Tier 4 and above a General has a 26% chance to leave an Iron Omen.
+  See section 6.
+
+- Each soldier has a 6% chance to leave a Shard of his House.
+
+- You can choose a House to Hunt. Battlefields then hold that House more often,
+  and your hero strikes its soldiers first. With no House chosen, the hero presses
+  whichever side has already lost more, so that a General comes either way.
+
+- In a party, every member receives Shards from each General, and when he leaves
+  his Standard, every member receives one of that House.
+
+- Added a Deed for beating a General of the Old War. It pays a Chart point.
+
+
+================================================================================
+2. STANDARDS: CONQUERING THE PASSIVE TREE
+================================================================================
+
+A Standard is planted in your passive tree and rewrites the ground around it.
+
+- A Standard is planted on a Notable you have taken. Everything within its reach
+  belongs to its House.
+
+- Conquered small passives and paths lose what they gave and take on a line of the
+  House instead. Paths that used to give only an Attribute now give something your
+  build can use.
+
+- Conquered Notables keep everything they do and gain a line of the House.
+
+- Keystones and Jewel sockets are not touched.
+
+- Every Standard has a number from 1 to 9999. The number decides which line lands
+  on which passive, and it is always the same for the same number and place. Two
+  Standards of one House are never alike.
+
+- If at least 14 conquered passives are lit, the Oath of the House holds as well.
+  Oaths are listed in section 3.
+
+- One Standard can be planted at a time. A new Unique helmet carries a second. It
+  must belong to another House, and where the two meet, the ground belongs to the
+  one planted first.
+
+- "Plant it where it helps most" tries every Notable you have taken and picks the
+  one where your build gains most. "Choose the place" lets you pick on the tree,
+  with the reach and everything in it shown as you point.
+
+- Moving or pulling up a Standard is free.
+
+SHARDS
+
+- Sew a new Standard of a House: 12 Shards of that House.
+- Renumber a Standard, so that everything around it is written anew: 5 Shards.
+- Raise its reach: 10 Shards for the second rank and 24 for the third. The reach
+  grows by about a quarter with the first raise and a fifth with the second.
+- Tear a Standard apart: returns 4, 9 or 22 Shards, by rank.
+- You can hold 14 Standards. Any found beyond that are torn into Shards.
+
+
+================================================================================
+3. THE FIVE HOUSES
+================================================================================
+
+HOUSE KARROW  (armour, Slams, Poise)
+  "They held the wall. Nobody had told them the city behind it was gone."
+
+  Small passives and paths become one of:
+    10% increased Armour, 4% increased Damage
+    4% increased maximum Life, 5% increased Armour
+    9% increased Melee Damage, 12% increased Poise Damage
+    10% increased Slam Damage
+  Notables gain one of:
+    45% increased Poise Damage, 10% increased Damage
+    3% more Damage while standing still
+    28% increased Armour, 4% increased maximum Life
+    +4% to Block Chance while holding a Shield, 14% increased Armour
+    18% increased Slam Damage, 6% increased Slam Area of Effect
+    5% more Damage against Broken Enemies
+  Oath: Breaking an Enemy sends a shockwave through everything within 5 metres for
+    220% Damage, and wears down their Poise.
+
+HOUSE SABLE  (Critical Strikes, Evasion)
+  "Their banners are black so that you will not see how many there are."
+
+  Small passives and paths become one of:
+    11% increased Critical Strike Chance, 4% increased Damage
+    10% increased Evasion, 1% increased Attack and Cast Speed
+    +5% to Critical Strike Multiplier, 4% increased Damage
+    9% increased Damage against Enemies on Full Life
+  Notables gain one of:
+    +15% to Critical Strike Multiplier
+    4% more Damage against Enemies on Full Life
+    5% increased Attack and Cast Speed, 12% increased Evasion
+    +4% to the share of Life below which Enemies are Culled, 8% increased Damage
+    30% increased Critical Strike Chance
+    3% more Damage while moving
+  Oath: You deal 32% more Damage to Enemies that you have not struck in the last 2
+    seconds.
+
+HOUSE MOURN  (Minions, Auras, Totems)
+  "They have never lost a soldier for longer than it takes to call them."
+
+  Small passives and paths become one of:
+    11% increased Minion Damage, 3% increased Damage
+    10% increased Minion Life, 2% increased maximum Life
+    2% increased Aura Effect, 4% increased Damage
+    10% increased Totem Damage, 2% increased Minion Speed
+  Notables gain one of:
+    24% increased Minion Damage, 5% increased Minion Speed
+    4% increased Aura Effect, +5 Spirit
+    2% more Damage for each Aura you have
+    28% increased Minion Life, 5% increased maximum Life
+    20% increased Totem Damage, 5% increased Totem Speed
+    26% increased Minion Damage
+  Oath: Enemies that die near you stand up as soldiers of the House for 7 seconds,
+    dealing 40% of your Damage, up to 5 of them.
+
+HOUSE EMBER  (Ailments, Damage over Time)
+  "It was their own fields they burned. They would like you to know it worked."
+
+  Small passives and paths become one of:
+    10% increased Damage over Time
+    +4% to Poison Chance, +4% to Bleed Chance, 4% increased Damage
+    +5% to Ignite Chance, 5% increased Fire Damage
+    4% increased Skill Effect Duration, 5% increased Damage over Time
+  Notables gain one of:
+    4% more Damage over Time
+    Ailments deal their Damage 7% faster, 8% increased Damage over Time
+    14% increased Skill Effect Duration, 10% increased Damage over Time
+    3% more Damage against Enemies that suffer an Ailment
+    +12% to Ignite Chance, 16% increased Ignite Damage
+    +12% to Poison Chance, 16% increased Poison Damage
+  Oath: You deal 13% more Damage to an Enemy for each different Ailment it
+    suffers.
+
+HOUSE ASTREL  (Spells, Ward, Mana)
+  "They had worked out exactly how it would end. They are still checking."
+
+  Small passives and paths become one of:
+    9% increased Spell Damage, 3% increased maximum Mana
+    9% increased Ward, 3% increased Damage
+    3% increased Cooldown Recovery, 5% increased Spell Damage
+    4% increased Area of Effect, 5% increased Damage
+  Notables gain one of:
+    Damage Penetrates 4% of Resistances, 8% increased Damage
+    8% increased Cooldown Recovery
+    28% increased Ward, +2 Ward for each Enemy killed
+    3% more Damage while on full Mana
+    8% increased Area of Effect, 9% increased Area Damage
+    18% increased maximum Mana, 16% increased Mana Regeneration
+  Oath: Whenever you have spent as much Mana as you can hold, your next skill
+    deals 90% more Damage and costs nothing.
+
+
+================================================================================
+4. COMBAT REWORK: STUN BECOMES POISE
+================================================================================
+
+Stun used to be a chance on every Hit. That made it certain for quick skills,
+rare for slow ones, and close to meaningless against Bosses. It has been replaced.
+
+- Every Enemy now has Poise. Each of your Hits wears it down by the share of the
+  Enemy's maximum Life that the Hit took. No chance is involved.
+
+- When its Poise is gone, the Enemy is Broken. It can do nothing, and anything it
+  was winding up is cancelled.
+
+- Poise lost before an Enemy Breaks, and how long it stays Broken:
+    Normal Enemies   45% of maximum Life      0.9 seconds
+    Magic Enemies    40% of maximum Life      0.9 seconds
+    Rare Enemies     30% of maximum Life      1.6 seconds
+    Bosses           20% of maximum Life      3 seconds
+
+- Broken Rare Enemies and Bosses take 20% more Damage of every kind, Damage over
+  Time included.
+
+- After a Break, Poise cannot be worn down for 3 seconds, or 6 for a Boss.
+
+- Each Break makes a Boss a quarter harder to Break again.
+
+- An Enemy that has not been hit for 4 seconds begins to recover its Poise.
+
+- "Chance to Stun on Hit" is now "increased Poise Damage" everywhere, at three
+  times its former value. See section 13.
+
+- "Stunned Enemies" now reads "Broken Enemies" everywhere. An Enemy stunned by any
+  other means still counts as Broken for these.
+
+- Effects that stun directly still do so to Normal and Magic Enemies. Rare Enemies
+  and Bosses lose a part of their Poise instead.
+
+- What this means in play: slow, heavy builds Break Enemies as reliably as quick
+  ones. In our tests a build with no Poise Damage Breaks a Boss two or three times
+  in a one-minute fight, and one that invests in it four or five times.
+
+
+================================================================================
+5. NEW BOSS: CORVANE
+================================================================================
+
+- Added Corvane, Who Was Never Told to Stop, a new Boss of Rifts of Tier 6 and
+  above.
+
+- The Last Order: ranks of dead spearmen march across the field towards where you
+  stand, shoulder to shoulder, from one side after another. They always leave the
+  same gap, two men wide. More ranks come as he weakens.
+
+- He also Charges, Slams, Sweeps, and calls Soldiers of the Old War.
+
+- Breaking him stops the ranks that have not set out yet.
+
+- He carries two Unique items: The Last Order and Epaulettes of a Dead Man.
+
+
+================================================================================
+6. NEW CONVERGENCE: THE ARMISTICE
+================================================================================
+
+- Added The Armistice, Which Nobody Signed, a new Convergence. It is opened with
+  Iron Omens.
+
+- Iron Omens come only from Generals beaten in Rifts of Tier 4 and above. Other
+  Omen sources do not grant them.
+
+- Siege: every other row of the whole field is fired upon at once, and then the
+  rows between them. Later in the fight there are more salvos, closer together.
+
+- It also uses the Last Order, Slam, Volley and Sunder.
+
+- It carries two Unique items: The Unsigned Treaty and No Quarter.
+
+
+================================================================================
+7. NEW SKILLS
+================================================================================
+
+PHALANX  (Attack, Area, Physical, Slam. Melee weapons. Level 12)
+- A rank of dead spearmen forms at your side and marches seven metres forward.
+  Each Enemy is struck by the first of them and by the last.
+- 40% increased Poise Damage.
+- Has a tree of 35 nodes. Among them: a third and a fourth rank, ranks that turn
+  round at the end and march back, wedges to both sides, a second column, and
+  spears that take a share of Poise outright.
+
+SHATTERPOINT  (Attack, Melee, Physical. Melee weapons. Level 18)
+- One blow, placed where the guard is thinnest. Deals up to 80% more Damage the
+  more Poise its target has lost.
+- +15% to Critical Strike Multiplier.
+- Has a tree of 34 nodes. Among them: a Verdict that deals far more to a Broken
+  Enemy but ends the Break, cracks that run on to others, and Patience, which
+  rewards using it seldom.
+
+DRUMS OF THE OLD WAR  (Aura, reserves 35 Spirit. Level 18)
+- Every 3 seconds a drum sounds, and Enemies within 8 metres lose 7-14% of their
+  Poise.
+- 4-9% increased Attack and Cast Speed.
+- Has a tree of 20 nodes.
+
+
+================================================================================
+8. NEW THREADS
+================================================================================
+
+- Concussive (Attack Area skills, level 15): 90-180% increased Poise Damage. 5-12%
+  increased Area of Effect.
+
+- Siegebreaker (level 22): 20-40% more Damage against Broken Enemies. 30-60%
+  increased Poise Damage.
+
+- Gap in the Guard (level 20): 14-30% more Damage against Enemies, in proportion
+  to the Poise they have lost.
+
+- Forced March (Attacks, level 13): 14-26% increased Attack and Cast Speed. 30-60%
+  increased Poise Damage. 12-20% increased Mana Cost.
+
+
+================================================================================
+9. NEW UNIQUE ITEMS
+================================================================================
+
+FOUND ANYWHERE
+
+- The Bearer's Helm (Helmet, level 46)
+    You can plant a second Standard, of another House
+    6-10% increased maximum Life
+    60-90% increased Armour
+
+- Where the Line Broke (Gloves, level 32)
+    When you Break an Enemy, every other within 6 metres loses 30-50% of its Poise
+    60-100% increased Poise Damage
+    20-35% increased Attack Damage
+
+- Nine Hundred Miles (Boots, level 28)
+    Every metre you walk grants 1 March, up to 12. Your next skill spends them all
+    for 5-8% more Damage each
+    18-26% increased Movement Speed
+    +30-55 to maximum Life
+
+- Still Fighting (Amulet, level 40)
+    You deal 3-5% more Damage to an Enemy for each second you have been fighting
+    it, up to 12
+    8-12% increased maximum Life
+    5-9% increased Attack and Cast Speed
+
+- The Refusal (Shield, level 38)
+    Blocking a Hit takes 18-30% of the attacker's Poise
+    +6-10% to Block Chance
+    80-130% increased Armour
+
+- The Slow Siege (Ring, level 36)
+    Your Damage over Time wears down Poise as Hits do, at 60-100% of the rate
+    25-40% increased Damage over Time
+    8-14% increased Skill Effect Duration
+
+CORVANE
+
+- The Last Order (Greatsword, level 50)
+    Every 3.5-5 seconds of a fight a rank of spears marches from you to the
+    strongest Enemy near, for 220% Damage
+    90-130% increased Damage
+    60-100% increased Poise Damage
+
+- Epaulettes of a Dead Man (Body Armour, level 44)
+    16-24% more Damage against Broken Enemies
+    80-130% increased Poise Damage
+    12-18% increased maximum Life
+
+THE ARMISTICE
+
+- The Unsigned Treaty (Belt, level 68)
+    Broken Enemies take a further 14-20% more Damage, and Bosses are easier to
+    Break each time instead of harder
+    50-90% increased Poise Damage
+    10-14% increased maximum Life
+
+- No Quarter (Ring, level 69)
+    Rare Enemies and Bosses that are Broken below 18-26% Life are slain
+    30-45% increased Damage
+    +12-20 to all Attributes
+
+
+================================================================================
+10. NEW MONSTERS
+================================================================================
+
+- Soldier of the Old War. Sword and shield. Stands like stone until somebody steps
+  between the lines.
+
+- Archer of the Old War. Fires from 7.5 metres. Has been holding the same arrow for
+  a very long time.
+
+- General of the Old War. A Rare Enemy with a name, who charges. There are six for
+  each House.
+
+
+================================================================================
+11. THE LONG ECLIPSE JOINS THE CORE GAME
+================================================================================
+
+- Umbras no longer cross every zone. They now appear in 10% of Rifts, and more
+  often if you build towards them.
+
+- Eclipsing, the dark lines, the Penumbra, the Unlit and Ilhane are unchanged. Dusk
+  Seals still come from Heralds in Rifts of Tier 10 and above.
+
+- Added a branch to the Rift Chart for Umbras:
+    Long Shadows              30% more chance for an Umbra
+    Almost Night              30% more chance for an Umbra
+    Wax and String            Dusk Seals are 40% more likely
+    The Astronomer's Folly    40% more chance for an Umbra, and Dusk Seals are 70%
+                              more likely
+
+- Added a new Calling, The Eclipse. An Umbra crosses every Rift, and with rank a
+  second one. Rank rewards double the chance for Dusk Seals, twice, and add the
+  second Umbra, first to half of all Rifts and then to every one.
+
+
+================================================================================
+12. SKILL BALANCE
+================================================================================
+
+Projectile and falling skills had pulled ahead of everything else. This pass takes
+some of that away and gives it to melee, to spears and scythes, and to skills that
+bind or surround. The Poise rework favours the same heavy skills on top of this.
+Values are base Damage.
+
+LOWERED
+- Blightshot: now 0.35 (from 0.42)
+- Starfall: now 14.8 (from 17)
+- Thunderstep: now 0.6 (from 0.68)
+- Hailspine: now 5.9 (from 6.6)
+- Galeshot: now 0.68 (from 0.76)
+- Hoarsphere: now 6.1 (from 6.6)
+- Leapfall: now 2.75 (from 2.9)
+
+RAISED
+- Raise Boneguard: now 14.3 (from 10.2)
+- Soultether: now 23.6 (from 17.5)
+- Rimewave: now 16.9 (from 13.5)
+- Kindlebrand: now 14.6 (from 11.8)
+- Fatespear: now 2.01 (from 1.65)
+- Grim Reaping: now 2.68 (from 2.2)
+- Razor Halo: now 6 (from 5.2)
+- Duskglaive: now 0.46 (from 0.4)
+- Soul Seekers: now 11.4 (from 9.9)
+- Creeping Rot: now 34 (from 30)
+- Winter's Ring: now 25 (from 22.2)
+- Spirit Choir: now 8.1 (from 7.2)
+- Thornsnare: now 1.85 (from 1.65)
+- Stormweb: now 9.5 (from 8.5)
+- Burning Glass: now 20.8 (from 18.6)
+- Bloodlash: now 22 (from 20)
+- Black Sun: now 39 (from 36)
+
+
+================================================================================
+13. POISE VALUES: ITEMS, THREADS, PASSIVES, ASCENDANCIES
+================================================================================
+
+Every source of "chance to Stun on Hit" now grants three times the number as
+increased Poise Damage.
+
+SKILLS
+- Leapfall: 75% increased Poise Damage (from 25% chance to Stun)
+- Earthsplitter: 60% (from 20%)
+- Barrow Colossus: 24% (from 8%)
+- Millstone: 24% (from 8%)
+- Oathcry: whoever hears it now loses 18% of their Poise (previously 15% chance to
+  Stun). Its Shaken Loose node adds 8% for each point.
+- The same applies to every node in a skill's tree that granted a chance to Stun.
+  This touches the trees of 30 skills, Hexes and Auras.
+
+THREADS
+- Concussion: 18-42% increased Poise Damage (from 6-14% chance to Stun). Its more
+  Damage now applies against Broken Enemies.
+
+PASSIVES
+- Anvil Saint: 54% increased Poise Damage (from 18% chance to Stun)
+- Bell Ringer: 42% (from 14%)
+- Concussive: 30% (from 10%)
+- Sunder, Crushing Weight and Bash: 18% (from 6%)
+- Hammerfall and Off the Ropes: 12% (from 4%)
+- Stunning: 9% (from 3%)
+- Anvil Saint, and Down and Out: their more Damage applies against Broken Enemies
+
+ASCENDANCIES
+- Warbringer, Crush: 60% increased Poise Damage (from 20% chance to Stun)
+- Thornwarden, Overgrowth: 30% (from 10%)
+
+UNIQUES
+- The Sunken Bell: 25-40% more Damage against Broken Enemies (previously Stunned)
+
+
+================================================================================
+14. INTERFACE
+================================================================================
+
+- Added a Standards page under Passives. It appears once you have a Shard or a
+  Standard.
+
+- Conquered ground is drawn on the passive tree in the colour of its House, with
+  the Standard flying over the Notable it is planted on.
+
+- The tooltip of a conquered passive shows what the House has made of it. What it
+  used to give is struck through.
+
+- The Life bar of a Boss now has a Poise bar beneath it. It flashes while the Boss
+  is Broken.
+
+- "BROKEN" appears over Rare Enemies and Bosses when they Break.
+
+- Added Guide entries for the Old War, Standards and Poise.
+
+
+================================================================================
+15. BUG FIXES AND OTHER CHANGES
+================================================================================
+
+- Fixed a bug where the Burnt Field node of Burning Glass did nothing. The lens now
+  leaves burning ground where its target died.
+
+- Hexes, Damage over Time and direct Damage all respect the bonus against Broken
+  Rare Enemies and Bosses.
+
+- A saved hero with a Standard that no longer makes sense is mended when loaded.

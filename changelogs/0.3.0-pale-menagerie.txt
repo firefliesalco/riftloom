@@ -1,0 +1,496 @@
+================================================================================
+RIFTLOOM 0.3.0
+THE PALE MENAGERIE
+Patch Notes
+================================================================================
+
+"It will let you catch it. That is the part people never tell you. It looks you
+over for as long as it likes, and then it lets you."
+
+
+CONTENTS
+
+  1.  The Pale Menagerie League
+  2.  Beasts
+  3.  Traits
+  4.  Breeding
+  5.  Minion Rework: Ferocity and Orders
+  6.  New Convergence: The White Hart
+  7.  New Boss: Orrin
+  8.  New Skills
+  9.  New Threads
+  10. New Unique Items
+  11. New Monsters
+  12. The Glasswrought League Joins the Core Game
+  13. Skill Balance
+  14. Interface
+  15. Bug Fixes and Other Changes
+
+
+================================================================================
+1. THE PALE MENAGERIE LEAGUE
+================================================================================
+
+- A pale beast, the Quarry, now runs in every zone from level 9 onwards, and on
+  every floor of every Rift.
+
+- A Quarry does not want to fight you. At 66% of its Life, and again at 30%, it
+  breaks away and runs for another part of the area. Your hero gives chase.
+
+- A Quarry struck down in one blow before it ever ran gets up again with 20% of
+  its Life and runs for it.
+
+- A Quarry that has been hunted for 40 seconds has outlasted you, and is gone.
+
+- When a Quarry has nothing left to run with it does not die. It is leashed, and
+  it is yours.
+
+- Leashing a Quarry leaves two crafting Motes. From monster level 12 it has a 30%
+  chance to leave a Rare or better item suited to your class as well.
+
+- In Rifts of Tier 4 and above, a leashed Quarry has a 24% chance to give up a
+  Pale Omen. See section 6.
+
+- In a party, every member receives a beast of their own from each Quarry.
+
+- Added a Deed for leashing your first pale beast. It pays a Chart point.
+
+
+================================================================================
+2. BEASTS
+================================================================================
+
+Leashed beasts live in the Menagerie, a new page under Skills that opens at
+level 9. One of them walks at your heel. It fights beside you, and its traits
+work for your whole build whether or not you use Minions.
+
+- A beast has a form, a Vigor and one or more traits.
+
+- The form decides how it fights. Different forms run in different lands.
+
+      Pale Wolf        Cold        Leaps from throat to throat, weakest first
+      Ash Hound        Fire        Lands in the middle of a pack and burns
+                                   everything around it
+      Moonwing         Physical    Swoops through whatever stands in a line
+      Milk Crawler     Void        Spits webs that slow and poison
+      Chalk Wyrm       Fire        Lobs fire from afar that bursts
+      Old White Hulk   Cold        Draws Enemies to itself, and has more than
+                                   twice the Life of most others
+      Bone Oak         Physical    Its roots break the ground under distant
+                                   Enemies and hold them
+      Lantern Moth     Lightning   Lightning leaps from it to four Enemies
+      The White Hart   Lightning   Charges through whole crowds. It does not
+                                   run in the zones. See section 6
+
+- Vigor goes from 1 to 10. Beasts in the wild have a Vigor of 6 at the very most,
+  and less in lower zones. Each point adds 16% of its starting Damage and makes
+  its Life and all of its traits stronger.
+
+- A Beast's Hits are a share of your own main skill's Damage, so it grows with
+  your build.
+
+- A Beast that falls comes back by itself after 9 seconds.
+
+- The pens hold 24 beasts. When they are full, the weakest one that is not at
+  heel and not marked as kept makes room. You can also have every beast below a
+  Vigor of your choice let go on the spot.
+
+
+================================================================================
+3. TRAITS
+================================================================================
+
+A wild beast has one or two traits. There are 14 of them. Values are given for
+Vigor 1 and Vigor 10.
+
+- Keen Nose: you deal 9% (at Vigor 10: 23%) more Damage to whatever your Beast is
+  fighting.
+- Broad Back: your Beast takes 12% (28%) of every Hit meant for you.
+- Borrowed Tongue: every third attack of your Beast uses your main skill from
+  where it stands, for 28% (73%) Damage.
+- Messy Eater: whatever dies near your Beast bursts for 45% (126%) Damage, at
+  most three times a second.
+- Long Howl: your Beast howls every 7 seconds of a fight. For 3 seconds you, it
+  and your Minions act 8% (20%) faster.
+- Growing Hunger: your Beast deals 2% (4.7%) more Damage for each Enemy that dies
+  near it, up to 30, until you leave the area.
+- Hot Breath: every 4 seconds your Beast breathes the element of your main skill
+  for 55% (154%) Damage.
+- Spined: quills fly from your Beast when it is hurt, dealing 90% (288%) Damage
+  around it, at most every second.
+- Runs in a Pack: two smaller ones run with your Beast. Each deals 28% (60%) of
+  its Damage.
+- Burning Tracks: your Beast leaves the element of your main skill burning in its
+  tracks for 14% (41%) Damage a second.
+- Goes for the Throat: your Critical Strikes make your Beast attack at once, for
+  60% (168%) more Damage, at most every second.
+- Shares Its Kill: you recover 1.4% (3.4%) of your Life whenever your Beast is
+  near a death.
+- Never Far: after a movement skill your Beast lands beside you, dealing 70%
+  (196%) Damage around it.
+- Marked Prey: whatever your Beast has attacked takes 7% (18%) more Damage from
+  your Minions and from Damage over time.
+
+Six more traits never occur in the wild. They only come of two others.
+
+- Two Heads: your Beast attacks a second time with every attack, for 30% (84%) of
+  the Damage.
+- Would Die for You: your Beast has 30% more Life. A blow that would kill you
+  kills it instead and leaves you with 30% (75%) of your Life, once every 40
+  seconds.
+- Chimera: your Beast also attacks as its other parent would, for 50% (104%) of
+  the Damage.
+- Alpha: your Minions and your Beast deal 3% (7.5%) more Damage for each of them
+  that is alive, up to 10.
+- Knows Your Hand: your Beast's Damage takes the element of your main skill. Its
+  Hits carry that skill's Ailments, with 35% (89%) more chance to inflict them.
+- Half Here: after every second attack your Beast is suddenly somewhere else, and
+  attacks again 25% (61%) sooner.
+
+
+================================================================================
+4. BREEDING
+================================================================================
+
+- Choose Pair on any two beasts and let them go together. One comes back. Both
+  parents are gone for good.
+
+- Its Vigor is the average of its parents' Vigor, rounded down, plus one. This is
+  the only way past Vigor 6. A Vigor 10 beast has a long line behind it.
+
+- You choose which parent it takes after, and one trait of either parent that it
+  is certain to have. Its other traits are drawn from both.
+
+- A beast can hold two traits. From Vigor 6 it holds three, and from Vigor 9 it
+  holds four.
+
+- There is a 16% chance that one of its traits is something neither parent had:
+  one of the six bred traits. Parents of different forms add 6% to that chance.
+  Each generation behind the parents adds up to 5%, to a maximum of 60%.
+
+- The page shows the resulting Vigor, the possible traits and the exact chance
+  before you decide.
+
+- The White Hart cannot be bred.
+
+
+================================================================================
+5. MINION REWORK: FEROCITY AND ORDERS
+================================================================================
+
+Minions used to be at their best the moment they were called. An army that lived
+for ten minutes was worth no more than one that had just been raised. That has
+changed.
+
+FEROCITY
+
+- Minions, and your Beast, now gain Ferocity. Every strike makes the one that
+  landed it deal 4% more Damage, up to 60% more.
+
+- A Minion that has not struck anything for more than 4 seconds loses half of its
+  Ferocity.
+
+- Ferocity dies with the Minion. Minion Life is therefore worth a good deal more
+  than it was.
+
+- Ferocious Minions glow red. The brighter, the angrier.
+
+- The Damage shown for Minion Skills now assumes three quarters of their maximum
+  Ferocity.
+
+- Threads, Uniques, skill trees and the new Aura can raise maximum Ferocity, make
+  it build faster, or make it last longer.
+
+ORDERS
+
+- Added Orders to Minions to the Tactics page. It applies to all Minions and to
+  your Beast:
+
+      As they please           They spread out and look for what is near. This is
+                               how they always behaved
+      Your target              They go for whatever you are fighting
+      Whatever is near you     They stay close and keep Enemies off you
+
+
+================================================================================
+6. NEW CONVERGENCE: THE WHITE HART
+================================================================================
+
+- Added a seventh Convergence: The White Hart, Last of the First.
+
+- It is opened with Pale Omens, which only come from Quarries leashed in Rifts,
+  never from Rift Bosses.
+
+- Antlers grow out of the ground wherever it looks. They fork, and later in the
+  fight the forks burst where they end. Stand between the tines, never at their
+  ends.
+
+- It also charges, leaps, sends pale hounds across the field in lanes, and
+  releases rings that have to be crossed.
+
+- The White Hart drops three Unique Items that drop nowhere else. See section 10.
+
+- The first time you run it down, it follows you home. It joins your Menagerie as
+  a beast with a form of its own, Vigor 7 and a trait that otherwise only comes
+  of breeding. If you let it go, each later victory has a 25% chance to bring
+  another. While you still have one, the chance is 12%.
+
+- The White Hart leaves no Piece of the Whole.
+
+
+================================================================================
+7. NEW BOSS: ORRIN
+================================================================================
+
+- Added a new Rift Boss: Orrin, Master of Hounds. He can guard Rifts from Tier 5.
+
+- Orrin whistles his pack straight across the field, lane after lane. There is
+  always one gap between them. In the later part of the fight a second pack
+  follows the first, and its gap is somewhere else.
+
+- He also charges, throws axes, slams the ground and calls Pale Coursers.
+
+- Orrin drops two Unique Items of his own.
+
+
+================================================================================
+8. NEW SKILLS
+================================================================================
+
+CARRION KITES (level 12)
+Spell, Minion, Physical, Area
+
+- Calls birds that circle high above you and dive through everything in a line.
+  No wall stops them, and little can reach them. You can have 3.
+- They cause Bleeding.
+- Its tree has 37 nodes. Among them:
+    From the Sun: dives deal up to 60% more Damage the further they come.
+    Glut: dives that kill let a Kite dive again 40% sooner.
+    Moulting: dives through 3 or more Enemies shed 4 feathers.
+    Dark With Wings: 3 more Kites, each dealing 24% less Damage.
+    Storm, Ember, Night and Snow Kites: change the element of the whole flock.
+
+ANTLERBURST (level 6)
+Spell, Area, Physical
+
+- Antlers of bone grow out of the ground in front of you, five tines wide, and
+  fork as they go.
+- What stands where two tines cross is struck by both. The second strike deals
+  half Damage.
+- Its tree has 35 nodes. Among them:
+    Full Crown: tines grow in every direction.
+    Forking: each tine splits into more.
+    Run Through: the far ends of the tines deal 80% more Damage.
+    Velvet: the antlers grow a second time for 45% Damage.
+    Thicket: 40% chance to hold Enemies fast.
+
+BLOOD SCENT (level 21)
+Aura, reserves 30 Spirit
+
+- You and your Minions deal 14-30% more Damage to Enemies below half Life, and
+  your Minions go for them first.
+- 5-12% increased Minion Attack and Movement Speed.
+- Its tree has 20 nodes for Minions, Ferocity, Bleeding and finishing blows.
+
+
+================================================================================
+9. NEW THREADS
+================================================================================
+
+- Goad (level 11): Supports Minion Skills. Minions gain Ferocity 50-110% faster.
+  6-20% increased Minion Damage.
+
+- Old Grudges (level 26): Supports Minion Skills. +25-55% to maximum Ferocity.
+  Minions keep their Ferocity for 1-3 more seconds. 8% less Minion Damage.
+
+- Barbed Tine (level 15): Every 6th hit grows an antler through the Enemy and
+  everything behind it for 45-100% Damage.
+
+- Point It Out (level 9): Calls your Beast onto Enemies hit. It deals 35-80% more
+  Damage to them for 4 seconds. 5-15% increased Damage.
+
+
+================================================================================
+10. NEW UNIQUE ITEMS
+================================================================================
+
+DROPPED ANYWHERE
+
+- Two Leashes (Belt, level 46)
+    1 more Beast walks at your heel. The traits of both work for you
+    20-35% increased Minion Damage
+    +40-70 to maximum Life
+
+- Pelt of the Alpha (Body Armour, level 28)
+    Your Beast deals 4-7% more Damage for each Minion you have, up to 12
+    50-80% increased Evasion
+    20-35% increased Minion Life
+
+- The Muzzle (Helmet, level 36)
+    Your Beast no longer attacks. You deal 4-6% more Damage for each point of its
+    Vigor
+    8-14% increased maximum Life
+    +8-14% to all Elemental Resistances
+
+- Whistle of Knucklebone (Amulet, level 32)
+    Every 5-7 seconds of a fight a whistle sends every Minion and your Beast at
+    your target. Each strikes it at once for 60% of a Hit
+    35-55% increased Minion Damage
+    10-18% increased Minion Attack and Movement Speed
+
+- The Shepherd's Crook (Staff, level 40)
+    Minions keep their Ferocity for 2-4 more seconds, and pass all of it on when
+    they die
+    +20-35% to maximum Ferocity of Minions
+    90-130% increased Minion Damage
+    +1 to Level of Minion Skills
+
+DROPPED BY ORRIN
+
+- The Long Leash (Ring, level 48)
+    Your Beast fights and gives as if it had 2-3 more Vigor
+    6-10% increased Movement Speed
+    +12-20 to all Attributes
+
+- Orrin's Spurs (Boots, level 50)
+    After running for a second you are followed by a stampede that deals 170-260%
+    Damage in a line, at most every 2.5 seconds
+    18-26% increased Movement Speed
+    +50-80 to maximum Life
+
+DROPPED BY THE WHITE HART
+
+- Crown of the White Hart (Helmet, level 68)
+    Antlers grow from every tenth Enemy you kill, dealing 260-380% Damage in six
+    directions
+    40-60% increased Damage
+    40-60% increased Critical Strike Chance
+
+- The White Hide (Body Armour, level 70)
+    When your Beast falls you take its shape: for 6 seconds you deal 45-65% more
+    Damage and it cannot fall again
+    90-130% increased maximum Ward
+    +10-16% to all Elemental Resistances
+
+- Hartsblood (Amulet, level 69)
+    Your Beast's traits are 40-60% stronger
+    10-15% increased maximum Life
+    30-45% increased Damage
+
+
+================================================================================
+11. NEW MONSTERS
+================================================================================
+
+- Pale Courser: Orrin's hounds. Quick, thin, and never alone. They do not bark.
+- White Hart: seen once in a lifetime, and by most people not even then.
+- Every pale beast you can leash has its own colouring in the field.
+
+
+================================================================================
+12. THE GLASSWROUGHT LEAGUE JOINS THE CORE GAME
+================================================================================
+
+Kilns and Lenses are here to stay. They are no longer in every zone. They are
+something you now build your Rifts around.
+
+- 10% of Rifts now hold a Kiln. Kilns no longer appear in the zones.
+
+- Lenses, glass, the Glass page, Vitrine and The Glazier are unchanged. All of
+  your Lenses and glass stay with you.
+
+- Added a new branch to the Rift Chart, with 4 points. It opens straight from the
+  middle:
+    Kiln Yard: 30% more chance for a Kiln.
+    Long Pour: Kilns give 30% more glass.
+    Banked Fire: 30% more chance for a Kiln.
+    The Glazier's Road: Kilns give 40% more glass, and Molten Omens are 70% more
+    likely.
+
+- Added a new Calling: The Glazier. A Kiln burns in every Rift, and gives more
+  glass with each rank. Its four marks bring second Kilns and more Molten Omens.
+
+- Decrees still open with 42 points on the Chart. The new branch does not have to
+  be filled for them.
+
+
+================================================================================
+13. SKILL BALANCE
+================================================================================
+
+We measured every skill again, on equal gear at level 30 and level 60. The skills
+that clear a whole screen from far away were still ahead of everything else, and
+skills that ask you to stand somewhere, wait for something or prepare the ground
+were still behind. This patch moves both ends towards the middle. Together with
+Ferocity, builds that let something else do the fighting should be in a much
+better place.
+
+BROUGHT DOWN
+
+- Starfall: base Damage is now 20 (previously 23).
+- Blightshot: now deals 53% of Weapon Damage (previously 58%).
+- Galeshot: now deals 76% of Weapon Damage (previously 80%).
+- Earthsplitter: now deals 225% of Weapon Damage (previously 240%).
+- Hailspine: base Damage is now 7.1 (previously 7.8).
+- Riftprism: base Damage is now 8.4 (previously 9).
+- Hoarsphere: base Damage is now 6.6 (previously 7).
+- Barrow Colossus: base Damage is now 13.5 (previously 15). It gains more than
+  this back through Ferocity.
+
+MINIONS
+
+- Raise Boneguard: base Damage is now 8.2 (previously 6.8).
+- Spirit Choir: base Damage is now 7.2 (previously 6.2).
+
+SPELLS
+
+- Event Horizon: base Damage is now 52 (previously 40).
+- Blacktide: base Damage is now 68 (previously 54).
+- Creeping Rot: base Damage is now 25 (previously 19).
+- Plague of Locusts: base Damage is now 29 (previously 25).
+- Burning Glass: base Damage is now 15.5 (previously 13).
+- Kindlebrand: base Damage is now 10.5 (previously 8.5).
+- Razor Halo: base Damage is now 5.2 (previously 4.3).
+- Bloodlash: base Damage is now 20 (previously 17).
+- Millstone: base Damage is now 14.5 (previously 12).
+- Ashserpent: base Damage is now 9 (previously 7.6).
+- Oathcry: base Damage is now 11 (previously 7).
+
+ATTACKS
+
+- Grim Reaping: now deals 220% of Weapon Damage (previously 175%).
+- Fatespear: now deals 165% of Weapon Damage (previously 135%).
+- Thornsnare: now deals 165% of Weapon Damage (previously 135%).
+
+
+================================================================================
+14. INTERFACE
+================================================================================
+
+- Added the Menagerie page under Skills. It shows every beast with its Vigor and
+  what its traits do in numbers, who is at heel, and what a pair could have.
+  Beasts can be sorted by Vigor, kind or how recently they were caught.
+
+- The Menagerie lists all 20 traits. Those you have not seen yet stay hidden.
+
+- The To Do list tells you when a leash is free and a beast could be called.
+
+- Added Guide entries for pale beasts and for Ferocity.
+
+
+================================================================================
+15. BUG FIXES AND OTHER CHANGES
+================================================================================
+
+- Fixed a bug where a hero whose main skill was Leapfall could stand still
+  forever, throwing weak blows at Enemies just outside of its reach. The hero now
+  walks up to them.
+
+- Healing Enemies no longer heal other healing Enemies. Two Bog Witches could
+  keep each other alive for as long as they liked.
+
+- Fixed a bug where about one in seven stretches of the Long Road ended a few
+  metres from where it began, because the way out lay beside the way in.
+
+- If a fight makes no progress at all for 45 seconds, your hero now breaks it off
+  and approaches from somewhere else.

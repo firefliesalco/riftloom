@@ -1,0 +1,413 @@
+================================================================================
+RIFTLOOM 0.20.0
+THE LONG GAME
+Patch Notes
+================================================================================
+
+"Pull up a chair. The house has all night."
+
+This League is about BUILD DEPTH. You win playing cards and put a deck together, and it
+plays poker while you fight. Which hands you go for, which suits, and who sits at your table
+is up to you.
+
+
+CONTENTS
+
+  1.  The Long Game League
+  2.  New Interaction: Your Deck
+  3.  Ink and Marks
+  4.  Fourteen Jokers
+  5.  A Deck Without Effort
+  6.  New Boss: Patience Crane, the Dealer
+  7.  New Convergence: The Fifth Ace
+  8.  New Skills
+  9.  New Threads
+  10. New Unique Items
+  11. New Monsters
+  12. The Night Train Joins the Core Game
+  13. Balance: Beyond Certain
+  14. Skill Balance
+  15. Rules, Interface and Other Changes
+  16. Bug Fixes
+
+
+================================================================================
+1. THE LONG GAME LEAGUE
+================================================================================
+
+- A Dealer has a table in every zone from monster level 26 onwards, with three cards on it,
+  face up. Your hero reaches for the one your deck has most use for.
+
+- The card then comes to life. Its suit is the element its Enemies fight with, and its
+  number is how many of them there are. Knaves, Queens and Kings are Rare Enemies and bring
+  company.
+
+- Beat them within 40 seconds and the card is yours, with some INK. Then three more are
+  turned over, better ones, and the Enemies are harder. After three rounds the Dealer gives
+  up.
+
+- The first time you win all three rounds a JOKER comes with you. After that there is an 11%
+  chance for another one each time.
+
+
+================================================================================
+2. NEW INTERACTION: YOUR DECK
+================================================================================
+
+- There are 52 cards to collect, one of each. With 20 of them you have a deck, and it can
+  hold up to 40. You find it at Passives > Deck.
+
+- THE DECK PLAYS BY ITSELF. In a fight a card is drawn about once a second. When you hold
+  five, up to two of them are exchanged, and the hand is played. It counts until the next
+  one.
+
+- The rank of the hand says how many POINTS it is worth. High cards add up to 28% more.
+
+      High Card            2
+      Pair                 4
+      Two Pairs            6
+      Three of a Kind      9
+      Straight            12
+      Flush               12
+      Full House          14
+      Four of a Kind      19
+      Straight Flush      28
+      Five of a Kind      34
+
+- The SUITS in the hand say what the points are for. Each of the five cards takes a fifth of
+  them. For each point:
+
+      Blades    Hits deal 1.3% more Damage
+      Cups      You take 1.1% less Damage
+      Wheels    You use skills 1.3% faster, and Cooldowns pass 1.3% faster
+      Candles   Minions and Damage over Time deal 1.9% more Damage
+
+- So there is a choice to make. A deck of few cards and one suit plays Flushes, but does
+  only one thing. Many cards of the same number make for Three and Four of a Kind, with a
+  little of everything. Every weak card you leave out makes the others turn up more often.
+
+- You can tell your hero what to play for: whatever pays, Pairs, Runs or Colours. That
+  decides which cards are exchanged. The page shows how often your deck plays each hand.
+
+
+================================================================================
+3. INK AND MARKS
+================================================================================
+
+- 8 Ink put a mark on a card of yours. A card can have one mark, and now and then the Dealer
+  offers one that is marked already. Cards you own already are turned into Ink.
+
+      GILT: its suit gets twice its share of the hand.
+      MOTLEY: it counts as every suit.
+      DOG-EARED: after each shuffle it is among the first five cards.
+      BURNT: when it is played, all Enemies within 6 metres are struck for 90% of a Hit.
+      STICKY: when a hand is played, it stays for the next one.
+      TORN: it can count as one higher or one lower.
+
+
+================================================================================
+4. FOURTEEN JOKERS
+================================================================================
+
+- Three Jokers can sit at your table. The rest stand behind you, and you can swap them at
+  any time, for nothing. Each of them changes a rule, and so changes which cards you want.
+
+  THE FOOL: A Straight may have one gap.
+    “What do you mean, that is not how it goes?”
+
+  THE TWINS: A Pair counts as Three of a Kind, and Two Pairs as a Full House.
+    “We brought a friend.”
+
+  THE PAINTER: Four cards of the same suit are enough for a Flush.
+    “I shall touch up the fifth.”
+
+  THE PYROMANIAC: A Straight or better strikes all Enemies within 7 metres for 900% of a
+    Hit.
+    “It was a very good hand. It burned beautifully.”
+
+  THE MISER: Hands are 7% stronger for each card that your deck has fewer than 30.
+    “Less. Less. Still too many.”
+
+  THE HOARDER: Hands are 7% stronger for each card that your deck has more than 26.
+    “You never know when you might need a six.”
+
+  THE PARROT: Every fourth hand is 260% stronger.
+    “Pretty hand. Pretty hand. Pretty hand. PRETTY HAND.”
+
+  THE PICKPOCKET: Cards are drawn 35% faster, and you exchange a second time.
+    “Were you still using that?”
+
+  THE CRITIC: Every 8th Critical Strike draws a card at once, and each card drawn like this
+    makes the hand 20% stronger.
+    “Adequate.”
+
+  THE UNDERTAKER: Every 6th kill, and the death of each Rare Enemy, draws a card at once,
+    and each card drawn like this makes the hand 28% stronger.
+    “Business is good.”
+
+  THE LONER: A High Card is as strong as a Straight.
+    “I do not need anybody.”
+
+  THE CHAMBERLAIN: Hands are 26% stronger for each Knave, Queen and King in them.
+    “Announcing: more of the same people.”
+
+  THE GAMBLER: Every other hand, by the toss of a coin, is 170% stronger. The rest are a
+    quarter weaker.
+    “Double or nothing. Double or nothing. Double or”
+
+  THE CREATURE OF HABIT: A hand of the same rank as the one before is 40% stronger, and
+    again for each further one, up to three times.
+    “The usual, please.”
+
+
+================================================================================
+5. A DECK WITHOUT EFFORT
+================================================================================
+
+- As long as you have not touched your deck it puts itself together again with each card you
+  win and each Joker you seat, for what your hero can use. BUILD FOR ME does the same at any
+  time.
+
+- Playing the cards needs nothing from you at all. The hand is shown above your hero and in
+  the panel beside the map.
+
+
+================================================================================
+6. NEW BOSS: PATIENCE CRANE, THE DEALER
+================================================================================
+
+- She can be met in Rifts from Tier 24. She has two tricks, and says that there are none.
+
+- FAN: she deals five cards from left to right, and then five from right to left.
+
+- WALL OF CARDS: walls of cards fall over one after another. In each of them one card is
+  missing. That is where you want to stand.
+
+
+================================================================================
+7. NEW CONVERGENCE: THE FIFTH ACE
+================================================================================
+
+- When you win all three rounds in a Rift of Tier 4 or above, there is a 13% chance for a
+  TORN ACE under the last card. Four of them bring out the card that nobody admits to having
+  played.
+
+- FOUR SUITS: the floor is divided into four, and three of the quarters are struck at once,
+  each by its own element. The fourth is safe. Which one that is changes, but only ever to
+  the one next to it.
+
+- It plays both of the Dealer’s tricks as well.
+
+
+================================================================================
+8. NEW SKILLS
+================================================================================
+
+DEAL THEM IN  (level 9, attack, projectile, phys)
+  Deals five cards, one after another, to the Enemies around your target. If there are fewer
+  than five of them, they get more than one. The last card deals 60% more Damage. Any weapon
+  will do.
+    0.42 base Damage, 0.7s to use, 6 Mana, 6% Critical Strike Chance
+
+HOUSE OF CARDS  (level 29, spell, area, void)
+  Each use adds a storey to a house of cards at your target. With five storeys it falls
+  down, and Hits everything around it for each storey, and 35% harder because it was
+  finished. If nobody adds to it for 2.4 seconds it falls down as it is.
+    37 base Damage, 0.55s to use, 9 Mana, 6% Critical Strike Chance
+
+POKER FACE  (level 38, aura, spell)
+  Nobody has ever been able to tell. That includes you.
+    Nobody sees it coming: Hits deal 45–60% more Damage in your first second against an
+      Enemy, and again every 4 seconds
+    14–24% increased Evasion
+    10–18% increased maximum Ward
+    Reserves 35 Spirit
+
+- Each of the two skills has a tree of its own, and Poker Face has one as well. Deal Them In
+  can be taught to deal more cards, to make the last one burst, or to have them all come
+  back. House of Cards can be built higher, or with a second house behind it.
+
+
+================================================================================
+9. NEW THREADS
+================================================================================
+
+BLUFF  (level 18, 112% cost)
+    Every other use is a bluff and deals 30% less Damage. The use after it deals 70–95% more
+    4–14% increased Damage
+
+ALL IN  (level 32, 118% cost)
+    10–14% more Damage for each of your other skills that is on Cooldown, up to three
+    4–14% increased Damage
+
+SIDE BET  (level 26, 114% cost)
+    Every 6 seconds it bets on the Enemy near you with the most Life. If that dies or loses
+      a fifth of its Life within 5 seconds, this skill deals 45–65% more Damage for 6
+      seconds
+    4–14% increased Damage
+
+CUT THE DECK  (level 22, 114% cost)
+    The first Hit on an Enemy below half its Life, and again every 4 seconds, deals 240–340%
+      more Damage
+    4–14% increased Damage
+
+
+================================================================================
+10. NEW UNIQUE ITEMS
+================================================================================
+
+FOUND ANYWHERE
+
+DEALER'S CUFFS  (gloves, level 49)
+    You hold six cards and play the best five of them. Your hands are 8–14% stronger
+    60–90% increased maximum Ward
+    5–8% increased Attack and Cast Speed
+
+QUEEN OF CUPS  (amulet, level 52)
+    Whatever Cups are worth in your hand also counts as Blades, at 45–65% of its strength
+    +40–60 to maximum Life
+    14–22% increased Damage
+
+SIGNET OF THE KNAVE  (ring, level 47)
+    5–7% more Damage for each Knave, Queen and King in the hand that counts
+    +30–50 to maximum Life
+    10–18% increased Damage
+
+BOTTOMLESS SLEEVE  (belt, level 50)
+    45–65% more Damage for 8 seconds after your deck has been shuffled
+    40–60% increased maximum Ward
+    20–35% increased Mana Regeneration
+
+WALK-AWAY SHOES  (boots, level 51)
+    If you fall below half your Life you throw your hand away, and recover 7–10% of your
+      Life for each card in it. This can happen every 8 seconds
+    60–90% increased maximum Ward
+    18–26% increased Movement Speed
+
+THE BLANK STARE  (helm, level 54)
+    The first Hit of each of your skills on an Enemy, and again every 5 seconds, deals
+      480–680% more Damage
+    60–90% increased Evasion
+    20–30% increased Critical Strike Chance
+
+THE LOADED DIE  (dagger, level 53)
+    Each use of a skill rolls a die. A six deals 180–260% more Damage, a one half of it
+    60–90% increased Spell Damage
+    40–60% increased Critical Strike Chance
+
+ONLY FROM PATIENCE CRANE
+
+SUIT OF SUITS  (body, level 70)
+    While all four suits are in the hand that counts, you deal 22–30% more Damage and take
+      12% less
+    110–150% increased Evasion
+    +50–80 to maximum Life
+
+THE LONG ODDS  (bow, level 70)
+    One Hit in forty deals 1000–1400% more Damage
+    120–160% increased Weapon Damage
+    8–14% increased Attack and Cast Speed
+
+ONLY FROM THE FIFTH ACE
+
+CROWN OF THE FIFTH ACE  (helm, level 81)
+    Each Ace in your hand counts as whatever card suits it best. Your hands are 10–16%
+      stronger
+    110–150% increased maximum Ward
+    6–10% increased Cooldown Recovery Rate
+
+THE HOUSE'S EDGE  (ring, level 81)
+    No hand of yours is weaker than 72–88% of a Flush
+    14–22% increased Damage
+    +8–12% to all Elemental Resistances
+
+THE LAST CARD  (staff, level 82)
+    When a hand is played its last card is thrown at the Enemy near you with the most Life,
+      and Hits it for 36–52% of a Hit for each point the hand is worth
+    90–130% increased Spell Damage
+    40–60% increased Critical Strike Chance
+
+
+================================================================================
+11. NEW MONSTERS
+================================================================================
+
+  Card           Two-dimensional, but not about to let that hold it back.
+  Knave          Has one eye, and one good idea.
+  Queen          Does not lose. Has people for that.
+  King           Will let you win if you ask nicely. Nobody has.
+  Croupier       No more bets.
+  Dice Hound     Comes up six more often than it should.
+
+
+================================================================================
+12. THE NIGHT TRAIN JOINS THE CORE GAME
+================================================================================
+
+- The Night Train no longer stops in every zone. It now stops in 10% of Rifts.
+
+- Your Carriages, your Coal and your Season Ticket stay as they were, and riding works as
+  before.
+
+- New branch on the RIFT CHART:
+
+      Request Stop             30% more chance for the Night Train to stop
+      Double Track             30% more chance for the Night Train to stop
+      Coal Yard                40% more Coal
+      The Night Mail           40% more chance for the Night Train to stop, its Carriages
+                               are as good as 10 levels further on, and Unstamped Tickets
+                               are 50% more likely
+
+- New Calling, THE POINTSMAN: the Night Train stops in every Rift, and with rank in a second
+  place as well. New Deed: win a Carriage.
+
+
+================================================================================
+13. BALANCE: BEYOND CERTAIN
+================================================================================
+
+- Critical Strike Chance above 100% used to be lost, so heroes who had got that far had to
+  take it out of their build again.
+
+- It is no longer lost. Each percent above 100 now counts as 1% Critical Strike Damage. This
+  is worth less than taking Critical Strike Damage in the first place, but it never makes an
+  item worse than it looks.
+
+
+================================================================================
+14. SKILL BALANCE
+================================================================================
+
+- Raised, base Damage:
+
+      Soul Seekers         15.7 to 17  (+8%)
+      Event Horizon        88 to 97  (+10%)
+      Skyfall Quiver       0.55 to 0.62  (+13%)
+      Thornsnare           2.36 to 2.55  (+8%)
+      Rimeneedle           0.74 to 0.81  (+9%)
+      Second Hand          1.29 to 1.44  (+12%)
+      Perihelion           99 to 119  (+20%)
+      Vitriol              49 to 53  (+8%)
+
+- Lowered, base Damage:
+
+      Emberlance           11.3 to 10.7  (-5%)
+      Leapfall             1.81 to 1.72  (-5%)
+      Plague of Locusts    47 to 43  (-9%)
+      Slamming Doors       44 to 42  (-5%)
+
+
+================================================================================
+15. RULES, INTERFACE AND OTHER CHANGES
+================================================================================
+
+- Passives has a new page, Deck, from level 26 onwards.
+
+- The Guide has new entries on the Dealer, your deck, Jokers and marks, and Beyond Certain.
+
+
+================================================================================
+16. BUG FIXES
+================================================================================
+
+- None worth mentioning. The deck has been counted twice.

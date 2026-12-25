@@ -1,0 +1,34 @@
+RIFTLOOM 0.22.1 - THE TREASURY
+
+
+BAG AND TREASURY
+
+- Fabled and Mythic Uniques now have a page of their own next to your bag, the Treasury. They
+  no longer count towards the 60 places of the bag, and the Treasury has no limit. Those you
+  already own have moved there.
+
+- They can still be worn, forged and set into Sockets as before, and "Equip upgrades" looks
+  through both pages.
+
+- Nothing clears the Treasury by itself. That includes filter rules that hold only the best
+  few per slot. "Clear by filter" on the Treasury page still lets you do it by hand.
+
+- A full bag no longer turns Fabled Uniques away.
+
+- Both pages are laid out by type: Weapons, Off-hands, Helmets and so on. Click a type to see
+  only that one. Untick "By type" for one long list.
+
+- Items can also be ordered by name, which puts copies of the same Unique together.
+
+
+TAPESTRY
+
+- New button: Unravel all unwoven. It turns every patch that is not on the frame into Dust.
+  With a colour chosen it takes only that colour. It asks first, and says how many of the
+  patches belong to a build you have saved.
+
+
+PERFORMANCE
+
+- Items are now rated for upgrades a few at a time instead of all at once, and only again
+  when your hero has changed. This removes a short stutter with many items on a strong hero.

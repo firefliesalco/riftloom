@@ -1,0 +1,4 @@
+// node scripts/playshot.mjs save.json [n] [gap ms] : ordinary play from a save, n frames -> shots/pl*.jpg and shots/_c.jpg
+import { spawnSync } from 'child_process'; import fs from 'fs'; const S = fs.readFileSync(process.argv[2], 'utf8'), n = +(process.argv[3] || 8), gap = +(process.argv[4] || 900);
+fs.writeFileSync('shots/_pl.json', JSON.stringify([{ name: 'pl', w: 960, h: 600, wait: 2500, n, gap, js: `(()=>{const g=window.__loom;document.querySelector('#create')?.remove();const s=${S};${process.env.JS || ''}g.start(s);for(let i=0;i<${+(process.env.SKIP || 400)};i++){g.w.headless=true;g.w.tick(1/30);}g.w.headless=false;g.G.open('');return g.w.zoneName})()` }]));
+spawnSync('node', ['scripts/shot.mjs', 'shots/_pl.json'], { stdio: 'inherit', timeout: 110000 }); fs.unlinkSync('shots/_pl.json'); spawnSync('python', ['scripts/sheet.py', 'shots/_c.jpg', '3', '700', ...Array.from({ length: n }, (_, i) => `shots/pl${i || ''}.jpg`)], { stdio: 'inherit' });

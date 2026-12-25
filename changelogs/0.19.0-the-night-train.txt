@@ -1,0 +1,484 @@
+================================================================================
+RIFTLOOM 0.19.0
+THE NIGHT TRAIN
+Patch Notes
+================================================================================
+
+"Now arriving at every platform. Please stand well back."
+
+This League is about ENDGAME DEPTH. A train stops wherever you are, and its Carriages can be
+yours. Couple them in the right order, keep up the Steam, and see how far down the line you
+get.
+
+
+CONTENTS
+
+  1.  The Night Train League
+  2.  New Endgame: Your Own Train
+  3.  Steam and Miles
+  4.  The Twelve Carriages
+  5.  New Interaction: The Season Ticket
+  6.  Riding Without Effort
+  7.  New Boss: Ada Crull, the Conductor
+  8.  New Convergence: Number Nine
+  9.  New Skills
+  10. New Threads
+  11. New Unique Items
+  12. New Monsters
+  13. The Lodgers Join the Core Game
+  14. Balance: Quick Hands
+  15. Skill Balance
+  16. Rules, Interface and Other Changes
+  17. Bug Fixes
+
+
+================================================================================
+1. THE NIGHT TRAIN LEAGUE
+================================================================================
+
+- The Night Train stops in every zone from monster level 38 onwards. It stands there for 34
+  seconds.
+
+- Beat everybody who gets off before it leaves, and one of its CARRIAGES is uncoupled and
+  stays with you, together with COAL. The faster you were, the more Coal. If time runs out,
+  or if you fall, it leaves without you having won anything.
+
+- There are twelve kinds of Carriage, in five Grades. Most of what you win is Grade 1. From
+  monster level 55 onwards some are Grade 2, and from 78 onwards a few are Grade 3.
+
+
+================================================================================
+2. NEW ENDGAME: YOUR OWN TRAIN
+================================================================================
+
+- At World > The Night Train you couple three to eight Carriages together, in any order you
+  like, and set off. You need to have finished a Rift of Tier 3, and it costs 2 Coal for
+  each Carriage.
+
+- You ride through the Carriages one after another, from the last to the engine. Each has
+  its own Enemies, its own dangers and its own pay. You have 55 seconds for each, and what
+  you do not need is carried over to the next.
+
+- THE ORDER MATTERS. Each Carriage does something to the one before it and the one behind
+  it, for better or for worse. Of two of the same kind only the first does.
+
+- How dangerous a ride is depends on how many Carriages there are, and of which Grade. The
+  page tells you which Tier of Rift it compares to before you leave.
+
+- If you fall three times the train is derailed: you keep what you have found, but your
+  Carriages learn nothing.
+
+
+================================================================================
+3. STEAM AND MILES
+================================================================================
+
+- STEAM is made by Hits and kills. It fades away again, slowly in a fight and quickly
+  outside of one.
+
+- The more Steam you had on average while you were in a Carriage, the more MILES it covers,
+  up to well over double.
+
+- Carriages that arrive keep their Miles, and rise in Grade: after 12, 34, 80 and 170 Miles
+  more. A higher Grade has more Enemies, pays better and covers more ground.
+
+- There are six STATIONS along the line:
+
+      Lantern Halt             12 Miles
+      Saltmarsh Junction       28 Miles
+      Under-the-Hill           50 Miles
+      Weeping Cross            78 Miles
+      Nobody's Crossing        112 Miles
+      The End of the Line      150 Miles
+
+- How far you get in one ride decides how many Stations pay you. When you reach one for the
+  first time, it punches a hole in your Season Ticket.
+
+
+================================================================================
+4. THE TWELVE CARRIAGES
+================================================================================
+
+  COAL TENDER
+    Inside: The floor catches fire.
+    To its neighbours: 45% more Steam is made next to it.
+    Pays: Coal.
+
+  SLEEPING CAR
+    Inside: Everybody is asleep until you come close.
+    To its neighbours: Enemies next to it deal 22% less Damage.
+    Pays: cloth and Tapestry.
+
+  DINING CAR
+    Inside: Waiters throw what they carry.
+    To its neighbours: You recover 1.5% of your Life for each kill next to it.
+    Pays: Motes.
+
+  MAIL CAR
+    Inside: Parcels lie about. Some of them tick.
+    To its neighbours: What is next to it has a 40% chance to pay twice.
+    Pays: Rare items.
+
+  GUARD'S VAN
+    Inside: Two more Inspectors, and they have seen you.
+    To its neighbours: One more Inspector next to it, and 25% more loot.
+    Pays: Rare items.
+
+  LIVESTOCK CAR
+    Inside: Very many, very angry goats.
+    To its neighbours: 35% more Enemies next to it.
+    Pays: Threads.
+
+  OBSERVATION CAR
+    Inside: A glass roof, and a thunderstorm above it.
+    To its neighbours: 30% more Miles next to it.
+    Pays: jewels and Lenses.
+
+  BANK CAR
+    Inside: Armoured Enemies who take their time.
+    To its neighbours: 55% more loot next to it, and Enemies there have 20% more Life.
+    Pays: many Motes.
+
+  REFRIGERATED CAR
+    Inside: Ice comes down from the ceiling.
+    To its neighbours: Steam next to it fades 45% slower.
+    Pays: Essences.
+
+  POWDER CAR
+    Inside: Whatever dies in it goes off.
+    To its neighbours: Enemies next to it explode for 12% of their Life when they die.
+    Pays: Runes.
+
+  CHAPEL CAR
+    Inside: Quiet. Enemies mend each other.
+    To its neighbours: The first fall next to it does not count.
+    Pays: Runes.
+
+  FUNERAL CAR
+    Inside: Half of them get up again.
+    To its neighbours: Does what the Carriage on its other side does, to the one on this
+      side.
+    Pays: Threads.
+
+
+================================================================================
+5. NEW INTERACTION: THE SEASON TICKET
+================================================================================
+
+- Once your Season Ticket has a hole in it, you make Steam WHEREVER you fight, not only on
+  the train.
+
+- Each of the six rows has three holes, and only one of them can be punched at a time. Each
+  hole is a rule about Steam: where it comes from, what it does while you hold it, and what
+  happens when you reach 100. You can choose another one at any time, for nothing.
+
+- Nothing on the Ticket is a bonus that is simply there. If you do not keep your Steam up,
+  it does nothing.
+
+  FIREBOX: where your Steam comes from. Lantern Halt, 12 Miles
+    Sparks: Each Critical Strike makes 2 more Steam, up to five times a second.
+    On Rails: Each metre you move in a fight makes 2 Steam.
+    Banked Fire: Standing still in a fight makes 10 Steam a second.
+
+  PRESSURE: what it does while you hold it. Saltmarsh Junction, 28 Miles
+    Pistons: Up to 16% more Damage, as your Steam rises to 100.
+    Wheels: Up to 22% faster use of skills, as your Steam rises to 100.
+    Boiler Plate: Up to 15% less Damage taken, as your Steam rises to 100.
+
+  VALVE: what happens at 100. Under-the-Hill, 50 Miles
+    Whistle: At 100 Steam all of it goes off at once: Enemies within 7 metres take 80% of a
+      second's Damage.
+    Full Ahead: At 100 Steam you run at double pressure for 5 seconds: your Steam counts
+      twice, and then it is gone.
+    Safety Valve: A Hit for more than a fifth of your Life lets out all your Steam instead,
+      and is up to 60% weaker, by how much there was.
+
+  DINING CAR: what you get to go with it. Weeping Cross, 78 Miles
+    Strong Tea: With 50 Steam or more you recover 1.6% of your Life a second.
+    Good Service: With 50 Steam or more Cooldowns pass 35% faster.
+    The Crew: Your Minions deal up to 26% more Damage, as your Steam rises to 100.
+
+  SIGNALS: when it matters most. Nobody's Crossing, 112 Miles
+    Red Signal: Hits on Rare Enemies and Bosses make 100% more Steam, and it does not fade
+      near them.
+    Green Signal: Each time your Steam rises past 50, your next skill deals 90% more Damage.
+    Amber Signal: After a fight your Steam stays as it is for 12 seconds.
+
+  THE LAST STOP: what nobody should be allowed to do. The End of the Line, 150 Miles
+    Runaway: Your Steam can rise to 160. Above 100 you lose 1.5% of your Life a second.
+    Slow Burn: Your Damage over Time is up to 24% higher, as your Steam rises to 100.
+    Ghost Train: With 60 Steam or more, a train runs through the densest crowd every 4
+      seconds, for 40% of a second's Damage.
+
+
+================================================================================
+6. RIDING WITHOUT EFFORT
+================================================================================
+
+- COUPLE FOR ME puts together the best train your yard has, in the best order, no harder
+  than you can take. As long as you have not coupled anything yourself, this happens each
+  time you win a Carriage.
+
+- RIDE BY YOURSELF sets off between two zones or Rifts whenever there is enough Coal. It is
+  off to begin with. The Itinerary has a new stop for it.
+
+- The yard holds 18 Carriages. When it is full, the least useful one that is not coupled is
+  broken up for Coal. You can also break them up yourself.
+
+
+================================================================================
+7. NEW BOSS: ADA CRULL, THE CONDUCTOR
+================================================================================
+
+- She has never been late, and nobody has ever got past her. She can be met in Rifts from
+  Tier 23.
+
+- EXPRESS: rails appear beneath you. The train that belongs to them is already on its way.
+
+- PUNCH CARD: she punches holes in the floor, row after row. In every row two places stay
+  whole, and never the same two for long.
+
+
+================================================================================
+8. NEW CONVERGENCE: NUMBER NINE
+================================================================================
+
+- At each Station from Under-the-Hill onwards there is a 13% chance to find an UNSTAMPED
+  TICKET lying about. Four of them make Number Nine stop for you. It is the engine of the
+  Night Train, and nobody drives it.
+
+- JUNCTION: two or three lines cross right where you stand, and it comes down all of them.
+
+- STEAM JETS: every valve on both sides opens, and again a little further round.
+
+- The Rift Chart and a new Calling will have more to do with it once the Night Train has
+  left the zones.
+
+
+================================================================================
+9. NEW SKILLS
+================================================================================
+
+EXPRESS LINE  (level 21, spell, area, phys)
+  Lays rails through your target, 12 metres long. Half a second later an engine runs along
+  them and Hits everything in its way. The Carriage it pulls Hits once more for 45% of the
+  Damage.
+    40 base Damage, 0.8s to use, 12 Mana, 6% Critical Strike Chance
+
+PISTONS  (level 12, attack, melee, area, fire)
+  Four strokes, one with each use, and each deals 12% more Damage than the one before. The
+  last one reaches all around you, and deals 70% more Damage on top. After 2 seconds without
+  a stroke it starts from the first.
+    0.92 base Damage, 0.5s to use, 5 Mana, 5% Critical Strike Chance
+
+NIGHT SHIFT  (level 50, aura, spell)
+  The lamps are on. The whistle has gone. There is a lot to do.
+    3.4–4.6% more Damage for every 3 seconds a fight has lasted, up to 6 times
+    14–24% increased Armour
+    14–24% increased Evasion
+    Reserves 35 Spirit
+
+- Each of the two skills has a tree of its own, and Night Shift has one as well. Express
+  Line can be taught to come back, to pull more Carriages, or to become a crossing with
+  three trains. Pistons can be given more strokes, or a last one that lets out Steam.
+
+
+================================================================================
+10. NEW THREADS
+================================================================================
+
+SIDINGS  (level 24, 116% cost)
+    It also strikes whoever stands 2.5 metres to the left and right of the target, for
+      30–44% of the Damage
+    4–14% increased Damage
+
+RETURN TICKET  (level 30, 118% cost)
+    A second and a half later every Enemy it Hit takes 16–24% of that Damage again
+    4–14% increased Damage
+
+ON THE DOT  (level 35, 114% cost)
+    The first use after every fifth second, on the dot, deals 120–170% more Damage
+    4–14% increased Damage
+
+DEAD MAN'S HANDLE  (level 41, 116% cost)
+    26–38% more Damage while you have not taken a Hit for 3 seconds
+    4–14% increased Damage
+
+
+================================================================================
+11. NEW UNIQUE ITEMS
+================================================================================
+
+FOUND ANYWHERE
+
+BRASS WHISTLE  (amulet, level 48)
+    Every 6–9 seconds of a fight a whistle blows, and for 3 seconds you use skills 50%
+      faster
+    6–10% increased Attack and Cast Speed
+    6–10% increased Movement Speed
+
+THE POINTS LEVER  (greatsword, level 55)
+    Whenever your Hits change to another Enemy, the one before takes 90–130% of that Hit as
+      well
+    130–170% increased Weapon Damage
+    8–14% increased Attack and Cast Speed
+
+GLOVES OF THE NIGHT INSPECTOR  (gloves, level 52)
+    Every fifth Hit on the same Enemy goes through the hole you have made, and deals 80–120%
+      more Damage
+    60–90% increased Evasion
+    24–36% increased Critical Strike Chance
+
+TRACK LAYERS  (boots, level 50)
+    You leave rails behind you for 5 seconds. Whatever crosses them is struck for 100–140%
+      of a Hit, at most twice a second
+    60–90% increased Evasion
+    18–26% increased Movement Speed
+
+LANTERN OF THE LAST CARRIAGE  (focus, level 57)
+    Whoever is furthest from you within 12 metres has your lantern, and takes 22–32% more
+      Damage
+    40–60% increased Spell Damage
+    50–80% increased maximum Ward
+
+UNCLAIMED LUGGAGE  (belt, level 53)
+    Each kill in a fight adds a Suitcase, up to 8. You take 2–3% less Damage for each. They
+      are gone 3 seconds after the fight
+    +60–90 to maximum Life
+    40–60% increased Armour
+
+THE COUPLING CHAIN  (ring, level 56)
+    The last two Enemies you Hit are coupled: each takes 18–26% of the Damage dealt to the
+      other
+    10–18% increased Damage
+    4–7% increased Attack and Cast Speed
+
+ONLY FROM ADA CRULL
+
+CONDUCTOR'S GREATCOAT  (body, level 69)
+    5–7% more Damage for each different skill you have used in the last 6 seconds, up to 5
+    110–150% increased maximum Ward
+    6–10% increased Attack and Cast Speed
+
+THE TIMETABLE  (staff, level 69)
+    Every 8 seconds of a fight, on the dot, all your Cooldowns are over and your next skill
+      deals 320–440% more Damage
+    90–130% increased Spell Damage
+    10–16% increased Cooldown Recovery Rate
+
+ONLY FROM NUMBER NINE
+
+FIREBOX OF NUMBER NINE  (body, level 80)
+    Enemies within 5 metres of you burn for 60–85% of a Hit a second, and for twice as much
+      while you have 80 Steam or more
+    110–150% increased Armour
+    +70–100 to maximum Life
+
+DEAD MAN'S GRIP  (gloves, level 80)
+    3–4.5% more Damage for each use of the same skill in a row, up to 12. A pause of a
+      second and a half ends it
+    8–12% increased Attack and Cast Speed
+    100–140% increased Armour
+
+THE LAST TICKET  (ring, level 81)
+    The other two holes at the second Station of your Season Ticket count as well, at 55–80%
+      of their strength
+    14–22% increased Damage
+    +8–12% to all Elemental Resistances
+
+
+================================================================================
+12. NEW MONSTERS
+================================================================================
+
+  Passenger         Has been on this train since before you were born, and would like to
+                    know who is responsible.
+  Dining Car Waiter Can carry eleven plates, and throw twelve.
+  Stoker            Paid by the shovel.
+  Ticket Inspector  You have not got one. He can tell from the way you are holding that
+                    sword.
+  Third-Class Goat  Ate its own ticket. Then it ate yours.
+  Mourner           Did not know the deceased.
+
+
+================================================================================
+13. THE LODGERS JOIN THE CORE GAME
+================================================================================
+
+- People looking for a room no longer turn up in every zone. They are now found in 10% of
+  Rifts.
+
+- Your Lodgers, Latchkeys and all Quirks on your items stay as they were, and going inside
+  works as before.
+
+- New branch on the RIFT CHART:
+
+      Vacancies                  30% more chance for people looking for a room
+      Well-Known Address         30% more chance for people looking for a room
+      Peculiar People            20% more of them have a Quirk
+      The Residents' Association 40% more chance for people looking for a room, 30% more
+                                 Latchkeys, and Eviction Notices are 50% more likely
+
+- New Calling, THE CARETAKER: people look for a room in every Rift, and with rank three more
+  of them. New Deed: sign a Lodger.
+
+
+================================================================================
+14. BALANCE: QUICK HANDS
+================================================================================
+
+- Faster use of skills did almost nothing for heroes whose skills are held back by
+  Cooldowns.
+
+- 40% of all increased use speed of a skill now also makes its Cooldown pass faster. With
+  50% faster use, a Cooldown is over 20% faster. Cooldown recovery comes on top of that, and
+  is still the stronger of the two for such heroes.
+
+- This does not apply to skills that are set off by a trigger.
+
+
+================================================================================
+15. SKILL BALANCE
+================================================================================
+
+- Raised, base Damage:
+
+      Soul Seekers         14.3 to 15.7  (+10%)
+      Razor Halo           7.8 to 8.6  (+10%)
+      Spirit Choir         15.6 to 17.9  (+15%)
+      Soultether           59 to 64  (+8%)
+      Duskglaive           0.46 to 0.51  (+11%)
+      Ashserpent           28 to 31  (+11%)
+      Bloodlash            40 to 43  (+7%)
+      Millstone            35 to 38  (+9%)
+      Pendulum             24 to 26  (+8%)
+      Second Hand          1.15 to 1.29  (+12%)
+      Perihelion           88 to 99  (+12%)
+      Broken Urn           27 to 29  (+7%)
+      Moth Lantern         17.1 to 18.8  (+10%)
+      Largesse             23.2 to 26  (+12%)
+
+- Lowered, base Damage:
+
+      Blightshot           0.15 to 0.14  (-7%)
+      Slamming Doors       49 to 44  (-10%)
+      Poltergeist          36 to 33  (-8%)
+      Carrion Kites        19.9 to 17.5  (-12%)
+
+
+================================================================================
+16. RULES, INTERFACE AND OTHER CHANGES
+================================================================================
+
+- World has a new page, The Night Train, from level 38 onwards.
+
+- The Guide has new entries on the Night Train, Steam, the Season Ticket and Quick Hands.
+
+- The panel beside the map no longer shows how much is cleared while you are inside an item.
+
+
+================================================================================
+17. BUG FIXES
+================================================================================
+
+- None worth mentioning. The trains run on time.

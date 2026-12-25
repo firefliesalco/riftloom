@@ -1,0 +1,170 @@
+================================================================================
+RIFTLOOM 0.21.2
+KNOTS AND ECHOES
+Patch Notes
+================================================================================
+
+Twenty leagues brought new Threads, but no Knots to tie them in, and not one new Echo.
+This patch makes up for it: 42 new Knots and 40 new Echoes, some for every league.
+
+
+KNOTS
+
+- There are now 68 Knots, up from 26. Each new one ties two Threads that came with the
+  leagues, or one of them with an older Thread. As always, the order matters.
+
+  Glasswrought       Stained Glass Knot, Two-Way Mirror Knot
+  Pale Menagerie     Hue and Cry Knot, Rutting Knot
+  Long Eclipse       Totality Knot, Vesper Knot, Long Night Knot
+  Old War            Battering Ram Knot, Flanking Knot
+  Masquerade         Curtain Call Knot, Costume Knot
+  Drowned Fleet      Drowning Knot, Wreckers' Knot
+  Stopped Clock      Escapement Knot, Counterpoise Knot
+  Cold Forge         Smithy Knot, Drop Hammer Knot
+  Blank Country      Cairn Knot, Smuggler's Knot
+  Pale Fever         Epidemic Knot, Relapsing Fever Knot
+  Unfinished Hymn    Counterpoint Knot, Cadenza Knot
+  What Is Owed       Loan Shark Knot, Boom and Bust Knot
+  Long Moult         Chrysalis Knot, Thousand Eyes Knot
+  Golden Seam        Kintsugi Knot, Potter's Knot
+  Long Table         Best Served Knot, Glutton's Knot
+  Falling Sky        Perigee Knot, Meteor Knot
+  Lodgers            Keyhole Knot, Night Porter's Knot
+  Night Train        Timetable Knot, Runaway Knot
+  Long Game          Poker Face Knot, High Roller Knot, Burn Card Knot
+  Final Draft        Palimpsest Knot, Stream of Consciousness Knot
+
+
+ECHOES
+
+- There are now 162 Echoes, up from 122. The new ones drop, are recorded in the Codex and
+  can be imprinted like all others. None of them needs the mechanic of its league.
+
+  GLASSWROUGHT
+  - Annealed: Your last five Hits on an Enemy set in it like glass. A Critical Strike breaks
+    it, once a second: all Enemies within 3 metres take (60-100)% of what those Hits dealt.
+  - Focusing: Enemies between 4 and 7 metres away stand where the light meets, and take
+    (28-50)% more Damage.
+
+  THE PALE MENAGERIE
+  - Pack-Leading: What you Hit is quarry for 3 seconds: your Minions and Totems deal
+    (30-55)% more Damage to it. What they Hit is quarry for you, at half that.
+  - Blood-Scented: Enemies below half of their Life leave a scent. You deal (6-11)% more
+    Damage for each of them within 9 metres, up to 5.
+
+  THE LONG ECLIPSE
+  - Penumbral: Every 10 seconds in a fight the light goes out for 3 seconds. You deal
+    (50-90)% more Damage in the dark, and take 25% less.
+  - Waning: Deal more Damage the emptier your Mana is, up to (35-60)% with none left.
+
+  THE OLD WAR
+  - Breaching: When the Poise of an Enemy Breaks, your next four Hits on it deal (140-240)%
+    more Damage.
+  - Banner-Bearing: Every 9 seconds in a fight a banner is planted between you and your
+    target, for 6 seconds. Within 4.5 metres of it you deal (24-42)% more Damage, and
+    Enemies there cannot hold their ground: they lose Poise.
+
+  THE MASQUERADE
+  - Understudied: After every fourth use of a skill, the skill you have used least so far
+    goes on in its place, dealing (120-200)% Damage.
+  - Applauded: Use three different skills one after another and the house applauds: (26-46)%
+    more Damage for 5 seconds.
+
+  THE DROWNED FLEET
+  - Sounding: Every 1.5 seconds a charge sinks beneath an Enemy you Hit, and goes off 2
+    seconds later for (55-95)% Damage, half as hard again for each other charge within 4
+    metres.
+  - Breath-Holding: You fight on one breath: (28-48)% more Damage for 8 seconds. Then you
+    gasp for 3 seconds and deal 15% less.
+
+  THE STOPPED CLOCK
+  - Finest Hour: Every 12 seconds in a fight its best second comes round again: your target
+    takes (200-340)% of what you dealt to one Enemy in it.
+  - Rewound: Falling below 35% Life turns the clock back: you have (70-110)% of the Life you
+    had 4 seconds ago. Once every 20 seconds.
+
+  THE COLD FORGE
+  - White-Hot: An Enemy you keep Hitting heats up. After 4 seconds it glows, and takes
+    (24-44)% more Damage until you leave it alone for 1.5 seconds.
+  - Slag-Bound: Every 15th Hit pours slag over the ground for 4 seconds, dealing (45-80)%
+    Fire Damage a second to all who stand in it.
+
+  THE BLANK COUNTRY
+  - Far-Flung: (7-12)% more Damage for each 2 metres between you and the place where this
+    fight began, up to 5 times.
+  - Reverberating: Walls send your skills back: at most once a second, a skill used on an
+    Enemy within 5 metres of a wall comes back from it for (130-220)% Damage to all in its
+    way.
+
+  THE PALE FEVER
+  - Incubating: Every 4 seconds the Enemy near you with the most Ailments breaks out: all
+    within 4 metres of it take (70-120)% Damage for each Ailment it has.
+  - Convalescent: Each second you recover (1.2-2.2)% of your Life for every different
+    Ailment that an Enemy near you suffers from.
+
+  THE UNFINISHED HYMN
+  - Cadenced: Every 8th skill use rings on: it is used three more times, dealing (100-170)%
+    Damage, then half of that, then a quarter.
+  - Dissonant: Your Hits jar on whoever is different: the nearest Enemy of another kind
+    within 6 metres takes (20-36)% of the Damage as well.
+
+  WHAT IS OWED
+  - Dunning: Every Enemy slain adds to a debt, up to 20. The next Rare or Unique Enemy you
+    Hit pays it, (30-52)% Damage for each.
+  - Insured: A Hit that takes more than a tenth of your Life is a claim: you take (30-50)%
+    less Damage for 5 seconds. Once every 10 seconds.
+
+  THE LONG MOULT
+  - Moulting: Every 9 seconds in a fight you shed your skin, which heals 5% of your Life.
+    You use skills (45-80)% faster for 4 seconds.
+  - Parasitic: Every 8th Hit lays an egg in the Enemy. After 3 seconds, or when it dies,
+    four grubs hatch and hunt for (55-95)% Damage each.
+
+  THE GOLDEN SEAM
+  - Gold-Joined: Gold joins the last two Enemies you struck Critically, for 5 seconds. Each
+    takes (26-46)% of the Damage you deal to the other.
+  - Patchworked: Deal (8-14)% more Damage for each different Rarity among the items you
+    wear.
+
+  THE LONG TABLE
+  - Toasting: Drinking from a Flask is a toast: (32-56)% more Damage for 8 seconds, and
+    everyone within 4 metres is Stunned for half a second.
+  - Honouring: The first Enemy you Hit is your guest of honour until it dies: it takes
+    (22-40)% more Damage, and everybody else 10% less.
+
+  THE FALLING SKY
+  - Aligned: Every 2 seconds, if three Enemies stand in one line with you, starlight runs
+    through all of them for (100-175)% Damage.
+  - Late-Shining: The light of the slain takes 3 seconds to arrive. Then it falls on an
+    Enemy near you as a star, for (75-130)% Damage.
+
+  THE LODGERS
+  - Vacant: Deal (4-7)% more Damage for each Rare item you wear with a room to let, which is
+    to say with fewer than six modifiers, up to 5.
+  - Evicting: An Enemy near you that has not left its place for 3 seconds is thrown out of
+    it for (85-150)% Damage.
+
+  THE NIGHT TRAIN
+  - Departing: Every 7 seconds in a fight something heavy and unseen comes through on rails,
+    straight over your target, for (190-330)% Damage to all in its way.
+  - Stoked: Mana spent burns on for 4 seconds: (5-8)% more Damage for each 5% of your
+    maximum Mana that is burning, up to 5.
+
+  THE LONG GAME
+  - On a Streak: (10-17)% more Damage for each Critical Strike in a row, up to 5. A Hit that
+    is none ends the streak.
+  - Staking: Each fight you stake a tenth of your Life on not being Hit. Deal (22-40)% more
+    Damage until 8 Hits have found you, and win the stake back if the fight ends before
+    that.
+
+  THE FINAL DRAFT
+  - Verbose: A skill deals (3-5)% more Damage for each letter of its name beyond the
+    seventh, up to 8.
+  - Epilogued: The slain have the last word: all within 3.5 metres take (20-36)% of the
+    Damage that you dealt to them in their last 3 seconds.
+
+
+INTERFACE
+
+- The Knots page has three parts: the Knots you can tie, those with some Threads missing,
+  and those of which you have found no Thread yet. The last part is closed at first.

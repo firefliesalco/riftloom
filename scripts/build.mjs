@@ -1,0 +1,4 @@
+import * as esbuild from 'esbuild';
+import fs from 'fs'; import crypto from 'crypto'; /* players can only join a party with the same version: a fingerprint of the source */ const H = crypto.createHash('sha1'); for (const f of fs.readdirSync('src', { recursive: true }).map(String).filter(f => f.endsWith('.ts')).sort()) H.update(fs.readFileSync('src/' + f.replace(/\\/g, '/'), 'utf8').replace(/\r/g, ''));
+const o = { define: { __BUILD__: JSON.stringify(H.digest('hex').slice(0, 10)) }, entryPoints: ['src/main.ts'], bundle: true, format: 'iife', target: 'es2022', outfile: 'game.js', minify: true, legalComments: 'none', logLevel: 'warning', charset: 'utf8' };
+if (process.argv.includes('--watch')) { const c = await esbuild.context(o); await c.watch(); console.log('watching'); } else { await esbuild.build(o); console.log('built game.js'); }

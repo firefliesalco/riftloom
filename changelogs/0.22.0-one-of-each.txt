@@ -1,0 +1,101 @@
+RIFTLOOM 0.22.0 - ONE OF EACH
+
+
+NEW MYTHIC UNIQUES
+
+- Every Convergence now carries a Mythic Unique of its own. There are 21 new ones, next to
+  Ten Hundred Dead.
+
+- Each has lines it always has, and others drawn from a pool. Most draw two, and 5% of
+  copies draw one more than usual. No two copies need be alike.
+
+- The chance is the same for all: 4% at the first Strength, 0.5% more for each above it, up
+  to 10%.
+
+
+FOR ANY BUILD, IF IT KEEPS THE RIGHT AURAS
+
+- The First Eye (Jewel, What Was There First). Draws two of 22 lines. Each works only while
+  one certain Aura is active, such as 11-16% more Attack and Cast Speed with Stormpulse.
+
+- Every Stop Pulled Out (Amulet, The Unfinished Hymn). The same for the other 17 Auras,
+  most of them defensive. Between the two, every Aura in the game has a line.
+
+- Both also grant Spirit.
+
+
+FOR MANY BUILDS
+
+- Both Sides of the Glass (Helmet, The Mirrorwright). Increases to one thing also apply to
+  another, such as Movement Speed to Attack and Cast Speed.
+
+- The Even Hand (Gloves, The Assayer). All your Attributes are as high as the highest. Draws
+  bonuses for every 20 of them.
+
+- Three of One Mind (Amulet, Threefold Ire). Enemies that are Ignited, Chilled and Shocked
+  take more Damage. Always draws one Fire, one Cold and one Lightning line.
+
+- Standing Orders (Helmet, The Armistice). You always have at least 3 of each Charge.
+
+- The Entire Company (Body, The Full House). You count as having used 2 more different
+  Skills. Draws bonuses for each different Skill.
+
+- Half Full, Half Empty (Belt, The Toastmaster). You always count as being on Low Life and
+  on Full Life.
+
+- Does Not Stop Here (Boots, Number Nine). You always count as moving.
+
+- Up His Sleeve (Gloves, The Fifth Ace). Draws four of 20 lines in four suits. Each line is
+  18-26% stronger for every other line of its suit.
+
+
+FOR ONE KIND OF BUILD
+
+- Wearing the Hole (Body, The Open Seam). All your Damage becomes Void.
+
+- Ten Thousand Windows (Bow, The Glazier). Projectiles hit harder for each Enemy they have
+  already struck.
+
+- Whither the Hart (Belt, The White Hart). Your eldest Minion leads the herd and hits much
+  harder. The others gain a quarter of that while it stands.
+
+- The Unwound Hour (Focus, The Thirteenth Hour). More Damage for Skills with long Cooldowns.
+
+- The First Hammer (Mace, The First Casting). Melee Hits strike the same place again.
+
+- Patient Nothing (Amulet, The Pale Fever). Damage over Time grows with each different
+  Ailment, and can Crit.
+
+- What It Cost (Wand, The Creditor). More Damage for the Mana a Skill costs.
+
+- Nothing Left to Grow Into (Body, The Last Instar). Part of your Life is added as Ward.
+
+- Not One Mark (Sword, The Faultless). Critical Strikes deal more Damage, all others half.
+
+- The Door (Shield, The House). Every Block strikes the Enemies around you.
+
+- The Last Word (Helmet, The Full Stop). More Damage for each Hex on an Enemy.
+
+
+TEN HUNDRED DEAD
+
+- The Damage shown while wearing it was about 100 times too high, which also made the game
+  prefer it to any other belt. The Damage it really deals has not changed.
+
+- A perfect roll of its "less Damage Taken" line was the worst one. It is now the best one,
+  so copies that have this line will show a different number.
+
+- Its numbers and Potential now get better with the Strength of the Unburied Host, as those
+  of other Uniques from Convergences do.
+
+
+INTERFACE
+
+- Point at the name of a Mythic on a Convergence's card to see everything it can roll. The
+  Guide lists it too.
+
+- A line that waits for an Aura is grey on your items while that Aura is not active.
+
+- Copies with lines you do not have yet count as "better" for the loot filter.
+
+- Comparing an item with the one you wear no longer runs over the edge of the tooltip.

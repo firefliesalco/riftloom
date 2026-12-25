@@ -1,0 +1,4 @@
+import type { Save } from '../game/state.ts'; import type { World } from '../sim/world.ts'; import type { View } from '../render/view.ts';
+export interface Panel { id: string; name: string; icon: string; lvl: number; need?: (s: Save) => boolean; why?: string; render: (el: HTMLElement) => void; sig?: (s: Save) => string; live?: (el: HTMLElement) => void; flush?: boolean }
+/** shared handles for every panel */
+export const G = { s: null as unknown as Save, w: null as unknown as World, v: null as unknown as View, /** redraw the open panel */ draw: () => { }, /** the build changed: recompute the hero and redraw */ touch: () => { }, open: (_id: string) => { }, /** the list of all heroes */ heroes: () => { }, toast: (_icon: string, _col: string, _t: string, _d: string, _go?: () => void) => { }, sfx: (_k: string) => { }, layout: () => { }, craft: null as string | null, slot: 0, spec: null as string | null };

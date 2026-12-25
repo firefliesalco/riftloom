@@ -1,0 +1,19 @@
+import { R, uid } from '../core/rng.ts'; import { PATCHES, PATCH_CAP, SHAPES, TAP_LVL, TH, TW, cells, fits, rowsOpen, weave, type Patch } from '../data/tapestry.ts'; import type { Save } from './state.ts';
+export const patches = (s: Save): Patch[] => s.x.patches ||= [];
+export const rollPatch = (): Patch => ({ id: uid(), k: R.pick(Object.keys(PATCHES)), shape: (R.next() * SHAPES.length) | 0, rank: R.chance(.03) ? 3 : R.chance(.15) ? 2 : 1, isNew: true });
+export const unravelValue = (p: Patch) => [0, 40, 110, 300][p.rank];
+export function unravel(s: Save, p: Patch) { s.x.patches = patches(s).filter(q => q !== p); s.cur.dust = (s.cur.dust || 0) + unravelValue(p); }
+/** two alike become one finer piece. It keeps the first one's cut. */
+/** every patch that is not on the frame, or only those of one colour. Returns the Dust */ export function unravelAll(s: Save, col?: string): number { let d = 0; const L = patches(s).filter(p => !p.at && (!col || PATCHES[p.k].col === col)); for (const p of L) { d += unravelValue(p); unravel(s, p); } return d; }
+export function fuse(s: Save, a: Patch, b: Patch) { if (a === b || a.k !== b.k || a.rank !== b.rank || a.rank >= 3) return false; a.rank++; s.x.patches = patches(s).filter(q => q !== b); return true; }
+export const twin = (s: Save, a: Patch) => a.rank >= 3 ? undefined : patches(s).filter(b => b !== a && b.k === a.k && b.rank === a.rank).sort((p, q) => (p.at ? 1 : 0) - (q.at ? 1 : 0))[0];
+export function gainPatch(s: Save, p: Patch) { const a = patches(s); a.push(p); if (a.length > PATCH_CAP) { const o = a.filter(q => !q.at && q !== p).sort((x, y) => x.rank - y.rank)[0]; if (o) unravel(s, o); } }
+/** lay the frame automatically: try many arrangements by shape, then keep whichever actually makes the hero strongest */
+export function autoWeave(s: Save, power: (s: Save) => number, tries = 60, deep = 10): boolean {
+  if (s.level < TAP_LVL) return false; const all = patches(s); if (!all.length) return false; const rows = rowsOpen(s.level); const was = all.map(p => p.at); const start = power(s); const set0 = (l: (Patch['at'])[]) => all.forEach((p, i) => { p.at = l[i]; });
+  set0(all.map(() => undefined)); const none = power(s); const worth = new Map<Patch, number>(); const seen = new Map<string, number>(); for (const p of all) { const k = p.k + p.rank; if (!seen.has(k)) { p.at = { x: 0, y: 0, r: 0 }; seen.set(k, power(s) / none - 1); p.at = undefined; } worth.set(p, seen.get(k)!); }
+  const outs: { sc: number; l: Patch['at'][] }[] = []; for (let t = 0; t < tries; t++) { set0(all.map(() => undefined)); const g: (Patch | null)[] = Array(TW * TH).fill(null); const ord = all.map(p => ({ p, v: (worth.get(p)! * 8 + p.rank * .3) + R.next() * 1.2 })).sort((a, b) => b.v - a.v).map(o => o.p); let sc = 0;
+    for (const p of ord) { let b: Patch['at'], bs = -1; for (let r = 0; r < 4; r++) { const c = cells(p.shape, r); for (let y = 0; y < rows; y++) for (let x = 0; x < TW; x++) if (fits(g, p, x, y, r, rows)) { let q = R.next() * .5; for (const [a, d] of c) for (const [dx, dy] of [[1, 0], [-1, 0], [0, 1], [0, -1]]) { const X = x + a + dx, Y = y + d + dy; if (X < 0 || Y < 0 || X >= TW || Y >= rows || g[Y * TW + X]) q++; } q /= Math.sqrt(c.length); if (q > bs) { bs = q; b = { x, y, r }; } } } if (b) { p.at = b; for (const [a, d] of cells(p.shape, b.r)) g[(b.y + d) * TW + b.x + a] = p; sc += worth.get(p)! * 5; } }
+    const w = weave(all, s.level); sc += w.seams.filter(q => q.i >= 0).length * 2.2 + [...w.info.values()].reduce((a, i) => a + i.n, 0) * .08; outs.push({ sc, l: all.map(p => p.at) }); }
+  outs.sort((a, b) => b.sc - a.sc); let best = was, bp = start * 1.005; for (const o of outs.slice(0, deep)) { set0(o.l); const p = power(s); if (p > bp) { bp = p; best = o.l; } } set0(best); return best !== was;
+}

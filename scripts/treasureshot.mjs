@@ -1,0 +1,4 @@
+// node scripts/treasureshot.mjs : a Mythic, a Fabled Unique and two Wonders drop beside a real hero -> shots/tr*.jpg and shots/_c.jpg
+import { spawnSync } from 'child_process'; import fs from 'fs'; const S = fs.readFileSync('shots/end_ember.json', 'utf8'), n = 6;
+fs.writeFileSync('shots/_tr.json', JSON.stringify([{ name: 'tr', w: 1200, h: 720, wait: 400, n, gap: 450, js: `(()=>{const g=window.__loom;document.querySelector('#create')?.remove();const s=${S};g.start(s);for(let i=0;i<300;i++){g.w.headless=true;g.w.tick(1/30);}g.w.headless=false;g.G.open('');const w=g.w;w.mons=[];w.projs=[];w.packsAlive.clear();w.wants=()=>false;w.drops=[];g.drop.test(w,w.h.x,w.h.y);return w.drops.map(d=>d.name).join()})()` }]));
+spawnSync('node', ['scripts/shot.mjs', 'shots/_tr.json'], { stdio: 'inherit', timeout: 110000 }); spawnSync('python', ['scripts/sheet.py', 'shots/_c.jpg', '3', '760', ...Array.from({ length: n }, (_, i) => `shots/tr${i || ''}.jpg`)], { stdio: 'inherit' });

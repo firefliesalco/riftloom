@@ -1,0 +1,2 @@
+import fs from 'fs'; import { migrate } from '../src/game/state.ts'; import { World } from '../src/sim/world.ts';
+for (const f of fs.readdirSync('scripts/fixtures').filter(q => q.endsWith('.json'))) { const s: any = migrate(JSON.parse(fs.readFileSync('scripts/fixtures/' + f, 'utf8'))); const w: any = new World(s); console.log(f, 'main', w.main()?.def.id, w.hero.skills.map((x: any) => x ? x.def.id + ':' + Math.round(x.dps) : '-').join(' ')); }

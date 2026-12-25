@@ -1,0 +1,511 @@
+================================================================================
+RIFTLOOM 0.7.0
+THE DROWNED FLEET
+Patch Notes
+================================================================================
+
+"There is no sea here. There never was. Mind the ship."
+
+
+CONTENTS
+
+  1.  The Drowned Fleet League
+  2.  Coral: Gear That Grows
+  3.  The Six Crews
+  4.  New Endgame: The Drowned Sea
+  5.  The Queen Under the Keel
+  6.  New Boss: Captain Merrow Vane
+  7.  Defence Rework
+  8.  New Skills
+  9.  New Threads
+  10. New Unique Items
+  11. New Monsters
+  12. The Masquerade Joins the Core Game
+  13. Skill Balance
+  14. Interface
+  15. Bug Fixes and Other Changes
+
+
+================================================================================
+1. THE DROWNED FLEET LEAGUE
+================================================================================
+
+- A ship lies stranded in every zone from monster level 20 onwards, miles from any
+  water. Three Deckhands are still on watch.
+
+- Go near, or strike one of them, and the water comes back for it. You are now
+  diving the wreck, on one breath.
+
+- A wreck has three Holds, one below the other:
+    The first Hold    7 Deckhands and 2 Harpooners.                    2 Salt
+    The second Hold   7 Deckhands and 3 Magic Harpooners.              4 Salt
+    The third Hold    6 Deckhands, 2 Magic Harpooners and the Mate     8 Salt
+                      of the Crew, a Rare Bosun.
+
+- You start with 100 breath:
+    -5     a second in the first Hold, -6 in the second, -7 in the third
+    -9     a second, if you wander more than 11 metres from the wreck
+    +2.2   for each Normal Enemy killed. Every kill is a mouthful of air.
+    +4     for each Magic Enemy killed
+    +16    for each Rare Enemy killed
+
+- Clear a Hold and what was in it is yours, if you come up. Then you go deeper, or
+  you do not.
+
+- Run out of breath and the sea keeps everything you had, and 30% of your Life.
+
+- You decide how the hero dives: down to which Hold, and with how much breath left
+  to go no further. By default they go all the way down, and turn back below 30%.
+
+- A dive pays:
+    Salt              See above. 40% more in Rifts.
+    Coral Spores      A 30% chance in each of the first two Holds, 55% in the third.
+                      Seven in ten belong to the Crew of that ship. See section 2.
+    Crafting Motes    One for each Hold.
+    Rare gear         A 16% chance for each Hold, made for your class, and four in
+                      ten of those carry an Echo.
+    Torn Sea Charts   A 40% chance for all three Holds, in Rifts of Tier 8 and
+                      above. See section 4.
+
+
+================================================================================
+2. CORAL: GEAR THAT GROWS
+================================================================================
+
+- A Coral Spore can be planted in any Rare item you own, other than Jewels. Look in
+  the Forge, under Coral.
+
+- A Coral grows as you kill while wearing the item. It has three stages:
+    Barnacle    From the start.                     1 times what its Crew gives
+    Branch      After 500 kills.                    2.6 times
+    Reef        After 1,600 kills more.             4.4 times
+
+- Growing costs something. Each time a Coral grows, it eats one affix of the item.
+  You choose which. The page shows what each choice does to your Damage.
+
+- An affix that was eaten is gone while the Coral lives, but it still takes up its
+  place. You cannot craft a new one over it.
+
+- This gives a purpose to an item with four superb affixes and two poor ones, which
+  until now was one of the most frustrating things to find.
+
+- Salt:
+    3 Salt      feeds a Coral. This is as good as 125 kills.
+    6 Salt      for each stage moves a Coral to another item for the same slot. It
+                keeps its growth and eats the lowest affixes there.
+
+- You can cut a Coral away at any time, for free. The Coral is lost, and everything
+  that it ate comes back.
+
+- If you would rather not choose, Corals can be told to eat the lowest affix by
+  themselves as soon as they are ready.
+
+- Items with a Coral are never salvaged or cleared from your bag automatically.
+
+
+================================================================================
+3. THE SIX CREWS
+================================================================================
+
+- Six ships went down, and every Coral belongs to the Crew of one of them. Wear 2, 4
+  or 6 of one Crew and they begin to work together. These are the first item sets in
+  Riftloom, and you decide which of your items belong to them.
+
+- A Reef counts as two of its Crew.
+
+- What each Crew gives is listed for a Barnacle. A Reef gives 4.4 times as much.
+
+THE WIDOW'S PROMISE (one big Enemy at a time)
+  Each: 7% increased Damage, +3% to Critical Strike Multiplier
+  (2)   45% increased Critical Strike Chance
+  (4)   Every 3 seconds of a fight a harpoon finds the strongest Enemy within 12
+        metres for 120% Damage, and drags it to you unless it is a Boss.
+  (6)   Two more harpoons fly at others for half the Damage, and whatever is struck
+        takes 20% more Damage from you for 4 seconds.
+
+THE COLD LAMP (whole packs, and soaking them)
+  Each: 6% increased Damage, 2% increased Area of Effect
+  (2)   Penetrates 7% Resistances
+  (4)   Every 4 seconds of a fight a wave rolls out from you for 90% Damage within 7
+        metres and leaves Enemies Soaked for 5 seconds.
+  (6)   Soaked Enemies burst when they die, for 70% Damage within 3.5 metres, and
+        Soak everyone they reach.
+
+THE MERRY DROWNING (draughts, and staying alive)
+  Each: 2% increased maximum Life, 5% increased Life Recovery Rate, 4% increased
+        Damage
+  (2)   7% increased maximum Life, 25% increased Life Recovery Rate
+  (4)   Every drink sets off a wave for 320% Damage within 8 metres.
+  (6)   For 8 seconds after a drink you deal 32% more Damage and regain 3% of your
+        Life each second.
+
+THE PATIENT ANCHOR (Armour, Ward and holding your ground)
+  Each: 9% increased Armour, 7% increased maximum Ward, 7% increased Evasion, 4%
+        increased Damage
+  (2)   6% less Damage taken
+  (4)   Enemies within 5 metres are chained to you: they deal 16% less Damage to you
+        and lose 3% of their Poise each second.
+  (6)   Every 5 seconds of a fight an anchor falls on the strongest Enemy near for
+        420% Damage and takes a third of its Poise.
+
+THE NINE BELLS (quick and frequent skills)
+  Each: 2% increased Cooldown Recovery, 6% increased Damage
+  (2)   6% increased Attack and Cast Speed
+  (4)   Every third skill you use rings a bell for 55% Damage within 5.5 metres.
+  (6)   Every third bell rings 150% louder and across 10 metres, and ends all your
+        Cooldowns.
+
+THE LAST RAT (Minions, Totems and a crowd of your own)
+  Each: 6% increased Minion Damage, 3% increased Damage, 1% increased maximum Life
+  (2)   14% increased Minion Damage, 5% increased maximum Life
+  (4)   Every third Enemy you kill leaves you a drowned rat for 12 seconds, up to 6,
+        each biting for 24% Damage. One comes every 6 seconds of a fight, so you do
+        not face a Boss alone.
+  (6)   You deal 2% more Damage for each Minion, Totem or rat beside you, up to 10.
+
+SOAKED
+  A new affliction. Soaked Enemies take 12% more Damage of every kind. It has nothing
+  to do with being struck by Cold, and everything can bring it.
+
+
+================================================================================
+4. NEW ENDGAME: THE DROWNED SEA
+================================================================================
+
+- Three Torn Sea Charts, laid edge to edge, show the way out. Look under World, on
+  the Drowned Sea page. It opens once you have cleared a Rift of Tier 8.
+
+- A Voyage has eight legs. Before each one you are offered three courses, and each
+  course is a different fight for a different cargo:
+    Boarding Party    A drowned crew comes over the rail, with a mate to lead it.
+                      Carries Salt and Coral Spores.
+    The Long Arms     Five arms reach over the side. They do not walk, and they do
+                      not let go. Carries Uniques.
+    Siren Rock        Three Rare Sirens, and everyone who listened to them.
+                      Carries Rare gear with Echoes, and Runes.
+    Squall            Half a minute of lightning, and what it washes aboard. Carries
+                      crafting Motes.
+    Privateer         A Boss from the Rifts who took to the sea. Carries Omens and
+                      gear.
+    Dead Calm         Nothing at all. Carries very little, but mends 30 of the Hull.
+
+- Your ship has a Hull of 100, and one Hull is all there is:
+    -5     for every full Life you lose. What hurts you hurts the ship.
+    -22    when you fall
+    -1     a second, once a leg has taken 49 seconds
+  Damage caught by your Ward does not reach the ship.
+
+- After any leg you may turn for home, and all of the cargo is yours. Or you sail on.
+  Every leg has 12% more Enemy Life and 4.5% more Enemy Damage than the last, and its
+  cargo is worth 22% more.
+
+- If the Hull breaks the ship goes down. A third of the cargo floats, from the first
+  legs. Everything else is gone.
+
+- The eighth leg is the Queen. See section 5.
+
+- Beat her and the next Depth opens. Each Depth is three Tiers deeper and pays 16%
+  more. Depth 1 begins like a Rift of Tier 10.
+
+- As always, the hero can do all of it alone. You choose which courses are wanted and
+  in which order, below which Hull to turn for home, and whether to go beyond a
+  certain leg at all. A ship in trouble makes for calm water. You can also ask for 12
+  seconds to choose each course yourself.
+
+- With "Set sail whenever there are Charts" the hero goes on a Voyage as soon as they
+  can. They go one Depth less deep after sinking early.
+
+- Voyages can be sailed as a party. The host is the captain. Everyone gets the cargo.
+
+
+================================================================================
+5. THE QUEEN UNDER THE KEEL
+================================================================================
+
+  Whose Sea It Is. She waits on the eighth leg of every Voyage.
+
+- Maelstrom: the water turns and drags you round and inwards. The middle and the rim
+  break in turn, so you cannot stay in either.
+- Reach: five arms come up around you, one after another, and fall inwards. Seven in
+  the second half of the fight.
+- Broadside: guns fire in rows from one side of the sea, and leave one lane open.
+- Ring waves, spirals, and Deckhands who come when she calls.
+- After three and a half minutes the ship begins to break under you.
+
+- She carries 5 Uniques that nobody else has. You are sure of one the first time you
+  beat her at each Depth. After that the chance is 45%, and 3.5% higher for each
+  Depth, up to 85%.
+- Her Drowned Heart can only be found from Depth 3 onwards.
+- She also leaves 2 Coral Spores and Salt.
+
+
+================================================================================
+6. NEW BOSS: CAPTAIN MERROW VANE
+================================================================================
+
+  Who Did Not Go Down With It. In Rifts of Tier 9 and above.
+
+- Vane still commands his guns. Rows of cannon rake the whole arena from one side,
+  twice, and three times once he is hurt. One lane is always left open.
+- He calls up the arms, leaps, slams, and brings Deckhands.
+- Leaves Vane's Spyglass and The Mutineer.
+
+
+================================================================================
+7. DEFENCE REWORK
+================================================================================
+
+  Until now the best defence was Life and Resistances, and the rest was a matter of
+  taste. Each kind of defence now has something that only it can do.
+
+EVASION
+- A Hit that you failed to evade can now graze you instead. The chance is the same as
+  your chance to evade. A grazing Hit deals 35% less Damage.
+- With a 40% chance to evade, this means 14% less Damage from the Hits that land, and
+  far fewer sudden deaths.
+
+ARMOUR
+- Armour now protects against Fire, Cold and Lightning too, with 30% of its strength.
+  It does nothing against Void Damage.
+
+BLOCK
+- Blocking a Hit now also takes 6% of the attacker's Poise. A shield is a way to
+  break Bosses.
+
+WARD
+- A Ward that is full catches up to half as much again from the one Hit that breaks
+  it. A great blow no longer goes through a full Ward as if it were not there.
+
+ENEMIES
+- Enemies deal 8% more Damage. A character with one of these defences is safer than
+  before. A character with none of them is not.
+
+
+================================================================================
+8. NEW SKILLS
+================================================================================
+
+GHOST SHIP (Spell, Area, Cold; level 26)
+  A drowned ship sails out from behind you and through everything in its way, firing
+  from both sides as it goes.
+  - 34 passives in its tree. Among them:
+    - Man of War: 8 more cannon, 16% less Damage, 20% increased Mana Cost.
+    - Ramming Speed: ramming deals 75% more Damage, 3 fewer cannon.
+    - Cold Wake: leaves a freezing wake, 8% less Damage.
+    - About Ship: it turns and comes back for 55% Damage, 14% less Damage.
+    - Sister Ship: a second ship, 36% less Damage.
+    - Chain Shot, Red Hot Shot, Saint's Fire: turns all of its Damage into Physical,
+      Fire or Lightning.
+
+ANCHORFALL (Attack, Melee, Slam, Area, Physical; level 15)
+  Hurl an anchor on a chain. It comes down on the crowd, and then you drag it back
+  through everyone in between.
+  - 34 passives in its tree. Among them:
+    - Keelhaul: dragging it back deals 90% more Damage, 10% less Damage.
+    - Windlass: it drags Enemies along with it.
+    - Sinker: up to 45% more Damage, the more Poise the Enemy has lost.
+    - Two Anchors: a second anchor, 36% less Damage.
+    - Bilge Water: leaves Enemies Soaked. See section 3.
+    - Forge Hot, Deep Cold, Lightning Rod: turns all of its Damage into Fire, Cold or
+      Lightning.
+
+HEX OF DROWNING (Hex, Spell, Area; level 29)
+  Hexed Enemies lose a share of their Poise every second. When one dies, the Hex
+  passes to the nearest Enemy that does not carry it.
+  - 18 passives in its tree, among them Black Water: 26% increased Damage against
+    Broken Enemies, 12% increased Mana Cost.
+
+
+================================================================================
+9. NEW THREADS
+================================================================================
+
+  Soaking        Its Hits Soak Enemies for 5 seconds. 6-24% increased Damage.
+  (level 15)
+  Dead Weight    16-30% more Damage against Enemies, in proportion to the Poise they
+  (level 13)     have lost. 20-60% increased Poise Damage.
+  Low Water      18-32% more Damage while on Low Mana. 8-22% reduced Mana Cost.
+  (level 16)
+  Salvage        Enemies it kills are hurled at another within 6 metres for 45-90%
+  (level 11)     Damage. 5-20% increased Damage.
+
+
+================================================================================
+10. NEW UNIQUE ITEMS
+================================================================================
+
+FOUND ANYWHERE
+
+  Message in a Bottle (Belt, level 31)
+    Every 6-9 seconds of a fight a bottle washes up. The next skill you use happens
+    two more times, for 70% Damage
+    12-20% increased maximum Mana
+    12-20% increased Life Recovery Rate
+
+  The Ship's Ledger (Ring, level 33)
+    An Enemy that has struck you takes 22-36% more Damage from you for 6 seconds
+    +30-50 to maximum Life
+    14-22% increased Damage
+
+  The Figurehead (Helmet, level 36)
+    Enemies in front of you take 20-32% more Damage from you. Those behind you deal
+    20% more to you
+    7-11% increased maximum Life
+    60-100% increased Armour
+
+  Cat of Nine (Gloves, level 38)
+    Every ninth Hit lashes out nine times among Enemies near, for 26-42% Damage each
+    7-11% increased Attack and Cast Speed
+    +12-20% to Bleed Chance
+
+  Vial of Ink (Amulet, level 40)
+    When a Hit takes you below half of your Life, ink hides you: nothing can hurt you
+    for 2.5 seconds, at most once every 16-24 seconds
+    40-60% increased Evasion
+    6-10% increased Movement Speed
+
+  Reefplate (Body Armour, level 44)
+    You deal 2.4-3.6% more Damage for each growth of Coral you wear
+    8-12% increased maximum Life
+    80-120% increased Armour
+
+LEFT BY CAPTAIN MERROW VANE
+
+  Vane's Spyglass (Amulet, level 53)
+    Your first Hit on each Enemy from 7 metres or further away deals 80-140% more
+    Damage
+    40-60% increased Critical Strike Chance
+    +40-60 to maximum Life
+
+  The Mutineer (Greatsword, level 55)
+    130-190% increased Weapon Damage
+    Every 4 seconds of a fight the crew opens fire: 5 cannonballs fall among Enemies
+    for 70-110% Damage each
+    8-14% increased Attack and Cast Speed
+
+LEFT BY THE QUEEN UNDER THE KEEL
+
+  Slack Water (Boots, level 69)
+    The tide turns every 8 seconds. High: you deal 34-48% more Damage. Low: you take
+    25% less
+    24-32% increased Movement Speed
+    +40-60 to maximum Life
+
+  Crown of the Undertow (Helmet, level 70)
+    Enemies near you are dragged towards you, and you deal 5-8% more Damage for each
+    within 4 metres, up to 8
+    70-110% increased maximum Ward
+    8-12% increased maximum Life
+
+  The Keel (Staff, level 71)
+    90-130% increased Damage
+    Every sixth skill you use calls the ship: it rams through everything towards your
+    target for 260-380% Damage
+    10-16% increased Attack and Cast Speed
+
+  Her Drowned Heart (Amulet, level 72, from Depth 3)
+    Every Crew you have aboard counts 1 more than you wear
+    9-13% increased maximum Life
+    30-45% increased Damage
+    +10-16% to all Elemental Resistances
+
+
+================================================================================
+11. NEW MONSTERS
+================================================================================
+
+  Deckhand      Still on watch.
+  Harpooner     Throws first and pulls second.
+  Bosun         A great slow charger in barnacles. Nobody has told him the ship is
+                gone. Nobody dares.
+  Siren         A Void caster. It is a very good song.
+  Long Arm      Does not walk. Strikes from up to 9 metres.
+
+
+================================================================================
+12. THE MASQUERADE JOINS THE CORE GAME
+================================================================================
+
+- Stages no longer stand in every zone. They now appear in 10% of Rifts, and more
+  often if you build towards them.
+
+- Masks, Cues, Prices, Roses, Crowns, Madame Orsolya and The Full House are unchanged.
+
+- Added a branch to the Rift Chart for Stages:
+    Playbill             30% more chance for a Stage
+    Second Night         30% more chance for a Stage
+    Ticket Touts         Torn Tickets are 40% more likely
+    The Whole Company    40% more chance for a Stage, Torn Tickets are 40% more
+                         likely, and Masks 30%
+
+- Added a new Calling, The Impresario. A Stage stands in every Rift, and with rank a
+  second one.
+
+
+================================================================================
+13. SKILL BALANCE
+================================================================================
+
+  At high levels the best skills dealt more than three times the Damage of the
+  weakest ones. This update brings both ends in, and the way you break and soak
+  Enemies matters more than the skill you picked.
+
+WEAKER
+  Blightshot          Base Damage 0.32 -> 0.26
+  Starfall            Base Damage 13 -> 11
+  Earthsplitter       Base Damage 1.78 -> 1.55
+  Galeshot            Base Damage 0.68 -> 0.6
+  Barrow Colossus     Base Damage 10.7 -> 9.8
+  Twincoils           Base Damage 12.4 -> 11.5
+
+STRONGER
+  Thornsnare          Base Damage 1.85 -> 2.59
+  Thunderstrike       Base Damage 2 -> 2.7
+  Ashserpent          Base Damage 10.8 -> 14
+  Fatespear           Base Damage 2.01 -> 2.61
+  Bloodlash           Base Damage 22 -> 28
+  Wyrdbarrage         Base Damage 13.4 -> 16.8
+  Raise Boneguard     Base Damage 14.3 -> 17.9
+  Phalanx             Base Damage 1.33 -> 1.66
+  Antlerburst         Base Damage 26 -> 32
+  Emberlance          Base Damage 11 -> 13.4
+  Burning Glass       Base Damage 20.8 -> 25
+  Kindlebrand         Base Damage 14.6 -> 16.8
+  Creeping Rot        Base Damage 34 -> 39
+  Millstone           Base Damage 14.5 -> 16.7
+  Leapfall            Base Damage 2.75 -> 3.08
+
+
+================================================================================
+14. INTERFACE
+================================================================================
+
+- Added a Coral page to the Forge: your Salt and Spores, every Rare you wear, how far
+  its Coral has grown, what each affix is worth when it is time to eat one, the Crews
+  you have aboard, and how to dive.
+
+- Added a Drowned Sea page under World: Depth, courses in the order you want them,
+  when to turn for home, and what the Queen carries.
+
+- While on a Voyage, the panel under the map shows the leg, the Hull and the cargo.
+
+- The breath you have left is drawn as a ring around the wreck. It turns red below
+  30%.
+
+- Item tooltips show the Coral, its stage and the kills it still needs.
+
+- You are told when a Coral is ready to grow and when a ship is ready to sail.
+
+- Added Wrecks and Corals, and a page on the four kinds of defence, to the Guide.
+
+
+================================================================================
+15. BUG FIXES AND OTHER CHANGES
+================================================================================
+
+- Ships, chains, anchors, water, whirlpools and the arms of the sea have their own
+  graphics. Chains are made of real links.
+
+- New sounds for waves, cannon, harpoons, chains and bells.
+
+- An Enemy that is Soaked is seen to be wet.

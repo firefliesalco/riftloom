@@ -1,0 +1,528 @@
+================================================================================
+RIFTLOOM 0.6.0
+THE MASQUERADE
+Patch Notes
+================================================================================
+
+"They have a play about you. It is not very accurate. You die in the second act,
+and you are much taller."
+
+
+CONTENTS
+
+  1.  The Masquerade League
+  2.  Masks: Wearing Somebody Else's Ascendancy
+  3.  Cues
+  4.  Prices
+  5.  Ascendancy Rework: Crowns
+  6.  New Boss: Madame Orsolya
+  7.  New Convergence: The Full House
+  8.  New Skills
+  9.  New Threads
+  10. New Unique Items
+  11. New Monsters
+  12. The Old War Joins the Core Game
+  13. Skill Balance
+  14. Interface
+  15. Bug Fixes and Other Changes
+
+
+================================================================================
+1. THE MASQUERADE LEAGUE
+================================================================================
+
+- A travelling theatre has put up its Stage in every zone from monster level 16
+  onwards. A few players are always early and wait on the boards.
+
+- Step up, or strike one of them, and the curtain opens on a play in three acts.
+  The play is about one of the six classes, and the last act always belongs to the
+  Lead, who plays the hero.
+
+- The first two acts are drawn from these, never the same one twice:
+    The Mob           13 Strolling Players at once.
+    The Duel          Two Rare Fencers, the First and the Second.
+    The Storm         Four players and three Choristers, while light falls around
+                      you from above.
+    The Understudies  Six Magic players. When they are dead, five more come on.
+    The Lead          A Rare hero with four players at their side. Plays about
+                      Arcanists, Windstalkers and Gravebinders end with the Diva,
+                      who fights from afar. The others end with the Tragedian, who charges.
+
+- The audience is watching. Applause starts at 30 and goes up to 100:
+    +1.4   for each Normal Enemy killed
+    +2     for each Magic Enemy killed
+    +9     for each Rare Enemy killed
+    +1.6   more if you killed it with a different skill than the last one
+    +8     for finishing an act within 8 seconds
+    -3     a second, always. They came to see something happen.
+    -6     a second instead, if you wander away from the Stage
+    -3     when a Hit takes more than 6% of your Life
+    -14    when an act runs out of time (16, 16 and 22 seconds)
+
+- If Applause falls to nothing, the audience goes home and the play is over.
+
+- When the Lead falls and the curtain closes, Applause is counted in stars:
+
+                      One star (30)     Two stars (60)    Three stars (85)
+    Roses             1                 2                 4
+    A Mask            20%               40%               65%
+    Crafting Motes    1                 2                 3
+    A Rare item       16%               32%               48%
+
+- In Rifts every play pays one Rose more. In Rifts of Tier 4 and above, plays with
+  two or three stars have a 20% or 40% chance to leave a Torn Ticket. See section 7.
+
+- You can choose what the plays are about. Six in ten of them will then be about
+  that class, and Masks show faces of the class the play was about.
+
+- In a party, every member is paid for the play, and each rolls for their own Mask.
+
+- Added a Deed for finishing a play to applause. It pays a Chart point.
+
+
+================================================================================
+2. MASKS: WEARING SOMEBODY ELSE'S ASCENDANCY
+================================================================================
+
+A Mask lends you one power of an Ascendancy that is not yours.
+
+- Every Mask has three parts:
+    The Face    One Notable from another Ascendancy, exactly as it stands there.
+    The Cue     A moment. For a few seconds after it, the Face counts twice.
+    The Price   What you give up for as long as you wear it.
+
+- There are 15 Cues and 12 Prices, listed in sections 3 and 4. The Faces are the
+  Notables of all twelve Ascendancies.
+
+- You wear one Mask at a time. Putting it on and taking it off is free.
+
+- A Mask never shows your own Ascendancy when you find it. If you change your
+  Ascendancy to the one it shows, the Mask does nothing until you change again.
+
+ROSES
+
+- Roses are paid by plays, and are used on the Masks page of the Forge:
+    Repaint the Face        6 Roses
+    Repaint the Cue         4 Roses
+    Repaint the Price       3 Roses
+    Have the Price forgiven 24 Roses
+
+- Repainting always offers three choices, and shows what each would do to your
+  build. The three stay the same until you take one, so there is no reason to hurry
+  and nothing to reroll by looking away.
+
+- A forgiven Mask has no Price at all. This is the long goal for a Mask you mean to
+  keep.
+
+- Masks you do not need can be sold for 2 Roses, Golden Masks for 20.
+
+- You can hold 16 Masks.
+
+GOLDEN MASKS
+
+- A Golden Mask shows a Crown of another Ascendancy instead of a Notable. Crowns
+  are new, see section 5. It has no Cue and never counts twice.
+
+- Golden Masks come only from The Full House.
+
+
+================================================================================
+3. CUES
+================================================================================
+
+  Entrance         When a fight begins after 4 seconds of quiet      6 seconds
+  Applause         When you kill a Rare Enemy or a Boss              8 seconds
+  Refrain          Every tenth skill you use                         4 seconds
+  Wounded          When a Hit takes at least 8% of your Life         6 seconds
+  Five Strikes     When you Critically Strike 5 times within
+                   2 seconds                                         2.5 seconds
+  Tableau          While you have stood still for 1.5 seconds        as long as it
+                                                                     holds
+  Pursuit          When you have moved 14 metres                     4 seconds
+  Forgotten Line   When your Mana falls below 35%                    5 seconds
+  Toast            When you drink                                    8 seconds
+  Fall             When you Break a Rare Enemy or a Boss             6 seconds
+  Full House       While 6 or more Enemies are within 6 metres       as long as it
+                                                                     holds
+  Soliloquy        While only one Enemy is within 10 metres          as long as it
+                                                                     holds
+  Elegy            When a Minion or Totem of yours is gone           5 seconds
+  Near Miss        When you Evade or Block a Hit                     3 seconds
+  Interval         Every 12 seconds of a fight                       5 seconds
+
+- No Cue asks you to press anything. They all come from how your build already
+  fights, so the question is which one yours reaches most often. In our tests one
+  hero was on Cue for more than half of a fight with one Cue, and never with
+  another.
+
+
+================================================================================
+4. PRICES
+================================================================================
+
+  Thin Skin         8% less maximum Life
+  Long Train        14% reduced Movement Speed
+  Late Entrance     6% less Attack and Cast Speed
+  Loud              8% more Damage taken
+  Appearance Fee    35% increased Mana Cost
+  Stale Bread       35% reduced Life Recovery Rate
+  Paper Armour      35% less Armour, 35% less Evasion
+  Moth Holes        30% less maximum Ward
+  Draughty          -14% to all Elemental Resistances
+  Short of Breath   18% reduced Skill Effect Duration
+  Small Voice       16% reduced Area of Effect
+  Blunted Props     35% less Critical Strike Chance
+
+- Many Prices cost some builds nothing. A hero without Ward is glad of Moth Holes.
+  That is intended.
+
+
+================================================================================
+5. ASCENDANCY REWORK: CROWNS
+================================================================================
+
+The last points of an Ascendancy used to add numbers to what you already had. Each
+Ascendancy now ends in a choice that changes how it fights.
+
+- Every one of the twelve Ascendancies has two Crowns.
+
+- Once you have spent 4 points in your Ascendancy you may wear one of its two
+  Crowns. This costs no points, and you can change your mind for free at any time.
+
+- Crowns are shown beneath your Ascendancy on the Passives page.
+
+- Heroes who already have 4 points spent only have to pick one.
+
+ARCANIST
+  Stormcaller
+    The Grid              Every second, lightning runs from one Shocked Enemy near
+                          you to the next, up to 6 of them, for 17% Damage.
+    Never Twice           Critical Strikes call lightning down for 45% Damage, at
+                          most three times a second.
+  Cataclyst
+    Nothing Left          Enemies that die Burning leave a field on fire for 3
+                          seconds, dealing 60% Damage a second.
+    The Fifth Match       Every fifth skill you use brings a star down on its
+                          target for 150% Damage.
+
+GRAVEBINDER
+  Bone Sovereign
+    King of the Barrow    Every 7 seconds of a fight a crowned giant rises at your
+                          side for 6 seconds, striking for 75% Damage.
+    The Tithe             30% of every Hit you take is suffered by your Minions
+                          instead, as long as one stands.
+  Plaguebearer
+    The Perfect Host      Your Damage over Time is 11% higher for each different
+                          Ailment on the Enemy.
+    Every Garden          Every 2 seconds, up to 5 Poisoned Enemies near you burst
+                          for 13% Damage.
+
+WINDSTALKER
+  Deadeye
+    One Long Arrow        Every 4 seconds of a fight one great arrow crosses the
+                          whole field through the strongest Enemy near, for 170%
+                          Damage.
+    Vantage               You deal 4% more Damage for each metre between you and
+                          the Enemy, up to 9 metres.
+  Thornwarden
+    The Thicket           Where a Bleeding or Poisoned Enemy dies, thorns break out
+                          in four directions for 60% Damage.
+    Six Thorns            Every sixth Hit on the same Enemy finds the wound and
+                          strikes for a further 120% Damage.
+
+BLADEDANCER
+  Bloodletter
+    The Whole Debt        You deal up to 40% more Damage, the more of your Life is
+                          missing.
+    The Red Table         Every twelfth Hit restores 4% of your Life and bursts for
+                          110% Damage.
+  Whirling Blade
+    The Waltz             For every 3 metres you move, 8 blades fly out for 65%
+                          Damage each.
+    Without a Flaw        You deal 4% more Damage for each second since a Hit last
+                          took more than 3% of your Life, up to 8 seconds.
+
+JUGGERNAUT
+  Warbringer
+    Faultline             Every fourth skill you use tears the ground open towards
+                          its target for 180% Damage.
+    The Whole Weight      You deal up to 40% more Damage to an Enemy, the more
+                          Poise it has lost.
+  Ironbound
+    The Answer            When a Hit reaches you, the ground answers for 90% Damage
+                          within 5 metres, at most twice a second.
+    All That Iron         You deal 1% more Damage for every 150 Armour, up to 28%.
+
+OATHSWORN
+  Effigist
+    Procession of Idols   Every 3 seconds of a fight each of your Totems, or you if
+                          you have none, sends out a wave for 120% Damage.
+    Three Flames          Every second skill you use is followed by fire, then ice,
+                          then lightning, for 100% Damage.
+  Lightwarden
+    The Dawn Kept Back    When your Ward runs out it breaks for 320% Damage within 7
+                          metres and half of it returns, at most once every 10
+                          seconds.
+    The Judgement         Every 5 seconds of a fight the strongest Enemy near is
+                          judged: light falls on it for 140% Damage, and twice that
+                          if it is Hexed.
+
+
+================================================================================
+6. NEW BOSS: MADAME ORSOLYA
+================================================================================
+
+- Added Madame Orsolya, Who Plays Everyone, a new Boss of Rifts of Tier 8 and above.
+
+- Limelight: a light falls where you are standing, then again where you have gone,
+  five times or more. The last one is twice as wide and hits twice as hard. Keep
+  walking until it lets go.
+
+- Trapdoors: the floor around you opens like a chessboard, first one colour, then
+  the other. Late in the fight it opens a third time.
+
+- She also throws volleys and calls Strolling Players to the stage.
+
+- She has a pool of her own Unique items: The Fourth Wall and A Cast of One.
+
+
+================================================================================
+7. NEW CONVERGENCE: THE FULL HOUSE
+================================================================================
+
+"It is not the players. It is everyone who ever watched."
+
+- Added The Full House, Which Has Seen It All, a new Convergence. It is opened with
+  a Torn Ticket.
+
+- Torn Tickets are left by plays in Rifts of Tier 4 and above that earned two stars
+  (20%) or three (40%). No Boss carries them.
+
+- Closing Curtains: cloth sweeps in from both sides of the arena, row after row, and
+  leaves a single gap. Find the gap.
+
+- It also uses the Limelight and the Trapdoors, rings of projectiles, and a spiral.
+
+- The Full House leaves a Golden Mask the first time you defeat it, and has a 30%
+  chance to leave one each time after that.
+
+- It has a pool of its own Unique items: The New Season and The Last Bow.
+
+
+================================================================================
+8. NEW SKILLS
+================================================================================
+
+MARIONETTE (Spell, Area, Void; level 23)
+  Strings take hold of an Enemy, swing it through everything around it, and let it
+  drop. Rare Enemies and Bosses are too heavy, so a wooden puppet dances around them
+  instead.
+  - 34 passives in its tree. Among them:
+    - Dizzy: 4 more swings, 14% less Damage.
+    - From the Rafters: the fall deals 70% more Damage, 2 fewer swings.
+    - Pas de Deux: a second puppet dances for a further 38% Damage.
+    - Two Hands: takes hold of one more Enemy, 34% less Damage.
+    - Burning Strings, Wire Strings, Glass Puppet: turns all of its Damage into
+      Fire, Lightning or Cold.
+
+GRAND FINALE (Spell, Area, Fire, Projectile; level 15)
+  Five rockets, one after another, each landing where the crowd is thickest. The
+  last one is twice the size and deals 150% more Damage.
+  - 34 passives in its tree. Among them:
+    - Whole Crate: 5 more rockets, 20% less Damage.
+    - The Big One: the last rocket deals 80% more Damage, 2 fewer rockets.
+    - Golden Rain: every rocket scatters 3 more sparks, 8% less Damage.
+    - Second Volley: it is all fired again, 36% less Damage.
+    - Blue, White and Black Powder: turns all of its Damage into Cold, Lightning or
+      Void.
+
+LIMELIGHT (Aura; level 23; 35 Spirit)
+  Every 4 seconds a light finds the strongest Enemy near you. It takes 12-22% more
+  Damage from you. Also grants 15-30% increased Critical Strike Chance.
+  - 20 passives in its tree, among them Blinding: a further 12% more Damage to the
+    Enemy in the light, 6% reduced maximum Life.
+
+
+================================================================================
+9. NEW THREADS
+================================================================================
+
+  Cold Open      24-42% more Damage during the first 4 seconds of a fight.
+  (level 13)
+  Quick Change   16-28% more Damage while moving, 4-8% increased Movement Speed.
+  (level 15)
+  Encore         Every 6th hit uses the skill again on another Enemy for 60-95%
+  (level 18)     Damage.
+  Ensemble       2-4% more Damage per Minion, 4-7% more Damage per Totem.
+  (level 22)
+
+
+================================================================================
+10. NEW UNIQUE ITEMS
+================================================================================
+
+FOUND ANYWHERE
+
+  The Prompter's Ring (Ring, level 30)
+    Your Mask stays on Cue 50-90% longer
+    8-14% increased Cooldown Recovery Rate
+    12-20% increased maximum Mana
+
+  Mind the Trapdoor (Boots, level 33)
+    Whenever you come to a halt, a trapdoor opens under the nearest Enemy: it takes
+      160-260% Damage and loses a quarter of its Poise
+    20-28% increased Movement Speed
+    +30-50 to maximum Life
+
+  A Full Repertoire (Amulet, level 34)
+    You deal 22-36% more Damage with a skill that is not the one you used last
+    5-9% increased Attack and Cast Speed
+    10-16% increased maximum Mana
+
+  The Stunt Double (Body Armour, level 38)
+    When you would die, the nearest Enemy that is neither Rare nor a Boss dies in
+      your stead and you are left with 35-50% of your Life, at most once every 45
+      seconds
+    8-13% increased maximum Life
+    90-140% increased Evasion
+
+  Standing Ovation (Gloves, level 40)
+    You deal 2-3.5% more Damage for each Enemy killed in the last 5 seconds, up to
+      12
+    7-11% increased Attack and Cast Speed
+    +15-25% to Critical Strike Multiplier
+
+  Method (Helmet, level 52)
+    On Cue, the power of your Mask counts 3 times instead of twice, but its Price is
+      always doubled
+    60-90% increased maximum Ward
+    +10-16% to all Elemental Resistances
+
+LEFT BY MADAME ORSOLYA
+
+  A Cast of One (Amulet, level 50)
+    While your Mask is on Cue, your Hits have a 22-36% chance to deal double Damage
+    40-60% increased Critical Strike Chance
+    +40-60 to maximum Life
+
+  The Fourth Wall (Staff, level 54)
+    Every 3 seconds, a skill you use is used again from behind its target for
+      70-110% Damage
+    80-120% increased Spell Damage
+    8-14% increased Cast Speed
+
+LEFT BY THE FULL HOUSE
+
+  The New Season (Belt, level 69)
+    Every 11-16 seconds of a fight the curtain rises again: all Cooldowns end, and
+      your next 3 seconds of skills cost nothing
+    9-13% increased maximum Life
+    10-16% increased Cooldown Recovery Rate
+
+  The Last Bow (Ring, level 70)
+    Rare Enemies and Bosses you kill take a bow: everything within 8 metres of them
+      takes 260-420% Damage
+    25-40% increased Damage
+    10-16% increased Area of Effect
+
+
+================================================================================
+11. NEW MONSTERS
+================================================================================
+
+  Strolling Player   Dies beautifully. Has practised.
+  Chorister          Tells you what is about to happen, slightly too late.
+  Fencer             Leaps. The other one always starts it.
+  The Diva           A Lead. Has played everyone you have ever admired.
+  The Tragedian      A Lead. In the last act he always wins. He is not used to this.
+
+
+================================================================================
+12. THE OLD WAR JOINS THE CORE GAME
+================================================================================
+
+- Battlefields no longer lie in every zone. They now appear in 10% of Rifts, and
+  more often if you build towards them.
+
+- Standards, Shards, the five Houses, Oaths and Corvane are unchanged. Iron Omens
+  still come from Generals in Rifts of Tier 4 and above.
+
+- Added a branch to the Rift Chart for Battlefields:
+    Old Grudges           30% more chance for a Battlefield
+    Older Grudges         30% more chance for a Battlefield
+    Terms of Surrender    Iron Omens are 40% more likely
+    Both Sides            40% more chance for a Battlefield, and Iron Omens are 70%
+                          more likely
+
+- Added a new Calling, The Marshal. A Battlefield lies in every Rift, and with rank
+  a second one. Rank rewards double the chance for Iron Omens, twice, and add the
+  second Battlefield, first to half of all Rifts and then to every one.
+
+
+================================================================================
+13. SKILL BALANCE
+================================================================================
+
+Last league belonged to slow, heavy Area skills. The ones that led at every level
+have been brought down a little, and spells that strike a single place, Minions and
+summoned swarms have been brought up. Together with Crowns this should open up
+several builds that had no reason to exist.
+
+STRONGER
+  Dawnpillar            Damage 11.2 -> 15.1
+  Plague of Locusts     Damage 33 -> 40
+  Spirit Choir          Damage 8.1 -> 9.7
+  Gravebloom            Damage 28 -> 33
+  Carrion Kites         Damage 16 -> 18.4
+  Blacktide             Damage 92 -> 106
+  Soul Seekers          Damage 11.4 -> 12.8
+  Wyrdbarrage           Damage 12 -> 13.4
+  Emberlance            Damage 10 -> 11
+  Rimewave              Damage 16.9 -> 18.3
+  Soultether            Damage 23.6 -> 25
+
+WEAKER
+  Starfall              Damage 14.8 -> 13
+  Barrow Colossus       Damage 11.9 -> 10.7
+  Earthsplitter         Damage 1.98 -> 1.78
+  Blightshot            Damage 0.35 -> 0.32
+  Twincoils             Damage 13.5 -> 12.4
+  Rimeneedle            Damage 0.8 -> 0.74
+  Siegebolt             Damage 3.1 -> 2.88
+  Hoarsphere            Damage 6.1 -> 5.7
+
+BLACK SUN
+  - Each death beneath it now makes it deal 16% more Damage, up to 5 deaths. It was
+    12%, up to 8. The old limit was almost never reached, so most suns are stronger.
+  - "Never Full" used to raise that limit by 8, which did nothing in practice. The
+    sun now also feeds on the living: once on everything beneath it when it is hung.
+    15% less Damage (was 10%).
+
+
+================================================================================
+14. INTERFACE
+================================================================================
+
+- Added a Masks page to the Forge: your Masks, what the worn one does for your
+  Damage, the three choices when repainting, and a list of all Cues.
+
+- Added the two Crowns of your Ascendancy beneath it on the Passives page.
+
+- The automatic advisor picks a Crown for you when it spends your Ascendancy points.
+
+- Roses and Masks are announced when a play pays them.
+
+- Added Masks, Roses and Crowns to the Guide.
+
+
+================================================================================
+15. BUG FIXES AND OTHER CHANGES
+================================================================================
+
+- Fixed Black Sun's "Never Full", which had no effect in the game. See section 13.
+
+- Marionettes, rockets, curtains, footlights, spotlights and falling cloth have
+  their own graphics. The Stage's back curtain is real cloth that draws aside when
+  the play begins.
+
+- New sounds for the curtain, the curtain call, Cues and rockets.

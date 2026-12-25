@@ -1,0 +1,447 @@
+================================================================================
+RIFTLOOM 0.16.0
+THE LONG TABLE
+Patch Notes
+================================================================================
+
+"Do sit down. We were only waiting for you."
+
+This League is about ENDGAME DEPTH. It adds a table of twelve people who remember what you
+did to them, four kinds of Dinner to work towards, and somebody at the head of it who would
+like a word.
+
+
+CONTENTS
+
+  1.  The Long Table League
+  2.  New Interaction: The Verdict
+  3.  New Endgame: Dinners
+  4.  New System: Seals
+  5.  All Twelve Guests
+  6.  New Boss: Old Pim, the Taster
+  7.  New Convergence: The Toastmaster
+  8.  New Skills
+  9.  New Threads
+  10. New Unique Items
+  11. New Monsters
+  12. The Golden Seam Joins the Core Game
+  13. Skill Balance
+  14. Rules, Interface and Other Changes
+  15. Bug Fixes
+
+
+================================================================================
+1. THE LONG TABLE LEAGUE
+================================================================================
+
+- Twelve people dine together and decide things. In every zone from monster level 32
+  onwards, one of these GUESTS is on the road, in a sedan chair, with Footmen and
+  Cupbearers.
+
+- Come near and you have 60 seconds to beat them. Each of the twelve fights in their own
+  way, and is tougher and more dangerous with each Rank.
+
+- They have friends and enemies among each other. If they have an enemy, there is a 40%
+  chance that this one was here before you, and they start with 35% less Life. If nobody
+  was, and they have a friend, there is a 35% chance that the friend comes running after 5
+  seconds.
+
+- Whoever is beaten falls on their knees, and you decide what becomes of them.
+
+
+================================================================================
+2. NEW INTERACTION: THE VERDICT
+================================================================================
+
+- QUESTION: you learn 8 Secrets of the Course they sit at, and 6 more for each Rank. They
+  sink by one Rank.
+
+- LET GO: they rise by one Rank, and let slip 4 Secrets.
+
+- BARGAIN: you learn half as many Secrets as from questioning, and take the offer they make.
+  They change places with somebody, make a friend, fall out with one, or pay you on the
+  spot.
+
+- If a friend came to help, you also learn 6 Secrets of the friend's Course.
+
+- You never have to decide by hand. Your usual way lets those rise whose Seal you wear,
+  questions the others, and raises them a little when a Dinner with them is near. You can
+  give an order for each Guest.
+
+- If you would rather choose yourself, tick ASK ME EACH TIME. They then wait 10 seconds for
+  your answer.
+
+
+================================================================================
+3. NEW ENDGAME: DINNERS
+================================================================================
+
+- World has a new page, THE LONG TABLE. It shows all twelve in their seats, who is a friend
+  of whom, their Ranks, and what you know.
+
+- Three Guests sit at each of the four Courses. 100 Secrets of a Course are worth a DINNER
+  with those three, from Rift Tier 3 onwards. You fight all of them at once, in 180 seconds,
+  and may fall twice. The third fall ends it.
+
+- Friends take 30% less Damage while the other one stands, and deal 35% more once the other
+  has fallen. Whoever sees an enemy fall loses 30% of their Life.
+
+- So it matters who sits together. Swap seats, make enemies, and choose who falls first.
+
+- If you win, everyone pays by their Rank, and by the Course:
+
+    THE SOUP   Everyone pays twice as much.
+    THE FISH   Everyone leaves a Rare item with a Legendary Echo as well.
+    THE ROAST  Everyone may leave a Unique as well, now and then one that only a Boss carries.
+    THE SWEET  Everyone tells Secrets of all other Courses, and may leave an Omen as well.
+
+- Afterwards those three sink to the lowest Rank, except that anyone whose Seal you wear
+  sinks by one only. Then all of them look for new seats.
+
+- If you lose, half of the 100 Secrets are gone, and the rest stay.
+
+- The Itinerary has a new stop, The Long Table, which dines whenever a Course is ready.
+
+
+================================================================================
+4. NEW SYSTEM: SEALS
+================================================================================
+
+- The first time you beat a Guest at a Dinner, you get their SEAL. You can wear two of the
+  twelve.
+
+- A Seal is as strong as its Guest is at the table right now: 50% as an Acquaintance, 75% as
+  a Regular, 100% as a Favourite, and 125% as a Confidant, a Rank that exists once you have
+  beaten the Toastmaster.
+
+- Two friends make each other's Seals 25% stronger. Two enemies make them 40% weaker.
+
+- The numbers below are at 100%.
+
+
+================================================================================
+5. ALL TWELVE GUESTS
+================================================================================
+
+  DUCHESS AMARANTH VOSS, Who Pours
+    Pays in: Essences
+    Seal: Every 8 seconds your next Hit is poisoned: for 5 seconds the Enemy takes 170% of
+      its Damage every second
+
+  MARSHAL KONRAD DRAY, Who Sits With His Back to the Wall
+    Pays in: Runes
+    Seal: 18% more Damage to everyone within 6 metres of a place where an Enemy fell in the
+      last 4 seconds
+
+  ILSE KRONE, Who Pays for All This
+    Pays in: Crafting Motes
+    Seal: For every 60 Mana that you spend your next Hit deals 40% more Damage, up to 5
+      times
+
+  DOCTOR EMRYS MADDOCK, Who Carves
+    Pays in: Omens
+    Seal: 34% more Damage to Enemies below 40% Life
+
+  SABLE WREN, Who Came Armed
+    Pays in: Uniques
+    Seal: 1.8% more Damage for each second that you have been Hitting the same Enemy, up to
+      10
+
+  ABBESS LINNET, Who Says Grace
+    Pays in: Legendary Echoes
+    Seal: 32% of the Damage that you take from Hits is taken over 4 seconds instead, and
+      that part cannot kill you
+
+  ODE AND EDDA, Who Share a Chair
+    Pays in: Threads
+    Seal: Every eighth Hit strikes the two nearest other Enemies as well, for 170% of its
+      Damage
+
+  OLD GRIGOR, Who Cooked It
+    Pays in: things of old Leagues
+    Seal: 2.4% more Damage for each Enemy slain in the last 3 seconds, up to 8
+
+  JUSTICE HALLORAN, Who Has Heard Enough
+    Pays in: Motes of Truth, Binding Threads and Ichor
+    Seal: 20% of all Damage from your Hits is written down. Every 6 seconds the strongest
+      Enemy near you takes all of it at once
+
+  LADY CINDER, Who Would Rather Dance
+    Pays in: Jewels
+    Seal: 17% more Damage for 3 seconds after you have moved 4 metres
+
+  LITTLE PIET, Who Inherits
+    Pays in: Rare gear
+    Seal: Minions, Beasts and other Allies deal 28% more Damage, and you deal a third of
+      that more while one of them is with you
+
+  THE ONE NOBODY INVITED, Who Is Always There
+    Pays in: what any of the others would have given
+    Seal: Every 10 seconds it does what another Seal does, at that Seal's full strength
+
+
+================================================================================
+6. NEW BOSS: OLD PIM, THE TASTER
+================================================================================
+
+- He drank from it first, every day for thirty years. He can be met in Rifts from Tier 20.
+
+- WINE STREAM: wine runs across the floor after you, and pools where it stops.
+
+- KNIVES OUT: his knives fly out in a ring, and come back through the gaps between where
+  they went.
+
+
+================================================================================
+7. NEW CONVERGENCE: THE TOASTMASTER
+================================================================================
+
+- He sits at the head of the Long Table, and has never been asked who invited him. When you
+  have dined at all four Courses you get four Invitations, which is one visit.
+
+- TURNTABLE: the floor turns under you like a serving plate. Four slices of it burst, and
+  then the next four.
+
+- CARVE: he cuts along, and then across.
+
+- He has the Wine and the Knives of his Taster as well.
+
+- At 60% of his Life the Guest who stands highest with him gets up to help, and at 25% the
+  next two. These are the Guests of your own table, at the Ranks that you gave them. Raising
+  your favourites has a price.
+
+- Beating him once opens the fourth Rank.
+
+
+================================================================================
+8. NEW SKILLS
+================================================================================
+
+TABLE SILVER  (level 21, attack, melee, projectile, area, phys)
+  You lay the table, in this order. The Knife flies straight through everything in a line.
+  The Fork goes out in three prongs and holds whoever it Hits for half a second. The Spoon
+  comes down on their heads.
+    1.7 base Damage, 0.72s to use, 7 Mana, 0% Critical Strike Chance
+
+POISONED CHALICE  (level 32, spell, area, void, duration)
+  Set down a Chalice that fills over 5 seconds, in a pool that grows with it. Use the skill
+  on it again to top it up by a quarter. When it is full it runs over, and Hits everyone
+  around it hard.
+    24 base Damage, 0.7s to use, 11 Mana, 6% Critical Strike Chance
+
+TABLE MANNERS  (level 38, aura, spell)
+  Do begin. We were only waiting for you.
+    Everybody waits for their turn: 16–26% more Damage to Enemies that have struck at you in
+      the last 3 seconds
+    14–26% increased Evasion
+    14–26% increased Armour
+    Reserves 35 Spirit
+
+- Table Silver and Poisoned Chalice have a tree of 34 nodes each, and Table Manners one of
+  20.
+
+- The Knife of Table Silver is a real projectile: it can Return, Chain and Fork. Additional
+  projectiles add prongs to the Fork.
+
+
+================================================================================
+9. NEW THREADS
+================================================================================
+
+AFTERTASTE  (level 18, 116% cost)
+    Each Hit is tasted again 2 seconds later, for 26–40% of its Damage
+    4–14% increased Damage
+
+ELBOW ROOM  (level 26, 115% cost)
+    26–38% more Damage while no Enemy is within 2.5 metres of you
+    4–14% increased Damage
+
+SECOND HELPING  (level 34, 116% cost)
+    6–9% more Damage for each earlier Hit of this skill on the same Enemy within 4 seconds,
+      up to 6
+    2–6% increased Attack and Cast Speed
+
+COLD DISH  (level 39, 116% cost)
+    14–20% more Damage for each second since you last used this skill, up to 4
+    4–14% increased Damage
+
+
+================================================================================
+10. NEW UNIQUE ITEMS
+================================================================================
+
+FOUND ANYWHERE
+
+AN EXTRA CHAIR  (belt, level 55)
+    You can wear a third Seal
+    +45–70 to maximum Life
+    40–70% increased Armour
+
+BAD BLOOD  (ring, level 50)
+    Guests who hate each other make each other's Seals 15–30% stronger instead of weaker
+    +30–50 to maximum Mana
+    10–18% increased Damage
+
+NAPKIN RING  (ring, level 38)
+    You recover 4–7% of your Life whenever an Enemy falls within 4 metres of you, once every
+      second
+    +30–50 to maximum Life
+    4–7% increased Attack and Cast Speed
+
+CARVING FORK  (dagger, level 48)
+    Every third Hit on the same Enemy goes in twice, the second time for 70–110% Damage
+    110–150% increased Weapon Damage
+    30–50% increased Critical Strike Chance
+
+FASHIONABLY LATE  (boots, level 44)
+    For 10 seconds after a Rare Enemy or a Boss has first been Hit it takes 24–36% more
+      Damage from you
+    20–28% increased Movement Speed
+    50–80% increased maximum Ward
+
+A LONG GRACE  (amulet, level 46)
+    18–28% more Damage while your Flask is full. It fills twice as fast
+    +8–14% to all Elemental Resistances
+    20–35% increased maximum Ward
+
+THE SOUP LADLE  (mace, level 47)
+    Every 4 seconds a Hit splashes: everyone within 4 metres takes 180–260% Damage
+    120–160% increased Weapon Damage
+    8–14% increased Area of Effect
+
+ONLY FROM OLD PIM
+
+THE ROYAL CUP  (focus, level 66)
+    Damage over Time is 30–45% stronger on Enemies that you have not Hit for 2 seconds
+    20–35% increased Void Damage
+    60–90% increased maximum Ward
+
+FIRST BITE  (gloves, level 66)
+    For 5 seconds after you have used your Flask you deal 26–38% more Damage
+    6–10% increased Attack and Cast Speed
+    60–90% increased Evasion
+
+ONLY FROM THE TOASTMASTER
+
+THE HEAD OF THE TABLE  (helm, level 78)
+    Your Seals count as being of the highest Rank, and are 15–30% stronger
+    100–140% increased maximum Ward
+    +40–60 to maximum Mana
+
+THE GOOD KNIFE  (sword, level 78)
+    Hits on Enemies with more than 80% or less than 30% of their Life deal 34–50% more
+      Damage
+    160–220% increased Weapon Damage
+    8–14% increased Attack Speed (local)
+
+AFTER YOU  (body, level 77)
+    6–9% more Damage for each different Enemy that has struck at you in the last 6 seconds,
+      up to 6
+    120–160% increased Evasion
+    +50–80 to maximum Life
+
+
+================================================================================
+11. NEW MONSTERS
+================================================================================
+
+- The twelve Guests, and those who serve them:
+
+      Footman                 He has been told to see you out.
+      Cupbearer               Do not ask for the same again.
+      Duchess Amaranth Voss   She has never been seen to drink. She has been seen to watch.
+      Marshal Konrad Dray     He counts the exits before he counts the guests.
+      Ilse Krone              She keeps the bill. She has kept every one of them.
+      Doctor Emrys Maddock    He carves beautifully. Nobody asks where he learned it.
+      Sable Wren              She is only here because of somebody else who is.
+      Abbess Linnet           It is a long grace. Two people have died during it.
+      Ode and Edda            They finish each other's sentences, and now and then a guest.
+      Old Grigor              He was asked what is in it. He said: who.
+      Justice Halloran        He has a very good memory and a very small notebook.
+      Lady Cinder             There were scorch marks on the ballroom floor. They were in waltz time.
+      Little Piet             He is nine. He has been nine for a long time.
+      The One Nobody Invited  Everyone thinks that somebody else knows them.
+
+
+================================================================================
+12. THE GOLDEN SEAM JOINS THE CORE GAME
+================================================================================
+
+- Vessels no longer stand in every zone. They now stand in 10% of Rifts, and have 70% less
+  Life there.
+
+- The time to break a Vessel now only runs while you are within 10 metres of it. In a party
+  it always runs.
+
+- Sherds, Glazes, Seams and gilding stay as they were.
+
+- New branch on the RIFT CHART:
+
+      A Second Vessel      30% more chance for a Vessel
+      Old Clay             30% more chance for a Vessel
+      Perfect Pieces       50% more Flawless Sherds
+      The Potter's Field   40% more chance for a Vessel, and 50% more Flawless Sherds
+
+- New Calling, THE JOINER: a Vessel stands in every Rift, and with rank a second one.
+
+
+================================================================================
+13. SKILL BALANCE
+================================================================================
+
+- Galeshot, Siegebolt, Thornsnare, Blightshot, Thunderstep and Broken Urn were near the top
+  of the table at one level or both, and come down a little. Second Hand, Millstone,
+  Anchorfall, Burning Glass, Event Horizon, Rime Palisade, Soultether, Cinderbeam and
+  Gravebloom were in the lower part at one level or both, and go up. Oathcry was last at
+  both, and gets the largest raise.
+
+- Raised, base Damage:
+
+      Event Horizon        70 to 80  (+14%)
+      Cinderbeam           8.1 to 8.9  (+10%)
+      Gravebloom           72 to 79  (+10%)
+      Soultether           30 to 34  (+13%)
+      Oathcry              14.3 to 17.9  (+25%)
+      Rime Palisade        26 to 30  (+15%)
+      Millstone            24 to 28  (+17%)
+      Burning Glass        34 to 38  (+12%)
+      Anchorfall           1.75 to 1.99  (+14%)
+      Second Hand          0.99 to 1.15  (+16%)
+
+- Lowered, base Damage:
+
+      Galeshot             0.55 to 0.48  (-13%)
+      Blightshot           0.18 to 0.16  (-11%)
+      Siegebolt            3.44 to 3.16  (-8%)
+      Thornsnare           2.85 to 2.56  (-10%)
+      Thunderstep          0.47 to 0.44  (-6%)
+      Broken Urn           32 to 29  (-9%)
+
+
+================================================================================
+14. RULES, INTERFACE AND OTHER CHANGES
+================================================================================
+
+- The Suggest button on the Sherds page now tries far more combinations for real, and
+  considers gloves, boots, helmets and body armour of every type, not only the type you
+  wear.
+
+- In Rifts, your hero now visits League encounters that are still open before walking to the
+  Boss.
+
+- While a Guest is fought, their Rank, Life and time are shown under the name of the zone.
+  During a Dinner all three are.
+
+- In a party, everyone learns Secrets from a beaten Guest and is paid at a Dinner. Each
+  keeps a table of their own.
+
+
+================================================================================
+15. BUG FIXES
+================================================================================
+
+- Fixed a bug where the screen went black in the fight against The Faultless.
+
+- Fixed a bug where an Umbra and a Cocoon in the same Rift counted each other's Enemies as
+  their own, so that one of them could end too early or too late. The same was true of Choir
+  Stones and Wrecks.

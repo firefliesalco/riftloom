@@ -1,0 +1,469 @@
+================================================================================
+RIFTLOOM 0.9.0
+THE COLD FORGE
+Patch Notes
+================================================================================
+
+"It is not finished. Things are never finished. You just stop hitting them."
+
+This League is about CRAFTING DEPTH. Until now you changed items that you found.
+Now you can make one from nothing, and every blow of the hammer is a decision.
+
+
+CONTENTS
+
+  1.  The Cold Forge League
+  2.  Masterworks: Alloy, Hammer and Quench
+  3.  The Fifteen Tempers
+  4.  Quality Has Been Reworked
+  5.  New Boss: Berthe Ninefingers
+  6.  New Convergence: The First Casting
+  7.  New Skills
+  8.  New Threads
+  9.  New Unique Items
+  10. New Monsters
+  11. The Stopped Clock Joins the Core Game
+  12. Skill Balance
+  13. Interface
+  14. Bug Fixes and Other Changes
+
+
+================================================================================
+1. THE COLD FORGE LEAGUE
+================================================================================
+
+- A Cold Forge stands in every zone from monster level 24 onwards, far from the way
+  in and with three Slagmen around it.
+
+- Ore runs in the veins of some Enemies: up to fourteen of them, out of seven packs.
+  They glow. Rare ones carry three times as much.
+
+- WHAT THEY DIE OF DECIDES WHICH METAL IT IS:
+    Physical     Plain Steel
+    Fire         Cinder Iron
+    Cold         Rime Silver
+    Lightning    Storm Copper
+    Void         Grave Lead
+  So your build decides what you can make, and a skill of another element is worth
+  bringing for its metal alone.
+
+- The ore runs along the ground to the forge. Beat the Slagmen and come close, and it
+  is poured. It gets up.
+
+- What gets up is a Rare Casting, made of the two metals you brought the most of. A
+  Casting of Rime Silver and Storm Copper fights with Cold and Lightning. The more ore
+  went in, the more Life it has.
+
+- If you have collected 80% of the ore, the forge pours by itself and the Casting
+  comes to find you.
+
+- Beat it and you are paid:
+    Metal            All that you collected. 40% more in Rifts.
+    Crafting Motes   One to four, depending on how much ore went in.
+    Rare gear        A 12% chance for each of those, made for your class, and four in
+                     ten carry an Echo.
+    Unstruck Coins   A 32% chance in Rifts of Tier 4 and above, if at least 13 ore
+                     went in. See section 6.
+
+- If the Boss of the zone dies first, the forge goes cold and half of the metal is
+  lost.
+
+
+================================================================================
+2. MASTERWORKS: ALLOY, HAMMER AND QUENCH
+================================================================================
+
+- Added the Masterwork page to the Forge. For 20 metal you can make a Rare item of any
+  shape that your level allows, for any slot except jewels.
+
+THE ALLOY
+
+- You mix ten shares. The metals decide three things.
+
+- Which affixes it takes to. Affixes with these themes are drawn out more often, the
+  more shares of the metal there are:
+    Plain Steel      Physical, Attacks, Armour and Life
+    Cinder Iron      Fire, Critical Strikes, Area and Resistances
+    Rime Silver      Cold, Spells, Ward and Mana
+    Storm Copper     Lightning, Speed, Projectiles and Evasion
+    Grave Lead       Void, Damage over Time, Minions, Auras and Attributes
+
+- Which Temper it ends with. See section 3.
+
+- How hot it wants to be when it is quenched. Cinder Iron wants 80 Heat, Storm Copper
+  65, Plain Steel 50, Grave Lead 35 and Rime Silver 20. An alloy wants the average.
+
+THE HAMMER
+
+- A piece comes out of the coals with 100 Heat and no affixes. You have 14 Blows.
+
+- Every Blow costs Heat, and most put Strain on the metal:
+    Blow        Needs   Heat   Strain
+    Stoke       -       +45    -     Back into the coals.
+    Draw Out    40      -14    +1    A new affix, of a kind the alloy takes to.
+    Upset       50      -18    +2    One affix gains a tier. At 85 Heat or more it
+                                     gains two.
+    Twist       30      -8     +1    Rolls the value of an affix again and keeps the
+                                     better one.
+    Punch Out   25      -8     +1    Knocks an affix out.
+    Fold        70      -25    +3    Two prefixes, or two suffixes, become one. Once
+                                     for each piece.
+    Planish     10      -10    -3    Takes Strain out.
+    Drift       45      -10    +2    Opens a Rune socket.
+    Quench      -       -      -     Finishes the piece.
+
+- FOLDING is what no other craft can do. Two affixes take up the place of one, and
+  both work at 70%. An item can so have seven affixes.
+
+- Upset can bring an affix one tier higher than the level of the item would allow.
+
+- At 10 Strain the metal cracks. An affix is lost, and Strain falls to 5.
+
+- The metal is always in a mood, and you see the next two as well:
+    Calm        Nothing out of the ordinary.
+    Singing     This Blow puts no Strain on the metal.
+    Brittle     Twice the Strain.
+    Flowing     This Blow costs no Heat.
+    Stubborn    Twice the Heat.
+    Bright      An affix that is drawn out or upset comes out a tier higher.
+    Ringing     This Blow is not counted.
+
+THE QUENCH
+
+- The nearer you are to the Heat your alloy wants, the stronger the Temper. Within 5
+  Heat is a clean quench and gives 15% more.
+
+- Strain weakens it by 2.5% for each point, and lowers the Quality of the finished
+  item. A piece without Strain has 20% Quality.
+
+- The fewer other metals beside the first two, the stronger the Temper.
+
+THE APPRENTICE
+
+- You never have to do any of this by hand. Tick the affixes that you want, and the
+  apprentice works towards them. They tell you what they would do next and why, and
+  "Let them finish it" strikes every Blow that is left.
+
+LIMITS
+
+- A Masterwork is a Rare item, and Motes, Runes and Transference work on it as usual.
+  It can never hold an Echo. It has its Temper instead.
+
+- You can melt an unfinished piece down for half of its metal.
+
+- Three of one metal can be traded for one of another.
+
+
+================================================================================
+3. THE FIFTEEN TEMPERS
+================================================================================
+
+- An alloy with 7 or more shares of one metal gets the Temper of that metal. Any other
+  gets the Temper of its two largest.
+
+- The figures are for a strength of 100%. A clean quench of a pure alloy reaches 115%.
+
+- If several of your Masterworks have the same Temper, only the strongest works. Nine
+  Masterworks can have nine different ones.
+
+ONE METAL
+
+  Damascene        Steel. Every fifth Hit strikes again for 90% of its Damage.
+  Emberheart       Cinder. Ignited Enemies you kill go up in embers, dealing 120%
+                   Damage as Fire within 3 metres.
+  Rimebound        Rime. You deal 24% more Damage to Chilled and Frozen Enemies.
+  Stormwire        Storm. Every 4 metres you move, your next Hit leaps on to 4 more
+                   Enemies for 85% Damage as Lightning.
+  Gravemetal       Grave. Enemies you kill return 11% of their maximum Life as Void
+                   Damage to everyone within 3 metres.
+
+TWO METALS
+
+  Forgebrand       Steel and Cinder. Critical Strikes hammer the ground for 80% Damage
+                   as Fire within 2.5 metres, twice a second at most.
+  Winterhard       Steel and Rime. You take 18% less Damage from Enemies within 4
+                   metres.
+  Lodeiron         Steel and Storm. You deal 15% more Damage to Enemies within 4
+                   metres, and your Hits pull them towards you.
+  Coffin Nail      Steel and Grave. You deal 32% more Damage to Enemies below 40% Life.
+  Contrary         Cinder and Rime. A skill of another element than your last one deals
+                   24% more Damage.
+  Arc-weld         Cinder and Storm. Every second, an arc of white fire is welded
+                   between the 5 nearest Enemies for 42% Damage.
+  Slow Burn        Cinder and Grave. Your Damage over Time is 20% higher.
+  Frictionless     Rime and Storm. Critical Strikes have a 15% chance to take half a
+                   second off all of your Cooldowns.
+  Dead Calm        Rime and Grave. Each kill restores 3% of your maximum Ward, or half
+                   as much of your Life if you have no Ward.
+  Marionette Wire  Storm and Grave. Whatever fights for you deals 22% more Damage.
+
+
+================================================================================
+4. QUALITY HAS BEEN REWORKED
+================================================================================
+
+- Quality only ever raised the Armour, Evasion and Ward written on the base of an item.
+  It still does. It now also has a voice.
+
+- Added Finishes. A Finish is one of the five metals, and Quality raises the values of
+  all affixes that this metal cares about. With 20% Quality and a Rime Finish, affixes
+  of Cold, Spells, Ward and Mana are 20% stronger.
+
+- Any gear that is not Unique can have a Finish. Choose one under Forge, Craft. It
+  costs 6 metal for each 5% Quality, up to 20%. Changing to another metal starts again
+  at 5%.
+
+- A Masterwork comes with the Finish of its largest metal.
+
+- Affixes that count things, such as additional Projectiles, are not raised.
+
+- Items that you already own keep their Quality. They do not have a Finish until you
+  give them one.
+
+
+================================================================================
+5. NEW BOSS: BERTHE NINEFINGERS
+================================================================================
+
+- The last of the Guild waits in Rifts of Tier 13 and above. She carries her anvil on
+  her shoulder.
+
+- Anvils: rows of them fall out of the dark, one after another, and a great one comes
+  down last where you are standing then.
+
+- The Trough: steam goes out in rings, hot and cold in turn. Stand in the ring that
+  has just been.
+
+- Rivers: molten metal runs out from her on all sides, and then again a little further
+  round.
+
+- She calls Slagmen, and leaves two Uniques that nobody else has. See section 9.
+
+
+================================================================================
+6. NEW CONVERGENCE: THE FIRST CASTING
+================================================================================
+
+- The first thing the Guild ever poured, before they had decided what it was for. Four
+  Unstruck Coins open it, and they only come from what you pour in Rifts.
+
+- The Mould: it takes your shape around you and closes it. One side is still open.
+  Leave through it, because the middle comes down next.
+
+- It uses the anvils, the rivers and the steam of Berthe as well, with more of
+  everything as it loses Life.
+
+- It carries a MASTER'S MARK. The first one is certain, and after that the chance is
+  40%. Use it when you begin a piece: you have 4 more Blows, and the piece gets a
+  second Temper at 70% of the strength of the first.
+
+- It leaves three Uniques of its own. See section 9.
+
+
+================================================================================
+7. NEW SKILLS
+================================================================================
+
+  Slagfall (level 26, Spell, Fire, Area, Duration)
+  - Molten metal is poured out along the ground and burns whatever stands in it. When
+    it sets, it cracks and bursts along its whole length.
+  - 34 passives in its tree. Pour two or three channels at once, make it set harder,
+    or pour it as Cold, Lightning or Void.
+
+  Anvil Chorus (level 5, Attack, Melee, Slam, Physical)
+  - Two light blows to find the place, and a great one to make use of it.
+  - 34 passives in its tree. More light blows, or none and a single huge one, a line
+    of blows that walks away from you, or a second smith beside you.
+
+  White Heat (level 41, Aura)
+  - Every skill you use raises your Heat by one, up to 10. You deal 2.4-4% more Damage
+    for each. It is gone after 2.5 seconds without a skill. +4-8% to Ignite Chance.
+  - 20 passives in its tree.
+  - The opposite of the Metronome from the last League. It rewards never stopping.
+
+
+================================================================================
+8. NEW THREADS
+================================================================================
+
+  Sparks         Hits have a 25% chance to throw a spark at another Enemy for 45-80%
+  (level 18)     Damage. 5-20% increased Damage.
+  Stamp          Every fourth Hit on the same Enemy deals 70-120% more Damage.
+  (level 13)     4-18% increased Damage.
+  Inlay          Gain 6-10% of Physical Damage as extra Fire, as extra Cold and as
+  (level 22)     extra Lightning.
+  Heavy Head     18-30% more Damage. 70% reduced Critical Strike Chance. 5-15%
+  (level 9)      increased Damage.
+
+
+================================================================================
+9. NEW UNIQUE ITEMS
+================================================================================
+
+FOUND ANYWHERE
+
+  Long Tongs (Gloves, level 32)
+    Your Hits with anything but Fire deal 18-28% more Damage to Ignited Enemies
+    +15-25% to Ignite Chance
+    +20-40 added Fire Damage
+
+  Smith's Apron (Body Armour, level 42)
+    You take 18-26% less Damage from Enemies further than 5 metres away
+    80-120% increased Armour
+    +25-40% to Fire Resistance
+
+  Struck Sparks (Ring, level 36)
+    A Hit that takes more than 8% of your Life strikes sparks: 180-280% Damage to
+    everyone within 5 metres
+    +40-60 to maximum Life
+    12-20% increased Damage
+
+  The Hollow Crucible (Focus, level 46)
+    Every 12 kills, molten metal is poured out over the last of them for 5 seconds,
+    dealing 70-110% Damage a second
+    50-70% increased Fire Damage
+    40-60% increased maximum Ward
+
+  Old Bellows (Belt, level 40)
+    In and out: for 4 seconds nothing, and for the next 4 you deal 26-38% more Damage
+    6-9% increased maximum Life
+    25-40% increased Mana Regeneration
+
+  Ring of Five Metals (Ring, level 50)
+    You deal 4-6% more Damage for each different element among the last 5 skills you
+    used
+    +12-18% to all Elemental Resistances
+
+  Journeyman's Boots (Boots, level 38)
+    For every 8 metres you walk your next skill deals 9-14% more Damage, up to 5 times
+    20-28% increased Movement Speed
+    +25-40 to Dexterity
+
+
+LEFT BY BERTHE NINEFINGERS
+
+  Ninefingers (Great Mace, level 60)
+    180-240% increased Weapon Damage
+    Every ninth skill you use drops an anvil on its target for 350-500% Damage
+    30-50% increased Poise Damage
+
+  The Guild Seal (Amulet, level 58)
+    Tempers of the Masterworks you wear are 25-40% stronger
+    +20-30 to all Attributes
+    5-8% increased maximum Life
+
+
+LEFT BY THE FIRST CASTING
+
+  Mould of Yourself (Amulet, level 72)
+    A casting of you stands where you were 4 seconds ago, and does whatever you do for
+    32-45% Damage
+    5-9% increased Attack and Cast Speed
+    +40-60 to maximum Life
+
+  Molten Heart (Body Armour, level 73)
+    While above 60% Life you deal 28-40% more Damage, and lose 3% of your Life every
+    second
+    12-17% increased maximum Life
+    +40-70 to Life Regenerated per second
+
+  The Weight of It (Helmet, level 71)
+    Skills that take longer than 0.7 seconds to use deal 30-44% more Damage
+    12-18% increased Area of Effect
+    90-130% increased Armour
+
+
+================================================================================
+10. NEW MONSTERS
+================================================================================
+
+  Slagman        What is left when a smith will not stop working.
+  Tongsman       Holds on. That is the whole of the job.
+  Casting        It is whatever you made it of.
+
+
+================================================================================
+11. THE STOPPED CLOCK JOINS THE CORE GAME
+================================================================================
+
+- Clock towers no longer stand in every zone. They now appear in 10% of Rifts, and
+  more often if you build towards them.
+
+- Wheels, Filings, the Movement, winding up, Master Ansel Verge and The Thirteenth Hour
+  are unchanged.
+
+- Added a branch to the Rift Chart for clocks:
+    Loud Ticking           30% more chance for a clock
+    Louder Ticking         30% more chance for a clock
+    A Quarter Past Twelve  Thirteenth Strokes are 40% more likely
+    Every Hour             40% more chance for a clock, and Thirteenth Strokes are 70%
+                           more likely
+
+- Added a new Calling, The Horologist. A dead clock stands in every Rift, and with rank
+  a second one. Thirteenth Strokes become more likely as well.
+
+
+================================================================================
+12. SKILL BALANCE
+================================================================================
+
+- All figures are the base Damage of the skill.
+
+- This time the far away and the hard to miss come down, and what stands around you
+  goes up. Cold and Void areas gain the most.
+
+WEAKER
+
+  Hoarsphere         5.7 to 5
+  Blightshot         0.23 to 0.21
+  Riftprism          7.2 to 6.6
+  Siegebolt          2.88 to 2.65
+  Thunderstep        0.6 to 0.55
+  Plague of Locusts  50 to 46
+  Ghost Ship         21 to 20
+
+STRONGER
+
+  Gravebloom         33 to 40
+  Winter's Ring      25 to 30
+  Dawnpillar         15.1 to 17.4
+  Razor Halo         6 to 6.7
+  Bloodlash          28 to 31
+  Fatespear          2.61 to 2.87
+  Rime Palisade      24 to 26
+
+- Finishes raise what good gear can do for every build. See section 4.
+
+
+================================================================================
+13. INTERFACE
+================================================================================
+
+- Added the Masterwork page under Forge. The piece glows in the colour of its Heat, the
+  Heat your alloy wants is marked on the bar, and every Blow shows what it will cost
+  with the metal in this mood. A Blow that would crack the piece says so.
+
+- While you choose an alloy, every affix the shape can have is listed with the chance
+  that it is drawn out first.
+
+- Item tooltips show the Temper, the folded affixes and the Finish.
+
+- You are reminded when there is metal enough for a piece, and when one is still on the
+  anvil.
+
+- Added Cold Forges and Masterworks, and Quality and Finishes, to the Guide.
+
+
+================================================================================
+14. BUG FIXES AND OTHER CHANGES
+================================================================================
+
+- The forge, falling anvils and rivers of metal are real models. Metal flows, crusts
+  over and goes dark as it cools.
+
+- New sounds for anvils, molten metal and steam.
+
+- Forges work in a party. Everybody is paid the metal.
+
+- Effects that arrive incomplete from another player no longer leave a broken shape in
+  the picture.

@@ -1,0 +1,441 @@
+================================================================================
+RIFTLOOM 0.12.0
+THE UNFINISHED HYMN
+Patch Notes
+================================================================================
+
+"Everybody down here is humming it. Nobody can tell me how it ends."
+
+This League is about CRAFTING DEPTH. The tiers on your items now add up to something: a
+Note. Ten items make a melody, and a good melody is worth building for.
+
+
+CONTENTS
+
+  1.  The Unfinished Hymn League
+  2.  Major Rework: Every Item Has a Note
+  3.  The Sixteen Phrases
+  4.  New Crafting: Tuning, Modulation, Unison
+  5.  New Boss: Precentor Aldous Thole
+  6.  New Convergence: The Unfinished Hymn
+  7.  New Skills
+  8.  New Threads
+  9.  New Unique Items
+  10. New Monsters
+  11. The Pale Fever Joins the Core Game
+  12. Skill Balance
+  13. Rules, Loot and Interface
+  14. Bug Fixes and Other Changes
+
+
+================================================================================
+1. THE UNFINISHED HYMN LEAGUE
+================================================================================
+
+- There is a ring of seven CHOIR STONES in every zone from monster level 30 onwards, one
+  Stone for each Note. A Bellows and two Sextons stand among them.
+
+- Come close and they begin to sing. What they sing is your own melody, the one your worn
+  gear plays.
+
+- With each Note, four Voices step out of the Stone that sings it. Silence all four within
+  3.4 seconds and the Note is clean. If you are late they become faster and hit harder.
+
+- Three clean Notes in a row that make a Phrase in your melody give a PAGE of that Phrase,
+  up to three per ring and up to five in Rifts. A good performance adds one or two more
+  Pages, and these prefer the Phrases you have marked as Wanted, then ones you do not know
+  yet.
+
+- Every ring also pays TUNING PEGS and ROSIN: more of both for each clean Note. Four fifths
+  of the Notes clean is the best result, and it drops more items.
+
+- Because the Stones sing what you wear, changing your melody changes which Pages you find.
+
+- Your hero does all of this by themselves, and stays in a zone until the Stones are done.
+
+
+================================================================================
+2. MAJOR REWORK: EVERY ITEM HAS A NOTE
+================================================================================
+
+- Every item in the game, including everything you already own, now has one of seven NOTES:
+  Ash, Bell, Crow, Dew, Ember, Frost and Gale.
+
+- The Note is the sum of the item's affix tiers, counted round in sevens. An item with tiers
+  5, 5, 4, 4 and 5 adds up to 23, and that is Crow. Raising one affix by a tier moves the
+  Note up by one. Unique items have a fixed Note of their own.
+
+- In a fight your worn gear is played from left to right: weapon, off hand, helmet, body,
+  gloves, boots, belt, amulet, ring, ring. One Note every 0.7 seconds, a short pause, and
+  again.
+
+- Three Notes in a row at certain distances are a PHRASE. When its third Note sounds, the
+  Phrase takes effect. Only the distances matter, not where you begin: Ash, Bell, Crow is an
+  Ascent, and so is Frost, Gale, Ash.
+
+- Notes overlap. Ten items have room for eight Phrases, and each item can be part of three.
+
+- A Phrase does nothing until you have a Page of it. Ranks need 1, 4, 10, 20 and 35 Pages in
+  all.
+
+- Phrases are also stronger on better items, by the sum of tiers of the three items that
+  make them.
+
+- The melody opens at level 30.
+
+
+================================================================================
+3. THE SIXTEEN PHRASES
+================================================================================
+
+- Steps are counted from Note to Note, by the shorter way round. The values are for the
+  strongest ordinary items before the Rank: Rank 1 has 50% of them, then 65%, 80%, 95% and
+  110%.
+
+- The same Phrase twice in one melody sounds twice, but does not add up. Your best one
+  counts.
+
+  Ascent     1 up, then 1 up
+             You deal 22% more Damage for 2.4 seconds
+
+  Descent    1 down, then 1 down
+             You take 20% less Damage from Hits for 4 seconds
+
+  Swell      1 up, then 2 up
+             The next Phrase is 50% stronger
+
+  Toll       the same, then the same
+             Deals 240% Damage as the element of your main skill to everything within 6
+             metres
+
+  Answer     2 up, then 2 down
+             The Phrase before it sounds again, at 60% strength
+
+  Cadence    2 down, then 1 down
+             Takes 0.9 seconds off all of your Cooldowns
+
+  Trill      1 up, then 1 down
+             Your Critical Strikes deal 30% more Damage for 2.4 seconds
+
+  Turn       1 down, then 1 up
+             Restores 8% of your maximum Life and Ward
+
+  Drone      the same, then 1 up
+             Damage over Time is 26% stronger for 3 seconds
+
+  Fanfare    2 up, then 2 up
+             Minions and Totems deal 32% more Damage for 3 seconds
+
+  Lament     2 down, then 2 down
+             Enemies within 6 metres that have less than 14% of their Life die. Not Rare
+             Enemies or Bosses
+
+  Accent     3 up, then 3 down
+             Your next Hit with a skill deals 100% more Damage
+
+  Descant    3 down, then 3 up
+             Two Ailments each for Enemies within 6 metres, up to 6
+
+  Ostinato   2 up, then 1 up
+             You deal 3% more Damage until the fight is over. Adds up to six times
+
+  Requiem    1 down, then 2 down
+             Those who have died since the last Requiem strike once more, up to 8 of them,
+             for 40% Damage each
+
+  March      3 up, then 1 up
+             You attack, cast and move 14% faster for 3 seconds
+
+
+================================================================================
+4. NEW CRAFTING: TUNING, MODULATION, UNISON
+================================================================================
+
+The Forge has a new page, HYMN. It shows your melody on a stave, with every Phrase marked.
+
+TUNING
+
+- Moves the Note of an item by up to three, up or down. Paid in Tuning Pegs:
+
+      One step away      2 Pegs
+      Two steps          6 in all
+      Three steps       12 in all
+
+- Going back towards the item's own Note is free.
+
+- Tuning works on every item: Uniques, copies and corrupted ones too. It changes nothing
+  else.
+
+SILENCE
+
+- An item can be silenced, for free. The melody passes over it, so its neighbours follow
+  each other. That gives you one Phrase less and a new set of distances.
+
+MODULATION
+
+- One affix rises by a tier, and another on the same item falls by one. The sum stays the
+  same, and so does the Note.
+
+- Costs as much Rosin as the tier you are raising. It goes up to tier 8, and needs the item
+  level for it, like all crafting.
+
+- It cannot fail. Use it to move strength from an affix that you do not need to one that you
+  do.
+
+UNISON
+
+- If another item sounds the same Note and has the same affix with a better value, your item
+  can learn that value. 4 Rosin. The other item is not used up.
+
+- So an item is worth keeping for one good roll, and tuning it to the right Note makes it a
+  teacher.
+
+THE COMPOSER
+
+- One button finds the Notes that make your melody worth the most to your build with the
+  Pegs that you have, and tunes everything. It knows whether you use Minions, Damage over
+  Time or Critical Strikes.
+
+- Phrases marked as Wanted count three times. If you like doing it yourself, you never need
+  to press it.
+
+- None of this replaces the older ways to craft. The Note follows from them: every tier you
+  add with other crafting moves it.
+
+
+================================================================================
+5. NEW BOSS: PRECENTOR ALDOUS THOLE
+================================================================================
+
+- He leads the Choir, and he has not let it stop for eleven years. He can be met in Rifts
+  from tier 16.
+
+- SCORE: seven lines across the floor. He shows you the order before he plays them, and each
+  is struck in turn.
+
+- CANON: what falls once, falls again in the same places a little later. The spot that was
+  safe a moment ago is still the one to remember.
+
+- He calls Sextons, and has two Uniques that only he carries.
+
+
+================================================================================
+6. NEW CONVERGENCE: THE UNFINISHED HYMN
+================================================================================
+
+- It was to be sung at the King's burial, and nobody has written the end. The organ has been
+  holding the last chord ever since.
+
+- FORTISSIMO: it draws breath, and then it is loud everywhere except on two quiet sides.
+  Find one, and be ready to change.
+
+- It opens with LAST PAGES. They come from Choir Stones in Rifts of tier 4 and above, when
+  at least four fifths of the Notes were clean.
+
+- Three Uniques are only found here.
+
+
+================================================================================
+7. NEW SKILLS
+================================================================================
+
+RESONANCE  (level 26, spell, area, light, duration)
+  Drive a tuning fork into the ground. It rings every 0.7 seconds for 5 seconds. Forks
+  within 6 metres of each other ring together, each 25% stronger for every other one, up to
+  three.
+    17 base Damage, 0.8s to use, 11 Mana, 6% Critical Strike Chance
+
+ARPEGGIO  (level 15, spell, cold)
+  Five Notes, one after another, from Enemy to Enemy. Each is 15% stronger than the last.
+  With fewer Enemies they start again.
+    20.9 base Damage, 0.75s to use, 9 Mana, 7% Critical Strike Chance
+
+PERFECT PITCH  (level 44, aura, spell)
+  She could tell you which of the stairs was flat.
+    Your melody is played 12–22% faster
+    4–10% increased Attack and Cast Speed
+    Reserves 35 Spirit
+
+- Resonance and Arpeggio have a tree of 34 nodes each, and Perfect Pitch one of 20.
+  Resonance can ring faster, hold more forks or strike twice. Arpeggio can be about its last
+  Note, about many Notes, or about what rings out around each.
+
+
+================================================================================
+8. NEW THREADS
+================================================================================
+
+ACCOMPANIMENT  (level 22, 116% cost)
+    Deals 30–46% more Damage while a Phrase is sounding
+    5–18% increased Damage
+
+SOLO  (level 18, 116% cost)
+    Deals 16–28% more Damage while no Phrase is sounding
+    5–18% increased Damage
+
+STACCATO  (level 26, 114% cost)
+    Each use has a 16–28% chance to sound the next Note of your melody at once
+    4–10% increased Attack and Cast Speed
+
+DUET  (level 30, 118% cost)
+    Deals 5–9% more Damage for each different Phrase in your melody, up to 5
+    4–16% increased Damage
+
+- Accompaniment and Solo are opposites. One wants a melody full of Phrases, the other wants
+  rests.
+
+
+================================================================================
+9. NEW UNIQUE ITEMS
+================================================================================
+
+FOUND ANYWHERE
+
+THE TUNER'S HAMMER  (mace, level 38)
+    Every fourth Hit rings out for 75–110% Damage within 4 metres
+    90–130% increased Physical Damage
+    8–14% increased Attack Speed
+
+WAX AND WOOL  (helm, level 48)
+    You do not hear the melody, and Phrases do nothing. You deal 5–7% more Damage for each
+      different Phrase in it, up to 5
+    80–120% increased Armour
+    +50–80 to maximum Life
+
+FERMATA  (ring, level 40)
+    Phrases last 40–60% longer
+    20–35% increased Critical Strike Chance
+    +20–35 to Dexterity
+
+TWO LEFT HANDS  (gloves, level 54)
+    Every Phrase is sung again three Notes later, at 40–60% strength
+    60–90% increased Armour
+    5–9% increased Attack and Cast Speed
+
+THE RED SHOES  (boots, level 44)
+    Skills used within 0.3 seconds of a Note deal 24–36% more Damage
+    20–28% increased Movement Speed
+    50–80% increased Evasion
+
+THE SMALL BREVIARY  (focus, level 46)
+    The first Phrase of every fight is 130–190% stronger
+    40–70% increased Spell Damage
+    50–80% increased maximum Ward
+
+CONDUCTOR'S SASH  (belt, level 42)
+    The melody of your gear is played 18–28% faster
+    +40–70 to maximum Ward
+    6–10% increased Cooldown Recovery Rate
+
+ONLY FROM PRECENTOR ALDOUS THOLE
+
+THOLE'S BATON  (wand, level 61)
+    While a Phrase is sounding you deal 30–44% more Damage, and otherwise 10% less
+    80–120% increased Spell Damage
+    10–16% increased Cast Speed
+
+THE STIFF COLLAR  (body, level 62)
+    Each Note restores 0.7–1.1% of your maximum Life and Ward
+    100–140% increased maximum Ward
+    +8–14% to all Elemental Resistances
+
+ONLY FROM THE UNFINISHED HYMN
+
+VOX HUMANA  (amulet, level 74)
+    Each Note strikes an Enemy near you for 60–90% Damage
+    20–32% increased Damage
+    +25–40 to Intelligence
+
+THE SILENT KEY  (ring, level 73)
+    It sounds whichever Note suits your melody best, and Phrases with it are 14–22% stronger
+    14–24% increased Damage
+    +8–12% to all Elemental Resistances
+
+THE LAST CHORD  (body, level 75)
+    When your melody has been played to the end, all its Phrases sound once more together at
+      45–65% strength
+    110–150% increased Armour
+    8–12% increased maximum Life
+
+
+================================================================================
+10. NEW MONSTERS
+================================================================================
+
+  Voice      It has one Note, and it has been saving it.
+  Sexton     Rings, digs, and does not sing.
+  Bellows    It breathes for all the others.
+  Pipeling   Out of tune, and knows it.
+
+
+================================================================================
+11. THE PALE FEVER JOINS THE CORE GAME
+================================================================================
+
+- Patients are no longer in every zone. They now lie in 10% of Rifts.
+
+- Compounds and Tinctures stay as they were, for everybody and everywhere.
+
+- New branch on the RIFT CHART:
+
+      Night Ward           30% more chance for a Patient
+      The Long Corridor    30% more chance for a Patient
+      Second Chart         50% more Fever Charts
+      Visiting Hours       40% more chance for a Patient, and 50% more Fever Charts
+
+- New Calling, THE PHYSICIAN. A Patient lies in every Rift, and with rank a second one.
+  Drams for your Medicine Chest.
+
+
+================================================================================
+12. SKILL BALANCE
+================================================================================
+
+- At level 60 the heavy single blows were still well ahead, and skills that keep something
+  running were at the bottom. This moves both ends towards the middle, for a League whose
+  melody favours whoever is always doing something.
+
+- Raised, base Damage:
+
+      Creeping Rot       46 to 52  (+13%)
+      Razor Halo         7.2 to 7.8  (+8%)
+      Raise Boneguard    22 to 24  (+9%)
+      Spirit Choir       13.6 to 15.6  (+15%)
+      Ashserpent         19.6 to 21.6  (+10%)
+      Cinderhew          1.1 to 1.23  (+12%)
+      Millstone          20 to 24  (+20%)
+      Slagfall           14.6 to 16.1  (+10%)
+      Vitriol            30 to 34  (+13%)
+
+- Lowered, base Damage:
+
+      Leapfall           2.6 to 2.34  (-10%)
+      Thunderstep        0.51 to 0.47  (-8%)
+      Anvil Chorus       0.66 to 0.59  (-11%)
+      Upheaval           1.03 to 0.93  (-10%)
+
+
+================================================================================
+13. RULES, LOOT AND INTERFACE
+================================================================================
+
+- New condition for skill rules: A PHRASE IS SOUNDING. Save your heaviest skill for an
+  Ascent, or fill the rests.
+
+- A small line of dots under the name of the zone shows your melody as it is played, and
+  names the Phrase that sounds. It only appears once you know a Phrase that is in your
+  melody.
+
+- You can hear it: each Note has a soft tone. "Hear it" on the Hymn page turns that off.
+
+- To do tells you when a better melody is within reach of your Pegs.
+
+- In a party, every hero plays their own melody, and the Stones pay everyone.
+
+
+================================================================================
+14. BUG FIXES AND OTHER CHANGES
+================================================================================
+
+- The test that proves that every special effect in the game does something now plays a real
+  melody, so that Phrases and everything built on them are proven in a fight.

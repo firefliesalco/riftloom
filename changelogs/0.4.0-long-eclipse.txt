@@ -1,0 +1,509 @@
+================================================================================
+RIFTLOOM 0.4.0
+THE LONG ECLIPSE
+Patch Notes
+================================================================================
+
+"We counted the hours until it passed. Then we counted the days. Somebody still
+counts, I think. You can hear it, if you stand where the shadow is."
+
+
+CONTENTS
+
+  1.  The Long Eclipse League
+  2.  Eclipsing Unique Items
+  3.  The Dark Lines
+  4.  New Endgame: The Penumbra
+  5.  New Pinnacle Boss: The Unlit
+  6.  New Boss: Ilhane
+  7.  Hex Rework: Ripening
+  8.  New Skills
+  9.  New Threads
+  10. New Unique Items
+  11. New Monster
+  12. The Pale Menagerie Joins the Core Game
+  13. Skill Balance
+  14. Interface
+  15. Bug Fixes and Other Changes
+
+
+================================================================================
+1. THE LONG ECLIPSE LEAGUE
+================================================================================
+
+- An Umbra, a round shadow 15 metres across, now drifts through every zone from
+  level 10 onwards, and through every floor of every Rift.
+
+- The Umbra is drawn to killing. It moves towards where your hero will hunt next,
+  hurries when it has been left behind, and lingers while there is a fight inside
+  it.
+
+- Enemies touched by the Umbra have 30% more Life and deal 12% more Damage.
+
+- Whatever dies inside the Umbra feeds it. Normal Enemies count once, Magic
+  Enemies twice and Rare Enemies four times. The rim of the shadow lights up as it
+  fills.
+
+- Each fed kill has a 3% chance to leave a Black Corona.
+
+- A full Umbra turns to Totality. The sun goes out, the light leaves the land, and
+  a Herald of the Dark steps from the middle with six Enemies around it.
+
+- The Herald always leaves at least one Black Corona and a crafting Mote. A second
+  Corona is more likely the higher the level of the area, and Rifts can add a
+  third.
+
+- From monster level 14 the Herald has a 22% chance to leave a Unique item.
+
+- In Rifts of Tier 10 and above the Herald has a 40% chance to leave a Dusk Seal.
+  See section 4.
+
+- In a party, every member receives their own drops from each Herald.
+
+- Added a Deed for outliving a Totality in a Rift. It pays a Chart point.
+
+
+================================================================================
+2. ECLIPSING UNIQUE ITEMS
+================================================================================
+
+- Black Coronas can be spent in the Forge, under Eclipse, to eclipse a Unique
+  item. One of its lines is swallowed, and a dark line takes its place.
+
+- You choose the line that is swallowed.
+
+- You choose what rises in its place, from three dark lines offered for that item.
+  The offer never changes until you pay, so there is nothing to reroll and nothing
+  to gamble. After you pay, three others are offered.
+
+- The first eclipse of a Unique costs 2 Black Coronas. Fabled Uniques cost 5 and
+  Mythic Uniques cost 8. Every further eclipse of the same item adds its first
+  price again.
+
+- What an item asks in return can never be swallowed. A line that lowers something
+  or forbids something stays where it is.
+
+- The line that grants Levels of Skills on a Mythic item can not be swallowed.
+
+- "Let the light back in" restores the swallowed line at any time and costs
+  nothing. The Coronas are not returned.
+
+- For items you are wearing, the Forge shows what each dark line would do to your
+  DPS before you pay.
+
+- An item holds one dark line at a time.
+
+
+================================================================================
+3. THE DARK LINES
+================================================================================
+
+There are 17 dark lines. Each belongs to certain equipment slots, and most do
+something that no other item, Thread or passive in the game does.
+
+- Corona (Body Armour, Amulet, Belt): A black corona burns around you, dealing
+  45-75% Void Damage a second. Below half Life it burns twice as hot.
+
+- First Dark (Weapon, Gloves, Ring): You deal 22-36% more Damage in the first 5
+  seconds of every fight.
+
+- Lonely Star (Weapon, Amulet, Ring): You deal 20-34% more Damage to Enemies with
+  no other Enemy within 3 metres.
+
+- The Gathering (Weapon, Helmet, Gloves): You deal 3-5% more Damage to an Enemy
+  for each other within 3 metres of it, up to 8.
+
+- Every Fourth Hour (Weapon, Off Hand, Amulet): Every fourth skill you use costs
+  nothing and deals 60-100% more Damage.
+
+- Black Star (Helmet, Off Hand, Weapon): Every 5 seconds of a fight a black star
+  falls on the strongest Enemy near you, dealing 260-420% Void Damage.
+
+- What It Has Seen (Ring, Belt, Helmet): Each Rare or Unique Enemy you kill grants
+  5-9% more Damage until you leave the area, up to 5 of them.
+
+- Long Shadow (Off Hand, Helmet, Ring, Amulet): Your Hexes ripen 60-110% faster.
+  15-30% increased Hex Effect.
+
+- Falling Dark (Gloves, Off Hand, Weapon): Hexed Enemies burst when they die,
+  dealing 110-190% Void Damage, and more the riper their Hexes were.
+
+- Borrowed Light (Body Armour, Belt, Boots): 28-42% of every Hit you take is taken
+  over the next 4 seconds instead. Killing a Rare or Unique Enemy forgives all of
+  it.
+
+- Veil (Boots, Body Armour, Off Hand, Helmet): When nothing has hit you for 4
+  seconds, the next Hit deals 55-75% less Damage.
+
+- Penumbra (Boots, Ring, Gloves): Damage over time you inflict is 22-38% higher
+  while you have moved within the last 2 seconds.
+
+- Dregs of the Sun (Belt, Ring, Boots): Enemies that die within 5 metres give back
+  3-5% of your Mana and Ward.
+
+- Smothered (Body Armour, Helmet, Gloves): 24-36% more Damage. 8% reduced Attack
+  and Cast Speed.
+
+- Black Pact (Amulet, Ring, Belt): You can apply 1 additional Hex. 20-35%
+  increased Hex Effect.
+
+- Shadow of a Host (Helmet, Body Armour, Off Hand): +2 to maximum Minions. 40-65%
+  increased Minion Damage.
+
+- Blind Shot (Weapon, Off Hand, Gloves): +2 Projectiles. 6-10% less Damage.
+
+
+================================================================================
+4. NEW ENDGAME: THE PENUMBRA
+================================================================================
+
+The Penumbra is a new way down, separate from Rift Tiers, the Vigil, the Long Road
+and the Convergences. It has its own key, its own depth and its own Boss.
+
+- Three Dusk Seals open the Penumbra once. Seals drop from Heralds of the Dark in
+  Rifts of Tier 10 and above. Find it under World, Penumbra.
+
+- The Penumbra has three halls. In each stands a Rift Boss, together with a Herald
+  and those who serve it. At the bottom waits the Unlit.
+
+- Before each hall you choose one of three doors. A door promises a prize, and
+  makes everything after it worse in one way:
+
+    Door of the Crown       Black Coronas, more with every Phase
+                            Enemies deal 18% more Damage
+    Door of the Veil        A Unique that is already eclipsed
+                            Enemies have 25% more Life
+    Door of the Furnace     Three pours of Kiln glass
+                            Slain Enemies go off a moment later
+    Door of the Pack        A pale beast of high Vigor
+                            Enemies are 18% faster
+    Door of the Sign        Two Omens of one kind
+                            Enemies have 14% chance to Crit
+    Door of the Wick        Vigil Candles, Lantern Oil and a Scar
+                            You regenerate 30% less
+    Door of the Merchant    A Coffer of gear, one of cloth and one of motes
+                            Halls hold 35% more Enemies
+    Door of the Word        Runes and Threads
+                            Enemies shrug off Ailments 40% faster
+
+- Prizes are paid when the Unlit falls. Guardians and their servants drop nothing
+  themselves.
+
+- You may fall twice. The third fall ends the descent. If you had won at least one
+  hall you leave with the first prize you chose, and nothing else.
+
+- Every hall must be won within 150 seconds, and the Unlit within 240.
+
+- Depth is counted in Phases. Phase 1 is as hard as a Tier 10 Rift, and every
+  Phase after it is two Tiers deeper. Overcoming a Phase opens the next.
+
+- Each Phase pays 15% more than the first did.
+
+- You can mark doors as wanted, in order, and refuse up to three so that they are
+  never offered. The hero chooses by these rules, or you can ask for 12 seconds to
+  choose for yourself.
+
+- The hero can go down automatically whenever there are Seals. It goes one Phase
+  deeper after a win and one less deep after a loss.
+
+- The Penumbra can be entered as a party. Each member is paid separately.
+
+- Added three Deeds, for overcoming Phases 1, 5 and 10. Each pays a Chart point.
+
+
+================================================================================
+5. NEW PINNACLE BOSS: THE UNLIT
+================================================================================
+
+The Unlit, What the Sun Was Hiding, stands at the bottom of the Penumbra. It has
+more Life than any Convergence other than the Whole.
+
+- Lights Out: the whole floor goes dark except for three circles of light. Stand
+  in one of them.
+
+- Black Suns: suns are hung over your head one after the other and fall 1.5
+  seconds later. In its later phases each throws out six bolts as it falls.
+
+- Mourning: a ring of bolts closes on where you stand and leaves one way out.
+  Later phases send more rings.
+
+- It also uses Ring Wave, Gather and Spiral.
+
+- The first time you overcome a Phase, the Unlit always leaves one of its own
+  Unique items. After that the chance begins at 48% and rises with the Phase, up
+  to 80%.
+
+- Its Unique items can drop already eclipsed. The chance is 5% for each Phase, up
+  to 60%.
+
+- It carries four Unique items that nobody else does. One of them is only found
+  from Phase 4 onwards. See section 10.
+
+
+================================================================================
+6. NEW BOSS: ILHANE
+================================================================================
+
+- Added Ilhane, Widow of the Sun, a new Boss of Rifts of Tier 7 and above.
+
+- Her grief closes in on you from every side as a ring of bolts, and always leaves
+  one way out. She also hangs Black Suns, and calls the Riftspawn.
+
+- She carries two Unique items: Ring of the Unlit and Ilhane's Veil.
+
+- Added a Deed for defeating her.
+
+
+================================================================================
+7. HEX REWORK: RIPENING
+================================================================================
+
+Hexes were at their best the moment they landed, so there was no reason to keep
+one on anything. They now reward an Enemy that stays under them.
+
+- All Hexes now land at 70% of their strength and ripen to 160% over 8 seconds.
+
+- Casting a Hex again on an Enemy that already bears it refreshes the duration and
+  keeps how ripe it is.
+
+- The mark under a Hexed Enemy now grows and brightens as the Hex ripens, and gains
+  an outer ring when it is fully ripe.
+
+- This applies to Hex of Frailty, Conduction, Unravelling, Lethargy, Doom, Thirst,
+  Glass and the new Hex of Dusk.
+
+- In practice Hexes are weaker against Enemies that die at once, and much stronger
+  against Rare Enemies and Bosses.
+
+
+================================================================================
+8. NEW SKILLS
+================================================================================
+
+BLACK SUN  (Spell, Area, Void, Duration. Level 15)
+- Hangs a black sun over a spot. For two seconds it feeds on every death beneath
+  it, then falls in on itself.
+- Each death makes it deal 12% more Damage, up to 8. Rare Enemies count as three.
+- +10% to Poison Chance.
+- Has a tree of 36 nodes. Among them: a second sun, up to 8 more deaths, a pull
+  strong enough to gather a pack, a fall into 9 bolts, a smaller sun that follows
+  if anything died, and turning all of it to Fire, Lightning or Cold.
+
+HEX OF DUSK  (Hex. Level 35)
+- Hexed Enemies take 9-19% more Damage of every kind, Damage over Time included.
+- Lands at 70% strength and ripens to 160%, like every other Hex.
+- Has a tree of 18 nodes.
+
+NIGHTFALL  (Aura, reserves 35 Spirit. Level 23)
+- Enemies within 7 metres of you deal 10-22% less Damage, and you deal half as
+  much more to them.
+- Has a tree of 20 nodes.
+
+
+================================================================================
+9. NEW THREADS
+================================================================================
+
+- Hanging Dark (level 22): Critical Strikes hang a small Black Sun over the Enemy,
+  which falls in after 1.6 seconds for 26-55% Damage.
+
+- Patience (Hexes only, level 15): 18-34% increased Hex Effect. 25-50% increased
+  Skill Effect Duration. 10-15% reduced Cooldown Recovery Rate.
+
+- Dusk Reaping (level 26): 10-20% more Damage against Hexed Enemies. Kills Enemies
+  left below 6-10% Life.
+
+- Lightless (level 18): 100% of Physical, Fire, Cold and Lightning Damage Converted
+  to Void. 5-15% more Void Damage.
+
+
+================================================================================
+10. NEW UNIQUE ITEMS
+================================================================================
+
+FOUND ANYWHERE
+
+- The Long Night (Helmet, level 34)
+    Your Hexes land already ripened by 3-5 seconds
+    20-35% increased Hex Effect
+    50-80% increased maximum Ward
+    "He kept the shutters closed for a year, and when he opened them it had not
+    helped."
+
+- What You Are Owed (Body Armour, level 40)
+    Damage you take is remembered. Every 6 seconds of a fight it is paid back
+    around you as Void Damage, 3-5 times over
+    14-20% increased maximum Life
+    60-100% increased Armour
+    "Every blow is written down. He reads them back to you."
+
+- Ten Minutes to Midnight (Belt, level 36)
+    Every 12 seconds the sun goes out for 4 seconds. While it is dark you deal
+    45-70% more Damage
+    12-20% increased Skill Effect Duration
+    +40-70 to maximum Life
+    "It has said so for three hundred years. One of these days it will be right."
+
+- It Is Catching (Focus, level 42)
+    Fully ripe Hexes spread to an Enemy near their bearer every second
+    15-28% increased Hex Effect
+    40-65% increased Void Damage
+    "You only have to look at it."
+
+- The Pin That Held the Sun (Amulet, level 44)
+    Every 4-6 seconds of a fight a Black Sun hangs over your target, for 150%
+    Damage
+    30-50% increased Void Damage
+    +10-18 to all Attributes
+    "They still look for the hole."
+
+CARRIED BY ILHANE
+
+- Ring of the Unlit (Ring, level 30)
+    25-40% increased Void Damage
+    +15-25% to Poison Chance
+    Gain 2-3 Ward on Kill
+    "It fits every finger, and warms none."
+
+- Ilhane's Veil (Body Armour, level 52)
+    Enemies that die while Hexed rise as a shade for 6 seconds, dealing 45-70% of
+    your Damage, up to 6 of them
+    You can apply 1 additional Hex
+    70-110% increased maximum Ward
+    "She wore it to every funeral. There were a great many funerals."
+
+CARRIED BY THE UNLIT
+
+- Ecliptic (Helmet, level 70)
+    You deal 7-10% more Damage for each eclipsed item you wear
+    10-15% increased maximum Life
+    +12-20% to all Elemental Resistances
+    "It has no front."
+
+- The Last Light (Staff, level 71)
+    +1 more of whatever the skill makes for Area Skills
+    120-170% increased Damage
+    +1 to Level of Skills
+    8-12% less Damage
+    "It is out. You are only seeing where it was."
+
+- Half of the Sun (Gloves, level 69)
+    12-18% increased Attack and Cast Speed
+    40-60% increased Damage over Time
+    10-16% more Damage against Hexed Enemies
+    "The other half is on the hand that you cannot see."
+
+- Nothing Where the Sun Was (Fabled Body Armour, level 76, from Phase 4)
+    You are the Black Sun. Every 3 seconds of a fight you fall in on yourself for
+    300-420% Damage in 5 metres, 20% more for each Enemy that died near you since,
+    up to 10
+    12-18% more Void Damage
+    100-140% increased maximum Ward
+    -20-30% to Lightning Resistance
+    "Put it on in the dark. There is nothing to see either way."
+
+
+================================================================================
+11. NEW MONSTER
+================================================================================
+
+- Herald of the Dark: a tall caster crowned with a black sun. It appears at
+  Totality and in the halls of the Penumbra.
+
+
+================================================================================
+12. THE PALE MENAGERIE JOINS THE CORE GAME
+================================================================================
+
+- Quarries no longer run in every zone. They are now an encounter of Rifts, and
+  appear in 10% of them unless you build towards them.
+
+- Everything else about the Menagerie is unchanged: your beasts, their traits, the
+  pens, breeding and the White Hart.
+
+- Added a branch to the Rift Chart for Quarries:
+    Game Trail            30% more chance for a pale beast
+    Fresh Tracks          30% more chance for a pale beast
+    Salt Lick             Pale Omens are 40% more likely
+    The Huntsman's Wood   40% more chance for a pale beast, and Pale Omens are 70%
+                          more likely
+
+- Added a new Calling, The Huntsman. A pale beast runs through every Rift, and with
+  rank a second one. Rank rewards double the chance for Pale Omens, twice, and add
+  the second beast, first to half of all Rifts and then to every one.
+
+- The Penumbra's Door of the Pack is a new source of high Vigor beasts.
+
+
+================================================================================
+13. SKILL BALANCE
+================================================================================
+
+This pass moves strength from the skills that led after the Pale Menagerie to
+Void skills, to skills that need time to pay off, and to some that had fallen
+behind at the end of the game. Values are base Damage.
+
+LOWERED
+- Blightshot: now 0.42 (from 0.53)
+- Starfall: now 17 (from 20)
+- Riftprism: now 7.2 (from 8.4)
+- Earthsplitter: now 1.98 (from 2.25)
+- Barrow Colossus: now 11.9 (from 13.5)
+- Hailspine: now 6.6 (from 7.1)
+
+RAISED
+- Event Horizon: now 70 (from 52)
+- Blacktide: now 92 (from 68)
+- Gravebloom: now 28 (from 21)
+- Soul Seekers: now 9.9 (from 7.6)
+- Soultether: now 17.5 (from 14)
+- Raise Boneguard: now 10.2 (from 8.2)
+- Dawnpillar: now 11.2 (from 9)
+- Winter's Ring: now 22.2 (from 18.5)
+- Creeping Rot: now 30 (from 25)
+- Burning Glass: now 18.6 (from 15.5)
+- Ashserpent: now 10.8 (from 9)
+- Wyrdbarrage: now 12 (from 10)
+- Shadepack: now 12.4 (from 10.5)
+- Rime Palisade: now 24 (from 21)
+- Plague of Locusts: now 33 (from 29)
+- Kindlebrand: now 11.8 (from 10.5)
+- Cinderbeam: now 6.4 (from 5.8)
+- Maelstrom: now 0.79 (from 0.72)
+- Rimewave: now 13.5 (from 12.5)
+
+
+================================================================================
+14. INTERFACE
+================================================================================
+
+- Added an Eclipse page to the Forge. It appears once you have found a Black
+  Corona.
+
+- Added a Penumbra page to World.
+
+- The dark line of an eclipsed item is shown in violet in its tooltip, under its
+  own name.
+
+- While inside the Penumbra, the current hall, its guardian, your doors and your
+  falls are shown under the map.
+
+- To do now mentions when the Penumbra can be opened.
+
+- Added Guide entries for Umbras, eclipsed Uniques and the Penumbra.
+
+- The description of every Hex now explains ripening.
+
+
+================================================================================
+15. BUG FIXES AND OTHER CHANGES
+================================================================================
+
+- Monsters that heal others now restore 2% of a Boss's Life at a time (previously
+  18%, the same as for anything else).
+
+- Fixed a bug where the Accretion node of Event Horizon was described with the
+  words of a node of Burning Glass.
+
+- A saved hero with a dark line that no longer exists now gets the swallowed line
+  back when loaded.

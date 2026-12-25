@@ -1,0 +1,31 @@
+/** Clock towers, whose last hour can be fought again beside whoever you were the first time */
+import { R, dist } from '../core/rng.ts'; import type { World } from './world.ts'; import type { Ally } from './types.ts'; import { every, free, giant, mel } from './laws.ts'; import { CLOCK_COL, EFFS, MATS, clock, hourWheel, newWheel, takeWheel, type Wheel } from '../data/clock.ts'; import { clockLoot } from './loot.ts';
+// ------------------------------------------------------------ the towers
+export interface Clock { x: number; y: number; /** -1 stopped, then the hour being fought, 9 over */ hour: number; t: number; pack: number; /** where the hero went, once for each hour, five times a second */ rec: [number, number][][]; rest: number; beat: number }
+export const HOUR_T = [15, 15, 17, 20], CLOCK_R = 8, FIL = [1, 2, 3, 5], FIND = [.16, .22, .3, .5]; const PACK = 7520, HP = [1, 1.2, 1.5, 1.9];
+const CREW: [string, 0 | 1 | 2, number][][] = [[['minuteman', 0, 8]], [['minuteman', 0, 5], ['cuckoo', 0, 5]], [['minuteman', 1, 4], ['cuckoo', 0, 4]], [['regulator', 2, 1], ['minuteman', 1, 3]]];
+export function placeClock(w: World, x: number, y: number, i = 0): Clock { for (let j = 0; j < 3; j++) { const a = j * 2.1, q = w.map.near(x + Math.cos(a) * 2.2, y + Math.sin(a) * 2.2), m = w.mk('minuteman', q.x, q.y, 0, PACK + i); m.mods = []; m.ang = a; } return { x, y, hour: -1, t: 0, pack: PACK + i, rec: [], rest: 0, beat: 0 }; }
+function strike(w: World, f: Clock) {
+  f.hour++; f.t = 0; f.rest = 0; const k = f.hour; w.emit({ t: 'hourback', x: f.x, y: f.y, r: 9, n: k }); w.say(k ? ['', 'The hour begins again. You were here before, and you still are.', 'Once more. There are three of you now.', 'The fourth stroke. All of you, together.'][k] : 'The clock strikes. You have fifteen seconds.', CLOCK_COL);
+  let n = 0; for (let g = 0; g <= k; g++) for (const [id, rar, c] of CREW[g]) for (let j = 0; j < c; j++) { const a = n * 2.4, r = 3.4 + n % 4 * .8, p = w.map.near(f.x + Math.cos(a) * r, f.y + Math.sin(a) * r), m = w.mk(id, p.x, p.y, rar, f.pack); if (rar < 2) m.mods = []; m.max *= HP[k] * (rar === 2 ? 1.2 : .85); m.hp = m.max; m.awake = true; m.spawnT = .4; m.thin = .5; n++; w.emit({ t: 'raise', x: m.x, y: m.y, el: 'light' }); }
+  /* time runs back for you as well */ if (k) { w.h.hp = Math.max(w.h.hp, w.hero.life); const x = w.main(); f.rec.forEach((rec, i) => { const q = rec[0]; if (!q) return; if (x && free(x) && !x.n.totem) w.allies.push({ k: 'ally', id: w.newId(), kind: 'mirage', x: q[0], y: q[1], r: .4, hp: 1, max: 1, ang: 0, sr: x, slot: x.slot, atkT: .3 + i * .1, wind: 0, t: 0, dur: HOUR_T[k], moving: false, hitT: 0, spawnT: .3, speed: 0, tgt: null, el: x.el, mult: .42, dead: false, past: i, tower: f.pack } as Ally); else giant(w, 'pastself', 60, mel(w), q[0], q[1], HOUR_T[k]); }); } f.rec.push([]);
+}
+export function clockTick(w: World, dt: number) {
+  /* where the hero has been for the last 4 seconds: Master Verge remembers it, and so does one amulet */ if (every(w, 'trail', .25)) { const T = w.L.trail as [number, number, number][] || (w.L.trail = []); T.push([w.h.x, w.h.y, w.h.dead ? w.hero.life : w.h.hp]); if (T.length > 16) T.shift(); }
+  for (const a of w.allies as (Ally & { past?: number; tower?: number })[]) if (a.past !== undefined && !a.dead) { const f = w.clocks.find(q => q.pack === a.tower), rec = f?.rec[a.past]; if (!f || !rec?.length || f.hour >= 9) { a.dead = true; continue; } const u = Math.min(rec.length - 1, f.t * 5), i = Math.floor(u), p = rec[i], q = rec[Math.min(rec.length - 1, i + 1)], g = u - i, nx = p[0] + (q[0] - p[0]) * g, ny = p[1] + (q[1] - p[1]) * g; a.moving = Math.hypot(nx - a.x, ny - a.y) > .01; if (a.moving) a.ang = Math.atan2(ny - a.y, nx - a.x); a.x = nx; a.y = ny; }
+  if (w.guest) return; if (w.net && w.clocks.length && w.time > (w.L.clockNet || 0)) { w.L.clockNet = w.time + .4; w.net.clocks(); }
+  for (const f of w.clocks) {
+    if (f.hour >= 9) continue; const d = dist(f.x, f.y, w.h.x, w.h.y), left = w.packsAlive.get(f.pack) || 0; if (f.hour < 0) { if (!w.h.dead && (d < 5 || !left || w.mons.some(m => m.pack === f.pack && !m.dead && m.awake))) { clear(w, f); strike(w, f); } continue; }
+    f.t += dt; const R0 = f.rec[f.hour]; if (R0 && R0.length < f.t * 5) R0.push([w.h.x, w.h.y]);
+    if (left) { if (f.t > HOUR_T[f.hour]) { w.say(f.beat ? 'The hour is over and they are not. Half of it slips through your fingers.' : 'The hour is over. The clock stops.', '#a09078'); ends(w, f, f.beat > 0 ? .5 : 0); } continue; }
+    if (!f.rest) { f.rest = .001; f.beat = f.hour + 1; w.emit({ t: 'chimes', x: f.x, y: f.y, n: f.beat }); } f.rest += dt; if (f.rest < .9) continue;
+    const s = clock(w.s), spare = HOUR_T[f.hour] - f.t; if (f.hour < Math.min(4, s.hours) - 1 && spare >= s.spare && !w.h.dead) strike(w, f); else ends(w, f, 1);
+  }
+}
+const clear = (w: World, f: Clock) => { for (const m of w.mons) if (m.pack === f.pack && !m.dead) { m.dead = true; w.emit({ t: 'puffaway', x: m.x, y: m.y }); } w.packsAlive.delete(f.pack); };
+function ends(w: World, f: Clock, k: number) { clear(w, f); f.hour = 9; w.emit({ t: 'clockdone', x: f.x, y: f.y, n: f.beat }); if (!k) return; const s = clock(w.s); s.beat = Math.max(s.beat, f.beat); let n = 0; for (let i = 0; i < f.beat; i++) n += FIL[i]; payClock(w, Math.max(1, Math.round(n * k)), f.beat, k); clockLoot(w, f.x, f.y, k < 1 ? Math.max(1, f.beat - 1) : f.beat); w.net?.gift(`clock:${f.beat}:${k < 1 ? 1 : 2}`, f.x, f.y, 1); w.feat('clock', 'horologist', f.beat / 4); }
+/** Filings for every hour that was beaten, and Wheels out of the works */
+export function payClock(w: World, fil: number, beat: number, k = 1) { const s = clock(w.s), n = Math.max(1, Math.round(fil * (w.s.mode === 'rift' ? 1.4 : 1))); s.fil += n; w.emit({ t: 'filings', n }); for (let i = 0; i < beat; i++) if (R.chance(FIND[i] * k)) giveWheel(w, newWheel(i)); }
+export function giveWheel(w: World, q: Wheel) { const r = takeWheel(w.s, q); if (r === 'fitted') w.dirty = true; w.emit({ t: 'gotwheel', c: MATS[q.m].col, name: `${MATS[q.m].name} ${EFFS[q.e].name}`, n: q.n, r }); }
+/** what only the Thirteenth Hour has: a golden Wheel of thirteen teeth, set in black opal */
+export function hourLoot(w: World) { const k = clock(w.s) as any; if (!k.hour || R.chance(.3)) { k.hour = 1; giveWheel(w, hourWheel()); } }

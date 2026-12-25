@@ -1,0 +1,49 @@
+RIFTLOOM 0.21.6 - CHOOSE YOUR STRENGTH
+
+
+CONVERGENCES
+
+- Convergences no longer grow stronger each time you beat them. You now choose the Strength
+  of each one before you face it, under World, Rifts, Convergences.
+
+- Beating a Convergence at the highest Strength open to you opens the next one. Every
+  Strength you have opened stays open, so you can hunt a foe at whichever suits you.
+
+- Each Strength is three Rift Tiers above the last. The first is like Tier 8, as before.
+
+- Left on Auto, your hero takes the highest Strength they are up to, by the Rift Tier that
+  goes well for them. After a loss they stay below that Strength until they have grown.
+  Convergences that open by themselves use the Strength you picked, or Auto.
+
+- You keep what you had: one Strength is open for every time you have beaten a Convergence,
+  and the one after it.
+
+
+REWARDS
+
+- The first victory at each Strength always leaves a Unique only that foe carries, with one
+  more Potential. Before, only the first victory of all was certain.
+
+- The first victory at each Strength also brings back 2 of its Omens. Every fifth Strength
+  leaves a Splinter of Myth as well.
+
+- Uniques that only a Convergence carries now get better with its Strength. For each one
+  above the first:
+
+    +7% chance that each number is rolled twice, and the better one kept
+    +4% chance for one more Potential, up to 60%
+
+- As before, higher Strengths leave these Uniques more often: 50% at the first, 4% more for
+  each above it, up to 90%. The chance for Ten Hundred Dead is 4% at the first Strength and
+  0.5% more for each above it, up to 10%. Both now depend on the Strength you fight, not on
+  how often you have won.
+
+- Pieces of the Whole have the Tier of the Convergence that left them.
+
+- When you play as a guest in a party, a Convergence you have never beaten yourself no
+  longer leaves its Unique for certain every time.
+
+
+GUIDE
+
+- The chances for Uniques from Convergences are shown for the Strength you have chosen.

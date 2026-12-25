@@ -1,0 +1,24 @@
+RIFTLOOM 0.21.5 - WHERE IT DROPS
+
+
+GUIDE
+
+- Every Unique in the Guide now says where it drops and how likely it is right now.
+
+- For Uniques that any Enemy can drop, you see how long one takes at your pace in the place
+  where you are. It changes with the level of the Enemies, your quantity and rarity, how
+  fast you kill, and with Rift Tier and Peril for Fabled and Mythic ones.
+
+- For Uniques that only one Boss carries, you see the Boss, where to meet it, and the chance
+  each time you beat it. The first time you beat a Boss has a chance of its own. Chances
+  that grow with each victory, with Phase or with Depth are shown as they are for you now.
+
+- If something cannot drop yet, the card says what is missing, such as a Rift Tier or Peril.
+
+- Hover over the place for more, such as where the Omens of a Convergence come from. Rivals
+  who bring a Unique when they change sides are named too.
+
+- Caches, loans and Commissions can hold Uniques as well. They are not counted in these
+  chances.
+
+- No drop chance has changed.

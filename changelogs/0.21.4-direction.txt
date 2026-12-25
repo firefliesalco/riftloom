@@ -1,0 +1,40 @@
+RIFTLOOM 0.21.4 - DIRECTION
+
+
+FORGE AUTOMATION
+
+- Added Your build's direction to the Automate tab in the Forge. It lists 26 concepts, such
+  as Life, Ward, Area of Effect, Critical Strikes, Minions and each element. Click one to
+  change how much it counts:
+
+    As measured   Counts for exactly what it adds to your build. This is the default.
+    Lean          Counts as a good affix, even where the numbers say little.
+    Focus         Is wanted before nearly everything else.
+    Skip          Is never asked for or counted. Right-click also does this.
+
+- Goals that the Forge plans for your build follow the direction. For each Focus, up to two,
+  the best affix that fits the slot must be on the item before it is finished.
+
+- The filter written for your build follows it as well, and is rewritten when you change it.
+
+- So does everything that compares items: the build power on an item's tooltip, Equip
+  upgrades, Wear upgrades, the upgrade rules in your filter, and "must beat what I wear" in
+  a plan.
+
+- If you skip Ward, no Ward counts as toughness when items are compared, including Ward from
+  Uniques. The same is true for Life.
+
+- The direction is saved with each character. It does not change your hero, and advice for
+  the passive tree does not follow it. Without one, items are judged as before.
+
+- You can now mark any affix in a goal with a star. An item is not finished without it,
+  however many of the other affixes it has.
+
+- A plan tells you when the direction has changed since its goal was planned. Goals you
+  already have are not changed until you plan them again.
+
+
+INTERFACE
+
+- With more than seven tabs, the Forge now lays them out in rows of seven below the title.
+  In a narrow window the rows are shorter, so that the names stay readable.

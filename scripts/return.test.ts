@@ -1,0 +1,14 @@
+/** "Projectiles Return to you": for every projectile skill, do they turn round, keep their speed, arrive and hit on the way? */
+import fs from 'fs'; import { makeItem } from '../src/game/item.ts'; import { BASES } from '../src/data/items.ts'; import { World } from '../src/sim/world.ts'; import { SKILLS } from '../src/data/skills.ts';
+const base = fs.readFileSync('scripts/fixtures/ranger_45.json', 'utf8'); let bad = 0;
+const run = (id: string, sup: string | null) => {
+  const s: any = JSON.parse(base); s.eq = Object.fromEntries(Object.entries(s.eq).filter(([k]) => k === 'weapon')); s.jewels = {}; s.passives = []; s.asc = null; s.ascN = []; s.auras = s.auras.map(() => null); s.skills = { [id]: { lvl: 10, xp: 0, spec: {} } }; s.sup.homecoming = { rank: 5, n: 0 };
+  s.slots.forEach((q: any, i: number) => { q.skill = i ? null : id; q.sup = q.sup.map(() => null); if (!i && sup) q.sup[0] = sup; delete q.splice; delete q.knot; }); s.x.splice = undefined;
+  const mel = SKILLS[id].weapon && SKILLS[id].weapon !== 'bow'; if (mel) { s.eq = { weapon: makeItem(45, 1, undefined, { base: Object.values(BASES).find(b => b.cls === 'sword' || b.cls === 'axe' || b.cls === 'spear')! }) }; } const w: any = new World(s); w.headless = true; const x = w.hero.skills[0]; if (!x) return null; const seen = new Map<any, any>(); let zones = 0, back = 0, home = 0, slow = 0, hits = 0, all = 0; const ph = w.projHit.bind(w); w.projHit = (p: any, m: any) => { if (p.back) hits++; ph(p, m); };
+  for (let i = 0; i < 30 * 14; i++) { w.h.hp = w.hero.life; w.h.mana = w.hero.mana; w.tick(1 / 30); w.fx.length = 0; zones += w.zones.filter((z: any) => z.kind === 'spear').length; const now = new Set(w.projs); for (const p of w.projs) { if (p.foe) continue; const v = Math.hypot(p.vx, p.vy); let q = seen.get(p); if (!q) { all++; seen.set(p, q = { v, back: false }); } if (p.back) { if (!q.back) { q.back = true; back++; } if (v < q.v * .7 && !q.slow) { q.slow = true; slow++; } q.d = Math.hypot(p.x - w.h.x, p.y - w.h.y); } } for (const [p, q] of seen) if (!now.has(p)) { if (q.back && q.d < 2.2) home++; seen.delete(p); } }
+  return { zones, all, back, home, slow, hits, n: x.n.ret || 0, bad: x.bad };
+};
+for (const d of Object.values(SKILLS)) { if (!d.tags.includes('projectile')) continue; const r = run(d.id, 'homecoming'); if (!r) continue; /* arrows from the sky and minions' shots take no such Thread */ const ok = !r.n || r.back > 0 && r.slow === 0 && r.home >= r.back * .6; if (!ok) bad++; console.log((ok ? 'ok   ' : 'FAIL ') + d.id.padEnd(15), d.act.padEnd(8), JSON.stringify(r)); }
+/* what a projectile leaves behind is left with this Thread too: a spear stands where it turned */
+{ for (const sup of [null, 'homecoming']) { const r: any = run('fatespear', sup); if (!r.zones) { bad++; console.log('FAIL no spear is left standing', sup); } } }
+console.log(bad ? `problems ${bad}` : 'returns ok'); process.exit(bad ? 1 : 0);

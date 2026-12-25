@@ -1,0 +1,382 @@
+================================================================================
+RIFTLOOM 0.2.0
+GLASSWROUGHT
+Patch Notes
+================================================================================
+
+"She asked him what he saw in it. He said: everything, but the wrong way round."
+
+
+CONTENTS
+
+  1.  The Glasswrought League
+  2.  Lenses
+  3.  New Convergence: The Glazier
+  4.  New Boss: Vitrine
+  5.  New Skills
+  6.  New Threads
+  7.  New Unique Items
+  8.  New Monsters
+  9.  Skill Balance
+  10. Interface
+  11. Bug Fixes and Other Changes
+
+
+================================================================================
+1. THE GLASSWROUGHT LEAGUE
+================================================================================
+
+- A Kiln now burns in every zone from level 8 onwards, and on every floor of
+  every Rift.
+
+- Coming near a Kiln wakes it. It pours three times. With each pour Cullets
+  climb out of the fire, and with the last one comes something larger.
+
+- When a pour is dead, its glass sets. The glass takes the hue of whichever
+  element killed the most of them:
+
+      Fire kills        Ember glass
+      Cold kills        Rime glass
+      Lightning kills   Storm glass
+      Void kills        Night glass
+      Physical kills    Smoke glass
+
+  What your build kills with decides which glass you find. Minions, Damage over
+  time and spliced skills all count.
+
+- Speed matters. A pour cleared in under 8 seconds gives three times the glass
+  of a slow one. A pour cleared in under 16 seconds gives twice as much.
+
+- Glass drops in larger amounts at higher levels, and 35% more of it drops in
+  Rifts.
+
+- A Kiln that sets in three different hues is called a motley Kiln. In Rifts of
+  a high enough Tier, any Kiln can give up a Molten Omen (20% chance). A motley
+  Kiln does so far more often (60% chance).
+
+- Kilns also leave a crafting Mote, and from level 12 sometimes a Rare or better
+  item suited to your class.
+
+- In a party every member receives their own glass from a Kiln, in the hue the
+  whole party earned.
+
+
+================================================================================
+2. LENSES
+================================================================================
+
+Glass is blown into Lenses. A Lens is mounted on one of your skills and changes
+what that skill does. This is a new page in the Forge, called Glass, which opens
+at level 8. Lenses can be blown from level 10.
+
+THREE POURS
+
+- A Lens is made of three pours of glass, in order. Each hue means something
+  different in each place, which makes 125 different Lenses.
+
+  The first pour is the Spark. It decides when the Lens acts.
+
+      Ember   Hungry      When the skill kills
+      Rime    Measured    Every third use
+      Storm   Keen        On Critical Strikes
+      Night   Answering   When it follows a different skill
+      Smoke   Crowded     When one use hits 4 Enemies at once
+
+  The second pour is the Shape. It decides what the Lens does. Nothing else in
+  the game grants these except the new Threads and Unique Items below.
+
+      Ember   Burning Ray     Focuses a ray on the strongest Enemy near for
+                              2 seconds
+      Rime    Glaze           Glazes Enemies within 3 metres. The glaze bursts
+                              when they die, or 3 seconds later
+      Storm   Looking Glass   Uses the skill again from the far side of its
+                              target
+      Night   Bead            Hangs a bead of night that swallows Enemies, then
+                              bursts
+      Smoke   Pane            Raises a pane of glass that bursts a moment later
+
+  The third pour is the Flaw. No glass is perfect. A worse flaw makes everything
+  else about the Lens stronger.
+
+      Ember   Thirsty   60% increased Mana Cost
+      Rime    Heavy     12% less Attack and Cast Speed
+      Storm   Thin      10% less Damage
+      Night   Timid     25% less Damage to Bosses
+      Smoke   Blunt     60% reduced Critical Strike Chance and -20% to Critical
+                        Strike Multiplier
+
+- Each pour costs 3 glass of its hue.
+
+- A Lens poured three times from the same hue is Pure, and 25% stronger.
+
+CLARITY
+
+- A new Lens is Clouded. More glass of its own hues makes it Clear, Bright,
+  Flawless and finally Starlit. A Starlit Lens is 115% stronger than a Clouded
+  one.
+
+- Lenses grow with the level of whoever looks through them.
+
+MOUNTING
+
+- You can mount one Lens at level 10 and a second at level 40. A third can be
+  found on a Unique Item.
+
+- Mounting, moving and taking down a Lens is free, and can be done at any time.
+
+- Melting a Lens returns half of all the glass that went into it.
+
+- Glass of one hue can be recast into another, three for one.
+
+- "Find the best pour" tries all 125 Lenses on the skill you choose, against
+  your real build, and picks the one with the highest Damage per second. What a
+  Lens does for clearing or safety is still yours to judge.
+
+- Mounted Lenses can be told to clear themselves whenever you have the glass.
+
+
+================================================================================
+3. NEW CONVERGENCE: THE GLAZIER
+================================================================================
+
+- Added a sixth Convergence: The Glazier, Who Made the First Window.
+
+- It is opened with Molten Omens, like the other Convergences. Molten Omens only
+  come from Kilns inside Rifts, never from Rift Bosses.
+
+- The Glazier pours the floor out from under you. Molten glass burns for as long
+  as it glows, then bursts when it sets. Standing still is the one mistake it
+  does not forgive.
+
+- He also raises panes of glass and sends light through them, and is helped by
+  Cullets.
+
+- The Glazier drops three Unique Items that drop nowhere else. See section 7.
+
+- The Glazier leaves no Piece of the Whole. The Whole is still put together from
+  the same five.
+
+
+================================================================================
+4. NEW BOSS: VITRINE
+================================================================================
+
+- Added a new Rift Boss: Vitrine, Blown From a Single Breath. She can guard
+  Rifts from Tier 3.
+
+- Vitrine sets Standing Panes around the field and sends light from herself
+  through every one that is still standing. Break the panes and the light has
+  nowhere left to turn.
+
+- Vitrine drops two Unique Items of her own.
+
+
+================================================================================
+5. NEW SKILLS
+================================================================================
+
+BURNING GLASS   Spell, Area, Fire, Duration. Learned from level 15.
+
+- Hang a great lens in the air for 8 seconds. Its burning point settles on the
+  strongest Enemy near it and grows 30% hotter for every second it stays there,
+  for up to 6 seconds. When that Enemy dies the point moves on, half as hot.
+- Has a skill tree of 37 nodes. It can hang more lenses, stay hot between
+  victims, flare when an Enemy dies, or burn with cold, lightning or void.
+
+SPLINTERBLOW   Attack, Melee, Projectile, Physical. Learned from level 6.
+
+- Strike one Enemy so hard that pieces of the blow come out of its back. Six
+  splinters fly on through everything behind it, and twice as many if it dies.
+- The splinters are Projectiles. Additional Projectiles, Pierce, Chain, Fork and
+  Return all apply to them.
+- Has a skill tree of 39 nodes, which can turn it into a duelist's single blow
+  or a storm of splinters in every direction.
+
+HALO OF PANES   Aura, reserves 30 Spirit. Learned from level 26.
+
+- A Pane of glass forms around you every 2 seconds, up to 4. Each Hit you take
+  breaks one. The Pane takes 12% off that Hit and cuts at whatever struck you
+  for 60 to 150% Damage. Also grants 8 to 20% increased maximum Ward.
+- Has a skill tree of 20 nodes.
+
+
+================================================================================
+6. NEW THREADS
+================================================================================
+
+- Panework (level 16): Every 6th Hit raises a pane of glass that bursts a moment
+  later for 30 to 64% Damage.
+
+- Hoarglaze (level 18): Hits from within 3 metres glaze Enemies within 3 metres.
+  When they die, or 3 seconds later, the glaze bursts for 30 to 70% Damage.
+
+- Bead of Night (level 22): Every third use hangs a bead of night that swallows
+  Enemies, then bursts for 40 to 90% Damage.
+
+- Second Sight (level 28): Critical Strikes use the skill again from the far side
+  of its target for 14 to 32% Damage.
+
+
+================================================================================
+7. NEW UNIQUE ITEMS
+================================================================================
+
+FOUND ANYWHERE
+
+- The Cracked Saint (Body Armour, level 24)
+    Each Hit you take leaves a Crack in you, up to 10. You deal 3-5% more Damage
+      for each. The last one bursts them all for 600% Damage
+    40-70% increased maximum Ward
+    +30-60 to maximum Life
+
+- Vessel of Held Light (Helmet, level 30)
+    When your Ward runs out it shatters for 220-360% Damage and Freezes Enemies
+      within 5 metres, at most every 6 seconds
+    60-90% increased maximum Ward
+    +8-14% to Freeze Chance
+
+- The Turned Glass (Belt, level 34)
+    Every 8-12 seconds of a fight the glass is turned, and all your Cooldowns
+      are ready again
+    8-14% increased Cooldown Recovery Rate
+    +40-70 to maximum Life
+
+- Leadlight (Amulet, level 38)
+    Your Hits deal 7-11% more Damage for each other element that has hit the same
+      Enemy in the last 4 seconds
+    +12-18% to all Elemental Resistances
+    25-40% increased Damage
+
+- The Glazier's Monocle (Amulet, level 52)
+    1 more Lens can be mounted
+    40-70% increased Critical Strike Chance
+    +15-25 to all Attributes
+
+DROPPED BY VITRINE
+
+- Her Unbroken Hand (Gloves)
+    Every third use uses the skill again from the far side of its target for
+      14-22% Damage
+    8-12% increased Attack and Cast Speed
+    +40-80 to maximum Ward
+
+- Crown of Cullet (Helmet)
+    Your Lenses are 7-11% stronger for each different hue among those you have
+      mounted
+    60-90% increased Evasion
+    +10-15% to all Elemental Resistances
+
+DROPPED BY THE GLAZIER
+
+- The Blowpipe (Staff)
+    Your Lenses have no flaws
+    140-190% increased Spell Damage
+    10-16% increased Attack and Cast Speed
+    +1 to Level of Skills
+
+- Heart of the Furnace (Ring)
+    Lenses poured from a single hue are 35-55% stronger
+    40-60% increased Damage
+    +25-35% to Fire Resistance
+
+- The Masterpiece (Greatsword)
+    170-220% increased Weapon Damage
+    Critical Strikes raise a pane of glass that bursts a moment later for 40-65%
+      Damage
+    40-60% increased Critical Strike Chance
+    Every kill tempers your weapon, up to 12 times. Your next Hit on a Rare Enemy
+      or a Boss spends it all and deals 18-26% more Damage for each
+
+
+================================================================================
+8. NEW MONSTERS
+================================================================================
+
+- Cullet: Broken glass that has learned to run. Climbs out of Kilns in numbers.
+  Fast and fragile. Weak to Physical Damage.
+
+- Paneback: Carries the sheet it was cooling on. When it dies, both come apart
+  into three Cullets. Weak to Cold.
+
+- Standing Pane: Set by Vitrine. Does not move. Weak to Physical Damage.
+
+
+================================================================================
+9. SKILL BALANCE
+================================================================================
+
+We measured every skill on equal gear at level 30 and level 60. A handful were
+clearing eight to ten times as fast as those at the bottom. Two of the fastest
+have been brought down a little. Most of the work was in the other direction:
+skills that hold ground, raise the dead or spread through a crowd should be a
+reason to play a build and not a favour you do them.
+
+BROUGHT DOWN
+
+- Blightshot: now deals 58% of Weapon Damage (previously 72%).
+- Thunderstep: now deals 68% of Weapon Damage (previously 82%).
+- Starfall: base Damage is now 23 (previously 26).
+
+MINIONS
+
+- Raise Boneguard: base Damage is now 6.8 (previously 4.2). Base Life is now 62
+  (previously 45).
+- Spirit Choir: base Damage is now 6.2 (previously 4.6). Base Life is now 34
+  (previously 26).
+- Shadepack: base Damage is now 10.5 (previously 8.5). Base Life is now 42
+  (previously 34).
+
+COLD
+
+- Winter's Ring: base Damage is now 18.5 (previously 14.5). Radius is now 4.8
+  metres (previously 4.4).
+- Rimewave: base Damage is now 12.5 (previously 9.5). It now rolls 7 steps
+  (previously 6).
+- Rime Palisade: base Damage is now 21 (previously 15). The wall is now 6.2
+  metres long (previously 5.5).
+
+VOID
+
+- Plague of Locusts: base Damage is now 25 (previously 16). Radius is now 2.1
+  metres (previously 1.8).
+- Event Horizon: base Damage is now 40 (previously 26). Radius is now 3.8 metres
+  (previously 3.6).
+- Gravebloom: base Damage is now 21 (previously 14). It now grows 4 blooms
+  (previously 3). Radius is now 2.9 metres (previously 2.7).
+- Creeping Rot: base Damage is now 19 (previously 13).
+- Soultether: base Damage is now 14 (previously 9). It now sews up to six Enemies
+  together (previously five), within 6 metres (previously 5.5).
+- Soul Seekers: base Damage is now 7.6 (previously 6).
+
+PHYSICAL
+
+- Razor Halo: base Damage is now 4.3 (previously 3.5).
+- Bloodlash: base Damage is now 17 (previously 14).
+- Thornsnare: now deals 135% of Weapon Damage (previously 115%). Radius is now
+  1.7 metres (previously 1.5).
+
+
+================================================================================
+10. INTERFACE
+================================================================================
+
+- The Forge has a new page, Glass, where Lenses are poured, cleared, mounted,
+  melted and recast.
+- Skills that can carry a Lens show it on the Skills page. Clicking it opens the
+  Glass page with that skill chosen.
+- The World panel shows the current league and what it brings.
+- The to-do list tells you when there is glass enough for a Lens, or a Lens with
+  nowhere to go.
+- Kilns have a mark of their own on the minimap.
+- Added a Guide page about Kilns and Lenses.
+- Added a new Deed for putting out Kilns.
+
+
+================================================================================
+11. BUG FIXES AND OTHER CHANGES
+================================================================================
+
+- Omens dropped by ordinary Rift Bosses, on the Long Road and by foretold Rifts
+  are always for one of the five older Convergences.
+- Saves from 0.1.7 carry over. Nothing you own has been changed or removed,
+  apart from the skill balance above.

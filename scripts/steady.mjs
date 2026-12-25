@@ -1,0 +1,36 @@
+// node scripts/steady.mjs : item tiles hold still under the pointer while loot arrives, and catch up once it leaves
+import puppeteer from 'puppeteer-core'; import path from 'path'; import fs from 'fs';
+const b = await puppeteer.launch({ executablePath: 'C:/Program Files/Google/Chrome/Application/chrome.exe', headless: 'new', args: ['--use-angle=d3d11', '--enable-gpu', '--ignore-gpu-blocklist', '--allow-file-access-from-files', '--mute-audio'] });
+let fails = 0; const errs = [];
+const ok = (n, c, x = '') => { if (!c) fails++; console.log(c ? 'ok  ' : 'FAIL', n, x); };
+const zz = t => new Promise(r => setTimeout(r, t));
+const p = await b.newPage(); p.on('pageerror', e => errs.push(e.message));
+await p.setViewport({ width: 1500, height: 900 }); await p.goto('file:///' + path.resolve('index.html').replace(/\\/g, '/')); await zz(600);
+await p.evaluate(save => {
+  window.__noSave = true; const g = window.__loom; document.querySelector('#create')?.remove(); g.start(save); g.w.tick = () => {};
+  const s = g.s, copy = id => ({ ...structuredClone(Object.values(s.eq)[0]), id });
+  while (s.inv.length < 8) s.inv.push(copy('seed' + s.inv.length));
+  let n = 0; window.__add = k => { for (let i = 0; i < k; i++) s.inv.push(copy('new' + n++)); };
+  g.G.open('hero');
+}, JSON.parse(fs.readFileSync('scripts/fixtures/arcanist_45.json', 'utf8'))); await zz(500);
+const tiles = () => p.evaluate(() => document.querySelector('#panel .bag').querySelectorAll('.it').length);
+const held = () => p.evaluate(() => window.__loom.s.inv.length);
+await p.evaluate(() => document.querySelector('#panel .bag').scrollIntoView({ block: 'center' }));
+const box = await (await p.$$('#panel .bag .it'))[2].boundingBox(), x = box.x + box.width / 2, y = box.y + box.height / 2;
+await p.mouse.move(x - 4, y); await p.mouse.move(x, y); await zz(400);
+const n0 = await tiles(), want = await p.evaluate(() => window.__loom.s.inv.slice().reverse()[2].id);
+await p.evaluate(() => window.__add(10)); await zz(700);
+ok('tiles hold still under the pointer', await tiles() === n0, `${n0} -> ${await tiles()}`);
+await p.mouse.click(x, y); await zz(500);
+ok('the click takes the item pointed at', await p.evaluate(id => Object.values(window.__loom.s.eq).some(i => i?.id === id), want), want);
+for (let k = 0; k < 20 && await tiles() !== await held(); k++) await new Promise(r => setTimeout(r, 100)); ok('the bag catches up after a click', await tiles() === await held(), await tiles() + ' tiles, ' + await held() + ' items');
+await p.mouse.move(x - 2, y); await zz(400); await p.evaluate(() => window.__add(3)); await zz(400);
+await p.mouse.move(300, 300); await zz(600);
+ok('and once the pointer leaves', await tiles() === await held(), await tiles() + ' tiles, ' + await held() + ' items');
+await p.mouse.move(x, y); await zz(350);
+const id = await p.evaluate(() => window.__loom.s.inv.slice().reverse()[2].id);
+await p.evaluate(id => { const s = window.__loom.s; s.inv = s.inv.filter(q => q.id !== id); }, id); const left = await held();
+await p.mouse.click(x, y); await zz(400);
+ok('an item already gone cannot be equipped', await held() === left && await p.evaluate(id => !Object.values(window.__loom.s.eq).some(i => i?.id === id), id));
+await b.close(); console.log(errs.length ? 'ERRORS ' + errs[0] : 'no page errors', fails ? fails + ' FAILED' : 'ALL OK');
+process.exit(fails || errs.length ? 1 : 0);

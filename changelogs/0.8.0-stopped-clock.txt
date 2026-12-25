@@ -1,0 +1,448 @@
+================================================================================
+RIFTLOOM 0.8.0
+THE STOPPED CLOCK
+Patch Notes
+================================================================================
+
+"You are late. You have been late twice already, and I was watching both times."
+
+This League is about BUILD DEPTH. Its centre is a machine that you design yourself
+and that turns with whatever your build already does.
+
+
+CONTENTS
+
+  1.  The Stopped Clock League
+  2.  The Movement: A Machine of Your Own
+  3.  Skills That Wind Up
+  4.  New Boss: Master Ansel Verge
+  5.  New Convergence: The Thirteenth Hour
+  6.  New Skills
+  7.  New Threads
+  8.  New Unique Items
+  9.  New Monsters
+  10. The Drowned Fleet Joins the Core Game
+  11. Skill Balance
+  12. Interface
+  13. Bug Fixes and Other Changes
+
+
+================================================================================
+1. THE STOPPED CLOCK LEAGUE
+================================================================================
+
+- A dead clock tower stands in every zone from monster level 22 onwards, with three
+  Minutemen around it.
+
+- Come close, or strike one of them, and the clock starts. Beat everybody before the
+  hour is over.
+
+- Do it with time to spare and the same hour begins again. You are given your Life
+  back. There are more Enemies. And you are there twice: whoever you were the last
+  time walks where you walked, and fights with your main skill for 42% of its Damage.
+
+- A clock can be struck four times. By the last there are four of you:
+    Hour     Time     Enemies                                       Filings
+    First    15 s     8 Minutemen                                   1
+    Second   15 s     Those, 5 more Minutemen and 5 Cuckoos         2
+    Third    17 s     All of those, 4 Magic Minutemen, 4 Cuckoos    3
+    Fourth   20 s     All of those, 3 Magic Minutemen and a         5
+                      Regulator, which is Rare
+  Their Life grows by 20%, 50% and 90% over the first hour.
+
+- If your main skill cannot be used by another, a giant with your face stands in for
+  each of your past selves instead.
+
+- If time runs out in the first hour the clock stops and pays nothing. If it runs out
+  later, half of what you had won is lost.
+
+- You decide how the hero fights the hour: how many times to strike the clock, and
+  how many seconds must have been left over to go on. By default four times, and 3
+  seconds.
+
+- A clock pays:
+    Filings           See above, added up. 40% more in Rifts.
+    Wheels            A 16%, 22%, 30% and 50% chance for the four hours.
+    Crafting Motes    One for each hour.
+    Rare gear         A 13% chance for each hour, made for your class, and four in
+                      ten of those carry an Echo.
+    Thirteenth Strokes  A 35% chance for all four hours, in Rifts of Tier 4 and
+                      above. See section 5.
+
+
+================================================================================
+2. THE MOVEMENT: A MACHINE OF YOUR OWN
+================================================================================
+
+- Wheels fit into a Movement of your own. Look under Skills. It holds 2 Wheels at
+  level 22, 3 at level 35, 4 at level 55 and 5 at level 75.
+
+- How it runs: one CAUSE pushes the first Wheel by a tooth. When a Wheel has gone all
+  the way round it does its WORK and pushes the next Wheel by two teeth.
+
+- The more pushes a full turn takes, counted all the way from the Cause, the more
+  power that Wheel has. A small first Wheel ticks all the time. A big last one comes
+  round once in a while, and you will notice.
+
+
+THE TEN CAUSES (choose one, change it whenever you like)
+
+  The Hand          Every skill you use pushes a tooth
+  The Pendulum      Every second of a fight pushes a tooth
+  The Reaper        Every kill pushes a tooth, a Rare Enemy or a Boss five
+  The Needle        Critical Strikes push a tooth, up to four a second
+  The Bruise        Every Hit that reaches you pushes two teeth
+  The Slip          Every Hit you evade or Block pushes two teeth
+  The Stride        Every 2 metres you move push a tooth
+  The Rust          Every second, each Enemy near you with an Ailment pushes a
+                    tooth, up to four
+  The Workshop      Hits by your Minions and Totems push a tooth, up to four a second
+  The Long Wait     A skill with a Cooldown pushes a tooth for each second of that
+                    Cooldown when you use it
+
+- Causes that come often give each tooth less power, and rare ones give it more.
+
+
+THE FOURTEEN WHEELS
+
+  Hammer            A hammer falls on the strongest Enemy near
+  Chime             A chime rings out within 6 metres
+  Mainspring        10 blades fly out
+  Weights           Five weights drop among Enemies
+  Escapement        Lightning leaps through 6 Enemies
+  Repeater          Your main skill is used once more
+  Automaton         A brass giant works for you for 8 seconds
+  Balance           18% increased Attack and Cast Speed for a time
+  Overdrive         24% more Damage for a time
+  Winding Key       Takes time off all of your Cooldowns
+  Water Clock       Restores Life, Mana and Ward
+  Stopwork          Enemies within 7 metres stand still
+  Casing            25% less Damage taken for a time
+  Idler             Nothing by itself. The Wheel after it has 45% more power
+
+
+TEETH
+
+- Wheels are found with 4 to 14 teeth and can be filed to anything from 3 to 20.
+
+- Neighbours whose numbers of teeth share no divisor have a HUNTING TOOTH: the second
+  of them has 20% more power. 7 and 9 do. 6 and 9 do not.
+
+- A Wheel whose teeth are a multiple of the one before it goes IN STEP with it, and
+  comes round 30% sooner. 7 and 14 are.
+
+- So every pair can be tuned for strength or for speed, and changing one Wheel
+  changes both of its neighbours.
+
+
+METAL AND JEWELS
+
+  Brass, Silver, Gold    Silver has 45% more power than Brass, and Gold 100% more
+  Ruby                   25% more power
+  Sapphire               Goes round 2 teeth sooner
+  Emerald                22% chance to do its work twice
+  Diamond                Pushes the next Wheel one tooth further
+  Black Opal             Makes the Wheel before it do its work again. Only the
+                         Thirteenth Hour has these.
+
+
+THE BENCH (all of it paid for with Filings)
+
+  File off a tooth, or cut one more                 2
+  Set a jewel of your choice                        14
+  Cut the Wheel anew: choose one of three works     8
+  Cast it in Silver                                 12
+  Cast it in Gold                                   36
+  Melt a Wheel you do not use                       gives Filings back
+
+- Nothing here is left to chance. The three works on offer stay the same until you
+  take one.
+
+
+================================================================================
+3. SKILLS THAT WIND UP
+================================================================================
+
+- Skills with a Cooldown had one way to be played: as soon as they were ready. They
+  now have two.
+
+- A skill with a Cooldown WINDS UP while it is ready and has not been used. It gains
+  up to 40% more Damage over 8 seconds, and all of it goes into the next use.
+
+- Added a condition to Tactics, "Wound up (Cooldown skills)". Tell a skill to wait for
+  100% and it opens on every Boss at full strength. Tell it nothing and it behaves as
+  it always has.
+
+- The Overwound Thread and the Winding Gloves build on this. So does Cooldown Recovery
+  Rate: the sooner a skill is ready, the sooner it starts to wind up.
+
+
+================================================================================
+4. NEW BOSS: MASTER ANSEL VERGE
+================================================================================
+
+- Master Ansel Verge, Who Is Never Late, holds Rifts from Tier 11 upwards.
+
+- Clock Hands: the long hand strikes twelve times, once for each hour, all the way
+  round him. In his later phases it goes round further, and a short and heavy hand
+  comes the other way to meet it. Walk with it, or behind it.
+
+- Recall: everywhere you stood in the last four seconds is struck, in the order in
+  which you stood there. In his later phases he does it twice.
+
+- Twelve Strikes: the numbers of a dial go off around you one after another, and then
+  its middle. Some of the numbers never sound, and those are the way out.
+
+- He leaves two Uniques that nobody else has. See section 8.
+
+
+================================================================================
+5. NEW CONVERGENCE: THE THIRTEENTH HOUR
+================================================================================
+
+- Four Thirteenth Strokes open it. They come from clocks in Rifts that were beaten
+  four times over.
+
+- It has the clock hands, the recall and the strikes of Master Verge, follows them
+  with a nova, and has far more Life than he does.
+
+- The first time you beat it, it leaves a Golden Wheel of thirteen teeth set in Black
+  Opal. After that there is a 30% chance for another each time.
+
+- It leaves three Uniques that nobody else has. See section 8.
+
+
+================================================================================
+6. NEW SKILLS
+================================================================================
+
+PENDULUM (Spell, Area, Physical; level 9)
+  A great blade comes down out of nowhere and swings back and forth through the crowd,
+  four times.
+  - 34 passives in its tree. Among them:
+    - Perpetual Motion: one more swing for each point, 7% less Damage.
+    - Unwound: 6 more swings, 26% less Damage.
+    - The Last Stroke: the last swing deals 22% more Damage for each point.
+    - Midnight: the last swing deals 160% more Damage, one swing less.
+    - Crosswise: every second swing goes crosswise, 12% less Damage.
+    - Twin Clock: a second blade, 36% less Damage.
+    - White-Hot Blade, Frozen Bob, Shadow of the Bob: turns all of its Damage into
+      Fire, Cold or Void.
+
+SECOND HAND (Attack, Melee, Area, Lightning; level 35)
+  A blade of light as long as a spear sweeps half the dial before you, tick by tick,
+  and strikes everything it passes at each tick. 75% of its Physical Damage is
+  Converted to Lightning.
+  - 34 passives in its tree. Among them:
+    - Full Dial: goes 5 hours further round the dial, 10% less Damage.
+    - Minute Hand: a second hand that sweeps the other way, 30% less Damage.
+    - Tip of the Hand: the outer third deals 25% more Damage for each point.
+    - Close to the Pin: gives up some of that for 18% more Damage everywhere.
+    - Red-Hot Hand, Frozen Hand, Iron Hand: turns its Lightning into Fire, Cold or
+      Physical Damage.
+
+- The last passive of both trees, Toothed Edge and Toothed Hand, makes each use push
+  your Movement one tooth further, whatever its Cause is.
+
+METRONOME (Aura; level 29; 35 Spirit)
+  Every 2 seconds a beat falls. The first skill you use after it deals 38-64% more
+  Damage. 3-6% increased Attack and Cast Speed.
+  - 20 passives in its tree.
+  - Made for slow and heavy skills. A build that attacks six times a second will find
+    that most of its attacks are off the beat.
+
+
+================================================================================
+7. NEW THREADS
+================================================================================
+
+  Overwound      Winds up twice as fast while it waits, and for 15% more Damage.
+  (level 18)     5-20% increased Damage.
+  Long Count     Every fifth use deals 90-160% more Damage. 4-16% increased Damage.
+  (level 16)
+  Slow Hand      20-34% more Damage. 11-16% reduced Attack and Cast Speed.
+  (level 11)
+  Gearing        Each use pushes your Movement 1 tooth further. 8-24% increased
+  (level 20)     Damage.
+
+
+================================================================================
+8. NEW UNIQUE ITEMS
+================================================================================
+
+FOUND ANYWHERE
+
+  The Stopwatch (Ring, level 34)
+    Every 7-11 seconds of a fight, everyone within 8 metres of you stands still for
+    1.5 seconds
+    14-22% increased Damage
+    4-7% increased Attack and Cast Speed
+
+  Locket of an Hour Ago (Amulet, level 40)
+    A Hit that would kill you puts you back where you were 4 seconds ago, with the
+    Life you had then, at most once every 40-60 seconds
+    +40-60 to maximum Life
+    12-20% increased Life Recovery Rate
+
+  Winding Gloves (Gloves, level 36)
+    Skills with a Cooldown can wind up for 35-60% more Damage than usual while they
+    wait
+    6-10% increased Cooldown Recovery Rate
+    50-80% increased maximum Ward
+
+  The Sixth Wheel (Belt, level 44)
+    1 more Wheel fits into your Movement
+    +15-25 to all Attributes
+    6-9% increased maximum Life
+
+  Loose Tooth (Ring, level 38)
+    22-34% chance for the Cause of your Movement to push twice as far
+    14-22% increased Damage
+    +30-50 to maximum Life
+
+  Tick and Tock (Boots, level 30)
+    Every second skill you use deals 45-65% more Damage, and every other one 15% less
+    16-24% increased Movement Speed
+    12-20% increased maximum Mana
+
+  One More Hour (Body Armour, level 46)
+    You deal 4-6% more Damage for each 5 seconds that a fight has lasted, up to 8
+    times
+    80-120% increased maximum Ward
+    6-9% increased maximum Life
+
+
+LEFT BY MASTER ANSEL VERGE
+
+  Verge's Escapement (Staff, level 56)
+    90-130% increased Damage
+    Wheels of your Movement have a 25-40% chance to do their work again
+    8-14% increased Attack and Cast Speed
+
+  A Spare Moment (Ring, level 54)
+    When the last Wheel of your Movement has gone round, the next skill you use
+    happens 2 more times, for 65% Damage
+    16-26% increased Damage
+    8-12% increased Cooldown Recovery Rate
+
+
+LEFT BY THE THIRTEENTH HOUR
+
+  Thirteen (Amulet, level 70)
+    Every thirteenth skill you use strikes for a further 900-1400% Damage around its
+    target
+    6-10% increased Attack and Cast Speed
+    +30-45% to Critical Strike Multiplier
+
+  Borrowed Time (Body Armour, level 71)
+    Your Cooldowns are over in half the time. Using a skill with a Cooldown costs
+    2.5-4% of your Life
+    10-15% increased maximum Life
+    90-130% increased Evasion
+
+  The Last Hour (Boots, level 69)
+    When your Life falls below 35%, everyone but you stands still for 3 seconds, at
+    most once every 30-45 seconds
+    22-30% increased Movement Speed
+    +50-80 to maximum Life
+
+
+================================================================================
+9. NEW MONSTERS
+================================================================================
+
+  Minuteman      Exactly on time. Every time. Carries the hand of a clock as a spear.
+  Cuckoo         Flies straight at you. It only knows one word.
+  Regulator      Slow, brass, and very hard to argue with.
+
+
+================================================================================
+10. THE DROWNED FLEET JOINS THE CORE GAME
+================================================================================
+
+- Wrecks no longer lie in every zone. They now appear in 10% of Rifts, and more often
+  if you build towards them.
+
+- Coral, Spores, Salt, the six Crews, Voyages, Captain Merrow Vane and The Queen
+  Under the Keel are unchanged.
+
+- Added a branch to the Rift Chart for wrecks:
+    Driftwood            30% more chance for a wreck
+    Low Tide             30% more chance for a wreck
+    Chartmakers          Torn Sea Charts are 40% more likely
+    The Whole Fleet      40% more chance for a wreck, and Torn Sea Charts are 70%
+                         more likely
+
+- Added a new Calling, The Salvor. A wreck lies in every Rift, and with rank a second
+  one. Torn Sea Charts become more likely as well.
+
+
+================================================================================
+11. SKILL BALANCE
+================================================================================
+
+- All figures are the base Damage of the skill.
+
+- The skills at the top have been the same for two Leagues, and most of them were
+  things you swing as fast as you can. They come down a little. Skills that burn,
+  last, march or wait go up.
+
+WEAKER
+
+  Blightshot         0.26 to 0.23
+  Cinderhew          1.25 to 1.1
+  Barrow Colossus    9.8 to 8.8
+  Earthsplitter      1.55 to 1.4
+  Ghost Ship         23 to 21
+  Galeshot           0.6 to 0.55
+  Starfall           11 to 10.1
+  Rend Arc           2.2 to 2.08
+
+STRONGER
+
+  Ashserpent         14 to 19.6
+  Oathcry            11 to 14.3
+  Plague of Locusts  40 to 50
+  Rimewave           18.3 to 22.9
+  Spirit Choir       9.7 to 12.1
+  Burning Glass      25 to 31
+  Millstone          16.7 to 20
+  Black Sun          39 to 45
+  Thunderhead        10 to 11.5
+  Kindlebrand        16.8 to 19.2
+  Raise Boneguard    17.9 to 20
+  Grand Finale       18.8 to 21.1
+  Splinterblow       2.3 to 2.53
+  Thornsnare         2.59 to 2.85
+
+- Every skill with a Cooldown also gains from winding up. See section 3.
+
+
+================================================================================
+12. INTERFACE
+================================================================================
+
+- Added the Movement page under Skills. Your Wheels are drawn with as many teeth as
+  they really have, and they turn as they turn in the fight. Each shows what it does
+  now, how often to expect it, and how it meshes with the one before.
+
+- When a Wheel does its work it is seen turning above your hero, in its own metal.
+
+- The time left in an hour is drawn as a ring around the clock. It turns red in the
+  last quarter.
+
+- You are reminded when there is room for a Wheel you own.
+
+- Added Clocks and Movements, and Winding up, to the Guide.
+
+
+================================================================================
+13. BUG FIXES AND OTHER CHANGES
+================================================================================
+
+- Clock towers, their hands and pendulums, and the great blade of the Pendulum skill
+  are real models and move as you would expect.
+
+- New sounds for clocks, chimes, Wheels and swinging blades.
+
+- Clocks work in a party. Everybody is paid for the hours that were beaten.

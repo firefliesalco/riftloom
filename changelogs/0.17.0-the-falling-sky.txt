@@ -1,0 +1,424 @@
+================================================================================
+RIFTLOOM 0.17.0
+THE FALLING SKY
+Patch Notes
+================================================================================
+
+"Do not look up. Look where it is going to land."
+
+This League is about BUILD DEPTH. It adds a sky that you put together from the stars you
+catch: the shape in which they touch decides what they do, and their colour decides when.
+
+
+CONTENTS
+
+  1.  The Falling Sky League
+  2.  New System: Your Own Sky
+  3.  All Thirteen Figures
+  4.  Hanging Stars Without Effort
+  5.  New Boss: Ursel Vane, the Last Astronomer
+  6.  New Convergence: What Was There First
+  7.  New Skills
+  8.  New Threads
+  9.  New Unique Items
+  10. New Monsters
+  11. The Long Table Joins the Core Game
+  12. Balance: Slow Work Pays Off
+  13. Skill Balance
+  14. Rules, Interface and Other Changes
+
+
+================================================================================
+1. THE FALLING SKY LEAGUE
+================================================================================
+
+- The stars are coming down. In every zone from monster level 36 onwards, there is a place
+  where five of them fall, one after another. Snuffers and Gloams wait there to put them
+  out.
+
+- Each star marks the spot where it will land, and takes 2.3 seconds to get there. Your hero
+  runs to it. If they stand within 1.7 metres when it lands, the star is caught. If not, it
+  bursts.
+
+- Every star you catch makes the next one more likely to be of a higher Magnitude. If you
+  have caught the first four, the fifth is also far more likely to be a Wandering Star.
+
+- The more of the five you catch, the more loot comes down with them.
+
+- In a party, everyone can stand beneath a star, and everyone near gets one of their own.
+
+
+================================================================================
+2. NEW SYSTEM: YOUR OWN SKY
+================================================================================
+
+- The stars you catch are hung in a sky of your own, at Passives > Sky. It is a map of 37
+  places. At level 36 it holds six stars, and one more for every eight levels, up to twelve.
+
+- Three or more stars that touch form a FIGURE, if their shape is one of thirteen. It can be
+  turned any way you like. The SHAPE decides WHAT the Figure does. The COLOUR of most of its
+  stars decides WHEN: each colour fills up from something else that you do.
+
+- When a Figure is full it lights up over your head, does what it does, and starts again.
+
+- Every shape works with every colour, so there are 65 different Figures to build around.
+
+- The five colours:
+
+      Red      Fills when Enemies fall: 14 of them. A Rare Enemy counts as 5, and so does
+               every 5% of a Boss's Life
+      Blue     Fills when you move: 20 metres
+      Gold     Fills with Critical Strikes: 14 of them, 5 a second at most
+      Violet   Fills when you use a different skill than the last time: 7 times
+      White    Fills when Enemies strike at you: 5 times, Hit or miss
+
+- WANDERING STARS count as whatever colour the rest of their Figure has.
+
+- The star in the middle of the sky is THE POLE. A Figure that stands on it is 25% stronger.
+
+- A Figure whose stars are all of one colour is 20% stronger. The second Figure of the same
+  shape is only half as strong.
+
+- Stars have three Magnitudes: Faint, Clear and Bright. A Faint star gives 60% of its share
+  of a Figure, a Clear one 80%, and a Bright one all of it. Three alike can be fused into
+  one of the next Magnitude.
+
+- "A second's Damage" is the most Damage your own skills do to a single Enemy in a second,
+  measured all the time. So Figures grow with your build, whatever it is.
+
+
+================================================================================
+3. ALL THIRTEEN FIGURES
+================================================================================
+
+- The numbers are for Bright stars of mixed colour, away from the Pole.
+
+  THE ARROW  (3 stars)
+      * * *
+    A star flies through everything in its way to the strongest Enemy near you, for 20% of a
+      second's Damage
+
+  THE SICKLE  (3 stars)
+      * *
+         *
+    Everyone within 5 metres of you takes 18% of a second's Damage
+
+  THE CUP  (3 stars)
+      * *
+       *
+    You recover 6% of your Life and of your Ward
+
+  THE SPEAR  (4 stars)
+      * * * *
+    You deal 16% more Damage for 2.5 seconds
+
+  THE SERPENT  (4 stars)
+      * *
+         * *
+    Leaps six times from Enemy to Enemy, for 9% of a second's Damage each time
+
+  THE HOOK  (4 stars)
+      * * *
+           *
+    Drags everyone within 8 metres of your target to it, for 23% of a second's Damage
+
+  THE RIVER  (4 stars)
+      * * *
+       *
+    Enemies within 8 metres of you are Chilled, and take 9% more Damage from you for 4
+      seconds
+
+  THE SHIELD  (4 stars)
+       *
+      * *
+       *
+    For 4 seconds you take 20% less Damage from Hits, and whoever strikes at you takes 25%
+      of a second's Damage
+
+  THE CROW  (4 stars)
+      *
+       * *
+      *
+    A crow made of stars stays with you for 5 seconds and strikes the strongest Enemy twice
+      a second, for 7% of a second's Damage
+
+  THE BOW  (4 stars)
+      *   *
+       * *
+    The last three skills that you used go off again, for 90% Damage
+
+  THE MOUNTAIN  (6 stars)
+      * * *
+       * *
+        *
+    Comes down on your target. Everyone within 5 metres takes 44% of a second's Damage
+
+  THE CROWN  (6 stars)
+       * *
+      *   *
+       * *
+    For 5 seconds you deal 16% more Damage, and your other Figures fill twice as fast
+
+  THE SUN  (7 stars)
+       * *
+      * * *
+       * *
+    A small sun stands over you for 6 seconds. Every second everyone within 7 metres takes
+      14% of a second's Damage
+
+
+================================================================================
+4. HANGING STARS WITHOUT EFFORT
+================================================================================
+
+- ARRANGE FOR ME finds the best sky that can be made from your stars. It knows how often
+  your build really fills each colour, because the game measures that while you play, and
+  shows it next to each colour.
+
+- KEEP ARRANGING does the same whenever you catch a star. It is on to begin with, and turns
+  itself off as soon as you move a star yourself.
+
+- You can store 40 stars. If you catch one more, three dull ones are melted together to make
+  room.
+
+- The rings below the name of the zone show how full each of your Figures is.
+
+
+================================================================================
+5. NEW BOSS: URSEL VANE, THE LAST ASTRONOMER
+================================================================================
+
+- She counted them every night, and now she has to subtract. She can be met in Rifts from
+  Tier 21.
+
+- ORRERY: three planets go round her, each at its own distance and its own pace, and one of
+  them goes the other way.
+
+- RECKON: she works out where you are going to be, and that is where the stars come down.
+
+
+================================================================================
+6. NEW CONVERGENCE: WHAT WAS THERE FIRST
+================================================================================
+
+- If you catch all five stars, there is a 22% chance that a BLACK STAR comes down after
+  them. Four Black Stars open the way to the dark that was there before the stars.
+
+- CONSTELLATION: points of light appear around you, and then the lines between them burn.
+
+- BLACKOUT: everything goes out, except three small lights. Stand in one of them.
+
+- It also turns the Orrery, and reckons where you will be.
+
+
+================================================================================
+7. NEW SKILLS
+================================================================================
+
+PERIHELION  (level 35, spell, area, fire, duration)
+  Send a Comet round an Enemy on a long, narrow path. Far out it is slow. Close by it is
+  very fast, and Hits up to twice as hard. Each time it comes back it goes round the
+  strongest Enemy there. Up to 3 fly at once, for 7 seconds.
+    65 base Damage, 0.75s to use, 12 Mana, 6% Critical Strike Chance
+
+EBB AND FLOOD  (level 26, attack, melee, area, cold)
+  The first use is the Ebb, and draws everyone within 5 metres to you. The second is the
+  Flood, and throws them all back for 60% more Damage.
+    1.5 base Damage, 0.7s to use, 8 Mana, 0% Critical Strike Chance
+
+SYZYGY  (level 41, aura, spell)
+  Three of anything in a row, and people start to pray.
+    Enemies that stand in one line with you and another Enemy take 18–28% more Damage
+    14–26% increased Critical Strike Chance
+    4–8% increased Movement Speed
+    Reserves 35 Spirit
+
+- The comets of Perihelion fly as real ones do: slow when far away, fastest where they are
+  closest. A comet Hits up to 2.4 times as hard close by as it does far out.
+
+- Ebb and Flood Converts 70% of Physical Damage to Cold.
+
+- Perihelion and Ebb and Flood have a tree of 34 nodes each, and Syzygy one of 20.
+
+
+================================================================================
+8. NEW THREADS
+================================================================================
+
+GUIDING STAR  (level 18, 114% cost)
+    Each use fills your Figures by 3–5%
+    4–14% increased Damage
+
+CONJUNCTION  (level 26, 116% cost)
+    24–36% more Damage for 3 seconds after one of your Figures has lit up
+    4–14% increased Damage
+
+PARALLAX  (level 32, 116% cost)
+    26–40% more Damage to an Enemy that you Hit from another side than the last time
+    4–14% increased Damage
+
+RED SHIFT  (level 37, 116% cost)
+    22–34% more Damage to Enemies that are moving
+    4–14% increased Damage
+
+
+================================================================================
+9. NEW UNIQUE ITEMS
+================================================================================
+
+- Empty Space and Eyes Adjusted are for those who would rather keep their sky dark. A sky
+  with no stars in it is now a build of its own.
+
+FOUND ANYWHERE
+
+CROWN OF THE MILKY WAY  (helm, level 60)
+    3 more stars can hang in your sky
+    60–90% increased maximum Ward
+    +30–50 to maximum Mana
+
+THE POLE STAR  (amulet, level 58)
+    The Figure on the Pole is filled by every colour at once
+    12–20% increased Damage
+    +6–10% to all Elemental Resistances
+
+THREE WISHES  (ring, level 48)
+    You deal 4–6% more Damage for each Figure that has lit up in the last 5 seconds, up to 4
+    +30–50 to maximum Life
+    14–24% increased Critical Strike Chance
+
+BAREFOOT ON THE ROOF  (boots, level 46)
+    Every metre that you walk fills all of your Figures by 0.5–1%
+    20–28% increased Movement Speed
+    50–80% increased Evasion
+
+THE LAMPLIGHTER'S GLOVES  (gloves, level 44)
+    The first Hit on an Enemy lights it up for 4 seconds, in which it takes 24–36% more
+      Damage from you. Then it has to go dark for 2 seconds
+    40–70% increased maximum Ward
+    4–7% increased Attack and Cast Speed
+
+THE LONG TELESCOPE  (staff, level 52)
+    3–5% more Damage for each metre beyond 4 between you and the Enemy, up to 8 metres
+    110–150% increased Spell Damage
+    30–50% increased Critical Strike Chance
+
+POLAR NIGHT  (bow, level 54)
+    Every 6–9 seconds the emptiest of your Figures is filled to the brim
+    120–160% increased Weapon Damage
+    8–14% increased Attack Speed (local)
+
+ONLY FROM URSEL VANE
+
+RETROGRADE  (ring, level 67)
+    A Figure that lights up has a 25–40% chance to light up once more a second later
+    +30–50 to maximum Mana
+    14–24% increased Damage
+
+ROBE OF THE FIXED STARS  (body, level 67)
+    You take 1.5–2.4% less Damage from Hits for each star in your sky
+    100–140% increased maximum Ward
+    +40–60 to maximum Life
+
+ONLY FROM WHAT WAS THERE FIRST
+
+EYES ADJUSTED  (helm, level 79)
+    7–10% more Damage for each second in which none of your Figures has lit up, up to 6
+    100–140% increased Evasion
+    +18–28% to Critical Strike Multiplier
+
+EMPTY SPACE  (axe, level 79)
+    5–7% more Damage for each star that your sky could hold and does not
+    170–230% increased Weapon Damage
+    Penetrates 6–10% Resistances
+
+A BLANKET OF NIGHT  (shield, level 78)
+    A Hit that would kill you leaves you at 40–60% of your Life, and all of your Figures
+      light up. It can happen once a minute
+    120–160% increased Armour
+    +60–90 to maximum Life
+
+
+================================================================================
+10. NEW MONSTERS
+================================================================================
+
+  Snuffer        It puts out lights. It has started with the large ones.
+  Gloam          A piece of the dark between two stars. It misses the rest.
+
+
+================================================================================
+11. THE LONG TABLE JOINS THE CORE GAME
+================================================================================
+
+- Guests no longer travel through every zone. They now travel through 10% of Rifts.
+
+- Dinners, Seals, the Verdict and the Toastmaster stay as they were.
+
+- New branch on the RIFT CHART:
+
+      A Known Road         30% more chance for a Guest
+      One More for Dinner  30% more chance for a Guest
+      Walls Have Ears      Guests tell you 40% more Secrets
+      The Butler's Notebook 40% more chance for a Guest, and 40% more Secrets
+
+- New Calling, THE BUTLER: one of the twelve Guests travels through every Rift, and with
+  rank a second one. Its ranks also make Guests tell you more Secrets.
+
+
+================================================================================
+12. BALANCE: SLOW WORK PAYS OFF
+================================================================================
+
+- Minion skills, and skills with the Damage over Time tag, were strong early and fell behind
+  later. They now deal 1.5% more Damage for each of your levels past 40, up to 45% at level
+  70.
+
+- Several other skills that burn, orbit or linger go up as well, while the great slams and
+  the strongest starting skills come down.
+
+
+================================================================================
+13. SKILL BALANCE
+================================================================================
+
+- Raised, base Damage:
+
+      Soul Seekers         12.8 to 14.3  (+12%)
+      Event Horizon        80 to 88  (+10%)
+      Creeping Rot         44 to 49  (+11%)
+      Kindlebrand          17.9 to 19.3  (+8%)
+      Soultether           34 to 41  (+21%)
+      Riftprism            6.3 to 7.2  (+14%)
+      Ashserpent           21.6 to 28  (+30%)
+      Grim Reaping         2.89 to 3.18  (+10%)
+      Hoarsphere           5 to 5.5  (+10%)
+      Blacktide            114 to 120  (+5%)
+      Marionette           32 to 34  (+6%)
+      Slagfall             16.1 to 18.5  (+15%)
+      Mosaic               29 to 32  (+10%)
+      Moth Lantern         15.3 to 17.1  (+12%)
+      Black Sun            45 to 50  (+11%)
+
+- Lowered, base Damage:
+
+      Emberlance           12.3 to 11.3  (-8%)
+      Blightshot           0.16 to 0.15  (-6%)
+      Earthsplitter        1.4 to 1.23  (-12%)
+      Thunderstrike        2.38 to 2.21  (-7%)
+      Thornsnare           2.56 to 2.36  (-8%)
+      Plague of Locusts    52 to 47  (-10%)
+      Cinderhew            1.23 to 1.13  (-8%)
+      Poisoned Chalice     24 to 22  (-8%)
+      Bloodletting         1.26 to 1.11  (-12%)
+      Upheaval             0.77 to 0.72  (-6%)
+      Phalanx              1.66 to 1.49  (-10%)
+
+
+================================================================================
+14. RULES, INTERFACE AND OTHER CHANGES
+================================================================================
+
+- Passives has a new button, Sky, from level 36 onwards.
+
+- The Guide has new entries on Falling Stars, Figures, and how Minions and Damage over Time
+  grow late in the game.

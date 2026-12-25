@@ -1,0 +1,41 @@
+================================================================================
+RIFTLOOM 0.21.3
+TEN HUNDRED DEAD
+Patch Notes
+================================================================================
+
+
+A NEW MYTHIC
+
+- Added a new Mythic Belt: Ten Hundred Dead.
+
+    Your Rampage is always at 1000
+    (12-18)% increased maximum Life
+    +(15-20)% to all Elemental Resistances
+    Two modifiers from the list below, drawn when it drops. About 5% of them have three.
+
+      (2-3)% more Damage per 100 Rampage, up to 1000
+      (1-1.6)% more Attack and Cast Speed per 100 Rampage, up to 1000
+      +(5-8)% to Critical Strike Multiplier per 100 Rampage, up to 1000
+      (3-4.5)% increased Area of Effect per 100 Rampage, up to 1000
+      Penetrates (1.5-2.2)% Resistances per 100 Rampage, up to 1000
+      (1-1.6)% less Damage Taken per 100 Rampage, up to 1000
+
+- It is only found on The Unburied Host, the Convergence that Grave Omens open. The chance
+  is 4%, and 0.5% more for each time you have beaten the Host before, up to 10%.
+
+- Splinters of Myth cannot call it. Once you have salvaged one, the Ledger can make it
+  again like any other Mythic. The Ledger prefers a copy with three modifiers.
+
+- Your Rampage falls back to nothing when you take the Belt off.
+
+
+RAMPAGE
+
+- Bonuses per 10 Rampage kills count up to 100 kills, as they always have. Their text now
+  says so. With Ten Hundred Dead they are always at their highest.
+
+
+INTERFACE
+
+- The card of a Convergence shows the chance for a Mythic that only it carries.

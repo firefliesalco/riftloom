@@ -1,0 +1,447 @@
+================================================================================
+RIFTLOOM 0.21.0
+THE FINAL DRAFT
+Patch Notes
+================================================================================
+
+"You have read everything there is to read. Now write something."
+
+This League is about CRAFTING DEPTH. A Pen is writing on the world. Strike out its Words,
+put them together in your own way, and write them on what you wear. Whatever it says there
+comes true.
+
+
+CONTENTS
+
+  1.  The Final Draft League
+  2.  New Interaction: Write It Yourself
+  3.  The Words: When
+  4.  The Words: Who
+  5.  The Words: What
+  6.  Punctuation and Clarity
+  7.  Writing Without Effort
+  8.  New Boss: Ottoline Quill, the Editor
+  9.  New Convergence: The Full Stop
+  10. New Skills
+  11. New Threads
+  12. New Unique Items
+  13. New Monsters
+  14. The Dealer Joins the Core Game
+  15. Crafting: Second Drafts
+  16. Skill Balance
+  17. Rules, Interface and Other Changes
+  18. Bug Fixes
+
+
+================================================================================
+1. THE FINAL DRAFT LEAGUE
+================================================================================
+
+- In every zone from monster level 28 onwards a PEN is writing on the ground. It writes
+  three Words, one after another, each in a place of its own, and letters rise from the wet
+  ink. A longer Word has more of them.
+
+- Beat all the letters of a Word before the full stop, and the Word is STRUCK OUT. It is
+  yours, together with some LEAD.
+
+- The Pen writes on after 11 seconds, whether you are done or not. After the third Word you
+  have 14 seconds until the full stop. Whatever still stands there then comes true, and
+  falls on your head.
+
+- Strike out all three, and there is a 12% chance that the Pen loses a PUNCTUATION MARK. The
+  first one is certain, once you have won nine Words.
+
+
+================================================================================
+2. NEW INTERACTION: WRITE IT YOURSELF
+================================================================================
+
+- There are 12 WHENS, 9 WHOS and 10 WHATS. One of each makes a LINE, and that makes 1,080 of
+  them, before punctuation. For example:
+
+      “When you land a Critical Strike, every Enemy near you burns.”
+      “When you are Hit, you pay for it.”
+      “When nothing has Hit you for 4 seconds, your Minions grow.”
+
+- You write a Line on an item that you wear, at Forge > Lines, for 10 Lead. Any item will
+  do, Uniques as well, and even a corrupted one. It takes up no affix. You can cross it out
+  or write over it at any time.
+
+- WHATEVER IT SAYS COMES TRUE, again and again while you fight.
+
+- Three Lines are heard, counted from the weapon downwards. If two of them share a When or a
+  What, the later one is a quarter weaker, so it pays to have something different to say.
+
+- A When that seldom comes about makes the Line stronger. A Who that means many people
+  shares its strength between them.
+
+- Nothing you write counts unless your build makes it happen. A hero who is never Hit has no
+  use for “When you are Hit”, and one who never stands still should not write about it.
+
+
+================================================================================
+3. THE WORDS: WHEN
+================================================================================
+
+- Next to each is how long it takes at least until the same Line can come true again.
+
+      When you land a Critical Strike, ...                 2.5 s
+      When you kill an Enemy, ...                          1.5 s
+      When you are Hit, ...                                2 s
+      When you have walked 10 metres, ...                  1.5 s
+      When you have stood still for 2 seconds, ...         3 s
+      When you evade or block a Hit, ...                   2 s
+      When the Poise of an Enemy is Broken, ...            2 s
+      When you Hit an Enemy that has an Ailment, ...       2.8 s
+      When you fall below half your Life, ...              7 s
+      When you have used eight skills, ...                 2.4 s
+      When you use a skill that has a Cooldown, ...        2.5 s
+      When nothing has Hit you for 4 seconds, ...          4 s
+
+
+================================================================================
+4. THE WORDS: WHO
+================================================================================
+
+- Six of them mean Enemies, two mean friends, and the last one means everybody.
+
+      the Enemy you Hit last
+      every Enemy near you
+      the strongest Enemy near you
+      three Enemies around you
+      whoever is furthest away
+      whoever is closest to death
+      you
+      your Minions
+      everybody
+
+
+================================================================================
+5. THE WORDS: WHAT
+================================================================================
+
+- Every What does one thing to an Enemy and another to you or your Minions. How much X is
+  depends on the When, the Who, and how well you know the Words. The Forge shows it for each
+  Line before you write it.
+
+  BURNS
+    An Enemy: Fire Damage worth X% of a second’s Damage over 3 seconds.
+    You:      X% more Damage for 4 seconds.
+
+  FREEZES
+    An Enemy: Frozen for a moment, and X% of a second’s Damage as Cold.
+    You:      X% less Damage taken for 4 seconds.
+
+  HURRIES
+    An Enemy: Pulled towards you, and X% of a second’s Damage as Physical.
+    You:      X% faster use of skills for 4 seconds.
+
+  BURSTS
+    An Enemy: X% of a second’s Damage as Physical to all Enemies within 2.5 metres of it.
+    You:      X% of a second’s Damage as Physical to all Enemies within 5 metres.
+
+  IS STRUCK BY LIGHTNING
+    An Enemy: X% of a second’s Damage as Lightning, and it leaps to two more.
+    You:      It leaps to four Enemies for X% of a second’s Damage.
+
+  PAYS FOR IT
+    An Enemy: X% of a second’s Damage, and you recover 1.5% of your Life.
+    You:      It costs 4% of your Life, and gives X% more Damage for 4 seconds.
+
+  FORGETS EVERYTHING
+    An Enemy: Stunned for a moment, and X% of a second’s Damage as Void.
+    You:      Cooldowns pass X% of a second at once.
+
+  HEARS IT TWICE
+    An Enemy: Two echoes, each X% of a second’s Damage.
+    You:      Your best skill is used once more, at X% strength.
+
+  ROTS
+    An Enemy: The ground beneath it deals X% of a second’s Damage as Void over 3 seconds.
+    You:      All Enemies within 3.5 metres take X% of a second’s Damage as Void over 3
+      seconds.
+
+  GROWS
+    An Enemy: Easier to Hit: it takes X% more Damage for 4 seconds.
+    You:      Your Hits also deal X% of their Damage to all others within 2.5 metres, for 4
+      seconds.
+
+
+================================================================================
+6. PUNCTUATION AND CLARITY
+================================================================================
+
+- A Line ends with a full stop, or with one of five marks that you have to find:
+
+      !  Exclamation Mark: 90% stronger, but it can happen only half as often.
+      ?  Question Mark: every other time, by the toss of a coin, nothing happens. Otherwise
+         it is 135% stronger.
+      …  Ellipsis: it happens a second and a half later, and is 25% stronger.
+      ,  Comma: 20% weaker, but the next Line follows at once, at 60% strength, whatever its
+         When.
+      ;  Semicolon: it happens twice, each time at 60% strength.
+
+- With a Comma, two Lines that have nothing to do with each other become one. Write
+  something common first, end it with a Comma, and let something rare follow.
+
+- Winning a Word again makes you say it more clearly. After 3, 7, 13 and 21 times it rises
+  from Faint to Unforgettable, and makes Lines up to 35% stronger. Words that you know as
+  well as that are melted down into Lead.
+
+
+================================================================================
+7. WRITING WITHOUT EFFORT
+================================================================================
+
+- As long as WRITE BY YOURSELF is on, your hero writes the Lines that suit the build best
+  whenever you win something better. It is on to begin with, and turns itself off when you
+  write something yourself.
+
+- WRITE FOR ME does the same whenever you like.
+
+- The panel beside the map shows your Lines, and lights up the one that is coming true.
+
+
+================================================================================
+8. NEW BOSS: OTTOLINE QUILL, THE EDITOR
+================================================================================
+
+- She can be met in Rifts from Tier 25. She has read you, and has a few small remarks.
+
+- RED LINES: she strikes out one line after another across the whole floor, most of them
+  through the place where you stand.
+
+- DICTATION: three rows of text come down on you, letter by letter. There are gaps between
+  the words, and never in the same place.
+
+
+================================================================================
+9. NEW CONVERGENCE: THE FULL STOP
+================================================================================
+
+- When you strike out all three Words in a Rift of Tier 4 or above, there is a 13% chance
+  that a BLANK PAGE is left over. After four of them comes The Full Stop.
+
+- DOT, DOT, DOT: three small ones on the way towards you, and then the big one, exactly
+  where you are. You have not quite two seconds.
+
+- It dictates, and strikes out, just as the Editor does. She learned it here.
+
+
+================================================================================
+10. NEW SKILLS
+================================================================================
+
+CHAIN LETTER  (level 21, spell, cold)
+  Sends a letter to an Enemy. It is Hit, and writes to two others nearby who have not had it
+  yet, and so do they, until 14 have been Hit. Whoever has nobody left to write to gets up
+  to four reminders from you.
+    19.2 base Damage, 0.75s to use, 8 Mana, 7% Critical Strike Chance
+
+STRIKE THROUGH  (level 18, attack, melee, area, phys)
+  Draws a line of 8 metres straight through your target, and Hits everybody on it. The line
+  stays for 4 seconds, and the next one is drawn at another angle. Where two of them cross,
+  everything within 2.4 metres is Hit once more, for 120% of the Damage.
+    0.67 base Damage, 0.7s to use, 6 Mana, 6% Critical Strike Chance
+
+ALLITERATION  (level 41, aura, spell)
+  Many mighty monsters met me. Most missed.
+    Skills deal 6% more Damage, and 5–8% more for each other skill you use whose name begins
+      with the same letter, up to three
+    3–6% increased Attack and Cast Speed
+    4–8% increased Cooldown Recovery Rate
+    Reserves 35 Spirit
+
+- Each of the two skills has a tree of its own, and Alliteration has one as well. Chain
+  Letter can be taught to write more copies, or to punish those who die with a letter in
+  hand. Strike Through can draw up to three lines at once, or underline them.
+
+
+================================================================================
+11. NEW THREADS
+================================================================================
+
+FOOTNOTES  (level 20, 114% cost)
+    One second after a Hit follows a footnote: 26–36% of that Hit to all Enemies within 2
+      metres, up to three times a second
+    4–14% increased Damage
+
+ITALICS  (level 24, 114% cost)
+    7–10% more Damage for each metre you have moved in the last 2 seconds, up to 6
+    4–14% increased Damage
+
+RUN-ON SENTENCE  (level 34, 116% cost)
+    Each use within 1.2 seconds of the last one deals 4–6% more Damage, up to 8 times. A
+      longer pause starts a new sentence
+    4–14% increased Damage
+
+WRITTEN IN THE MARGIN  (level 18, 112% cost)
+    22–30% more Damage to Enemies in the margins: nearer than 2.5 metres, or further than 7
+    4–14% increased Damage
+
+
+================================================================================
+12. NEW UNIQUE ITEMS
+================================================================================
+
+FOUND ANYWHERE
+
+THE PROOFREADER'S CAP  (helm, level 50)
+    Your Lines can come true 24–34% more often
+    70–100% increased maximum Ward
+    4–7% increased Cooldown Recovery Rate
+
+INK-STAINED GLOVES  (gloves, level 48)
+    Whenever a Line of yours comes true you deal 5–7% more Damage for 4 seconds, up to three
+      times over
+    60–90% increased Evasion
+    5–8% increased Attack and Cast Speed
+
+THE POCKET DICTIONARY  (focus, level 53)
+    Your Lines are 4–6% stronger for each different Word in them
+    60–90% increased maximum Ward
+    25–40% increased Spell Damage
+
+THE OXFORD COMMA  (amulet, level 55)
+    Every Line that comes true is followed by the next one, at 38–52% strength
+    +40–60 to maximum Life
+    5–8% increased Attack and Cast Speed
+
+THE BOOKWORM  (belt, level 49)
+    Enemies that a Line of yours has named take 14–20% more Damage for 4 seconds
+    +60–90 to maximum Life
+    +6–10% to all Elemental Resistances
+
+BETWEEN THE LINES  (boots, level 52)
+    22–30% more Damage while none of your Lines has come true in the last 2 seconds
+    60–90% increased Evasion
+    20–28% increased Movement Speed
+
+THE LETTER OPENER  (dagger, level 54)
+    Every tenth Critical Strike opens a letter: one of your Lines comes true, whatever its
+      When, at 70–100% strength
+    60–90% increased Spell Damage
+    40–60% increased Critical Strike Chance
+
+ONLY FROM OTTOLINE QUILL
+
+THE RED PENCIL  (wand, level 70)
+    When an Enemy falls below 75%, 50% and 25% of its Life it is struck through for 45–65%
+      of a second’s Damage
+    90–120% increased Spell Damage
+    8–12% increased Attack and Cast Speed
+
+LETTER OF REJECTION  (shield, level 70)
+    Every 5 seconds the first Hit against you is sent back: you take half of it, and whoever
+      dealt it takes 50–75% of a second’s Damage
+    110–150% increased Armour
+    +60–90 to maximum Life
+
+ONLY FROM THE FULL STOP
+
+THE POSTSCRIPT  (helm, level 81)
+    You are heard out: a fourth Line speaks as well, and all your Lines are 10–18% stronger
+    110–150% increased Evasion
+    +50–80 to maximum Life
+
+THE UNABRIDGED  (body, level 82)
+    Whatever your Lines do to Enemies they do to you as well, in the way that suits you, and
+      the other way round, at 42–58% strength
+    130–170% increased maximum Ward
+    +8–12% to all Elemental Resistances
+
+THE UNSAID  (ring, level 81)
+    While nothing is written on anything you wear, you deal 24–32% more Damage, and what is
+      left unsaid weighs on Enemies near you: they deal 12% less
+    +40–60 to maximum Life
+    14–22% increased Damage
+
+
+================================================================================
+13. NEW MONSTERS
+================================================================================
+
+  Letter         Means nothing by itself. Is rarely by itself.
+  Capital Letter Always goes first, and thinks that this makes it more important.
+  Comma          A short pause, and then it goes on.
+  Scribe         Gets paid by the word, and it shows.
+
+
+================================================================================
+14. THE DEALER JOINS THE CORE GAME
+================================================================================
+
+- The Dealer no longer has a table in every zone, but one in 10% of Rifts.
+
+- Your deck, your Ink and your Jokers stay as they were, and hands are played as before.
+
+- New branch on the RIFT CHART:
+
+      Another Table            30% more chance for a Dealer’s table
+      High Stakes              30% more chance for a Dealer’s table
+      Marked Deck              Cards are 60% more likely to be marked, and there is a 50%
+                               chance for one more Ink with each card
+      The Back Room            40% more chance for a Dealer’s table, Jokers are 60% more
+                               likely, and Torn Aces 50%
+
+- New Calling, THE CROUPIER: a Dealer has a table in every Rift, and with rank a second one
+  as well. New Deed: win a card from the Dealer.
+
+
+================================================================================
+15. CRAFTING: SECOND DRAFTS
+================================================================================
+
+- Rerolling an item over and over used to be the same gamble each time, however much you had
+  put into it.
+
+- Every SHARD OF FLUX spent on an item now makes higher Tiers likelier the next time you
+  spend one on the same item: by 2% for each step up, up to ten times over. The item
+  remembers it for good.
+
+- This works up to Tier 8. The chance for Tiers 9 and 10 is what it was.
+
+- So it pays to choose a good base early on, and to stay with it.
+
+
+================================================================================
+16. SKILL BALANCE
+================================================================================
+
+- Raised, base Damage:
+
+      Soul Seekers         17 to 18.7  (+10%)
+      Skyfall Quiver       0.62 to 0.67  (+8%)
+      Spirit Choir         17.9 to 19.3  (+8%)
+      Soultether           64 to 72  (+12%)
+      Dawnpillar           19.5 to 21.1  (+8%)
+      Hoarsphere           5.5 to 6.3  (+15%)
+      Slagfall             22.2 to 24  (+8%)
+      Deal Them In         0.42 to 0.45  (+7%)
+      Perihelion           119 to 131  (+10%)
+
+- Lowered, base Damage:
+
+      Galeshot             0.48 to 0.46  (-4%)
+      Rend Arc             1.96 to 1.86  (-5%)
+      Leapfall             1.72 to 1.67  (-3%)
+      Thornsnare           2.55 to 2.42  (-5%)
+      Slamming Doors       42 to 39  (-7%)
+      Arpeggio             20.9 to 20  (-4%)
+
+
+================================================================================
+17. RULES, INTERFACE AND OTHER CHANGES
+================================================================================
+
+- The Forge has a new page, Lines, from level 28 onwards. The tooltip of an item shows the
+  Line on it, and what it does.
+
+- The Guide has new entries on the Pen, Lines and Second Drafts.
+
+
+================================================================================
+18. BUG FIXES
+================================================================================
+
+- None worth mentioning. It has all been proofread.

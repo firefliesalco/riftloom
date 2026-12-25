@@ -1,0 +1,39 @@
+================================================================================
+RIFTLOOM 0.21.1
+LEAGUES AND ETERNAL
+Patch Notes
+================================================================================
+
+Every hero now belongs to a league, and heroes of different leagues share nothing.
+
+
+LEAGUES AND ETERNAL
+
+- When you make a hero you choose where they live: in the CURRENT LEAGUE, which is The Final
+  Draft at the moment, or in ETERNAL, which never ends.
+
+- Heroes of the same league share the Codex, the Uniques they have seen, their Threads and
+  the ancestors in the Loom, as all heroes did before. Nothing passes from one league to
+  another.
+
+- When a new league begins, every hero of the last one moves to Eternal with everything they
+  have. Their Loom becomes part of the Eternal one: no ancestor and no heirloom is lost, and
+  of each Echo the better roll counts.
+
+- Heroes made before this version are in Eternal, and so is the Loom you had.
+
+- The mechanic of the current league is in every zone for heroes of the league. In Eternal it
+  is found in 10% of Rifts, like the mechanics of past leagues.
+
+- Players can only form a party if their heroes are in the same league.
+
+- A hero from a file keeps their league. If it is over by now, they join Eternal.
+
+
+INTERFACE
+
+- Your heroes are listed by league.
+
+- The World tab shows which league your hero is in.
+
+- When a new league has begun, a message tells you so, once.

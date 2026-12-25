@@ -1,0 +1,394 @@
+================================================================================
+RIFTLOOM 0.15.0
+THE GOLDEN SEAM
+Patch Notes
+================================================================================
+
+"It has been broken before. Look how much gold there is on it."
+
+This League is about CRAFTING DEPTH. Every item that you find is now three others waiting to
+happen, and what holds them together matters as much as what they are.
+
+
+CONTENTS
+
+  1.  The Golden Seam League
+  2.  New System: Breaking and Mending
+  3.  New Interaction: Seams of Gold
+  4.  All Fifteen Seams
+  5.  New Boss: Isolde Quill, the Restorer
+  6.  New Convergence: The Faultless
+  7.  New Skills
+  8.  New Threads
+  9.  New Unique Items
+  10. New Monsters
+  11. The Long Moult Joins the Core Game
+  12. Skill Balance
+  13. Rules, Interface and Other Changes
+
+
+================================================================================
+1. THE GOLDEN SEAM LEAGUE
+================================================================================
+
+- A VESSEL stands in every zone from monster level 28 onwards. It is a pot as tall as a
+  house with four walls, and it has been broken and mended many times before.
+
+- Come near, or hit it from afar, and you have 32 seconds to break it. All the while MENDERS
+  come out of the ground, walk up to it and pour gold into its cracks. Each one that arrives
+  gives it back 6% of its Life. A wall that has fallen stays down.
+
+- Every wall pays 2 GOLD LACQUER. Two walls also give a SHERD, and all four give two.
+
+- Break the last wall and WHAT WAS KEPT comes out. You have 45 seconds. Beat it for 3 more
+  Lacquer and a third Sherd, a much finer one.
+
+- Vessels also leave Motes, and sometimes a Rare item.
+
+
+================================================================================
+2. NEW SYSTEM: BREAKING AND MENDING
+================================================================================
+
+- The Forge has a new page, SHERDS. You can break the items that you do not wear, and build
+  new ones out of the pieces.
+
+- BREAKING A RARE: it falls into pairs of affixes. You keep one pair, each of its affixes
+  one Tier lower than it was. The rest is dust. Which affixes belong together is fixed for
+  every item, so there is nothing to gain by trying again.
+
+- BREAKING A UNIQUE: you keep one of its lines, at 70% of its strength. This is an HEIRLOOM.
+  Mythics cannot be broken, and a few Uniques that only make sense whole cannot be either.
+
+- MENDING: three Sherds of the same kind of item and 8 Gold Lacquer make one Rare item with
+  everything that was in them. It follows the usual rules: three prefixes and three suffixes
+  at most, nothing twice, and one Heirloom.
+
+- Sherds from Vessels have lost nothing. Their affixes are at their full Tier.
+
+- A mended item has no Echo, and no craft of the Forge works on it. That is the price. A
+  well-crafted Rare with the right Echo is as good as ever.
+
+- It can always be TAKEN APART. You get all three Sherds back, and half of the Lacquer that
+  you gilded it with.
+
+- Only ONE Heirloom works at a time, whatever you wear. It is silent while you wear the
+  Unique that it came from.
+
+- Your Cabinet holds 48 Sherds. When you salvage a Rare, its best piece is kept by itself if
+  its two Tiers together are at least 11. You can change that number, or switch it off.
+
+- SUGGEST tries your Sherds against each other and lays out the three that would help your
+  hero most.
+
+
+================================================================================
+3. NEW INTERACTION: SEAMS OF GOLD
+================================================================================
+
+- Every Sherd has a GLAZE, which is that of its finer affix.
+
+      Celadon  Life, Ward, Armour, Evasion and Block
+      Oxblood  Attacks, Projectiles and Physical Damage
+      Cobalt   Spells, Elements, Mana and Area
+      Tenmoku  Critical Strikes and everything about speed
+      Ash      Resistances, Attributes, Minions, Auras, Damage over Time and all the rest
+
+- A mended item has three places where two Sherds meet. Along each runs a SEAM, and what it
+  does depends on the two Glazes. There are fifteen.
+
+- The higher the Tiers of the two Sherds, the stronger their Seam.
+
+- A Seam can be GILDED three times, for 5, 10 and 20 Lacquer. Each step makes it 15%
+  stronger.
+
+- If an item has the same Seam twice it counts once, and is 40% stronger.
+
+- If several of your items have the same Seam, only the strongest works. So the question is
+  not only what goes together in one item, but what your other items still lack.
+
+
+================================================================================
+4. ALL FIFTEEN SEAMS
+================================================================================
+
+  WHOLE AGAIN  (Celadon twice)
+      If nothing has Hit you for 4 seconds, the next Hit deals 20-45% less Damage to you
+
+  RED ON RED  (Oxblood twice)
+      4-9% more Damage to Enemies that have no other within 3 metres of them
+
+  DEEP WATER  (Cobalt twice)
+      0.8-2% more Damage for each different skill that you have used in the last 4 seconds
+
+  BLACK MIRROR  (Tenmoku twice)
+      After 7 Hits in a row without a Critical Strike your next Hit is one, and deals 6-14%
+        more Damage
+
+  GREY ON GREY  (Ash twice)
+      0.9-2% more Damage for each different Ailment or Hex on the Enemy, up to 4
+
+  SCAR TISSUE  (Celadon and Oxblood)
+      Up to 4-10% more Damage, the more of your Life and Ward you have lost in the last 4
+        seconds. A third of it is enough
+
+  STILL POOL  (Celadon and Cobalt)
+      3-8% more Damage while your Life or your Ward is full
+
+  HELD BREATH  (Celadon and Tenmoku)
+      For 2 seconds after a Hit on you, or one that you avoid, you deal 6-14% more Damage
+
+  WARM ASH  (Celadon and Ash)
+      Enemies with an Ailment or a Hex deal 4-9% less Damage to you
+
+  WHERE RED MEETS BLUE  (Oxblood and Cobalt)
+      6-14% more Damage with a skill of another Element than the one you used before it
+
+  STRUCK FLINT  (Oxblood and Tenmoku)
+      Your first Hit on every Enemy deals 18-45% more Damage, and again once you have left it
+        alone for 5 seconds
+
+  RUST  (Oxblood and Ash)
+      Each Hit leaves a little Rust. An Enemy with 20 of it takes 3-8% more Damage, and one
+        with fewer takes less of that
+
+  QUICKSILVER  (Cobalt and Tenmoku)
+      5-12% faster Attack and Cast Speed for 3 seconds after you use a skill that has a
+        Cooldown
+
+  SMOKE IN THE GLAZE  (Cobalt and Ash)
+      4-9% more Damage to Enemies more than 5 metres away from you
+
+  SOOT  (Tenmoku and Ash)
+      3.5-8% more Damage to Enemies within 3 metres of you
+
+
+================================================================================
+5. NEW BOSS: ISOLDE QUILL, THE RESTORER
+================================================================================
+
+- She could not leave it alone. She can be met in Rifts from Tier 19.
+
+- CROCKFALL: what she throws goes off twice, once when it lands, and once more outwards in
+  six lines.
+
+- MOSAIC: every other tile of the floor breaks, and then the ones in between. Step over
+  once, and back again.
+
+- She has two Uniques that only she carries.
+
+
+================================================================================
+6. NEW CONVERGENCE: THE FAULTLESS
+================================================================================
+
+- Everything else has been broken at least once. This one never has, and it means to keep it
+  that way.
+
+- CRACKLE: cracks run through the floor towards you, turn corners, and burst.
+
+- GATHER IN: every piece that lies about in the room wants to be whole again, and flies
+  inwards from all sides but one.
+
+- It opens with FLAWLESS SHERDS. They are found in Vessels in Rifts from Tier 10, if you
+  break all four walls, and more often if you beat What Was Kept as well.
+
+- Three Uniques are only found here.
+
+
+================================================================================
+7. NEW SKILLS
+================================================================================
+
+BROKEN URN  (level 23, spell, area, phys)
+  Throw an urn. It breaks where it lands, and eight pieces fly outwards. After 0.7 seconds
+  they come back together, and Hit everyone on their way a second time.
+    32 base Damage, 0.75s to use, 11 Mana, 6% Critical Strike Chance
+
+MOSAIC  (level 29, spell, area, cold, duration)
+  Lay a tile under the Enemy. Each further use lays another beside it, up to six, and then
+  all of them strike at once. Standing on several costs more. Tiles last 6 seconds.
+    29 base Damage, 0.65s to use, 11 Mana, 6% Critical Strike Chance
+
+GOLDEN JOINERY  (level 35, aura, spell)
+  It does not hide where it was broken. It draws a line under it.
+    The last two Enemies that you have Hit are joined in gold, and take 11–18% more Damage
+      from you
+    3–7% increased Attack and Cast Speed
+    Reserves 35 Spirit
+
+- Broken Urn and Mosaic have a tree of 34 nodes each, and Golden Joinery one of 20.
+
+
+================================================================================
+8. NEW THREADS
+================================================================================
+
+HAIRLINE  (level 15, 115% cost)
+    Critical Strikes leave a hairline crack. The next Hit of another skill on that Enemy
+      deals 40–60% more Damage
+    10–30% increased Critical Strike Chance
+
+SECOND FIRING  (level 22, 116% cost)
+    26–40% more Damage to Enemies with two or more different Ailments
+    4–14% increased Damage
+
+SAME MOULD  (level 32, 116% cost)
+    24–36% more Damage if the skill that you used before it was this one as well
+    4–14% increased Damage
+
+HANDMADE  (level 37, 116% cost)
+    No two are alike: each Hit deals anything between 30% less and 90–130% more Damage
+    4–14% increased Damage
+
+
+================================================================================
+9. NEW UNIQUE ITEMS
+================================================================================
+
+FOUND ANYWHERE
+
+THE RESTORER'S RING  (ring, level 40)
+    The Seams of your mended items are 24–40% stronger
+    +6–10% to all Elemental Resistances
+    +25–40 to maximum Life
+
+FAMILY CHINA  (amulet, level 52)
+    Two Heirlooms work at once instead of one
+    +40–65 to maximum Life
+    14–24% increased Damage
+
+CRAZED GLOVES  (gloves, level 42)
+    Every tenth Hit on an Enemy breaks it open: everyone within 3 metres takes 90–140%
+      Damage
+    6–10% increased Attack and Cast Speed
+    40–70% increased maximum Ward
+
+BULL IN THE SHOP  (boots, level 45)
+    3–5% more Damage for each Enemy within 3 metres of you, up to 6
+    20–28% increased Movement Speed
+    60–90% increased Armour
+
+THE LAST CUP OF THE SET  (helm, level 48)
+    13–20% more Damage for each skill slot that you leave empty, up to 3
+    60–100% increased maximum Ward
+    +30–50 to maximum Mana
+
+KILN APRON  (body, level 50)
+    You take 5–8% less Damage from Hits for each Ignited Enemy within 6 metres of you, up to
+      5
+    +20–35% to Ignite Chance
+    80–120% increased Armour
+    +25–35% to Fire Resistance
+
+THE POTTER'S RIB  (wand, level 54)
+    Every fourth skill you use deals 50–80% more Damage and gives its Mana back
+    80–120% increased Spell Damage
+    8–14% increased Cast Speed
+
+ONLY FROM ISOLDE QUILL
+
+HER OWN TWO HANDS  (gloves, level 65)
+    4–6% more Damage for each mended item that you wear, up to 5
+    90–130% increased Armour
+    +45–70 to maximum Life
+
+A THIN COAT OF VARNISH  (ring, level 64)
+    Every 8 seconds a coat of varnish dries on you. The next Hit takes it instead of you,
+      and you deal 18–28% more Damage for 4 seconds
+    +20–35 to Dexterity
+    20–35% increased Critical Strike Chance
+
+ONLY FROM THE FAULTLESS
+
+WITHOUT A MARK  (body, level 77)
+    24–34% more Damage. When a Hit takes more than a quarter of your Life, this is lost for
+      8 seconds
+    110–150% increased maximum Ward
+    +60–90 to maximum Ward
+
+THE FAULT  (helm, level 76)
+    Every Seam that you do not have works as well, at 24–36% of its full strength
+    100–140% increased Evasion
+    25–40% increased Critical Strike Chance
+
+VEIN OF GOLD  (greatsword, level 77)
+    Whatever your Hits deal, the last other Enemy that you Hit takes 34–50% of it as well
+    170–230% increased Weapon Damage
+    8–14% increased Attack Speed (local)
+
+- Any line of these can become an Heirloom too, unless it is one of the few that cannot.
+
+
+================================================================================
+10. NEW MONSTERS
+================================================================================
+
+  Figurine       Somebody painted a smile on it. It was not asked.
+  Platehound     It guards a dinner table. The dinner was some time ago.
+  Mender         It cannot leave a crack alone. Stop it before it gets there.
+  What Was Kept  Somebody went to great trouble to keep it in one piece, and in there.
+  The Vessel     It has been broken before. Look how much gold there is on it.
+
+
+================================================================================
+11. THE LONG MOULT JOINS THE CORE GAME
+================================================================================
+
+- Cocoons no longer hang in every zone. They now hang in 10% of Rifts.
+
+- Natures, Instars, Adaptations and Silk stay as they were.
+
+- New branch on the RIFT CHART:
+
+      A Second Cocoon      30% more chance for a Cocoon
+      Long Threads         30% more chance for a Cocoon
+      Left Behind          50% more Empty Skins
+      The Hanging Garden   40% more chance for a Cocoon, and 50% more Empty Skins
+
+- New Calling, THE SILK FARMER. A Cocoon hangs in every Rift, and with rank a second one.
+  Silk to wrap skills in, and Natures to wrap them with.
+
+
+================================================================================
+12. SKILL BALANCE
+================================================================================
+
+- Creeping Rot, Upheaval, Thunderstrike and Blightshot led the tables at one level or
+  another and come down a little. Gravebloom, Siegebolt, Vitriol and Grand Finale were in
+  the lower part of the table at both levels we looked at, and go up by about a quarter or
+  more.
+
+- Raised, base Damage:
+
+      Cinderbeam           7.2 to 8.1  (+12%)
+      Gravebloom           53 to 72  (+36%)
+      Siegebolt            2.65 to 3.44  (+30%)
+      Wyrdbarrage          16.8 to 19.3  (+15%)
+      Marionette           28 to 32  (+14%)
+      Grand Finale         21 to 26  (+24%)
+      Pendulum             21.1 to 24  (+14%)
+      Vitriol              39 to 49  (+26%)
+
+- Lowered, base Damage:
+
+      Creeping Rot         52 to 44  (-15%)
+      Blightshot           0.2 to 0.18  (-10%)
+      Thunderstrike        2.7 to 2.38  (-12%)
+      Anvil Chorus         0.55 to 0.51  (-7%)
+      Upheaval             0.88 to 0.77  (-12%)
+
+
+================================================================================
+13. RULES, INTERFACE AND OTHER CHANGES
+================================================================================
+
+- While you break a Vessel, its four walls are shown under the name of the zone, with the
+  time left.
+
+- A mended item shows its Seams, their strength and their gilding in its tooltip.
+
+- Breaking an item gives back its Runes, records its Echo in the Codex and enters a Unique
+  in the ledger, just as salvaging does.
+
+- In a party, everyone gets Lacquer and Sherds from a Vessel.

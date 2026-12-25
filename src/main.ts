@@ -1,0 +1,26 @@
+import { join, spawnRival } from './sim/rivals.ts';
+import { repair } from './game/repair.ts'; import { comeHome } from './net/party.ts'; import './data/skills.ts';
+import { load, newSave, persist, type Save } from './game/state.ts';
+import { World } from './sim/world.ts';
+import { View } from './render/view.ts';
+import { Loop } from './loop.ts';
+import { Audio2 } from './audio.ts';
+import { G } from './ui/ctx.ts'; import { warmFigure } from './ui/p_hero.ts'; import { openRoster, newHero } from './ui/p_roster.ts'; import { enter, waiting } from './game/roster.ts'; import { initUI, resetUI, uiEvent, uiFrame } from './ui/app.ts';
+import { showTreasures } from './sim/loot.ts'; import * as pin from './data/pinnacle.ts'; import * as tap from './game/tapestry.ts'; import * as loom from './game/loom.ts'; import { inherit, loadLoom, openLoom, recall, saveLoom, settleLooms } from './game/loom.ts'; import { LEAGUES, NOW, leagueOf } from './data/leagues.ts';
+import * as adv from './game/advisor.ts'; import { tailorOf, tailorTick } from './game/tailor.ts'; import { haulText } from './ui/p_tailor.ts'; import { nextRift } from './game/rift.ts';
+const $ = (q: string) => document.querySelector(q) as any; let audio: Audio2; let loop: Loop | null = null; let saveT = 0; let nudged: unknown = null; const g: any = (window as any).__loom = { drop: { test: showTreasures }, adv, rival: spawnRival, join,  loom, tap, pin, newSave, G, t: { sim: 0, ren: 0 }, start };
+function start(s: Save) { if (G.w?.net) G.w.net.finish('You left the party.'); comeHome(s); if (openLoom() !== leagueOf(s)) loadLoom(leagueOf(s)); const fixed = repair(s); if (fixed) console.info('save repaired, entries dropped:', fixed);
+  G.s = g.s = s; const w = G.w = g.w = new World(s); w.onRiftEnd = () => { if (s.mode === 'rift') s.rift = nextRift(s); };
+  if (!G.v) { audio = new Audio2(s.set); initUI(audio); G.v = g.v = new View($('#gl'), $('#ov'), $('#mini'), w); g.audio = audio; G.v.onEvent = f => { if (f.far && ['heroDie', 'levelup', 'potion', 'respawn', 'shrine'].includes(f.t)) return; audio.ev(f); if (!f.far || f.t === 'rival' || f.t === 'phase') uiEvent(f); }; (window as any).__cap = (n: number) => { if (loop) loop.cap = n; }; const b = $('#stage').getBoundingClientRect(); G.v.resize(b.width, b.height); } else { G.v.w = w; G.v.lastCls = ''; audio.set = s.set; G.v.setup(); }
+  resetUI(); if (!loop) loop = new Loop(step); setTimeout(() => G.v.warm(), 900); setTimeout(warmFigure, 2200);
+}
+function step(dt: number, vis: boolean) {
+  const w = G.w; const t0 = performance.now(); w.headless = !vis; let left = dt * (w.net ? 1 : G.s.set.speed); if (w.net) G.v.slow = 0; if (G.v.slow > 0) { G.v.slow -= dt; left *= vis ? .35 : 1; } while (left > 1e-4) { const d = Math.min(left, 1 / 30); w.tick(d); left -= d; }
+  if (nudged !== G.s && w.time > 6) { nudged = G.s; if (G.s.level >= 4 && G.s.inv.length >= 30 && !tailorOf(G.s).on && (G.s.rules.tidy || 'off') === 'off') G.toast('dust', '#ffd76a', 'Your bag is filling up', 'The Loot tab can now write a filter for your build and clear the bag for you. Click to look.', () => G.open('filter')); } { const n = tailorTick(G.s, performance.now()); if (n?.haul) w.say(`The filter cleared ${haulText(n.haul)}.`, '#ffd76a'); } saveT += dt; if (saveT > 15) { saveT = 0; if (!(window as any).__noSave) keep(); } const t1 = performance.now(); if (vis) { audio.cx = w.h.x; audio.cy = w.h.y; G.v.frame(dt); audio.tick(dt, !!w.bossMon?.awake); uiFrame(dt); } g.t.sim = t1 - t0; g.t.ren = performance.now() - t1;
+}
+addEventListener('pagehide', () => G.w?.net?.hang()); addEventListener('beforeunload', () => { if (G.s && !(window as any).__noSave) keep(); }); document.addEventListener('visibilitychange', () => { if (G.w && !document.hidden) G.v.newZone(); if (document.hidden && G.s && !(window as any).__noSave) keep(); });
+let warned = false; function keep() { if (!persist(G.s) && !warned) { warned = true; G.toast('lock', '#ff6b78', 'The game could not be saved', 'The browser is out of space for this page. Export your hero to a file from Settings, and delete heroes you no longer play.'); } saveLoom(G.s); }
+G.heroes = openRoster; settleLooms(); loadLoom(); const s0 = load(); if (s0) { loadLoom(leagueOf(s0)); recall(s0); start(s0); } else newHero(s => { enter(s, null); loadLoom(leagueOf(s)); inherit(s); start(s); keep(); });
+/* once per player and league: where the heroes they already had are now */
+try { const K = 'riftloom.league.v1', was = localStorage.getItem(K), n = (s0 ? 1 : 0) + waiting().list.length; if (was !== NOW.id) { localStorage.setItem(K, NOW.id); if (n && !(s0 && leagueOf(s0) === NOW.id)) setTimeout(() => { const old = LEAGUES.find(l => l.id === was); G.toast(NOW.icon, NOW.col, `A new league: ${NOW.name}`, `${old ? `${old.name} is over. ` : ''}${n === 1 && s0 ? `${s0.name} is` : 'Your heroes are'} in Eternal now, with all they had. Click to start in the league.`, () => G.heroes()); }, 2500); } } catch { /* no storage, no news */ }
+try { if (sessionStorage.getItem('riftloom.swap')) { sessionStorage.removeItem('riftloom.swap'); const v = document.createElement('div'); v.id = 'veil'; document.body.append(v); setTimeout(() => v.remove(), 1500); } } catch { /* no session storage, no fade */ }

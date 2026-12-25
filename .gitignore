@@ -1,0 +1,9 @@
+node_modules/
+dist/
+.claude/
+scripts/.tmp-*
+scripts/.sb-*
+# pictures and logs that the checks write; the .json heroes among them are used by checks
+shots/*
+!shots/*.json
+!shots/.gitkeep

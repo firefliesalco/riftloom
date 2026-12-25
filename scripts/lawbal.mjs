@@ -1,0 +1,2 @@
+// runs scripts/lawbal.ts in twelve processes and prints the table sorted by real gain
+import { spawn } from 'child_process'; const N = 12; let o = ''; await Promise.all(Array.from({ length: N }, (_, i) => new Promise(r => { const p = spawn('node', ['scripts/t.mjs', 'scripts/lawbal.ts', `${i + 1}/${N}`]); p.stdout.on('data', d => o += d); p.stderr.on('data', d => o += d); p.on('close', r); }))); console.log(o.trim().split('\n').sort((a, b) => (+/real\s+(-?\d+)/.exec(b)?.[1] || 0) - (+/real\s+(-?\d+)/.exec(a)?.[1] || 0)).join('\n'));

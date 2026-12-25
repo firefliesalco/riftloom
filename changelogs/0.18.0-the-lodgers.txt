@@ -1,0 +1,470 @@
+================================================================================
+RIFTLOOM 0.18.0
+THE LODGERS
+Patch Notes
+================================================================================
+
+"Rooms to let. No pets. No pianos. No questions about the cellar."
+
+This League is about CRAFTING DEPTH. The modifiers on your items turn out to be people. You
+can visit them, throw them out, and choose who lives there instead.
+
+
+CONTENTS
+
+  1.  The Lodgers League
+  2.  New Crafting: Going Inside Your Items
+  3.  Who Lives There
+  4.  All Eighteen Quirks
+  5.  Inside Without Effort
+  6.  New Boss: Harrow Pell, the Landlord
+  7.  New Convergence: The House
+  8.  New Skills
+  9.  New Threads
+  10. New Unique Items
+  11. New Monsters
+  12. The Falling Sky Joins the Core Game
+  13. Balance: Undivided Attention
+  14. Skill Balance
+  15. Rules, Interface and Other Changes
+  16. Bug Fixes
+
+
+================================================================================
+1. THE LODGERS LEAGUE
+================================================================================
+
+- Three people are looking for a room in every zone from monster level 30 onwards. You will
+  know them by the signpost and the suitcases.
+
+- Each of them is a MODIFIER, with its Tier written next to its name. Half of them also have
+  a QUIRK, which makes their modifier stronger under a condition.
+
+- The FIRST you beat signs with you, and waits at Forge > Lodgers until you have a room for
+  them. The other two take it badly and hit 20% harder, but each one you still beat pays a
+  Latchkey. Whoever signs pays two. You have 40 seconds.
+
+- Your hero goes for the one that is worth most to your build. A light over their head shows
+  who that is.
+
+- Up to 24 people wait for you. If there are more, the one worth least to you finds
+  something else.
+
+- In a party, everyone near gets a Lodger and Latchkeys of their own.
+
+
+================================================================================
+2. NEW CRAFTING: GOING INSIDE YOUR ITEMS
+================================================================================
+
+- Every Rare item is a house, and each modifier on it rents a room there. At Forge > Lodgers
+  you see the item from the front, with somebody in every room, and decide what is to become
+  of them:
+
+      RENOVATE      Their modifier rises by one Tier, up to Tier 8. The item level
+                    has to allow it. 12% of the time they turn out to have a Quirk.
+      THROW OUT     They leave. You can choose which of those who wait moves in, or
+                    leave the room empty.
+      LEAVE ALONE   They stay as they are, but make the others in the house 6% more
+                    dangerous each.
+
+- Then you GO INSIDE, and beat those you came for. Each door costs a Latchkey, and you can
+  knock at up to four in one visit. You have 100 seconds.
+
+- Whatever you have won is settled the moment that Lodger falls. Apart from that one chance
+  of a Quirk there is no luck in it, and nothing else on the item changes.
+
+- If you fall twice you are thrown out, and one of those you did not beat drops by a Tier.
+
+- An item can be entered six times. After that they have changed the lock.
+
+- A room that is EMPTY can be let for two Latchkeys, without a fight.
+
+- Uniques, and items that cannot be crafted on any more, stay shut.
+
+
+================================================================================
+3. WHO LIVES THERE
+================================================================================
+
+- What a modifier does decides who it is, and how they fight, both on the road and at home:
+
+      Stoker            Fire. Sets the floor alight.
+      Iceman            Cold. Throws blocks of ice down in a row.
+      Electrician       Lightning. Lays wires across the room.
+      Fortune Teller    Void and Damage over Time. Knows where you will stand.
+      Butcher           Physical, Attacks and Projectiles. Swings wide.
+      Caretaker         Life, Ward, Armour, Evasion and Resistances. Mends everyone in the
+                        house.
+      Night Porter      Speed. Is suddenly behind you.
+      Seamstress        Critical Strikes. Throws a fan of needles.
+      Widow with Cats   Minions, Auras and Totems. Does not live alone.
+      Clerk             Everything else. Files you under several headings.
+
+
+================================================================================
+4. ALL EIGHTEEN QUIRKS
+================================================================================
+
+- A Quirk strengthens only the modifier it belongs to. An item can have two Lodgers with a
+  Quirk at most, and they can be found on the modifiers of Rare items only through this
+  League.
+
+- These look at the item they live in, so an item can be built around them:
+
+  TIDY
+    60% stronger while the item has 4 modifiers or fewer
+    "Cannot stand clutter."
+
+  SHY
+    50% stronger while no other modifier on the item is of the same type
+    "Would rather not be compared."
+
+  CLANNISH
+    20% stronger for each other modifier on the item of the same type, up to 3
+    "Brings the cousins."
+
+  PROUD
+    50% stronger while no other modifier on the item has a higher Tier
+    "Has the room with the balcony."
+
+  MODEST
+    90% stronger while every other modifier on the item has a higher Tier
+    "Really, the cupboard is fine."
+
+  HOUSE-PROUD
+    3% stronger for each 1% Quality of the item, up to 20%
+    "Dusts the lamps from inside."
+
+  ORDERLY
+    45% stronger while the item has as many prefixes as suffixes
+    "Counts the stairs."
+
+  SUPERSTITIOUS
+    55% stronger while the item bears a Rune
+    "Never on a Thursday."
+
+  TALKATIVE
+    45% stronger while the item has an Echo
+    "Has found somebody who answers."
+
+- These look at you:
+
+  NIGHT OWL
+    130% stronger while you are on Low Life
+    "Only comes down when the lights go out."
+
+  IDLE
+    70% stronger while you stand still
+    "In no hurry whatsoever."
+
+  RESTLESS
+    70% stronger while you move
+    "Paces. You can hear it from below."
+
+  QUICK TO ANGER
+    65% stronger if you have been Hit Recently
+    "Was asked nicely. Once."
+
+  ROWDY
+    50% stronger if you have Killed Recently
+    "Loves a good party. Loves a bad one too."
+
+  GAMBLER
+    50% stronger if you have Crit Recently
+    "Will have the rent by Friday, certainly."
+
+  SOBER
+    55% stronger while you are above 85% Mana
+    "Has not touched a drop."
+
+  EARLY RISER
+    100% stronger during the first 4 seconds of a fight
+    "Up before the birds, and tells them so."
+
+  WELL INSURED
+    45% stronger while you have Ward
+    "Read the small print."
+
+- Modifiers for Life, Ward, Mana, Resistances and Attributes, and those that belong to the
+  weapon itself, only ever have Quirks of the first kind.
+
+
+================================================================================
+5. INSIDE WITHOUT EFFORT
+================================================================================
+
+- SUGGEST puts the best people who wait into the worst rooms, and has your best Lodgers
+  renovated. It judges both by what your build uses.
+
+- GO INSIDE BY YOURSELF does all of it for you, between two zones or Rifts, whenever you
+  hold three Latchkeys. It only enters items that you wear. It is off to begin with. If you
+  are thrown out twice in a row it stops until you have grown.
+
+- The Itinerary has a new stop for going inside.
+
+- Tooltips show the Quirk of each modifier.
+
+
+================================================================================
+6. NEW BOSS: HARROW PELL, THE LANDLORD
+================================================================================
+
+- He owns the floor, and rents it out by the square. He can be met in Rifts from Tier 22.
+
+- CHEQUERS: half of the squares around him go up, and then the other half.
+
+- CORRIDOR: a door opens somewhere, and something comes out of it in a straight line. The
+  Rent Men come with him.
+
+
+================================================================================
+7. NEW CONVERGENCE: THE HOUSE
+================================================================================
+
+- Whoever goes inside and beats everyone they knocked at, at two doors or more, has a 10%
+  chance per door to find an EVICTION NOTICE. This needs at least one finished Rift. Four
+  Notices bring you face to face with The House.
+
+- THE WALLS COME CLOSER: ring after ring closes in on you.
+
+- FLOORBOARDS: they rise one after another, in long lines across the room.
+
+- It also has a good number of doors, and a chequered floor.
+
+
+================================================================================
+8. NEW SKILLS
+================================================================================
+
+SLAMMING DOORS  (level 15, spell, area, phys)
+  Two doors stand up on either side of your target, and slam. Everyone between them is Hit,
+  and whoever stands where they meet takes 50% more Damage. They open and slam once more for
+  60% of the Damage.
+    49 base Damage, 0.75s to use, 10 Mana, 6% Critical Strike Chance
+
+POLTERGEIST  (level 29, spell, projectile, void, duration)
+  Wakes somebody who died here and is still cross about the furniture. For 9 seconds the
+  Ghost throws whatever it finds at Enemies near it, and drifts after them if there are
+  none. Up to 2 Ghosts at once.
+    36 base Damage, 0.7s to use, 14 Mana, 6% Critical Strike Chance
+
+HOUSE RULES  (level 47, aura, spell)
+  Shoes off. Weapons on the hook. The hook is over there.
+    Wherever you have stayed within 4 metres for a second and a half is home. At home you
+      deal 18–28% more Damage, and Enemies there deal 8% less to you
+    14–24% increased Armour
+    10–18% increased maximum Ward
+    Reserves 35 Spirit
+
+- Slamming Doors has a tree of 34 nodes, Poltergeist one of 36, and House Rules one of 20.
+  The doors can be made to burn, to freeze or to turn. The Ghosts can be taught to throw a
+  piano.
+
+
+================================================================================
+9. NEW THREADS
+================================================================================
+
+SPARE KEY  (level 20, 116% cost)
+    Every fourth use costs no Mana and deals 70–100% more Damage
+    4–14% increased Damage
+
+THIN WALLS  (level 28, 116% cost)
+    Its Hits are felt next door: one more Enemy close behind the target takes 24–36% of the
+      Damage
+    4–14% increased Damage
+
+BACK TO THE WALL  (level 34, 116% cost)
+    34–50% more Damage to Enemies with a wall at their back
+    4–14% increased Damage
+
+QUIET HOURS  (level 39, 114% cost)
+    45–65% more Damage if you have not used this skill for 3 seconds
+    4–14% increased Damage
+
+
+================================================================================
+10. NEW UNIQUE ITEMS
+================================================================================
+
+- A String of Keys and The Third Landing are made for a hero whose Rare items are full of
+  Quirks.
+
+FOUND ANYWHERE
+
+CHIMNEY HAT  (helm, level 45)
+    When you are Hit you are wrapped in smoke for 3 seconds. Enemies within 4 metres of you
+      deal 25–35% less Damage while it lasts
+    +50–80 to maximum Life
+    60–90% increased Armour
+
+HOUSE SLIPPERS  (boots, level 47)
+    22–32% more Damage while you have moved less than 3 metres in the last 2 seconds
+    60–90% increased maximum Ward
+    8–14% increased Movement Speed
+
+HANDS OF A MOVER  (gloves, level 50)
+    Your Hits shove Enemies. One that is shoved into another Hurts both for 45–65% of the
+      Hit, up to three times a second
+    +40–60 to maximum Life
+    5–9% increased Attack and Cast Speed
+
+A STRING OF KEYS  (belt, level 58)
+    Quirks on your items are 40–60% stronger
+    50–80% increased maximum Ward
+    +6–10% to all Elemental Resistances
+
+THE THIRD LANDING  (ring, level 56)
+    3–4.5% more Damage for each different Quirk on your items, up to 6
+    +40–60 to maximum Life
+    10–18% increased Damage
+
+THE DOORKNOCKER  (mace, level 54)
+    Every third Hit in a row on the same Enemy is a knock. All within 5 metres hear it, and
+      take 45–65% of that Hit
+    130–170% increased Weapon Damage
+    10–16% increased Area of Effect
+
+UNDER THE MAT  (amulet, level 52)
+    Every thirteenth Hit misses its step, and deals 260–360% more Damage
+    12–20% increased Damage
+    +30–50 to maximum Mana
+
+ONLY FROM HARROW PELL
+
+COAT OF MANY LOCKS  (body, level 68)
+    Each Hit on you turns a lock: Hits of the same Element deal 14–20% less Damage to you,
+      until another Element strikes
+    110–150% increased Armour
+    +70–100 to maximum Life
+
+THE RENT COLLECTOR  (wand, level 68)
+    Rent is due every 5 seconds: every Enemy within 9 metres pays 280–380% of a Hit, and you
+      recover 1.5% of your Life for each, up to 10
+    90–130% increased Spell Damage
+    12–18% increased Area of Effect
+
+ONLY FROM THE HOUSE
+
+A CANDLE IN THE WINDOW  (focus, level 79)
+    A candle burns where you last stood still. Enemies within 1.5 metres of the line between
+      you and it take 28–40% more Damage
+    60–90% increased Spell Damage
+    80–110% increased maximum Ward
+
+LOAD-BEARING  (body, level 79)
+    6–9% more Damage for each Enemy that leans on you within 3 metres, up to 6. A Rare one
+      counts as 2, and a Boss as 4
+    110–150% increased Evasion
+    +70–100 to maximum Life
+
+SHOES FROM THE ATTIC  (boots, level 78)
+    Whenever an Enemy comes within 3 metres of you for the first time it crosses your
+      threshold: for 4 seconds it takes 30–42% more Damage from you, and deals 15% less
+    20–28% increased Movement Speed
+    100–140% increased Armour
+
+
+================================================================================
+11. NEW MONSTERS
+================================================================================
+
+  Lodger         Pays on time. Asks no questions. Owns one very heavy suitcase.
+  House Cat      It does not belong to anybody. It has let several people believe otherwise.
+  Rent Man       He only wants what is owed. He is owed everything.
+
+
+================================================================================
+12. THE FALLING SKY JOINS THE CORE GAME
+================================================================================
+
+- Stars no longer fall in every zone. They now fall in 10% of Rifts.
+
+- Your sky, all Figures and everything you have hung stay as they were.
+
+- New branch on the RIFT CHART:
+
+      Clear Skies              30% more chance for falling stars
+      No Lamps for Miles       30% more chance for falling stars
+      Brighter Than They Look  Stars are Bright 15% more often
+      The Observatory          40% more chance for falling stars, and Black Stars are 50%
+                               more likely
+
+- New Calling, THE STARGAZER: stars fall in every Rift, and with rank in a second place as
+  well.
+
+
+================================================================================
+13. BALANCE: UNDIVIDED ATTENTION
+================================================================================
+
+- Skills with the Area tag have ruled the late game, against packs and against Bosses.
+  Skills that strike one Enemy at a time now have something of their own.
+
+- A skill without the Area, Minion or Damage over Time tag deals 5% more Damage for each
+  half second it keeps hitting the same Enemy, up to 25%. It starts over if that Enemy has
+  not been Hit by it for 3 seconds.
+
+- Each skill keeps its own count on each Enemy, so two such skills do not get in each
+  other's way. Tooltips say which skills it applies to. Those that gain from Slow Work Pays
+  Off now show that too.
+
+
+================================================================================
+14. SKILL BALANCE
+================================================================================
+
+- The great walls, slams and rings come down a little. Beams, tethers and slow spells that
+  were at the lower end at level 60 go up, Mosaic most of all.
+
+- Raised, base Damage:
+
+      Cinderbeam           8.9 to 11.1  (+25%)
+      Raise Boneguard      24 to 27  (+12%)
+      Soultether           41 to 59  (+44%)
+      Oathcry              17.9 to 23.3  (+30%)
+      Millstone            28 to 35  (+25%)
+      Blacktide            120 to 150  (+25%)
+      Slagfall             18.5 to 22.2  (+20%)
+      Perihelion           65 to 88  (+35%)
+      Mosaic               32 to 52  (+62%)
+      Cast Skin            62 to 71  (+15%)
+      Enclosure            24 to 28  (+17%)
+
+- Lowered, base Damage:
+
+      Winter's Ring        30 to 27  (-10%)
+      Rime Palisade        30 to 26  (-13%)
+      Leapfall             2.06 to 1.81  (-12%)
+      Thunderstep          0.44 to 0.41  (-7%)
+      Ghost Ship           20 to 18  (-10%)
+      Anvil Chorus         0.51 to 0.46  (-10%)
+      Broken Urn           29 to 27  (-7%)
+      Bloodletting         1.11 to 1.02  (-8%)
+
+
+================================================================================
+15. RULES, INTERFACE AND OTHER CHANGES
+================================================================================
+
+- Forge has a new page, Lodgers, from level 30 onwards.
+
+- The Guide has new entries on Rooms Wanted, going inside, Undivided Attention and Slow Work
+  Pays Off.
+
+
+================================================================================
+16. BUG FIXES
+================================================================================
+
+- When your hero had to stand on one exact spot, as they do to catch a falling star, they
+  often stopped short of it to use a skill, or leapt off again with a movement skill. They
+  now go there first and fight from it. In our tests, a melee hero with movement skills went
+  from catching two stars of five to catching four.
+
+- A Commission to slay Bosses could be offered to heroes who had not reached the Rifts and
+  were roaming lands without any, and then never finish. It is now only offered to those who
+  meet Bosses.
+
+- The Thread Aftertaste had no effect at all. It now does what it says.

@@ -1,0 +1,16 @@
+RIFTLOOM 0.22.2 - ONE OF A KIND
+
+
+TREASURY
+
+- Each Unique is now shown once, by its best rolled copy, with the number you own in the
+  corner. Click it to unfold every copy beside it, best roll first, and click again to fold
+  them away.
+
+- Each unfolded copy shows how well it rolled in percent. Click one to wear it, or
+  right-click it for more.
+
+- For Mythics that draw some of their lines, a copy that drew an extra line counts as the
+  best one, whatever its numbers.
+
+- The upgrade figure on a folded Unique is the highest among its copies.

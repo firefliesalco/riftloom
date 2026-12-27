@@ -1,3 +1,4 @@
+import {knotMarrow} from "../data/marrowContent.ts";
 import {knotUndertow} from "../data/undertowContent.ts";
 import {knotLast} from "../data/lastContent.ts";
 import type { Col } from './supports.ts';
@@ -108,5 +109,9 @@ knotLast(K);
 
 
 knotUndertow(K);
+
+
+
+knotMarrow(K);
 
 

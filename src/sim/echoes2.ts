@@ -1,3 +1,4 @@
+import {rememberMarrow} from "../data/marrowContent.ts";
 import {rememberUndertow} from "../data/undertowContent.ts";
 import {rememberLast} from "../data/lastContent.ts";
 /** The Echoes of the leagues: two for each, in the order the leagues came. Like all Echoes they stand on their own, so a hero who never touched the league can use them */
@@ -76,5 +77,9 @@ setKind('time');rememberLast(E);
 
 
 setKind('time');rememberUndertow(E);
+
+
+
+setKind('time');rememberMarrow(E);
 
 

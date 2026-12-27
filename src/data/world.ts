@@ -1,3 +1,4 @@
+import {populateMarrow} from "../data/marrowContent.ts";
 import {populateUndertow} from "../data/undertowContent.ts";
 import {populateLast} from "../data/lastContent.ts";
 import { GUESTS } from './feast.ts'; import type { El } from '../core/stats.ts';
@@ -124,7 +125,7 @@ D('kept', 'What Was Kept', 'golem', 'melee', 'void', '#2a2430', '#e8e0d0', '#ffc
 D('vessel', 'The Vessel', 'spire', 'melee', 'phys', '#e8e4dc', '#4a6aa8', '#ffcf5a', 1.6, 34, .01, 0, 9, .1, [1, 1], { note: 'It has been broken before. Look how much gold there is on it.' });
 D('egg', 'Ninefold Egg', 'blob', 'melee', 'void', '#c9c2d8', '#7a6f94', '#c86aff', .75, 1, .5, 0, 3, 1, [1, 1], { trait: 'egg', note: 'Hatches into three Tomb Crawlers unless it is broken first.' });
 D('rootling', 'Rootling', 'tree', 'melee', 'void', '#4a5a2c', '#6aa03a', '#9dff4a', .7, 1, .5, 0, 3, 1, [1, 1], { trait: 'sapling', note: 'Feeds Rootmother Vael for nine seconds, unless it is cut down.' });
-export type BossAtk = 'noose' | 'magma' | 'choir' | 'saplings' | 'eye' | 'unpick' | 'slam' | 'volley' | 'charge' | 'rain' | 'summon' | 'nova' | 'sweep' | 'spiral' | 'ringwave' | 'cage' | 'cross' | 'mirrorcast' | 'shift' | 'candles' | 'dive' | 'eggs' | 'pounce' | 'waves' | 'gather' | 'sunder' | 'panes' | 'pour' | 'hounds' | 'antlers' | 'lightsout' | 'blacksuns' | 'mourn' | 'ranks' | 'siege' | 'limelight' | 'traps' | 'curtains' | 'broadside' | 'maelstrom' | 'reach' | 'hands' | 'recall' | 'strikes' | 'slabs' | 'trough' | 'rivers' | 'mould' | 'grid' | 'chainline' | 'follow' | 'erase' | 'redraw' | 'fumes' | 'lancets' | 'heartbeat' | 'delirium' | 'score' | 'canon' | 'fortissimo' | 'writ' | 'chains' | 'interest' | 'foreclose' | 'dustfall' | 'lampout' | 'instar' | 'crockfall' | 'mosaic' | 'crackle' | 'gatherin' | 'winestream' | 'knifeout' | 'turntable' | 'carve' | 'orrery' | 'reckon' | 'constel' | 'blackout' | 'corridor' | 'chequer' | 'wallsin' | 'floorboards' | 'bossexpress' | 'punchcard' | 'steamjets' | 'junction' | 'dealfan' | 'cardwall' | 'foursuits' | 'redline' | 'dictation' | 'lastarc'|'lastcut'|'lastpress'|'undertowarc'|'undertowcut'|'undertowpress'|'bigdot';
+export type BossAtk = 'noose' | 'magma' | 'choir' | 'saplings' | 'eye' | 'unpick' | 'slam' | 'volley' | 'charge' | 'rain' | 'summon' | 'nova' | 'sweep' | 'spiral' | 'ringwave' | 'cage' | 'cross' | 'mirrorcast' | 'shift' | 'candles' | 'dive' | 'eggs' | 'pounce' | 'waves' | 'gather' | 'sunder' | 'panes' | 'pour' | 'hounds' | 'antlers' | 'lightsout' | 'blacksuns' | 'mourn' | 'ranks' | 'siege' | 'limelight' | 'traps' | 'curtains' | 'broadside' | 'maelstrom' | 'reach' | 'hands' | 'recall' | 'strikes' | 'slabs' | 'trough' | 'rivers' | 'mould' | 'grid' | 'chainline' | 'follow' | 'erase' | 'redraw' | 'fumes' | 'lancets' | 'heartbeat' | 'delirium' | 'score' | 'canon' | 'fortissimo' | 'writ' | 'chains' | 'interest' | 'foreclose' | 'dustfall' | 'lampout' | 'instar' | 'crockfall' | 'mosaic' | 'crackle' | 'gatherin' | 'winestream' | 'knifeout' | 'turntable' | 'carve' | 'orrery' | 'reckon' | 'constel' | 'blackout' | 'corridor' | 'chequer' | 'wallsin' | 'floorboards' | 'bossexpress' | 'punchcard' | 'steamjets' | 'junction' | 'dealfan' | 'cardwall' | 'foursuits' | 'redline' | 'dictation' | 'lastarc'|'lastcut'|'lastpress'|'undertowarc'|'undertowcut'|'undertowpress'|'marrowarc'|'marrowcut'|'marrowpress'|'bigdot';
 export interface BossDef { id: string; name: string; title: string; shape: Shape; col: string; col2: string; glow: string; size: number; hp: number; dmg: number; speed: number; el: El; atks: BossAtk[]; adds: string; weap?: string; armour?: number; /** met only in Rifts, from this Tier on */ tier?: number; /** two bodies: the id of the other */ pair?: string; /** never picked by itself */ hidden?: boolean; /** a Convergence, opened with Omens and never found in a Rift */ omen?: boolean; note?: string }
 export const BOSSES: Record<string, BossDef> = {};
 export const BOSS = (id: string, name: string, title: string, shape: Shape, el: El, col: string, col2: string, glow: string, size: number, hp: number, dmg: number, speed: number, atks: BossAtk[], adds: string, weap?: string) => { BOSSES[id] = { id, name, title, shape, el, col, col2, glow, size, hp, dmg, speed, atks, adds, weap, armour: 1.5 }; }; const B = BOSS;
@@ -255,6 +256,18 @@ populateLast(D,B,BOSSES);
 
 
 populateUndertow(D,B,BOSSES);
+
+
+
+
+
+
+
+
+
+
+
+populateMarrow(D,B,BOSSES);
 
 
 

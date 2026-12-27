@@ -1,0 +1,464 @@
+================================================================================
+RIFTLOOM 0.28.0
+BORROWED BONES
+Patch Notes
+================================================================================
+
+A creature without a skeleton borrows yours. Lend individual bones and keep its better
+  joints.
+League focus · Build
+
+
+1. Borrowed Bones Challenge League
+---------------------------------------------------------------------------
+* New heroes may start here or in Eternal. Characters from The Undertow now count as
+  Eternal. Equipment, skills and earned pieces remain on those heroes.
+* From level 24, look for the Rib cage in ordinary league zones. Your hero approaches it
+  automatically. The trial begins within seven metres.
+* Every set of three different bones earns a point. Fallen enemies supply one bone each in
+  any order. Only bones collected in the first 27 seconds score. Join a skull, spine and
+  tail. Matching joints transmit force, mixed species make room for a second heart.
+* Three waves of six arrive nine seconds apart. Hold out for at least 27 seconds and clear
+  all three within 42 seconds. Death or timeout ends the attempt.
+* Each point advances the offered Bone by one place around a circle of twelve. The HUD
+  shows the current offer and countdown. A clear pays at least one copy and a Mote.
+* Score 4 or higher to earn a second copy. In tier 4 or higher Rifts, this also gives a
+  40% base chance to find a Milk Tooth.
+
+
+2. Your Skeleton
+---------------------------------------------------------------------------
+* Open Passives and select Skeleton. Choose one bone from each row. Matching species on
+  adjacent joints add 6% more damage each. Three species give 10% increased Life and 6%
+  more damage. Mixed joints grant 5% increased Speed.
+* Three copies of a Bone refine it automatically. Later copies go into a reserve of up to
+  99. Spend 3 to choose your next high-score reward. Changing the request costs nothing
+  until delivery.
+* Party members have separate reserves, requests and collections.
+
+
+3. The Twelve Bones
+---------------------------------------------------------------------------
+
+Beak · skull · bird
+* First copy grants 7% increased Attack and Cast Speed.
+* At three copies this becomes 10% increased Attack and Cast Speed.
+
+Tusk · skull · cat
+* First copy grants 24% increased Critical Strike Chance.
+* At three copies this becomes 36% increased Critical Strike Chance.
+
+Mandible · skull · fish
+* First copy grants 10% increased Minion Attack and Movement Speed.
+* At three copies this becomes 15% increased Minion Attack and Movement Speed.
+
+Antler · skull · stag
+* First copy grants 12% increased Area of Effect.
+* At three copies this becomes 18% increased Area of Effect.
+
+Wishbone · spine · bird
+* First copy grants 6% increased maximum Life.
+* At three copies this becomes 9% increased maximum Life.
+
+Scapula · spine · cat
+* First copy grants 16% increased maximum Ward.
+* At three copies this becomes 24% increased maximum Ward.
+
+Vertebra · spine · fish
+* First copy grants 18% increased Minion Life.
+* At three copies this becomes 27% increased Minion Life.
+
+Sternum · spine · stag
+* First copy grants +6% to all Elemental Resistances.
+* At three copies this becomes +9% to all Elemental Resistances.
+
+Fin · tail · bird
+* First copy grants 6% increased Movement Speed.
+* At three copies this becomes 9% increased Movement Speed.
+
+Barb · tail · cat
+* First copy grants 6% increased Cooldown Recovery Rate.
+* At three copies this becomes 9% increased Cooldown Recovery Rate.
+
+Rattle · tail · fish
+* First copy grants +14% to Critical Strike Multiplier.
+* At three copies this becomes +21% to Critical Strike Multiplier.
+
+Stinger · tail · stag
+* First copy grants 22% increased Damage.
+* At three copies this becomes 33% increased Damage.
+
+
+4. Paired Effects
+---------------------------------------------------------------------------
+* Order matters. Consecutive pieces can make two pairs, sharing the middle piece. Each
+  pair has a cost as well as a benefit.
+
+Grazing Teeth · Vertebra then Rattle
+* 16% increased Rarity of Items found, 6% increased Movement Speed.
+* The price is 3% reduced maximum Life.
+
+Long Neck · Sternum then Stinger
+* 6% increased Attack and Cast Speed, 5% increased Cooldown Recovery Rate.
+* The price is 8% reduced Area of Effect.
+
+Cat Spine · Mandible then Stinger
+* 18% increased Armour, 4% increased Attack and Cast Speed.
+* The price is 3% reduced Movement Speed.
+
+Canter · Antler then Fin
+* 7% increased Movement Speed, 20% increased Evasion.
+* The price is 10% reduced Armour.
+
+Folded Wings · Beak then Barb
+* 18% increased Attack Damage, +10% to Bleed Chance.
+* The price is 10% reduced Spell Damage.
+
+Swift Kick · Tusk then Rattle
+* 7% increased Minion Attack and Movement Speed, 20% increased Minion Life.
+* The price is 8% reduced Attack Damage.
+
+Compound Eye · Beak then Wishbone
+* 20% increased maximum Ward, 5% increased Cooldown Recovery Rate.
+* The price is 3% reduced maximum Life.
+
+Fishing Teeth · Tusk then Scapula
+* 26% increased Critical Strike Chance, +8% to Critical Strike Multiplier.
+* The price is 6% increased Mana Cost.
+
+Four Legs · Mandible then Vertebra
+* 15% increased Area of Effect, 10% increased Spell Damage.
+* The price is 4% reduced Attack and Cast Speed.
+
+Shed Skin · Antler then Sternum
+* +6% to all Elemental Resistances, 4% increased maximum Life.
+* The price is 8% reduced maximum Ward.
+
+Borrowed Voice · Wishbone then Fin
+* 27% increased Minion Damage, 4% increased Movement Speed.
+* The price is 14% reduced Critical Strike Chance.
+
+Velvet Horns · Scapula then Barb
+* 25% increased Spell Damage, 3% increased Attack and Cast Speed.
+* The price is 10% reduced Attack Damage.
+
+
+5. Playing Without a Plan
+---------------------------------------------------------------------------
+* The first piece fits itself. Your hero compares combinations on every win and favours
+  stats suited to their class. Your first manual change stops automatic placement
+  permanently.
+* Compare arrangements shows changes in Damage, Life, Ward and Toughness. You can run
+  paired trials against a Boss and a pack without changing equipment.
+
+
+6. New Rift Boss · Doctor Sinew
+---------------------------------------------------------------------------
+* From Rift tier 28. Watch the gaps in the Rib cage and step away from the crossing lines.
+* Short and long teeth alternate. Move to the outer rim before the jaw shuts.
+
+
+7. New Convergence · A Thousand Knees
+---------------------------------------------------------------------------
+* Spend four Milk Tooths to open this fight. You can lower the Strength when you return.
+* A third attack scatters bones to alternating sides. All attacks are telegraphed. The
+  Boss remains vulnerable.
+
+
+8. New Skills and Aura
+---------------------------------------------------------------------------
+
+Jawbreaker · Level 24
+* Split the ground into four ridges. Loose teeth spray across the far side of the impact.
+  This secondary Hit deals 24% of base damage once per enemy. Deal 24% more Damage if this
+  skill has at most two Threads.
+* attack, melee, slam, area, phys
+* Base Damage 1.2, Mana cost 8, base use time 1.14 seconds.
+
+
+9. Jawbreaker Specialisation
+---------------------------------------------------------------------------
+* Beak Opening (3 ranks) · 9% increased Damage.
+* Beak Lesson (3 ranks) · 4% increased Attack and Cast Speed.
+* Beak Tools (3 ranks) · 15% increased Critical Strike Chance.
+* Beak Angle (3 ranks) · 4% reduced Mana Cost.
+* Beak Wide Cut (3 ranks) · +8% to Critical Strike Multiplier.
+* Beak Price (1 ranks) · 18% more Damage, 9% reduced Attack and Cast Speed.
+* Beak Short Way (3 ranks) · 5% increased Attack and Cast Speed, 4% increased Mana Cost.
+* Beak Deep Cut (3 ranks) · 22% increased Critical Strike Chance, 5% reduced Damage.
+* Beak Proof (3 ranks) · 8% increased Physical Damage.
+* Beak Return (3 ranks) · +6% to Critical Strike Multiplier.
+* Beak Signature (1 ranks) · 17% more Damage, 21% increased Mana Cost.
+* Wishbone Opening (3 ranks) · 6% increased Area of Effect.
+* Wishbone Lesson (3 ranks) · 3% increased Attack and Cast Speed.
+* Wishbone Tools (3 ranks) · 7% increased Physical Damage.
+* Wishbone Angle (3 ranks) · 7% increased Area of Effect.
+* Wishbone Wide Cut (3 ranks) · 5% of base damage added to the second impact of Borrowed
+  Bones skills.
+* Wishbone Price (1 ranks) · 30% increased Area of Effect, 9% less Damage.
+* Wishbone Short Way (3 ranks) · 6% reduced Mana Cost.
+* Wishbone Deep Cut (3 ranks) · 16% increased Critical Strike Chance.
+* Wishbone Proof (3 ranks) · 3% increased Attack and Cast Speed.
+* Wishbone Return (3 ranks) · 10% increased Damage.
+* Wishbone Signature (1 ranks) · 16% more Damage, 20% reduced Area of Effect.
+* Fin Opening (3 ranks) · 5% more Damage if this skill has at most two Threads.
+* Fin Lesson (3 ranks) · 12% increased Critical Strike Chance.
+* Fin Tools (3 ranks) · 3% increased Attack and Cast Speed.
+* Fin Angle (3 ranks) · 8% increased Damage.
+* Fin Wide Cut (3 ranks) · 6% more Damage if this skill has at least 15% critical chance.
+* Fin Price (1 ranks) · 25% more Damage if this skill has at most two Threads, 18%
+  increased Mana Cost.
+* Fin Short Way (3 ranks) · 4% reduced Mana Cost.
+* Fin Deep Cut (3 ranks) · 6% more Damage if this skill takes .8 seconds or longer.
+* Fin Proof (3 ranks) · 10% increased Damage.
+* Fin Return (3 ranks) · 3% increased Attack and Cast Speed.
+* Fin Signature (1 ranks) · 23% more Damage if this skill takes .8 seconds or longer, 20%
+  reduced Critical Strike Chance.
+
+Spinal Tap · Level 25
+* Jump five times between nearby enemies. A second arc runs back through the nearest
+  injured monster. This secondary Hit deals 24% of base damage once per enemy. Deal 24%
+  more Damage if this skill raises minions.
+* spell, chaining, phys
+* Base Damage 12, Mana cost 8, base use time 0.74 seconds.
+
+
+10. Spinal Tap Specialisation
+---------------------------------------------------------------------------
+* Tusk Opening (3 ranks) · 9% increased Damage.
+* Tusk Lesson (3 ranks) · 4% increased Attack and Cast Speed.
+* Tusk Tools (3 ranks) · 15% increased Critical Strike Chance.
+* Tusk Angle (3 ranks) · 4% reduced Mana Cost.
+* Tusk Wide Cut (3 ranks) · +8% to Critical Strike Multiplier.
+* Tusk Price (1 ranks) · 18% more Damage, 9% reduced Attack and Cast Speed.
+* Tusk Short Way (3 ranks) · 5% increased Attack and Cast Speed, 4% increased Mana Cost.
+* Tusk Deep Cut (3 ranks) · 22% increased Critical Strike Chance, 5% reduced Damage.
+* Tusk Proof (3 ranks) · 8% increased Physical Damage.
+* Tusk Return (3 ranks) · +6% to Critical Strike Multiplier.
+* Tusk Signature (1 ranks) · 17% more Damage, 21% increased Mana Cost.
+* Scapula Opening (3 ranks) · 6% increased Area of Effect.
+* Scapula Lesson (3 ranks) · 3% increased Attack and Cast Speed.
+* Scapula Tools (3 ranks) · 7% increased Physical Damage.
+* Scapula Angle (3 ranks) · 7% increased Area of Effect.
+* Scapula Wide Cut (3 ranks) · 5% of base damage added to the second impact of Borrowed
+  Bones skills.
+* Scapula Price (1 ranks) · 30% increased Area of Effect, 9% less Damage.
+* Scapula Short Way (3 ranks) · 6% reduced Mana Cost.
+* Scapula Deep Cut (3 ranks) · 16% increased Critical Strike Chance.
+* Scapula Proof (3 ranks) · 3% increased Attack and Cast Speed.
+* Scapula Return (3 ranks) · 10% increased Damage.
+* Scapula Signature (1 ranks) · 16% more Damage, 20% reduced Area of Effect.
+* Barb Opening (3 ranks) · 5% more Damage if this skill raises minions.
+* Barb Lesson (3 ranks) · 12% increased Critical Strike Chance.
+* Barb Tools (3 ranks) · 3% increased Attack and Cast Speed.
+* Barb Angle (3 ranks) · 8% increased Damage.
+* Barb Wide Cut (3 ranks) · 6% more Damage if this skill has at least 15% critical chance.
+* Barb Price (1 ranks) · 25% more Damage if this skill raises minions, 18% increased Mana
+  Cost.
+* Barb Short Way (3 ranks) · 4% reduced Mana Cost.
+* Barb Deep Cut (3 ranks) · 6% more Damage if this skill takes .8 seconds or longer.
+* Barb Proof (3 ranks) · 10% increased Damage.
+* Barb Return (3 ranks) · 3% increased Attack and Cast Speed.
+* Barb Signature (1 ranks) · 23% more Damage if this skill takes .8 seconds or longer, 20%
+  reduced Critical Strike Chance.
+
+Second Heart · Level 24
+* A creature without a skeleton borrows yours. Lend individual bones and keep its better
+  joints.
+* aura, spell
+* Reserves 30 Spirit. 2–4% more Damage per quarter second of use time, up to one second |
+  1–2% more Damage per slot up to and including this skill, up to four
+
+
+11. Second Heart Specialisation
+---------------------------------------------------------------------------
+* Mandible Opening (3 ranks) · 3% increased maximum Life.
+* Mandible Lesson (3 ranks) · 9% increased Armour.
+* Mandible Tools (3 ranks) · 8% increased Evasion.
+* Mandible Angle (3 ranks) · +2% to all Elemental Resistances.
+* Mandible Wide Cut (3 ranks) · 8% increased maximum Ward.
+* Mandible Price (1 ranks) · 6% increased maximum Life, 8% reduced Damage.
+* Vertebra Opening (3 ranks) · 2% increased Attack and Cast Speed.
+* Vertebra Lesson (3 ranks) · 5% increased Damage.
+* Vertebra Tools (3 ranks) · 10% increased Critical Strike Chance.
+* Vertebra Angle (3 ranks) · 4% increased Area of Effect.
+* Vertebra Wide Cut (3 ranks) · +4% to Critical Strike Multiplier.
+* Vertebra Price (1 ranks) · 7% increased Attack and Cast Speed, 4% reduced Movement
+  Speed.
+* Rattle Opening (3 ranks) · 6% increased Physical Damage.
+* Rattle Lesson (3 ranks) · 3% increased Cooldown Recovery Rate.
+* Rattle Tools (3 ranks) · 3% increased Minion Attack and Movement Speed.
+* Rattle Angle (3 ranks) · 6% increased Minion Life.
+* Rattle Wide Cut (3 ranks) · 2% increased Movement Speed.
+* Rattle Price (1 ranks) · 1% more Damage per quarter second of use time, up to one
+  second, 5% increased Mana Cost.
+
+
+12. New Threads
+---------------------------------------------------------------------------
+
+Suture · Level 12
+* 22–37% more Damage if this skill has at most two Threads. 9–14% increased Damage.
+* Mana multiplier 115%.
+
+Brace · Level 13
+* 22–37% more Damage if this skill raises minions. 9–14% increased Damage.
+* Mana multiplier 115%.
+
+Cartilage · Level 14
+* 22–37% more Damage if this skill has at least 15% critical chance. 9–14% increased
+  Damage.
+* Mana multiplier 115%.
+
+Hollow Bone · Level 15
+* 22–37% more Damage if this skill takes .8 seconds or longer. 9–14% increased Damage.
+* Mana multiplier 115%.
+
+
+13. New Knots and Echoes
+---------------------------------------------------------------------------
+
+The Other Leg Knot · Suture then Brace
+* 12% more Damage if this skill has at least 15% critical chance. 6% increased Critical
+  Strike Chance.
+
+Fossil Record Knot · Cartilage then Hollow Bone
+* 12% more Damage if this skill takes .8 seconds or longer. 9% increased Critical Strike
+  Chance.
+
+The Other Leg
+* 5–9% more Damage per quarter second of use time, up to one second on skills in odd slots
+* May appear on weapon, gloves, amulet, ring, helm, body, boots, offhand, belt.
+
+Fossil Record
+* 5–9% more Damage per slot up to and including this skill, up to four on skills in even
+  slots
+* May appear on weapon, gloves, amulet, ring, helm, body, boots, offhand, belt.
+
+
+14. New Unique Items
+---------------------------------------------------------------------------
+
+The Beak Rule · Ring Int
+* Level 26. Found anywhere.
+* 13–21% more Damage while Beak is fitted
+* +38–58 to maximum Life
+“Beak. Nobody weighed the empty box.”
+
+Tusk Money · Helm Str
+* Level 30. Found anywhere.
+* 13–21% more Damage with all three Bone slots full
+* 70–110% increased Armour
+“Tusk. It came back tied in a bow.”
+
+Half a Mandible · Gloves Dex
+* Level 34. Found anywhere.
+* 13–21% more Damage with a Bone from the last four
+* 7–12% increased Attack and Cast Speed
+“Mandible. The instructions are under your thumb.”
+
+Antler House · Body Int
+* Level 38. Found anywhere.
+* 13–21% more Damage with two odd-numbered Bones
+* 85–150% increased maximum Ward
+“Antler. Keep the warm side in.”
+
+Through the Wishbone · Boots Str
+* Level 42. Found anywhere.
+* 5–9% more Damage per 50 Critical Damage, up to 200 for all skills
+* 18–28% increased Movement Speed
+“Wishbone. Six miles. Barely a scratch.”
+
+Absent Scapula · Amulet Dex
+* Level 46. Found anywhere.
+* 5–9% more Damage per half duration factor, up to two for all skills
+* +8–14% to all Elemental Resistances
+“Scapula. He wore it to the hearing.”
+
+Vertebra Road · Belt Str
+* Level 50. Found anywhere.
+* 5–9% more Damage per Thread, up to four for all skills
+* +45–70 to maximum Life
+“Vertebra. It whistles through the keyhole.”
+
+Doctor Sinew’s Allowance · Staff Int
+* Level 76. Drops from Doctor Sinew.
+* 10–16% more Damage per skill tag, up to four for all skills
+* 80–130% increased Spell Damage
+“Sternum. The owner signed twice.”
+
+Under Fin · Ring Dex
+* Level 76. Drops from Doctor Sinew.
+* 10–16% more Damage per four Mana spent, up to 16 Mana for all skills
+* 40–70% increased Critical Strike Chance
+“Fin. Take the long way home.”
+
+Barb Without End · Helm Int
+* Level 76. Drops from A Thousand Knees.
+* 10–16% more Damage per five skill levels, up to level 20 for all skills
+* 110–155% increased maximum Ward
+“Barb. It was larger yesterday.”
+
+No More Rattle · Body Str
+* Level 76. Drops from A Thousand Knees.
+* 10–16% more Damage per quarter second of use time, up to one second for all skills
+* 100–150% increased Armour
+“Rattle. There is room for one more.”
+
+The Last Stinger · Amulet Int
+* Level 76. Drops from A Thousand Knees.
+* 10–16% more Damage per slot up to and including this skill, up to four for all skills
+* +22–38% to Critical Strike Multiplier
+“Stinger. Ask again when the light fails.”
+
+The Bone They Kept · Gloves Int
+* Level 80. Drops from A Thousand Knees.
+* 9–16% more Damage per 10% Critical Chance, up to 40% for all skills
+* 90–130% increased maximum Ward
+* Rolls four additional modifiers from the twelve Bone effects.
+
+
+15. New Monsters
+---------------------------------------------------------------------------
+Bone Thief
+* Keeps the Rib cage between its shoulders.
+* Uses melee attacks. Range 1.4 metres.
+Vivisectionist
+* Shoots from the rim of the Rib cage.
+* Uses ranged attacks. Range 7 metres.
+Loose Jaw
+* Jumps first. Counts the Bones later.
+* Uses leaper attacks. Range 1.4 metres.
+
+
+16. The Rift Chart and Callings
+---------------------------------------------------------------------------
+* The Undertow leaves the challenge slot. Its encounter can still appear in Rifts.
+* Beak Gate · 30% more chance for a Rib cage.
+* A Spare Bone · 30% chance to receive another Bone.
+* Scapula Tools · 6 more seconds at the Rib cage.
+* Sternum Toll · 50% more chance for a Milk Tooth.
+* The Anatomist. Find a Rib cage in every ordinary Rift. Higher ranks bring more Bone
+  copies.
+* Complete five encounters to earn a Deed.
+
+
+17. Skill Balance
+---------------------------------------------------------------------------
+* Level 65 equal-gear clear tests informed the changes. Damage is lower for fast clears
+  and higher for the slower skills in this pass.
+* Creeping Rot now has 52.92 base Damage (previously 49).
+* Rend Arc now has 2.0088 base Damage (previously 1.86).
+* Thunderstrike now has 2.0553 base Damage (previously 2.21).
+* Barrow Colossus now has 8.184 base Damage (previously 8.8).
+* Grand Finale now has 24.96 base Damage (previously 26).
+* Anchorfall now has 2.1492 base Damage (previously 1.99).
+* Slamming Doors now has 36.27 base Damage (previously 39).
+* Arpeggio now has 21.6 base Damage (previously 20).
+* Black Sun now has 52 base Damage (previously 50).
+
+
+18. Interface and Fixes
+---------------------------------------------------------------------------
+* The Skeleton panel previews pair benefits and prices. The score display follows the next
+  reward as enemies die.

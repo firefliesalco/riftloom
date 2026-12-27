@@ -1,3 +1,4 @@
+import {MarrowTrees} from './marrowTrees.ts';
 import {UndertowTrees} from './undertowTrees.ts';
 import {LastTrees} from './lastTrees.ts';
 import { EXT } from '../leagues/index.ts'; import { M } from '../core/stats.ts';
@@ -420,7 +421,7 @@ export const specOpen = (n: SpecNode, sp: Record<string, number>) => n.root || n
 export function specHolds(T: SpecNode[], sp: Record<string, number>): boolean { const ok = new Set<string>(), q = T.filter(n => n.root && sp[n.id] > 0); for (const n of q) ok.add(n.id); const by = new Map(T.map(n => [n.id, n])); while (q.length) for (const a of q.pop()!.adj) if (sp[a] > 0 && !ok.has(a)) { ok.add(a); q.push(by.get(a)!); } return Object.keys(sp).every(k => !(sp[k] > 0) || ok.has(k)); }
 for (const k in ODD) src[k] = ODD[k];
 for (const k in MORE) src[k] = (src[k] || '') + (src[k] ? '\n' : '') + MORE[k].trim();
-for (const o of [NEWER, NEWER2, NEWER3, NEWER4, NEWER5, NEWER6, NEWER7, NEWER8, NEWER9, NEWER10, NEWER11, NEWER12, NEWER13, NEWER14, NEWER15, NEWER16, NEWER17, NEWER18, NEWER19, NEWER20, NEWER21, NEWER22, NEWER23,UndertowTrees,LastTrees]) for (const k in o) src[k] = expand(o[k]);
+for (const o of [NEWER, NEWER2, NEWER3, NEWER4, NEWER5, NEWER6, NEWER7, NEWER8, NEWER9, NEWER10, NEWER11, NEWER12, NEWER13, NEWER14, NEWER15, NEWER16, NEWER17, NEWER18, NEWER19, NEWER20, NEWER21, NEWER22, NEWER23,MarrowTrees,UndertowTrees,LastTrees]) for (const k in o) src[k] = expand(o[k]);
 for (const o of [OUTER, OUTER2]) for (const k in o) { if (!src[k]) throw new Error('nothing to grow from: ' + k); src[k] = src[k].trim() + '\n' + expand(o[k]); }
 EXT.registerSkills({ st: S as any, Ph: src, Ie: SKILLS, de: T });
 for (const k in SKILLS) if (!src[k]) throw new Error('no tree for ' + k);

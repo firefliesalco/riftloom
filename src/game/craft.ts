@@ -20,6 +20,7 @@ C('ink', 'Ink', 0, 26, '#c8b8ff', 'inkpot', 'Marks a card in your deck. Comes wi
 C('lead', 'Lead', 0, 28, '#a8c8ff', 'quill', 'Writes a Line on an item. Comes with every Word you win. See Forge > Lines.');
 C('omen_lastfinal','Copper Thimble',0,70,'#eab073','last','Four open the Convergence of lastfinal in the World panel.');
 C('omen_undertowfinal','Waterlogged Fare',0,70,'#45dfda','undertow','Four open the Convergence of undertowfinal in the World panel.');
+C('omen_marrowfinal','Milk Tooth',0,70,'#c5ef89','marrow','Four open the Convergence of marrowfinal in the World panel.');
 EXT.registerCurrencies({ Ca: C, $n: CUR });
 C('tally', 'Tally', 0, 34, '#e8c070', 'tallystick', 'What the House counts in. Pays back what you have borrowed, and buys what others owe. From Counting Tables.');
 C('silk', 'Silk', 0, 22, '#d8b8ff', 'silk', 'What a Cocoon is made of. A skill is wrapped in it to change its Nature, and gives it back. See Skills > Natures.');

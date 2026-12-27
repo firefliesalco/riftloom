@@ -178,3 +178,8 @@ OLD(24, `Beak Gate|marrow|marrow:30|30% more chance for a Rib cage
 A Spare Bone|marrow|marrowextra:30|30% chance to receive another Bone
 Scapula Tools|marrow|marrowtime:6|6 more seconds at the Rib cage
 Sternum Toll|marrow|marrowomen:50|50% more chance for a Milk Tooth`);
+
+OLD(25, `Amber Gate|silverprint|silverprint:30|30% more chance for a Lens
+A Spare Plate|silverprint|silverprintextra:30|30% chance to receive another Plate
+Pearl Tools|silverprint|silverprinttime:6|6 more seconds at the Lens
+Sepia Toll|silverprint|silverprintomen:50|50% more chance for a Glass Eye`);

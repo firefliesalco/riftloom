@@ -1,3 +1,4 @@
+import {rememberSilverprint} from "../data/silverprintContent.ts";
 import {rememberMarrow} from "../data/marrowContent.ts";
 import {rememberUndertow} from "../data/undertowContent.ts";
 import {rememberLast} from "../data/lastContent.ts";
@@ -81,5 +82,9 @@ setKind('time');rememberUndertow(E);
 
 
 setKind('time');rememberMarrow(E);
+
+
+
+setKind('time');rememberSilverprint(E);
 
 

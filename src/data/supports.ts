@@ -1,3 +1,5 @@
+import {threadSilverprint} from "../data/silverprintContent.ts";
+import '../sim/silverprintRules.ts';
 import {threadMarrow} from "../data/marrowContent.ts";
 import '../sim/marrowRules.ts';
 import {threadUndertow} from "../data/undertowContent.ts";
@@ -202,6 +204,10 @@ threadUndertow(P);
 
 
 threadMarrow(P);
+
+
+
+threadSilverprint(P);
 
 
 

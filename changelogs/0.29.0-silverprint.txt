@@ -1,0 +1,459 @@
+================================================================================
+RIFTLOOM 0.29.0
+THE NEGATIVE
+Patch Notes
+================================================================================
+
+The photographer keeps the light. You keep an impression of everything missing from your
+  equipment.
+League focus · Crafting
+
+
+1. The Negative Challenge League
+---------------------------------------------------------------------------
+* New heroes may start here or in Eternal. Characters from Borrowed Bones now count as
+  Eternal. Equipment, skills and earned pieces remain on those heroes.
+* From level 25, look for the Lens in ordinary league zones. Your hero approaches it
+  automatically. The trial begins within seven metres.
+* Your lens develops two plates per wave. Each flash bulb defeated within ten seconds of
+  spawning exposes one plate automatically. Develop the absent colours of your gear. A
+  short exposure favours plain gear. Overexposure inverts the requirement.
+* Three waves of six arrive nine seconds apart. Hold out for at least 27 seconds and clear
+  all three within 42 seconds. Death or timeout ends the attempt.
+* Each point advances the offered Plate by one place around a circle of twelve. The HUD
+  shows the current offer and countdown. A clear pays at least one copy and a Mote.
+* Score 3 or higher to earn a second copy. In tier 4 or higher Rifts, this also gives a
+  40% base chance to find a Glass Eye.
+
+
+2. Your Darkroom
+---------------------------------------------------------------------------
+* Open Forge and select Darkroom. Expose up to three plates. Below the rarity threshold
+  each grants 4% more damage. Use Invert to require at least that rarity instead. Three
+  distinct thresholds grant 6% more damage.
+* Three copies of a Plate refine it automatically. Later copies go into a reserve of up to
+  99. Spend 4 to choose your next high-score reward. Changing the request costs nothing
+  until delivery.
+* Party members have separate reserves, requests and collections.
+
+
+3. The Twelve Plates
+---------------------------------------------------------------------------
+
+Amber · weapon · threshold 1
+* First copy grants 25% increased Attack Damage.
+* At three copies this becomes 38% increased Attack Damage.
+
+Azure · helm · threshold 2
+* First copy grants 24% increased Spell Damage.
+* At three copies this becomes 36% increased Spell Damage.
+
+Violet · body · threshold 3
+* First copy grants 10% increased Minion Attack and Movement Speed.
+* At three copies this becomes 15% increased Minion Attack and Movement Speed.
+
+Scarlet · gloves · threshold 1
+* First copy grants 18% increased Damage.
+* At three copies this becomes 27% increased Damage.
+
+Umber · boots · threshold 2
+* First copy grants 6% increased maximum Life.
+* At three copies this becomes 9% increased maximum Life.
+
+Pearl · belt · threshold 3
+* First copy grants 18% increased maximum Ward.
+* At three copies this becomes 27% increased maximum Ward.
+
+Cyan · ring1 · threshold 1
+* First copy grants +14% to Critical Strike Multiplier.
+* At three copies this becomes +21% to Critical Strike Multiplier.
+
+Sepia · ring2 · threshold 2
+* First copy grants 18% increased Armour.
+* At three copies this becomes 27% increased Armour.
+
+Jade · amulet · threshold 3
+* First copy grants 16% increased Rarity of Items found.
+* At three copies this becomes 24% increased Rarity of Items found.
+
+Ivory · offhand · threshold 1
+* First copy grants 5% increased Attack and Cast Speed.
+* At three copies this becomes 8% increased Attack and Cast Speed.
+
+Rose · weapon · threshold 2
+* First copy grants 6% increased Cooldown Recovery Rate.
+* At three copies this becomes 9% increased Cooldown Recovery Rate.
+
+Ochre · body · threshold 3
+* First copy grants +6% to all Elemental Resistances.
+* At three copies this becomes +9% to all Elemental Resistances.
+
+
+4. Paired Effects
+---------------------------------------------------------------------------
+* Order matters. Consecutive pieces can make two pairs, sharing the middle piece. Each
+  pair has a cost as well as a benefit.
+
+Redroom · Ivory then Umber
+* 7% increased Minion Attack and Movement Speed, 20% increased Minion Life.
+* The price is 8% reduced Attack Damage.
+
+Soft Focus · Rose then Pearl
+* 20% increased maximum Ward, 5% increased Cooldown Recovery Rate.
+* The price is 3% reduced maximum Life.
+
+Open Shutter · Ochre then Cyan
+* 26% increased Critical Strike Chance, +8% to Critical Strike Multiplier.
+* The price is 6% increased Mana Cost.
+
+Black Border · Amber then Sepia
+* 15% increased Area of Effect, 10% increased Spell Damage.
+* The price is 4% reduced Attack and Cast Speed.
+
+Afterglow · Azure then Jade
+* +6% to all Elemental Resistances, 4% increased maximum Life.
+* The price is 8% reduced maximum Ward.
+
+Fast Film · Violet then Ivory
+* 27% increased Minion Damage, 4% increased Movement Speed.
+* The price is 14% reduced Critical Strike Chance.
+
+Cold Wash · Scarlet then Rose
+* 25% increased Spell Damage, 3% increased Attack and Cast Speed.
+* The price is 10% reduced Attack Damage.
+
+Second Sitting · Umber then Ochre
+* 16% increased Rarity of Items found, 6% increased Movement Speed.
+* The price is 3% reduced maximum Life.
+
+Ghost Plate · Pearl then Amber
+* 6% increased Attack and Cast Speed, 5% increased Cooldown Recovery Rate.
+* The price is 8% reduced Area of Effect.
+
+Paper Sky · Cyan then Azure
+* 18% increased Armour, 4% increased Attack and Cast Speed.
+* The price is 3% reduced Movement Speed.
+
+Silver Bath · Sepia then Violet
+* 7% increased Movement Speed, 20% increased Evasion.
+* The price is 10% reduced Armour.
+
+Long Exposure · Jade then Scarlet
+* 18% increased Attack Damage, +10% to Bleed Chance.
+* The price is 10% reduced Spell Damage.
+
+
+5. Playing Without a Plan
+---------------------------------------------------------------------------
+* The first piece fits itself. Your hero compares combinations on every win and favours
+  stats suited to their class. Your first manual change stops automatic placement
+  permanently.
+* Compare arrangements shows changes in Damage, Life, Ward and Toughness. You can run
+  paired trials against a Boss and a pack without changing equipment.
+
+
+6. New Rift Boss · Mister Grey
+---------------------------------------------------------------------------
+* From Rift tier 29. Watch the gaps in the Lens and step away from the crossing lines.
+* The left and right edges light up first. Stay near the middle until the image is fixed.
+
+
+7. New Convergence · The Unseen Sitter
+---------------------------------------------------------------------------
+* Spend four Glass Eyes to open this fight. You can lower the Strength when you return.
+* An oval exposure develops around the place you were standing. All attacks are
+  telegraphed. The Boss remains vulnerable.
+
+
+8. New Skills and Aura
+---------------------------------------------------------------------------
+
+Double Exposure · Level 25
+* Send nine overlapping fractures ahead. A mirrored wave travels back through the
+  exposure. This secondary Hit deals 24% of base damage once per enemy. Deal 24% more
+  Damage if this skill costs more than 12 Mana.
+* spell, area, void
+* Base Damage 28, Mana cost 11, base use time 0.8 seconds.
+
+
+9. Double Exposure Specialisation
+---------------------------------------------------------------------------
+* Amber Opening (3 ranks) · 9% increased Damage.
+* Amber Lesson (3 ranks) · 4% increased Attack and Cast Speed.
+* Amber Tools (3 ranks) · 15% increased Critical Strike Chance.
+* Amber Angle (3 ranks) · 4% reduced Mana Cost.
+* Amber Wide Cut (3 ranks) · +8% to Critical Strike Multiplier.
+* Amber Price (1 ranks) · 18% more Damage, 9% reduced Attack and Cast Speed.
+* Amber Short Way (3 ranks) · 5% increased Attack and Cast Speed, 4% increased Mana Cost.
+* Amber Deep Cut (3 ranks) · 22% increased Critical Strike Chance, 5% reduced Damage.
+* Amber Proof (3 ranks) · 8% increased Void Damage.
+* Amber Return (3 ranks) · +6% to Critical Strike Multiplier.
+* Amber Signature (1 ranks) · 17% more Damage, 21% increased Mana Cost.
+* Umber Opening (3 ranks) · 6% increased Area of Effect.
+* Umber Lesson (3 ranks) · 3% increased Attack and Cast Speed.
+* Umber Tools (3 ranks) · 7% increased Void Damage.
+* Umber Angle (3 ranks) · 7% increased Area of Effect.
+* Umber Wide Cut (3 ranks) · 5% of base damage added to the second impact of The Negative
+  skills.
+* Umber Price (1 ranks) · 30% increased Area of Effect, 9% less Damage.
+* Umber Short Way (3 ranks) · 6% reduced Mana Cost.
+* Umber Deep Cut (3 ranks) · 16% increased Critical Strike Chance.
+* Umber Proof (3 ranks) · 3% increased Attack and Cast Speed.
+* Umber Return (3 ranks) · 10% increased Damage.
+* Umber Signature (1 ranks) · 16% more Damage, 20% reduced Area of Effect.
+* Jade Opening (3 ranks) · 5% more Damage if this skill costs more than 12 Mana.
+* Jade Lesson (3 ranks) · 12% increased Critical Strike Chance.
+* Jade Tools (3 ranks) · 3% increased Attack and Cast Speed.
+* Jade Angle (3 ranks) · 8% increased Damage.
+* Jade Wide Cut (3 ranks) · 6% more Damage if this skill hits an area.
+* Jade Price (1 ranks) · 25% more Damage if this skill costs more than 12 Mana, 18%
+  increased Mana Cost.
+* Jade Short Way (3 ranks) · 4% reduced Mana Cost.
+* Jade Deep Cut (3 ranks) · 6% more Damage if this skill has an odd support count.
+* Jade Proof (3 ranks) · 10% increased Damage.
+* Jade Return (3 ranks) · 3% increased Attack and Cast Speed.
+* Jade Signature (1 ranks) · 23% more Damage if this skill has an odd support count, 20%
+  reduced Critical Strike Chance.
+
+Camera Obscura · Level 26
+* Scatter a ring around your feet. The negative leaves the centre unlit and Hits the rim.
+  This secondary Hit deals 24% of base damage once per enemy. Deal 24% more Damage if this
+  skill has no cooldown.
+* spell, area, void
+* Base Damage 24, Mana cost 9, base use time 0.62 seconds.
+
+
+10. Camera Obscura Specialisation
+---------------------------------------------------------------------------
+* Azure Opening (3 ranks) · 9% increased Damage.
+* Azure Lesson (3 ranks) · 4% increased Attack and Cast Speed.
+* Azure Tools (3 ranks) · 15% increased Critical Strike Chance.
+* Azure Angle (3 ranks) · 4% reduced Mana Cost.
+* Azure Wide Cut (3 ranks) · +8% to Critical Strike Multiplier.
+* Azure Price (1 ranks) · 18% more Damage, 9% reduced Attack and Cast Speed.
+* Azure Short Way (3 ranks) · 5% increased Attack and Cast Speed, 4% increased Mana Cost.
+* Azure Deep Cut (3 ranks) · 22% increased Critical Strike Chance, 5% reduced Damage.
+* Azure Proof (3 ranks) · 8% increased Void Damage.
+* Azure Return (3 ranks) · +6% to Critical Strike Multiplier.
+* Azure Signature (1 ranks) · 17% more Damage, 21% increased Mana Cost.
+* Pearl Opening (3 ranks) · 6% increased Area of Effect.
+* Pearl Lesson (3 ranks) · 3% increased Attack and Cast Speed.
+* Pearl Tools (3 ranks) · 7% increased Void Damage.
+* Pearl Angle (3 ranks) · 7% increased Area of Effect.
+* Pearl Wide Cut (3 ranks) · 5% of base damage added to the second impact of The Negative
+  skills.
+* Pearl Price (1 ranks) · 30% increased Area of Effect, 9% less Damage.
+* Pearl Short Way (3 ranks) · 6% reduced Mana Cost.
+* Pearl Deep Cut (3 ranks) · 16% increased Critical Strike Chance.
+* Pearl Proof (3 ranks) · 3% increased Attack and Cast Speed.
+* Pearl Return (3 ranks) · 10% increased Damage.
+* Pearl Signature (1 ranks) · 16% more Damage, 20% reduced Area of Effect.
+* Ivory Opening (3 ranks) · 5% more Damage if this skill has no cooldown.
+* Ivory Lesson (3 ranks) · 12% increased Critical Strike Chance.
+* Ivory Tools (3 ranks) · 3% increased Attack and Cast Speed.
+* Ivory Angle (3 ranks) · 8% increased Damage.
+* Ivory Wide Cut (3 ranks) · 6% more Damage if this skill hits an area.
+* Ivory Price (1 ranks) · 25% more Damage if this skill has no cooldown, 18% increased
+  Mana Cost.
+* Ivory Short Way (3 ranks) · 4% reduced Mana Cost.
+* Ivory Deep Cut (3 ranks) · 6% more Damage if this skill has an odd support count.
+* Ivory Proof (3 ranks) · 10% increased Damage.
+* Ivory Return (3 ranks) · 3% increased Attack and Cast Speed.
+* Ivory Signature (1 ranks) · 23% more Damage if this skill has an odd support count, 20%
+  reduced Critical Strike Chance.
+
+Still Life · Level 25
+* The photographer keeps the light. You keep an impression of everything missing from your
+  equipment.
+* aura, spell
+* Reserves 30 Spirit. 2–4% more Damage per 10% Critical Chance, up to 40% | 1–2% more
+  Damage per second of Cooldown rounded up, up to four
+
+
+11. Still Life Specialisation
+---------------------------------------------------------------------------
+* Violet Opening (3 ranks) · 3% increased maximum Life.
+* Violet Lesson (3 ranks) · 9% increased Armour.
+* Violet Tools (3 ranks) · 8% increased Evasion.
+* Violet Angle (3 ranks) · +2% to all Elemental Resistances.
+* Violet Wide Cut (3 ranks) · 8% increased maximum Ward.
+* Violet Price (1 ranks) · 6% increased maximum Life, 8% reduced Damage.
+* Cyan Opening (3 ranks) · 2% increased Attack and Cast Speed.
+* Cyan Lesson (3 ranks) · 5% increased Damage.
+* Cyan Tools (3 ranks) · 10% increased Critical Strike Chance.
+* Cyan Angle (3 ranks) · 4% increased Area of Effect.
+* Cyan Wide Cut (3 ranks) · +4% to Critical Strike Multiplier.
+* Cyan Price (1 ranks) · 7% increased Attack and Cast Speed, 4% reduced Movement Speed.
+* Rose Opening (3 ranks) · 6% increased Void Damage.
+* Rose Lesson (3 ranks) · 3% increased Cooldown Recovery Rate.
+* Rose Tools (3 ranks) · 3% increased Minion Attack and Movement Speed.
+* Rose Angle (3 ranks) · 6% increased Minion Life.
+* Rose Wide Cut (3 ranks) · 2% increased Movement Speed.
+* Rose Price (1 ranks) · 1% more Damage per 10% Critical Chance, up to 40%, 5% increased
+  Mana Cost.
+
+
+12. New Threads
+---------------------------------------------------------------------------
+
+Aperture · Level 12
+* 22–37% more Damage if this skill costs more than 12 Mana. 9–14% increased Damage.
+* Mana multiplier 115%.
+
+Grain · Level 13
+* 22–37% more Damage if this skill has no cooldown. 9–14% increased Damage.
+* Mana multiplier 115%.
+
+Diffusion · Level 14
+* 22–37% more Damage if this skill hits an area. 9–14% increased Damage.
+* Mana multiplier 115%.
+
+Fixative · Level 15
+* 22–37% more Damage if this skill has an odd support count. 9–14% increased Damage.
+* Mana multiplier 115%.
+
+
+13. New Knots and Echoes
+---------------------------------------------------------------------------
+
+Perfect Darkness Knot · Aperture then Grain
+* 12% more Damage if this skill hits an area. 6% increased Skill Effect Duration.
+
+Proof Sheet Knot · Diffusion then Fixative
+* 12% more Damage if this skill has an odd support count. 9% increased Skill Effect
+  Duration.
+
+Perfect Darkness
+* 5–9% more Damage per 10% Critical Chance, up to 40% on skills in odd slots
+* May appear on weapon, gloves, amulet, ring, helm, body, boots, offhand, belt.
+
+Proof Sheet
+* 5–9% more Damage per second of Cooldown rounded up, up to four on skills in even slots
+* May appear on weapon, gloves, amulet, ring, helm, body, boots, offhand, belt.
+
+
+14. New Unique Items
+---------------------------------------------------------------------------
+
+The Amber Rule · Ring Int
+* Level 26. Found anywhere.
+* 13–21% more Damage while Amber is fitted
+* +38–58 to maximum Life
+“Amber. Nobody weighed the empty box.”
+
+Azure Money · Helm Str
+* Level 30. Found anywhere.
+* 13–21% more Damage with all three Plate slots full
+* 70–110% increased Armour
+“Azure. It came back tied in a bow.”
+
+Half a Violet · Gloves Dex
+* Level 34. Found anywhere.
+* 13–21% more Damage with a Plate from the last four
+* 7–12% increased Attack and Cast Speed
+“Violet. The instructions are under your thumb.”
+
+Scarlet House · Body Int
+* Level 38. Found anywhere.
+* 13–21% more Damage with two odd-numbered Plates
+* 85–150% increased maximum Ward
+“Scarlet. Keep the warm side in.”
+
+Through the Umber · Boots Str
+* Level 42. Found anywhere.
+* 5–9% more Damage per Thread, up to four for area skills
+* 18–28% increased Movement Speed
+“Umber. Six miles. Barely a scratch.”
+
+Absent Pearl · Amulet Dex
+* Level 46. Found anywhere.
+* 5–9% more Damage per skill tag, up to four for area skills
+* +8–14% to all Elemental Resistances
+“Pearl. He wore it to the hearing.”
+
+Cyan Road · Belt Str
+* Level 50. Found anywhere.
+* 5–9% more Damage per four Mana spent, up to 16 Mana for area skills
+* +45–70 to maximum Life
+“Cyan. It whistles through the keyhole.”
+
+Mister Grey’s Allowance · Staff Int
+* Level 76. Drops from Mister Grey.
+* 10–16% more Damage per five skill levels, up to level 20 for area skills
+* 80–130% increased Spell Damage
+“Sepia. The owner signed twice.”
+
+Under Jade · Ring Dex
+* Level 76. Drops from Mister Grey.
+* 10–16% more Damage per quarter second of use time, up to one second for area skills
+* 40–70% increased Critical Strike Chance
+“Jade. Take the long way home.”
+
+Ivory Without End · Helm Int
+* Level 76. Drops from The Unseen Sitter.
+* 10–16% more Damage per slot up to and including this skill, up to four for area skills
+* 110–155% increased maximum Ward
+“Ivory. It was larger yesterday.”
+
+No More Rose · Body Str
+* Level 76. Drops from The Unseen Sitter.
+* 10–16% more Damage per 10% Critical Chance, up to 40% for area skills
+* 100–150% increased Armour
+“Rose. There is room for one more.”
+
+The Last Ochre · Amulet Int
+* Level 76. Drops from The Unseen Sitter.
+* 10–16% more Damage per second of Cooldown rounded up, up to four for area skills
+* +22–38% to Critical Strike Multiplier
+“Ochre. Ask again when the light fails.”
+
+The Plate They Kept · Gloves Int
+* Level 80. Drops from The Unseen Sitter.
+* 9–16% more Damage per 50 Critical Damage, up to 200 for area skills
+* 90–130% increased maximum Ward
+* Rolls four additional modifiers from the twelve Plate effects.
+
+
+15. New Monsters
+---------------------------------------------------------------------------
+Lens Porter
+* Keeps the Lens between its shoulders.
+* Uses melee attacks. Range 1.4 metres.
+Flash Bulb
+* Shoots from the rim of the Lens.
+* Uses ranged attacks. Range 7 metres.
+Afterimage
+* Jumps first. Counts the Plates later.
+* Uses leaper attacks. Range 1.4 metres.
+
+
+16. The Rift Chart and Callings
+---------------------------------------------------------------------------
+* Borrowed Bones leaves the challenge slot. Its encounter can still appear in Rifts.
+* Amber Gate · 30% more chance for a Lens.
+* A Spare Plate · 30% chance to receive another Plate.
+* Pearl Tools · 6 more seconds at the Lens.
+* Sepia Toll · 50% more chance for a Glass Eye.
+* The Printer. Find a Lens in every ordinary Rift. Higher ranks bring more Plate copies.
+* Complete five encounters to earn a Deed.
+
+
+17. Skill Balance
+---------------------------------------------------------------------------
+* Level 65 equal-gear clear tests informed the changes. Damage is lower for fast clears
+  and higher for the slower skills in this pass.
+* Stormweb now has 11.424 base Damage (previously 11.9).
+* Rime Palisade now has 24.96 base Damage (previously 26).
+* Thornsnare now has 2.5168 base Damage (previously 2.42).
+* Blacktide now has 156 base Damage (previously 150).
+* Ghost Ship now has 18.72 base Damage (previously 18).
+* Anvil Chorus now has 0.4416 base Damage (previously 0.46).
+* Poltergeist now has 31.68 base Damage (previously 33).
+* Poisoned Chalice now has 22.88 base Damage (previously 22).
+* Broken Urn now has 30.16 base Damage (previously 29).
+
+
+18. Interface and Fixes
+---------------------------------------------------------------------------
+* The Darkroom panel previews pair benefits and prices. The score display follows the next
+  reward as enemies die.

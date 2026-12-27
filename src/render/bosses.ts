@@ -159,6 +159,14 @@ export const DRESS: Record<string, () => Dress> = {
    body:[cyl(.38,.59,.85,[0,-.32,0],P,undefined,8),box(.22,.63,.12,[0,.12,.23],S)],
    head:[...Array.from({length:7},(_,j)=>{const a=j*6.283/7;return cone(.11,0.8200000000000001,[.32*Math.cos(a),.4,.32*Math.sin(a)],GL,[.35*Math.sin(a),0,-.35*Math.cos(a)])})],
    armR:[cyl(.075,.09,1.76,[0,-.55,0],S),ico(.27,[0,.33,0],GL,undefined,0)]}}),
+  silverprintmaster:()=>({base:'human',add:{
+   body:[cyl(.38,.59,.85,[0,-.32,0],P,undefined,9),box(.22,.63,.12,[0,.12,.23],S)],
+   head:[...Array.from({length:7},(_,j)=>{const a=j*6.283/7;return cone(.11,0.4,[.32*Math.cos(a),.4,.32*Math.sin(a)],GL,[.35*Math.sin(a),0,-.35*Math.cos(a)])})],
+   armR:[cyl(.075,.09,1.76,[0,-.55,0],S),ico(.27,[0,.33,0],GL,undefined,0)]}}),
+  silverprintfinal:()=>({base:'human',add:{
+   body:[cyl(.38,.59,.85,[0,-.32,0],P,undefined,9),box(.22,.63,.12,[0,.12,.23],S)],
+   head:[...Array.from({length:8},(_,j)=>{const a=j*6.283/8;return cone(.11,0.8200000000000001,[.32*Math.cos(a),.4,.32*Math.sin(a)],GL,[.35*Math.sin(a),0,-.35*Math.cos(a)])})],
+   armR:[cyl(.075,.09,1.76,[0,-.55,0],S),ico(.27,[0,.33,0],GL,undefined,0)]}}),
   dealer: () => ({ base: 'human', add: {
     body: [box(.46, .6, .3, [0, -.02, 0], P), cone(.56, .8, [0, -.42, 0], P, undefined, 11), box(.18, .5, .03, [0, .02, .17], S), ...both(s => box(.3, .44, .04, [s * .3, .42, -.08], P, [0, s * .5, s * -.3])), ...both(s => box(.26, .38, .02, [s * .3, .42, -.05], GL, [0, s * .5, s * -.3])), ...round(8, a => box(.2, .3, .015, [Math.cos(a) * .48, -.58, Math.sin(a) * .48], S, [0, -a + 1.57, 0]))],
     head: [cyl(.62, .62, .035, [0, .2, 0], P, [.08, 0, .1], 18), cyl(.25, .3, .36, [0, .4, 0], P, [.08, 0, .1], 14), cyl(.305, .305, .08, [0, .26, 0], GL, [.08, 0, .1], 14), box(.16, .24, .015, [.26, .44, .08], S, [0, 0, -.35]), ...both(s => ico(.035, [s * .08, .05, .2], GL, [1.5, .6, 1], 0))],

@@ -48,6 +48,7 @@ export interface Deed { id: string; name: string; group: string; done: (s: Save)
 export const DEEDS: Deed[] = []; const D = (group: string, id: string, name: string, done: (s: Save) => boolean) => DEEDS.push({ id, name, group, done });
 const seen = (s: Save, k: string) => !!s.x.did?.[k];
 const roll = () => { if (DEEDS.length) return DEEDS;
+  D('Daring','silverprintcomplete','Complete five Lens encounters',s => (s.x.silverprint?.wins || 0)>=5);
   D('Daring','marrowcomplete','Complete five Rib cage encounters',s => (s.x.marrow?.wins || 0)>=5);
   D('Daring','undertowcomplete','Complete five Diving bell encounters',s => (s.x.undertow?.wins || 0)>=5);
   D('Daring','lastcomplete','Complete five Last encounters',s => (s.x.last?.wins || 0)>=5);
@@ -126,3 +127,5 @@ K('joblast','The Cobbler','last','#eab073','Find a Last in every ordinary Rift. 
 K('jobundertow','The Diver','undertow','#45dfda','Find a Diving bell in every ordinary Rift. Higher ranks bring more Manifest copies.','Manifest and Waterlogged Fare','Finishing a Diving bell with a high score',{undertow:100},{undertowextra:2},[['Four seconds longer',{undertowtime:4}],['20% better Omen chance',{undertowomen:20}],['Another 30% chance of a Manifest',{undertowextra:30}],['A second Diving bell',{undertow:100}]]);
 
 K('jobmarrow','The Anatomist','marrow','#c5ef89','Find a Rib cage in every ordinary Rift. Higher ranks bring more Bone copies.','Bone and Milk Tooth','Finishing a Rib cage with a high score',{marrow:100},{marrowextra:2},[['Four seconds longer',{marrowtime:4}],['20% better Omen chance',{marrowomen:20}],['Another 30% chance of a Bone',{marrowextra:30}],['A second Rib cage',{marrow:100}]]);
+
+K('jobsilverprint','The Printer','silverprint','#d899ff','Find a Lens in every ordinary Rift. Higher ranks bring more Plate copies.','Plate and Glass Eye','Finishing a Lens with a high score',{silverprint:100},{silverprintextra:2},[['Four seconds longer',{silverprinttime:4}],['20% better Omen chance',{silverprintomen:20}],['Another 30% chance of a Plate',{silverprintextra:30}],['A second Lens',{silverprint:100}]]);

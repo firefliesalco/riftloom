@@ -1,3 +1,4 @@
+import {knotSilverprint} from "../data/silverprintContent.ts";
 import {knotMarrow} from "../data/marrowContent.ts";
 import {knotUndertow} from "../data/undertowContent.ts";
 import {knotLast} from "../data/lastContent.ts";
@@ -113,5 +114,9 @@ knotUndertow(K);
 
 
 knotMarrow(K);
+
+
+
+knotSilverprint(K);
 
 

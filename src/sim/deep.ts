@@ -1,3 +1,4 @@
+import {attackSilverprint} from './silverprintAttacks.ts';
 import {attackMarrow} from './marrowAttacks.ts';
 import {attackUndertow} from './undertowAttacks.ts';
 import {attackLast} from './lastAttacks.ts';
@@ -47,6 +48,7 @@ export function deepAtk(w: World, m: Mon, atk: BossAtk, ph: number, cast: (t: nu
   if(attackLast(w,m,atk,cast))return;
   if(attackUndertow(w,m,atk,cast))return;
   if(attackMarrow(w,m,atk,cast))return;
+  if(attackSilverprint(w,m,atk,cast))return;
   if (atk === 'panes') { const P = () => w.mons.filter(k => k.fam === 'pane' && !k.dead); const live = P().length; cast(1, 'boss'); const s = R.range(0, 6.28), n = Math.max(0, 4 + ph - live); for (let i = 0; i < n; i++) plant(w, m, 'pane', w.h.x + Math.cos(s + i / n * 6.283) * 5, w.h.y + Math.sin(s + i / n * 6.283) * 5, .009);
     for (let k = 0; k < 2; k++) w.after(1.1 + k * 1.7, () => { if (m.dead) return; let x = m.x, y = m.y; const L = P(); while (L.length) { L.sort((a, b) => dist(a.x, a.y, x, y) - dist(b.x, b.y, x, y)); const q = L.shift()!, d = dist(q.x, q.y, x, y); if (d > .5) w.tele(x, y, 0, 1.25, m.el, m.dmg * 1.1, m, { shape: 'line', ang: Math.atan2(q.y - y, q.x - x), len: d, w: .55 }); x = q.x; y = q.y; } }); return; }
   if (atk === 'limelight') { /* it falls where you were a moment ago, again and again, and then once more, hard */ cast(.8, 'boss'); const n = 5 + ph * 2; for (let i = 0; i < n; i++) w.after(i * .42, () => { if (!m.dead && !w.h.dead && !(m.stun > 0)) { w.tele(w.h.x, w.h.y, 1.7, .95, 'light', D * .7, m); w.emit({ t: 'spot', x: w.h.x, y: w.h.y, dur: .95 }); } }); w.after(n * .42 + .2, () => { if (!m.dead && !(m.stun > 0)) w.tele(w.h.x, w.h.y, 3.6, 1.3, 'light', D * 1.35, m); }); return; }

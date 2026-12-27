@@ -34,7 +34,7 @@ export function teachTithehour(
     tags: ['spell', 'area', 'fire', 'duration'],
     icon: 'tithehour',
     lvl: 27,
-    desc: 'Roll a slow globe through the pack. The last two ticks form a pair of crossing hands. This secondary Hit deals 24% of base damage once per enemy. Deal 24% more Damage if this skill has a cooldown of one second or longer.',
+    desc: 'Roll a slow globe through the pack. The last two ticks form a pair of crossing hands. This secondary Hit deals 24% of base damage once per enemy. Deal 24% more Damage if this skill occupies the second slot.',
     use: 0.78,
     cd: 0,
     cost: 12,
@@ -222,7 +222,7 @@ export function threadTithehour(P: typeof import('../data/supports.ts').P) {
     115,
     '',
     'flat tw_arc_tithehour1 22~37; inc damage 9~14',
-    'More damage when the skill has a cooldown of one second or longer.',
+    'More damage when the skill occupies the second slot.',
     'aura hex movement trigger',
   );
   P(

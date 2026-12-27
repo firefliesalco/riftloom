@@ -1,3 +1,4 @@
+import { STAT } from '../core/stats.ts';
 import { law } from './laws.ts';
 import type { SR } from '../game/build.ts';
 /** Scaled on the final skill, so the prediction and combat share one calculation. */
@@ -121,25 +122,19 @@ law(
     },
   },
 );
-law(
-  'tw_arc_marrow0',
-  '#% more Damage if this skill has at most two Threads',
-  0,
-  {},
-);
-law('tw_arc_marrow1', '#% more Damage if this skill raises minions', 0, {});
-law(
-  'tw_arc_marrow2',
-  '#% more Damage if this skill has at least 15% critical chance',
-  0,
-  {},
-);
-law(
-  'tw_arc_marrow3',
-  '#% more Damage if this skill takes .8 seconds or longer',
-  0,
-  {},
-);
+STAT.tw_arc_marrow0 = {
+  n: '',
+  txt: '#% more Damage if this skill has at most two Threads',
+};
+STAT.tw_arc_marrow1 = { n: '', txt: '#% more Damage if this skill can chain' };
+STAT.tw_arc_marrow2 = {
+  n: '',
+  txt: '#% more Damage if this skill has at least 15% critical chance',
+};
+STAT.tw_arc_marrow3 = {
+  n: '',
+  txt: '#% more Damage if this skill takes .8 seconds or longer',
+};
 law(
   'a_marrow0',
   '#% more Damage per quarter second of use time, up to one second',
@@ -159,7 +154,7 @@ export function marrowScale(s: SR) {
   let scale = 1;
   if (s.n.tw_arc_marrow0 && s.sup.length <= 2)
     scale *= 1 + s.n.tw_arc_marrow0 / 100;
-  if (s.n.tw_arc_marrow1 && s.tags.has('minion'))
+  if (s.n.tw_arc_marrow1 && s.tags.has('chaining'))
     scale *= 1 + s.n.tw_arc_marrow1 / 100;
   if (s.n.tw_arc_marrow2 && s.crit >= 15) scale *= 1 + s.n.tw_arc_marrow2 / 100;
   if (s.n.tw_arc_marrow3 && s.time >= 0.8)

@@ -113,3 +113,56 @@ if (run('bosses'))
       }
     console.log(id, 'telegraphs', w.teles.length);
   }
+import { scoreUndertow } from '../src/sim/undertow.ts';
+if (run('rules')) {
+  const w = new World(hero('arcanist'));
+  w.headless = true;
+  const f = placeUndertow(w, w.h.x, w.h.y, 0);
+  w.undertowSites = [f];
+  tickUndertow(w, 1 / 30);
+  const six = w.mons.filter((m) => m.pack === f.pack);
+  assert.equal(six.length, 6);
+  assert(
+    six.every(
+      (m) => m.fam.startsWith('undertowmob') && !m.name.includes('Diver'),
+    ),
+  );
+  let cases = 0;
+  function check(order: typeof six, left: typeof six) {
+    if (left.length) {
+      for (const next of left)
+        check(
+          [...order, next],
+          left.filter((m) => m !== next),
+        );
+      return;
+    }
+    Object.assign(f, { left: 6, seen: [], groups: [0, 0, 0], score: 0, t: 12 });
+    scoreUndertow(w, { ...order[0], minion: true });
+    for (const m of order.slice(0, 5)) scoreUndertow(w, m);
+    assert.equal(f.score, 0);
+    scoreUndertow(w, order[5]);
+    scoreUndertow(w, order[5]);
+    assert.equal(f.score, 1);
+    assert.equal(f.left, 0);
+    cases++;
+  }
+  check([], six);
+  assert.equal(cases, 720);
+  Object.assign(f, {
+    left: 12,
+    seen: [],
+    groups: [0, 0, 0],
+    score: 0,
+    t: 12.01,
+  });
+  for (const m of six) {
+    scoreUndertow(w, m);
+    scoreUndertow(w, { ...m, pack: f.pack + 1, id: m.id + 10000 });
+  }
+  assert.equal(f.score, 1);
+  assert.equal(f.left, 0);
+  console.log(
+    'Undertow: 720 kill orders, duplicate and minion exclusions, exact deadline and overlapping waves passed',
+  );
+}

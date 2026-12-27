@@ -34,6 +34,7 @@ Fin Deep Cut{n27}|3|n22|+tw_arc_marrow3 6
 Fin Proof{n28}|3|n26|%damage 10
 Fin Return{n29}|3|n27|%speed 3
 Fin Signature{n210}|1|n29|+tw_arc_marrow3 23; %crit -20
+Ligament Precision{edge0}|1|n04|+critmulti 18; %speed -4
 `,
   marrowskill1: `
 Tusk Opening{n00}|3|-|%damage 9
@@ -69,6 +70,7 @@ Barb Deep Cut{n27}|3|n22|+tw_arc_marrow3 6
 Barb Proof{n28}|3|n26|%damage 10
 Barb Return{n29}|3|n27|%speed 3
 Barb Signature{n210}|1|n29|+tw_arc_marrow3 23; %crit -20
+Ligament Precision{edge0}|1|n04|+critmulti 18; %speed -4
 `,
   marrowskill2: `
 Mandible Opening{n00}|3|-|%life 3
@@ -89,5 +91,8 @@ Rattle Tools{n22}|3|n20|%minionspeed 3
 Rattle Angle{n23}|3|n21|%minionlife 6
 Rattle Wide Cut{n24}|3|n21|%movespeed 2
 Rattle Price{n25}|1|n23|+a_marrow0 1; %cost 5
+Ligament Discipline{edge0}|1|n04|%cost -7; %speed -3
+Ligament Resolve{edge1}|1|n14|+critmulti 14; %crit -10
+Ligament Rhythm{edge2}|1|n24|%speed 7; %cost 8
 `,
 };

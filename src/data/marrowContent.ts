@@ -35,7 +35,7 @@ export function teachMarrow(
     tags: ['spell', 'chaining', 'phys'],
     icon: 'marrow',
     lvl: 25,
-    desc: 'Jump five times between nearby enemies. A second arc runs back through the nearest injured monster. This secondary Hit deals 24% of base damage once per enemy. Deal 24% more Damage if this skill raises minions.',
+    desc: 'Jump five times between nearby enemies. A second arc runs back through the nearest injured monster. This secondary Hit deals 24% of base damage once per enemy. Deal 24% more Damage if this skill can chain.',
     use: 0.74,
     cd: 0,
     cost: 8,
@@ -223,7 +223,7 @@ export function threadMarrow(P: typeof import('../data/supports.ts').P) {
     115,
     '',
     'flat tw_arc_marrow1 22~37; inc damage 9~14',
-    'More damage when the skill raises minions.',
+    'More damage when the skill can chain.',
     'aura hex movement trigger',
   );
   P(

@@ -34,6 +34,7 @@ Vamp Deep Cut{n27}|3|n22|+tw_arc_last3 6
 Vamp Proof{n28}|3|n26|%damage 10
 Vamp Return{n29}|3|n27|%speed 3
 Vamp Signature{n210}|1|n29|+tw_arc_last3 23; %crit -20
+Hem Precision{edge0}|1|n04|+critmulti 18; %speed -4
 `,
   lastskill1: `
 Eyelet Opening{n00}|3|-|%damage 9
@@ -69,6 +70,7 @@ Toe Deep Cut{n27}|3|n22|+tw_arc_last3 6
 Toe Proof{n28}|3|n26|%damage 10
 Toe Return{n29}|3|n27|%speed 3
 Toe Signature{n210}|1|n29|+tw_arc_last3 23; %crit -20
+Hem Precision{edge0}|1|n04|+critmulti 18; %speed -4
 `,
   lastskill2: `
 Foxing Opening{n00}|3|-|%life 3
@@ -89,5 +91,8 @@ Tongue Tools{n22}|3|n20|%minionspeed 3
 Tongue Angle{n23}|3|n21|%minionlife 6
 Tongue Wide Cut{n24}|3|n21|%movespeed 2
 Tongue Price{n25}|1|n23|+a_last0 1; %cost 5
+Hem Discipline{edge0}|1|n04|%cost -7; %speed -3
+Hem Resolve{edge1}|1|n14|+critmulti 14; %crit -10
+Hem Rhythm{edge2}|1|n24|%speed 7; %cost 8
 `,
 };

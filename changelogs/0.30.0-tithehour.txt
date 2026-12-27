@@ -154,8 +154,8 @@ Late Fee · Midnight then Matins
 
 6. New Rift Boss · Auditor Pike
 ---------------------------------------------------------------------------
-* From Rift tier 30. Watch the gaps in the Sundial and step away from the crossing lines.
-* Watch the sweep of the dial. The two ranks of strikes leave gaps between them.
+* From Rift tier 30. Your hero evades telegraphed attacks automatically.
+* The dial sweeps in two ranks with gaps between the strikes.
 
 
 7. New Convergence · The Missing Day
@@ -184,42 +184,43 @@ Arrears · Level 26
 * Matins Tools (3 ranks) · 15% increased Critical Strike Chance.
 * Matins Angle (3 ranks) · 4% reduced Mana Cost.
 * Matins Wide Cut (3 ranks) · +8% to Critical Strike Multiplier.
-* Matins Price (1 ranks) · 18% more Damage, 9% reduced Attack and Cast Speed.
+* Matins Price (1 rank) · 18% more Damage, 9% reduced Attack and Cast Speed.
 * Matins Short Way (3 ranks) · 5% increased Attack and Cast Speed, 4% increased Mana Cost.
 * Matins Deep Cut (3 ranks) · 22% increased Critical Strike Chance, 5% reduced Damage.
 * Matins Proof (3 ranks) · 8% increased Fire Damage.
 * Matins Return (3 ranks) · +6% to Critical Strike Multiplier.
-* Matins Signature (1 ranks) · 17% more Damage, 21% increased Mana Cost.
+* Matins Signature (1 rank) · 17% more Damage, 21% increased Mana Cost.
 * Market Opening (3 ranks) · 6% increased Area of Effect.
 * Market Lesson (3 ranks) · 3% increased Attack and Cast Speed.
 * Market Tools (3 ranks) · 7% increased Fire Damage.
 * Market Angle (3 ranks) · 7% increased Area of Effect.
 * Market Wide Cut (3 ranks) · 5% of base damage added to the second impact of The Tithe of
   Hours skills.
-* Market Price (1 ranks) · 30% increased Area of Effect, 9% less Damage.
+* Market Price (1 rank) · 30% increased Area of Effect, 9% less Damage.
 * Market Short Way (3 ranks) · 6% reduced Mana Cost.
 * Market Deep Cut (3 ranks) · 16% increased Critical Strike Chance.
 * Market Proof (3 ranks) · 3% increased Attack and Cast Speed.
 * Market Return (3 ranks) · 10% increased Damage.
-* Market Signature (1 ranks) · 16% more Damage, 20% reduced Area of Effect.
+* Market Signature (1 rank) · 16% more Damage, 20% reduced Area of Effect.
 * Supper Opening (3 ranks) · 5% more Damage if this skill takes half a second or less.
 * Supper Lesson (3 ranks) · 12% increased Critical Strike Chance.
 * Supper Tools (3 ranks) · 3% increased Attack and Cast Speed.
 * Supper Angle (3 ranks) · 8% increased Damage.
 * Supper Wide Cut (3 ranks) · 6% more Damage if this skill occupies the first slot.
-* Supper Price (1 ranks) · 25% more Damage if this skill takes half a second or less, 18%
+* Supper Price (1 rank) · 25% more Damage if this skill takes half a second or less, 18%
   increased Mana Cost.
 * Supper Short Way (3 ranks) · 4% reduced Mana Cost.
 * Supper Deep Cut (3 ranks) · 6% more Damage if this skill is level 15 or higher.
 * Supper Proof (3 ranks) · 10% increased Damage.
 * Supper Return (3 ranks) · 3% increased Attack and Cast Speed.
-* Supper Signature (1 ranks) · 23% more Damage if this skill is level 15 or higher, 20%
+* Supper Signature (1 rank) · 23% more Damage if this skill is level 15 or higher, 20%
   reduced Critical Strike Chance.
+* Chime Precision (1 rank) · +18% Critical Damage and 4% reduced Speed.
 
 Deadline · Level 27
 * Roll a slow globe through the pack. The last two ticks form a pair of crossing hands.
   This secondary Hit deals 24% of base damage once per enemy. Deal 24% more Damage if this
-  skill has a cooldown of one second or longer.
+  skill occupies the second slot.
 * spell, area, fire, duration
 * Base Damage 5, Mana cost 12, base use time 0.78 seconds.
 
@@ -231,39 +232,39 @@ Deadline · Level 27
 * Cockcrow Tools (3 ranks) · 15% increased Critical Strike Chance.
 * Cockcrow Angle (3 ranks) · 4% reduced Mana Cost.
 * Cockcrow Wide Cut (3 ranks) · +8% to Critical Strike Multiplier.
-* Cockcrow Price (1 ranks) · 18% more Damage, 9% reduced Attack and Cast Speed.
+* Cockcrow Price (1 rank) · 18% more Damage, 9% reduced Attack and Cast Speed.
 * Cockcrow Short Way (3 ranks) · 5% increased Attack and Cast Speed, 4% increased Mana
   Cost.
 * Cockcrow Deep Cut (3 ranks) · 22% increased Critical Strike Chance, 5% reduced Damage.
 * Cockcrow Proof (3 ranks) · 8% increased Fire Damage.
 * Cockcrow Return (3 ranks) · +6% to Critical Strike Multiplier.
-* Cockcrow Signature (1 ranks) · 17% more Damage, 21% increased Mana Cost.
+* Cockcrow Signature (1 rank) · 17% more Damage, 21% increased Mana Cost.
 * Noon Opening (3 ranks) · 6% increased Area of Effect.
 * Noon Lesson (3 ranks) · 3% increased Attack and Cast Speed.
 * Noon Tools (3 ranks) · 7% increased Fire Damage.
 * Noon Angle (3 ranks) · 7% increased Area of Effect.
 * Noon Wide Cut (3 ranks) · 5% of base damage added to the second impact of The Tithe of
   Hours skills.
-* Noon Price (1 ranks) · 30% increased Area of Effect, 9% less Damage.
+* Noon Price (1 rank) · 30% increased Area of Effect, 9% less Damage.
 * Noon Short Way (3 ranks) · 6% reduced Mana Cost.
 * Noon Deep Cut (3 ranks) · 16% increased Critical Strike Chance.
 * Noon Proof (3 ranks) · 3% increased Attack and Cast Speed.
 * Noon Return (3 ranks) · 10% increased Damage.
-* Noon Signature (1 ranks) · 16% more Damage, 20% reduced Area of Effect.
-* Closing Opening (3 ranks) · 5% more Damage if this skill has a cooldown of one second or
-  longer.
+* Noon Signature (1 rank) · 16% more Damage, 20% reduced Area of Effect.
+* Closing Opening (3 ranks) · 5% more Damage if this skill occupies the second slot.
 * Closing Lesson (3 ranks) · 12% increased Critical Strike Chance.
 * Closing Tools (3 ranks) · 3% increased Attack and Cast Speed.
 * Closing Angle (3 ranks) · 8% increased Damage.
 * Closing Wide Cut (3 ranks) · 6% more Damage if this skill occupies the first slot.
-* Closing Price (1 ranks) · 25% more Damage if this skill has a cooldown of one second or
-  longer, 18% increased Mana Cost.
+* Closing Price (1 rank) · 25% more Damage if this skill occupies the second slot, 18%
+  increased Mana Cost.
 * Closing Short Way (3 ranks) · 4% reduced Mana Cost.
 * Closing Deep Cut (3 ranks) · 6% more Damage if this skill is level 15 or higher.
 * Closing Proof (3 ranks) · 10% increased Damage.
 * Closing Return (3 ranks) · 3% increased Attack and Cast Speed.
-* Closing Signature (1 ranks) · 23% more Damage if this skill is level 15 or higher, 20%
+* Closing Signature (1 rank) · 23% more Damage if this skill is level 15 or higher, 20%
   reduced Critical Strike Chance.
+* Chime Precision (1 rank) · +18% Critical Damage and 4% reduced Speed.
 
 Time Enough · Level 26
 * Time is collected in kind. Strike three hours from a day and the taxman has to live
@@ -280,20 +281,23 @@ Time Enough · Level 26
 * Breakfast Tools (3 ranks) · 8% increased Evasion.
 * Breakfast Angle (3 ranks) · +2% to all Elemental Resistances.
 * Breakfast Wide Cut (3 ranks) · 8% increased maximum Ward.
-* Breakfast Price (1 ranks) · 6% increased maximum Life, 8% reduced Damage.
+* Breakfast Price (1 rank) · 6% increased maximum Life, 8% reduced Damage.
 * Siesta Opening (3 ranks) · 2% increased Attack and Cast Speed.
 * Siesta Lesson (3 ranks) · 5% increased Damage.
 * Siesta Tools (3 ranks) · 10% increased Critical Strike Chance.
 * Siesta Angle (3 ranks) · 4% increased Area of Effect.
 * Siesta Wide Cut (3 ranks) · +4% to Critical Strike Multiplier.
-* Siesta Price (1 ranks) · 7% increased Attack and Cast Speed, 4% reduced Movement Speed.
+* Siesta Price (1 rank) · 7% increased Attack and Cast Speed, 4% reduced Movement Speed.
 * Curfew Opening (3 ranks) · 6% increased Fire Damage.
 * Curfew Lesson (3 ranks) · 3% increased Cooldown Recovery Rate.
 * Curfew Tools (3 ranks) · 3% increased Minion Attack and Movement Speed.
 * Curfew Angle (3 ranks) · 6% increased Minion Life.
 * Curfew Wide Cut (3 ranks) · 2% increased Movement Speed.
-* Curfew Price (1 ranks) · 1% more Damage per 50 Critical Damage, up to 200, 5% increased
+* Curfew Price (1 rank) · 1% more Damage per 50 Critical Damage, up to 200, 5% increased
   Mana Cost.
+* Chime Discipline (1 rank) · 7% reduced Mana Cost and 3% reduced Speed.
+* Chime Resolve (1 rank) · +14% Critical Damage and 10% reduced Critical Chance.
+* Chime Rhythm (1 rank) · 7% increased Speed and 8% increased Mana Cost.
 
 
 12. New Threads
@@ -304,8 +308,7 @@ Advance · Level 12
 * Mana multiplier 115%.
 
 Interest Free · Level 13
-* 22–37% more Damage if this skill has a cooldown of one second or longer. 9–14% increased
-  Damage.
+* 22–37% more Damage if this skill occupies the second slot. 9–14% increased Damage.
 * Mana multiplier 115%.
 
 Overtime · Level 14

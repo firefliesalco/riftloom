@@ -154,8 +154,8 @@ Velvet Horns · Scapula then Barb
 
 6. New Rift Boss · Doctor Sinew
 ---------------------------------------------------------------------------
-* From Rift tier 28. Watch the gaps in the Rib cage and step away from the crossing lines.
-* Short and long teeth alternate. Move to the outer rim before the jaw shuts.
+* From Rift tier 28. Your hero evades telegraphed attacks automatically.
+* Short and long teeth alternate. The rim stays open.
 
 
 7. New Convergence · A Thousand Knees
@@ -183,42 +183,43 @@ Jawbreaker · Level 24
 * Beak Tools (3 ranks) · 15% increased Critical Strike Chance.
 * Beak Angle (3 ranks) · 4% reduced Mana Cost.
 * Beak Wide Cut (3 ranks) · +8% to Critical Strike Multiplier.
-* Beak Price (1 ranks) · 18% more Damage, 9% reduced Attack and Cast Speed.
+* Beak Price (1 rank) · 18% more Damage, 9% reduced Attack and Cast Speed.
 * Beak Short Way (3 ranks) · 5% increased Attack and Cast Speed, 4% increased Mana Cost.
 * Beak Deep Cut (3 ranks) · 22% increased Critical Strike Chance, 5% reduced Damage.
 * Beak Proof (3 ranks) · 8% increased Physical Damage.
 * Beak Return (3 ranks) · +6% to Critical Strike Multiplier.
-* Beak Signature (1 ranks) · 17% more Damage, 21% increased Mana Cost.
+* Beak Signature (1 rank) · 17% more Damage, 21% increased Mana Cost.
 * Wishbone Opening (3 ranks) · 6% increased Area of Effect.
 * Wishbone Lesson (3 ranks) · 3% increased Attack and Cast Speed.
 * Wishbone Tools (3 ranks) · 7% increased Physical Damage.
 * Wishbone Angle (3 ranks) · 7% increased Area of Effect.
 * Wishbone Wide Cut (3 ranks) · 5% of base damage added to the second impact of Borrowed
   Bones skills.
-* Wishbone Price (1 ranks) · 30% increased Area of Effect, 9% less Damage.
+* Wishbone Price (1 rank) · 30% increased Area of Effect, 9% less Damage.
 * Wishbone Short Way (3 ranks) · 6% reduced Mana Cost.
 * Wishbone Deep Cut (3 ranks) · 16% increased Critical Strike Chance.
 * Wishbone Proof (3 ranks) · 3% increased Attack and Cast Speed.
 * Wishbone Return (3 ranks) · 10% increased Damage.
-* Wishbone Signature (1 ranks) · 16% more Damage, 20% reduced Area of Effect.
+* Wishbone Signature (1 rank) · 16% more Damage, 20% reduced Area of Effect.
 * Fin Opening (3 ranks) · 5% more Damage if this skill has at most two Threads.
 * Fin Lesson (3 ranks) · 12% increased Critical Strike Chance.
 * Fin Tools (3 ranks) · 3% increased Attack and Cast Speed.
 * Fin Angle (3 ranks) · 8% increased Damage.
 * Fin Wide Cut (3 ranks) · 6% more Damage if this skill has at least 15% critical chance.
-* Fin Price (1 ranks) · 25% more Damage if this skill has at most two Threads, 18%
+* Fin Price (1 rank) · 25% more Damage if this skill has at most two Threads, 18%
   increased Mana Cost.
 * Fin Short Way (3 ranks) · 4% reduced Mana Cost.
 * Fin Deep Cut (3 ranks) · 6% more Damage if this skill takes .8 seconds or longer.
 * Fin Proof (3 ranks) · 10% increased Damage.
 * Fin Return (3 ranks) · 3% increased Attack and Cast Speed.
-* Fin Signature (1 ranks) · 23% more Damage if this skill takes .8 seconds or longer, 20%
+* Fin Signature (1 rank) · 23% more Damage if this skill takes .8 seconds or longer, 20%
   reduced Critical Strike Chance.
+* Ligament Precision (1 rank) · +18% Critical Damage and 4% reduced Speed.
 
 Spinal Tap · Level 25
 * Jump five times between nearby enemies. A second arc runs back through the nearest
   injured monster. This secondary Hit deals 24% of base damage once per enemy. Deal 24%
-  more Damage if this skill raises minions.
+  more Damage if this skill can chain.
 * spell, chaining, phys
 * Base Damage 12, Mana cost 8, base use time 0.74 seconds.
 
@@ -230,37 +231,37 @@ Spinal Tap · Level 25
 * Tusk Tools (3 ranks) · 15% increased Critical Strike Chance.
 * Tusk Angle (3 ranks) · 4% reduced Mana Cost.
 * Tusk Wide Cut (3 ranks) · +8% to Critical Strike Multiplier.
-* Tusk Price (1 ranks) · 18% more Damage, 9% reduced Attack and Cast Speed.
+* Tusk Price (1 rank) · 18% more Damage, 9% reduced Attack and Cast Speed.
 * Tusk Short Way (3 ranks) · 5% increased Attack and Cast Speed, 4% increased Mana Cost.
 * Tusk Deep Cut (3 ranks) · 22% increased Critical Strike Chance, 5% reduced Damage.
 * Tusk Proof (3 ranks) · 8% increased Physical Damage.
 * Tusk Return (3 ranks) · +6% to Critical Strike Multiplier.
-* Tusk Signature (1 ranks) · 17% more Damage, 21% increased Mana Cost.
+* Tusk Signature (1 rank) · 17% more Damage, 21% increased Mana Cost.
 * Scapula Opening (3 ranks) · 6% increased Area of Effect.
 * Scapula Lesson (3 ranks) · 3% increased Attack and Cast Speed.
 * Scapula Tools (3 ranks) · 7% increased Physical Damage.
 * Scapula Angle (3 ranks) · 7% increased Area of Effect.
 * Scapula Wide Cut (3 ranks) · 5% of base damage added to the second impact of Borrowed
   Bones skills.
-* Scapula Price (1 ranks) · 30% increased Area of Effect, 9% less Damage.
+* Scapula Price (1 rank) · 30% increased Area of Effect, 9% less Damage.
 * Scapula Short Way (3 ranks) · 6% reduced Mana Cost.
 * Scapula Deep Cut (3 ranks) · 16% increased Critical Strike Chance.
 * Scapula Proof (3 ranks) · 3% increased Attack and Cast Speed.
 * Scapula Return (3 ranks) · 10% increased Damage.
-* Scapula Signature (1 ranks) · 16% more Damage, 20% reduced Area of Effect.
-* Barb Opening (3 ranks) · 5% more Damage if this skill raises minions.
+* Scapula Signature (1 rank) · 16% more Damage, 20% reduced Area of Effect.
+* Barb Opening (3 ranks) · 5% more Damage if this skill can chain.
 * Barb Lesson (3 ranks) · 12% increased Critical Strike Chance.
 * Barb Tools (3 ranks) · 3% increased Attack and Cast Speed.
 * Barb Angle (3 ranks) · 8% increased Damage.
 * Barb Wide Cut (3 ranks) · 6% more Damage if this skill has at least 15% critical chance.
-* Barb Price (1 ranks) · 25% more Damage if this skill raises minions, 18% increased Mana
-  Cost.
+* Barb Price (1 rank) · 25% more Damage if this skill can chain, 18% increased Mana Cost.
 * Barb Short Way (3 ranks) · 4% reduced Mana Cost.
 * Barb Deep Cut (3 ranks) · 6% more Damage if this skill takes .8 seconds or longer.
 * Barb Proof (3 ranks) · 10% increased Damage.
 * Barb Return (3 ranks) · 3% increased Attack and Cast Speed.
-* Barb Signature (1 ranks) · 23% more Damage if this skill takes .8 seconds or longer, 20%
+* Barb Signature (1 rank) · 23% more Damage if this skill takes .8 seconds or longer, 20%
   reduced Critical Strike Chance.
+* Ligament Precision (1 rank) · +18% Critical Damage and 4% reduced Speed.
 
 Second Heart · Level 24
 * A creature without a skeleton borrows yours. Lend individual bones and keep its better
@@ -277,21 +278,24 @@ Second Heart · Level 24
 * Mandible Tools (3 ranks) · 8% increased Evasion.
 * Mandible Angle (3 ranks) · +2% to all Elemental Resistances.
 * Mandible Wide Cut (3 ranks) · 8% increased maximum Ward.
-* Mandible Price (1 ranks) · 6% increased maximum Life, 8% reduced Damage.
+* Mandible Price (1 rank) · 6% increased maximum Life, 8% reduced Damage.
 * Vertebra Opening (3 ranks) · 2% increased Attack and Cast Speed.
 * Vertebra Lesson (3 ranks) · 5% increased Damage.
 * Vertebra Tools (3 ranks) · 10% increased Critical Strike Chance.
 * Vertebra Angle (3 ranks) · 4% increased Area of Effect.
 * Vertebra Wide Cut (3 ranks) · +4% to Critical Strike Multiplier.
-* Vertebra Price (1 ranks) · 7% increased Attack and Cast Speed, 4% reduced Movement
+* Vertebra Price (1 rank) · 7% increased Attack and Cast Speed, 4% reduced Movement
   Speed.
 * Rattle Opening (3 ranks) · 6% increased Physical Damage.
 * Rattle Lesson (3 ranks) · 3% increased Cooldown Recovery Rate.
 * Rattle Tools (3 ranks) · 3% increased Minion Attack and Movement Speed.
 * Rattle Angle (3 ranks) · 6% increased Minion Life.
 * Rattle Wide Cut (3 ranks) · 2% increased Movement Speed.
-* Rattle Price (1 ranks) · 1% more Damage per quarter second of use time, up to one
+* Rattle Price (1 rank) · 1% more Damage per quarter second of use time, up to one
   second, 5% increased Mana Cost.
+* Ligament Discipline (1 rank) · 7% reduced Mana Cost and 3% reduced Speed.
+* Ligament Resolve (1 rank) · +14% Critical Damage and 10% reduced Critical Chance.
+* Ligament Rhythm (1 rank) · 7% increased Speed and 8% increased Mana Cost.
 
 
 12. New Threads
@@ -302,7 +306,7 @@ Suture · Level 12
 * Mana multiplier 115%.
 
 Brace · Level 13
-* 22–37% more Damage if this skill raises minions. 9–14% increased Damage.
+* 22–37% more Damage if this skill can chain. 9–14% increased Damage.
 * Mana multiplier 115%.
 
 Cartilage · Level 14

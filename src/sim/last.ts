@@ -13,7 +13,6 @@ export interface LastSite {
   score: number;
   left: number;
   pack: number;
-  previous: string;
   limit: number;
   seen: number[];
   seed: number;
@@ -27,8 +26,7 @@ export function placeLast(w: World, x: number, y: number, i: number): LastSite {
     wave: 0,
     score: 0,
     left: 0,
-    pack: 9800 + i,
-    previous: '',
+    pack: 9800 + i * 4,
     seed: R.int(0, 11),
     seen: [],
     limit: 42 + atlasFx(w.s, 'lasttime') + lastResult(w.s).seconds,
@@ -45,7 +43,7 @@ function wave(w: World, f: LastSite) {
       p.x,
       p.y,
       j === 5 && f.wave === 3 ? 1 : 0,
-      f.pack,
+      f.pack + f.wave - 1,
     );
     m.awake = true;
     m.spawnT = 0.18 + j * 0.05;
@@ -131,9 +129,15 @@ export function tickLast(w: World, dt: number) {
 }
 export function scoreLast(w: World, m: import('./types.ts').Mon) {
   for (const f of w.lastSites)
-    if (f.st === 0 && m.pack === f.pack && !f.seen.includes(m.id)) {
-      if (dist(m.x, m.y, f.x, f.y) <= 3.4) f.score++;
-      f.previous = m.fam;
+    if (
+      f.st === 0 &&
+      m.pack >= f.pack &&
+      m.pack < f.pack + 3 &&
+      !m.minion &&
+      m.fam.startsWith('lastmob') &&
+      !f.seen.includes(m.id)
+    ) {
+      if (f.t - 9 * (m.pack - f.pack) <= 12) f.score++;
       f.seen.push(m.id);
       f.left--;
     }

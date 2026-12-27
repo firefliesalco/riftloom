@@ -34,6 +34,7 @@ Slipway Deep Cut{n27}|3|n22|+tw_arc_undertow3 6
 Slipway Proof{n28}|3|n26|%damage 10
 Slipway Return{n29}|3|n27|%speed 3
 Slipway Signature{n210}|1|n29|+tw_arc_undertow3 23; %crit -20
+Mooring Precision{edge0}|1|n04|+critmulti 18; %speed -4
 `,
   undertowskill1: `
 Bilge Opening{n00}|3|-|%damage 9
@@ -69,6 +70,7 @@ Buoy Deep Cut{n27}|3|n22|+tw_arc_undertow3 6
 Buoy Proof{n28}|3|n26|%damage 10
 Buoy Return{n29}|3|n27|%speed 3
 Buoy Signature{n210}|1|n29|+tw_arc_undertow3 23; %crit -20
+Mooring Precision{edge0}|1|n04|+critmulti 18; %speed -4
 `,
   undertowskill2: `
 Shingle Opening{n00}|3|-|%life 3
@@ -89,5 +91,8 @@ Channel Tools{n22}|3|n20|%minionspeed 3
 Channel Angle{n23}|3|n21|%minionlife 6
 Channel Wide Cut{n24}|3|n21|%movespeed 2
 Channel Price{n25}|1|n23|+a_undertow0 1; %cost 5
+Mooring Discipline{edge0}|1|n04|%cost -7; %speed -3
+Mooring Resolve{edge1}|1|n14|+critmulti 14; %crit -10
+Mooring Rhythm{edge2}|1|n24|%speed 7; %cost 8
 `,
 };

@@ -11,7 +11,7 @@ export function teachUndertow(
     tags: ['spell', 'area', 'light', 'duration'],
     icon: 'undertow',
     lvl: 23,
-    desc: 'Roll a slow globe through the pack. A rip pulls two flanking currents towards the centre. This secondary Hit deals 24% of base damage once per enemy. Deal 24% more Damage if this skill has a cooldown.',
+    desc: 'Roll a slow globe through the pack. A rip pulls two flanking currents towards the centre. This secondary Hit deals 24% of base damage once per enemy. Deal 24% more Damage if this skill has increased duration.',
     use: 0.78,
     cd: 0,
     cost: 12,
@@ -210,7 +210,7 @@ export function threadUndertow(P: typeof import('../data/supports.ts').P) {
     115,
     '',
     'flat tw_arc_undertow0 22~37; inc damage 9~14',
-    'More damage when the skill has a cooldown.',
+    'More damage when the skill has increased duration.',
     'aura hex movement trigger',
   );
   P(

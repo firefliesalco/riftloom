@@ -87,7 +87,7 @@ export function lastPage(el: HTMLElement) {
             : 'Win a Pattern at the Last.',
         ),
         r.seconds ? 'Deadline +' + r.seconds + 's. ' : '',
-        r.extra ? 'Extra copies per win ' + r.extra : '',
+        r.extra ? 'Extra copies per win +' + r.extra + '. ' : '',
 
         h(
           'small.dim',

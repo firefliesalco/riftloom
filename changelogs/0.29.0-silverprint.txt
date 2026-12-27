@@ -154,8 +154,8 @@ Long Exposure · Jade then Scarlet
 
 6. New Rift Boss · Mister Grey
 ---------------------------------------------------------------------------
-* From Rift tier 29. Watch the gaps in the Lens and step away from the crossing lines.
-* The left and right edges light up first. Stay near the middle until the image is fixed.
+* From Rift tier 29. Your hero evades telegraphed attacks automatically.
+* The left and right edges light up first. The middle develops last.
 
 
 7. New Convergence · The Unseen Sitter
@@ -183,37 +183,38 @@ Double Exposure · Level 25
 * Amber Tools (3 ranks) · 15% increased Critical Strike Chance.
 * Amber Angle (3 ranks) · 4% reduced Mana Cost.
 * Amber Wide Cut (3 ranks) · +8% to Critical Strike Multiplier.
-* Amber Price (1 ranks) · 18% more Damage, 9% reduced Attack and Cast Speed.
+* Amber Price (1 rank) · 18% more Damage, 9% reduced Attack and Cast Speed.
 * Amber Short Way (3 ranks) · 5% increased Attack and Cast Speed, 4% increased Mana Cost.
 * Amber Deep Cut (3 ranks) · 22% increased Critical Strike Chance, 5% reduced Damage.
 * Amber Proof (3 ranks) · 8% increased Void Damage.
 * Amber Return (3 ranks) · +6% to Critical Strike Multiplier.
-* Amber Signature (1 ranks) · 17% more Damage, 21% increased Mana Cost.
+* Amber Signature (1 rank) · 17% more Damage, 21% increased Mana Cost.
 * Umber Opening (3 ranks) · 6% increased Area of Effect.
 * Umber Lesson (3 ranks) · 3% increased Attack and Cast Speed.
 * Umber Tools (3 ranks) · 7% increased Void Damage.
 * Umber Angle (3 ranks) · 7% increased Area of Effect.
 * Umber Wide Cut (3 ranks) · 5% of base damage added to the second impact of The Negative
   skills.
-* Umber Price (1 ranks) · 30% increased Area of Effect, 9% less Damage.
+* Umber Price (1 rank) · 30% increased Area of Effect, 9% less Damage.
 * Umber Short Way (3 ranks) · 6% reduced Mana Cost.
 * Umber Deep Cut (3 ranks) · 16% increased Critical Strike Chance.
 * Umber Proof (3 ranks) · 3% increased Attack and Cast Speed.
 * Umber Return (3 ranks) · 10% increased Damage.
-* Umber Signature (1 ranks) · 16% more Damage, 20% reduced Area of Effect.
+* Umber Signature (1 rank) · 16% more Damage, 20% reduced Area of Effect.
 * Jade Opening (3 ranks) · 5% more Damage if this skill costs more than 12 Mana.
 * Jade Lesson (3 ranks) · 12% increased Critical Strike Chance.
 * Jade Tools (3 ranks) · 3% increased Attack and Cast Speed.
 * Jade Angle (3 ranks) · 8% increased Damage.
 * Jade Wide Cut (3 ranks) · 6% more Damage if this skill hits an area.
-* Jade Price (1 ranks) · 25% more Damage if this skill costs more than 12 Mana, 18%
+* Jade Price (1 rank) · 25% more Damage if this skill costs more than 12 Mana, 18%
   increased Mana Cost.
 * Jade Short Way (3 ranks) · 4% reduced Mana Cost.
 * Jade Deep Cut (3 ranks) · 6% more Damage if this skill has an odd support count.
 * Jade Proof (3 ranks) · 10% increased Damage.
 * Jade Return (3 ranks) · 3% increased Attack and Cast Speed.
-* Jade Signature (1 ranks) · 23% more Damage if this skill has an odd support count, 20%
+* Jade Signature (1 rank) · 23% more Damage if this skill has an odd support count, 20%
   reduced Critical Strike Chance.
+* Aperture Precision (1 rank) · +18% Critical Damage and 4% reduced Speed.
 
 Camera Obscura · Level 26
 * Scatter a ring around your feet. The negative leaves the centre unlit and Hits the rim.
@@ -230,37 +231,38 @@ Camera Obscura · Level 26
 * Azure Tools (3 ranks) · 15% increased Critical Strike Chance.
 * Azure Angle (3 ranks) · 4% reduced Mana Cost.
 * Azure Wide Cut (3 ranks) · +8% to Critical Strike Multiplier.
-* Azure Price (1 ranks) · 18% more Damage, 9% reduced Attack and Cast Speed.
+* Azure Price (1 rank) · 18% more Damage, 9% reduced Attack and Cast Speed.
 * Azure Short Way (3 ranks) · 5% increased Attack and Cast Speed, 4% increased Mana Cost.
 * Azure Deep Cut (3 ranks) · 22% increased Critical Strike Chance, 5% reduced Damage.
 * Azure Proof (3 ranks) · 8% increased Void Damage.
 * Azure Return (3 ranks) · +6% to Critical Strike Multiplier.
-* Azure Signature (1 ranks) · 17% more Damage, 21% increased Mana Cost.
+* Azure Signature (1 rank) · 17% more Damage, 21% increased Mana Cost.
 * Pearl Opening (3 ranks) · 6% increased Area of Effect.
 * Pearl Lesson (3 ranks) · 3% increased Attack and Cast Speed.
 * Pearl Tools (3 ranks) · 7% increased Void Damage.
 * Pearl Angle (3 ranks) · 7% increased Area of Effect.
 * Pearl Wide Cut (3 ranks) · 5% of base damage added to the second impact of The Negative
   skills.
-* Pearl Price (1 ranks) · 30% increased Area of Effect, 9% less Damage.
+* Pearl Price (1 rank) · 30% increased Area of Effect, 9% less Damage.
 * Pearl Short Way (3 ranks) · 6% reduced Mana Cost.
 * Pearl Deep Cut (3 ranks) · 16% increased Critical Strike Chance.
 * Pearl Proof (3 ranks) · 3% increased Attack and Cast Speed.
 * Pearl Return (3 ranks) · 10% increased Damage.
-* Pearl Signature (1 ranks) · 16% more Damage, 20% reduced Area of Effect.
+* Pearl Signature (1 rank) · 16% more Damage, 20% reduced Area of Effect.
 * Ivory Opening (3 ranks) · 5% more Damage if this skill has no cooldown.
 * Ivory Lesson (3 ranks) · 12% increased Critical Strike Chance.
 * Ivory Tools (3 ranks) · 3% increased Attack and Cast Speed.
 * Ivory Angle (3 ranks) · 8% increased Damage.
 * Ivory Wide Cut (3 ranks) · 6% more Damage if this skill hits an area.
-* Ivory Price (1 ranks) · 25% more Damage if this skill has no cooldown, 18% increased
+* Ivory Price (1 rank) · 25% more Damage if this skill has no cooldown, 18% increased
   Mana Cost.
 * Ivory Short Way (3 ranks) · 4% reduced Mana Cost.
 * Ivory Deep Cut (3 ranks) · 6% more Damage if this skill has an odd support count.
 * Ivory Proof (3 ranks) · 10% increased Damage.
 * Ivory Return (3 ranks) · 3% increased Attack and Cast Speed.
-* Ivory Signature (1 ranks) · 23% more Damage if this skill has an odd support count, 20%
+* Ivory Signature (1 rank) · 23% more Damage if this skill has an odd support count, 20%
   reduced Critical Strike Chance.
+* Aperture Precision (1 rank) · +18% Critical Damage and 4% reduced Speed.
 
 Still Life · Level 25
 * The photographer keeps the light. You keep an impression of everything missing from your
@@ -277,20 +279,23 @@ Still Life · Level 25
 * Violet Tools (3 ranks) · 8% increased Evasion.
 * Violet Angle (3 ranks) · +2% to all Elemental Resistances.
 * Violet Wide Cut (3 ranks) · 8% increased maximum Ward.
-* Violet Price (1 ranks) · 6% increased maximum Life, 8% reduced Damage.
+* Violet Price (1 rank) · 6% increased maximum Life, 8% reduced Damage.
 * Cyan Opening (3 ranks) · 2% increased Attack and Cast Speed.
 * Cyan Lesson (3 ranks) · 5% increased Damage.
 * Cyan Tools (3 ranks) · 10% increased Critical Strike Chance.
 * Cyan Angle (3 ranks) · 4% increased Area of Effect.
 * Cyan Wide Cut (3 ranks) · +4% to Critical Strike Multiplier.
-* Cyan Price (1 ranks) · 7% increased Attack and Cast Speed, 4% reduced Movement Speed.
+* Cyan Price (1 rank) · 7% increased Attack and Cast Speed, 4% reduced Movement Speed.
 * Rose Opening (3 ranks) · 6% increased Void Damage.
 * Rose Lesson (3 ranks) · 3% increased Cooldown Recovery Rate.
 * Rose Tools (3 ranks) · 3% increased Minion Attack and Movement Speed.
 * Rose Angle (3 ranks) · 6% increased Minion Life.
 * Rose Wide Cut (3 ranks) · 2% increased Movement Speed.
-* Rose Price (1 ranks) · 1% more Damage per 10% Critical Chance, up to 40%, 5% increased
+* Rose Price (1 rank) · 1% more Damage per 10% Critical Chance, up to 40%, 5% increased
   Mana Cost.
+* Aperture Discipline (1 rank) · 7% reduced Mana Cost and 3% reduced Speed.
+* Aperture Resolve (1 rank) · +14% Critical Damage and 10% reduced Critical Chance.
+* Aperture Rhythm (1 rank) · 7% increased Speed and 8% increased Mana Cost.
 
 
 12. New Threads

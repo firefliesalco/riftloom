@@ -95,7 +95,7 @@ export function tithehourPage(el: HTMLElement) {
             : 'Win a Hour at the Sundial.',
         ),
         r.seconds ? 'Deadline +' + r.seconds + 's. ' : '',
-        r.extra ? 'Extra copies per win ' + r.extra : '',
+        r.extra ? 'Extra copies per win +' + r.extra + '. ' : '',
 
         h(
           'small.dim',

@@ -8,7 +8,7 @@ const num = (n: unknown, max: number) =>
   Number.isSafeInteger(n) ? Math.max(0, Math.min(max, Number(n))) : 0;
 const valid = (i: number) => Number.isInteger(i) && i >= 0 && i < pieces.length;
 const fits = (ids: number[]) =>
-  ids.length <= 3 && new Set(ids).size === ids.length && true;
+  ids.length <= 3 && new Set(ids).size === ids.length;
 export function mendLast(s: Save) {
   const prev = s.x.last;
   if (!prev) return 0;

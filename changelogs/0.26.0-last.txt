@@ -14,8 +14,9 @@ League focus · Crafting
   as Eternal. Equipment, skills and earned pieces remain on those heroes.
 * From level 22, look for the Last in ordinary league zones. Your hero approaches it
   automatically. The trial begins within seven metres.
-* Win outlines by killing inside the chalk circle. Cut to the quality of the matching
-  equipped slot. A middle gusset matches either neighbour of its own grain.
+* Each wave carries chalk for 12 seconds. Defeat nine marked enemies for a bonus. Cut to
+  the quality of the matching equipped slot. A middle gusset matches either neighbour of
+  its own grain.
 * Three waves of six arrive nine seconds apart. Hold out for at least 27 seconds and clear
   all three within 42 seconds. Death or timeout ends the attempt.
 * Each point advances the offered Pattern by one place around a circle of twelve. The HUD
@@ -152,8 +153,8 @@ Backstitch · Buckle then Foxing
 
 6. New Rift Boss · Foreman Stitch
 ---------------------------------------------------------------------------
-* From Rift tier 26. Watch the gaps in the Last and step away from the crossing lines.
-* A row of offset cuts follows the flattened ring. Leave the seam to either side.
+* From Rift tier 26. Your hero evades telegraphed attacks automatically.
+* A row of offset cuts follows the flattened ring. Both flanks stay open.
 
 
 7. New Convergence · The Barefoot King
@@ -182,37 +183,38 @@ Pinwheel · Level 22
 * Welt Tools (3 ranks) · 15% increased Critical Strike Chance.
 * Welt Angle (3 ranks) · 4% reduced Mana Cost.
 * Welt Wide Cut (3 ranks) · +8% to Critical Strike Multiplier.
-* Welt Price (1 ranks) · 18% more Damage, 9% reduced Attack and Cast Speed.
+* Welt Price (1 rank) · 18% more Damage, 9% reduced Attack and Cast Speed.
 * Welt Short Way (3 ranks) · 5% increased Attack and Cast Speed, 4% increased Mana Cost.
 * Welt Deep Cut (3 ranks) · 22% increased Critical Strike Chance, 5% reduced Damage.
 * Welt Proof (3 ranks) · 8% increased Cold Damage.
 * Welt Return (3 ranks) · +6% to Critical Strike Multiplier.
-* Welt Signature (1 ranks) · 17% more Damage, 21% increased Mana Cost.
+* Welt Signature (1 rank) · 17% more Damage, 21% increased Mana Cost.
 * Heel Opening (3 ranks) · 6% increased Area of Effect.
 * Heel Lesson (3 ranks) · 3% increased Attack and Cast Speed.
 * Heel Tools (3 ranks) · 7% increased Cold Damage.
 * Heel Angle (3 ranks) · 7% increased Area of Effect.
 * Heel Wide Cut (3 ranks) · 5% of base damage added to the second impact of Chalk & Last
   skills.
-* Heel Price (1 ranks) · 30% increased Area of Effect, 9% less Damage.
+* Heel Price (1 rank) · 30% increased Area of Effect, 9% less Damage.
 * Heel Short Way (3 ranks) · 6% reduced Mana Cost.
 * Heel Deep Cut (3 ranks) · 16% increased Critical Strike Chance.
 * Heel Proof (3 ranks) · 3% increased Attack and Cast Speed.
 * Heel Return (3 ranks) · 10% increased Damage.
-* Heel Signature (1 ranks) · 16% more Damage, 20% reduced Area of Effect.
+* Heel Signature (1 rank) · 16% more Damage, 20% reduced Area of Effect.
 * Vamp Opening (3 ranks) · 5% more Damage if this skill costs at least 8 Mana.
 * Vamp Lesson (3 ranks) · 12% increased Critical Strike Chance.
 * Vamp Tools (3 ranks) · 3% increased Attack and Cast Speed.
 * Vamp Angle (3 ranks) · 8% increased Damage.
 * Vamp Wide Cut (3 ranks) · 6% more Damage if this skill has three or more supports.
-* Vamp Price (1 ranks) · 25% more Damage if this skill costs at least 8 Mana, 18%
+* Vamp Price (1 rank) · 25% more Damage if this skill costs at least 8 Mana, 18%
   increased Mana Cost.
 * Vamp Short Way (3 ranks) · 4% reduced Mana Cost.
-* Vamp Deep Cut (3 ranks) · 6% more Damage if this skill is melee.
+* Vamp Deep Cut (3 ranks) · 6% more Damage if this skill has the Cold tag.
 * Vamp Proof (3 ranks) · 10% increased Damage.
 * Vamp Return (3 ranks) · 3% increased Attack and Cast Speed.
-* Vamp Signature (1 ranks) · 23% more Damage if this skill is melee, 20% reduced Critical
-  Strike Chance.
+* Vamp Signature (1 rank) · 23% more Damage if this skill has the Cold tag, 20% reduced
+  Critical Strike Chance.
+* Hem Precision (1 rank) · +18% Critical Damage and 4% reduced Speed.
 
 Seam Ripper · Level 23
 * Send nine overlapping fractures ahead. The needle returns through the targets it passed.
@@ -229,37 +231,38 @@ Seam Ripper · Level 23
 * Eyelet Tools (3 ranks) · 15% increased Critical Strike Chance.
 * Eyelet Angle (3 ranks) · 4% reduced Mana Cost.
 * Eyelet Wide Cut (3 ranks) · +8% to Critical Strike Multiplier.
-* Eyelet Price (1 ranks) · 18% more Damage, 9% reduced Attack and Cast Speed.
+* Eyelet Price (1 rank) · 18% more Damage, 9% reduced Attack and Cast Speed.
 * Eyelet Short Way (3 ranks) · 5% increased Attack and Cast Speed, 4% increased Mana Cost.
 * Eyelet Deep Cut (3 ranks) · 22% increased Critical Strike Chance, 5% reduced Damage.
 * Eyelet Proof (3 ranks) · 8% increased Cold Damage.
 * Eyelet Return (3 ranks) · +6% to Critical Strike Multiplier.
-* Eyelet Signature (1 ranks) · 17% more Damage, 21% increased Mana Cost.
+* Eyelet Signature (1 rank) · 17% more Damage, 21% increased Mana Cost.
 * Counter Opening (3 ranks) · 6% increased Area of Effect.
 * Counter Lesson (3 ranks) · 3% increased Attack and Cast Speed.
 * Counter Tools (3 ranks) · 7% increased Cold Damage.
 * Counter Angle (3 ranks) · 7% increased Area of Effect.
 * Counter Wide Cut (3 ranks) · 5% of base damage added to the second impact of Chalk &
   Last skills.
-* Counter Price (1 ranks) · 30% increased Area of Effect, 9% less Damage.
+* Counter Price (1 rank) · 30% increased Area of Effect, 9% less Damage.
 * Counter Short Way (3 ranks) · 6% reduced Mana Cost.
 * Counter Deep Cut (3 ranks) · 16% increased Critical Strike Chance.
 * Counter Proof (3 ranks) · 3% increased Attack and Cast Speed.
 * Counter Return (3 ranks) · 10% increased Damage.
-* Counter Signature (1 ranks) · 16% more Damage, 20% reduced Area of Effect.
+* Counter Signature (1 rank) · 16% more Damage, 20% reduced Area of Effect.
 * Toe Opening (3 ranks) · 5% more Damage if this skill takes less than .7 seconds.
 * Toe Lesson (3 ranks) · 12% increased Critical Strike Chance.
 * Toe Tools (3 ranks) · 3% increased Attack and Cast Speed.
 * Toe Angle (3 ranks) · 8% increased Damage.
 * Toe Wide Cut (3 ranks) · 6% more Damage if this skill has three or more supports.
-* Toe Price (1 ranks) · 25% more Damage if this skill takes less than .7 seconds, 18%
+* Toe Price (1 rank) · 25% more Damage if this skill takes less than .7 seconds, 18%
   increased Mana Cost.
 * Toe Short Way (3 ranks) · 4% reduced Mana Cost.
-* Toe Deep Cut (3 ranks) · 6% more Damage if this skill is melee.
+* Toe Deep Cut (3 ranks) · 6% more Damage if this skill has the Cold tag.
 * Toe Proof (3 ranks) · 10% increased Damage.
 * Toe Return (3 ranks) · 3% increased Attack and Cast Speed.
-* Toe Signature (1 ranks) · 23% more Damage if this skill is melee, 20% reduced Critical
-  Strike Chance.
+* Toe Signature (1 rank) · 23% more Damage if this skill has the Cold tag, 20% reduced
+  Critical Strike Chance.
+* Hem Precision (1 rank) · +18% Critical Damage and 4% reduced Speed.
 
 Good Measure · Level 22
 * A tailor cuts the empty space between two pieces of armour and asks you to wear it.
@@ -275,19 +278,22 @@ Good Measure · Level 22
 * Foxing Tools (3 ranks) · 8% increased Evasion.
 * Foxing Angle (3 ranks) · +2% to all Elemental Resistances.
 * Foxing Wide Cut (3 ranks) · 8% increased maximum Ward.
-* Foxing Price (1 ranks) · 6% increased maximum Life, 8% reduced Damage.
+* Foxing Price (1 rank) · 6% increased maximum Life, 8% reduced Damage.
 * Lining Opening (3 ranks) · 2% increased Attack and Cast Speed.
 * Lining Lesson (3 ranks) · 5% increased Damage.
 * Lining Tools (3 ranks) · 10% increased Critical Strike Chance.
 * Lining Angle (3 ranks) · 4% increased Area of Effect.
 * Lining Wide Cut (3 ranks) · +4% to Critical Strike Multiplier.
-* Lining Price (1 ranks) · 7% increased Attack and Cast Speed, 4% reduced Movement Speed.
+* Lining Price (1 rank) · 7% increased Attack and Cast Speed, 4% reduced Movement Speed.
 * Tongue Opening (3 ranks) · 6% increased Cold Damage.
 * Tongue Lesson (3 ranks) · 3% increased Cooldown Recovery Rate.
 * Tongue Tools (3 ranks) · 3% increased Minion Attack and Movement Speed.
 * Tongue Angle (3 ranks) · 6% increased Minion Life.
 * Tongue Wide Cut (3 ranks) · 2% increased Movement Speed.
-* Tongue Price (1 ranks) · 1% more Damage per Thread, up to four, 5% increased Mana Cost.
+* Tongue Price (1 rank) · 1% more Damage per Thread, up to four, 5% increased Mana Cost.
+* Hem Discipline (1 rank) · 7% reduced Mana Cost and 3% reduced Speed.
+* Hem Resolve (1 rank) · +14% Critical Damage and 10% reduced Critical Chance.
+* Hem Rhythm (1 rank) · 7% increased Speed and 8% increased Mana Cost.
 
 
 12. New Threads
@@ -306,7 +312,7 @@ Overlock · Level 14
 * Mana multiplier 115%.
 
 Darning · Level 15
-* 22–37% more Damage if this skill is melee. 9–14% increased Damage.
+* 22–37% more Damage if this skill has the Cold tag. 9–14% increased Damage.
 * Mana multiplier 115%.
 
 
@@ -317,7 +323,7 @@ Cut Twice Knot · Baste then Pinking
 * 12% more Damage if this skill has three or more supports. 6% increased Area of Effect.
 
 Shoe Money Knot · Overlock then Darning
-* 12% more Damage if this skill is melee. 9% increased Area of Effect.
+* 12% more Damage if this skill has the Cold tag. 9% increased Area of Effect.
 
 Cut Twice
 * 5–9% more Damage per Thread, up to four on skills in odd slots
@@ -464,3 +470,5 @@ Heel Hound
   Speed and 8% increased Movement Speed. Two Hard grant 10% more Damage and 15% increased
   Armour. Two Gilded grant +22% Critical Damage and 18% increased Rarity. Three distinct
   Tempers grant 7% more Damage and 5% increased Life.
+* Expanded the six active skill trees from Bellfoundry, Salt Meridian and Waxwork.
+  Each retains its original six nodes and gains four seven-node branches.

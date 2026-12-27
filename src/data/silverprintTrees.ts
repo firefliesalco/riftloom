@@ -34,6 +34,7 @@ Jade Deep Cut{n27}|3|n22|+tw_arc_silverprint3 6
 Jade Proof{n28}|3|n26|%damage 10
 Jade Return{n29}|3|n27|%speed 3
 Jade Signature{n210}|1|n29|+tw_arc_silverprint3 23; %crit -20
+Aperture Precision{edge0}|1|n04|+critmulti 18; %speed -4
 `,
   silverprintskill1: `
 Azure Opening{n00}|3|-|%damage 9
@@ -69,6 +70,7 @@ Ivory Deep Cut{n27}|3|n22|+tw_arc_silverprint3 6
 Ivory Proof{n28}|3|n26|%damage 10
 Ivory Return{n29}|3|n27|%speed 3
 Ivory Signature{n210}|1|n29|+tw_arc_silverprint3 23; %crit -20
+Aperture Precision{edge0}|1|n04|+critmulti 18; %speed -4
 `,
   silverprintskill2: `
 Violet Opening{n00}|3|-|%life 3
@@ -89,5 +91,8 @@ Rose Tools{n22}|3|n20|%minionspeed 3
 Rose Angle{n23}|3|n21|%minionlife 6
 Rose Wide Cut{n24}|3|n21|%movespeed 2
 Rose Price{n25}|1|n23|+a_silverprint0 1; %cost 5
+Aperture Discipline{edge0}|1|n04|%cost -7; %speed -3
+Aperture Resolve{edge1}|1|n14|+critmulti 14; %crit -10
+Aperture Rhythm{edge2}|1|n24|%speed 7; %cost 8
 `,
 };

@@ -1,3 +1,4 @@
+import { STAT } from '../core/stats.ts';
 import { law } from './laws.ts';
 import type { SR } from '../game/build.ts';
 /** Scaled on the final skill, so the prediction and combat share one calculation. */
@@ -135,25 +136,22 @@ law(
     },
   },
 );
-law(
-  'tw_arc_silverprint0',
-  '#% more Damage if this skill costs more than 12 Mana',
-  0,
-  {},
-);
-law(
-  'tw_arc_silverprint1',
-  '#% more Damage if this skill has no cooldown',
-  0,
-  {},
-);
-law('tw_arc_silverprint2', '#% more Damage if this skill hits an area', 0, {});
-law(
-  'tw_arc_silverprint3',
-  '#% more Damage if this skill has an odd support count',
-  0,
-  {},
-);
+STAT.tw_arc_silverprint0 = {
+  n: '',
+  txt: '#% more Damage if this skill costs more than 12 Mana',
+};
+STAT.tw_arc_silverprint1 = {
+  n: '',
+  txt: '#% more Damage if this skill has no cooldown',
+};
+STAT.tw_arc_silverprint2 = {
+  n: '',
+  txt: '#% more Damage if this skill hits an area',
+};
+STAT.tw_arc_silverprint3 = {
+  n: '',
+  txt: '#% more Damage if this skill has an odd support count',
+};
 law('a_silverprint0', '#% more Damage per 10% Critical Chance, up to 40%', 0, {
   sheet: (_h, v, s) =>
     1 + (Math.min(4, Math.max(0, Math.floor(s.crit / 10))) * v) / 100,

@@ -18,11 +18,9 @@ export interface MarrowSite {
   score: number;
   left: number;
   pack: number;
-  previous: string;
   limit: number;
   seen: number[];
   seed: number;
-  groups: number[];
   bones: number[];
 }
 export function placeMarrow(
@@ -40,10 +38,8 @@ export function placeMarrow(
     score: 0,
     left: 0,
     pack: 9860 + i * 4,
-    previous: '',
     seed: R.int(0, 11),
     seen: [],
-    groups: [0, 0, 0],
     bones: [0, 0, 0],
     limit: 42 + atlasFx(w.s, 'marrowtime') + marrowResult(w.s).seconds,
   };
@@ -149,17 +145,15 @@ export function scoreMarrow(w: World, m: import('./types.ts').Mon) {
       f.st === 0 &&
       m.pack >= f.pack &&
       m.pack < f.pack + 3 &&
+      !m.minion &&
+      m.fam.startsWith('marrowmob') &&
       !f.seen.includes(m.id)
     ) {
-      const batch = m.pack - f.pack,
-        elapsed = f.t - 9 * batch;
-      f.groups[batch]++;
       const species = Number(m.fam.slice(-1));
       if (species >= 0 && species < 3) f.bones[species]++;
       if (f.t <= 27 && Math.min(...f.bones) > f.score) {
         f.score++;
       }
-      f.previous = m.fam;
       f.seen.push(m.id);
       f.left--;
     }

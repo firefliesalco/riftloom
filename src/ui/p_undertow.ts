@@ -95,7 +95,7 @@ export function undertowPage(el: HTMLElement) {
             : 'Win a Manifest at the Diving bell.',
         ),
         r.seconds ? 'Deadline +' + r.seconds + 's. ' : '',
-        r.extra ? 'Extra copies per win ' + r.extra : '',
+        r.extra ? 'Extra copies per win +' + r.extra + '. ' : '',
 
         h(
           'small.dim',

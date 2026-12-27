@@ -88,7 +88,7 @@ export const lastPieces = [
 export const lastRule =
   'Fit up to three different patterns. Each equipped match adds 2% more damage. At 10 quality it adds another 2%. Each adjacent pair of the same grain adds 3%.';
 export const lastHunt =
-  'Win outlines by killing inside the chalk circle. Cut to the quality of the matching equipped slot. A middle gusset matches either neighbour of its own grain.';
+  'Each wave carries chalk for 12 seconds. Defeat nine marked enemies for a bonus. Cut to the quality of the matching equipped slot. A middle gusset matches either neighbour of its own grain.';
 export interface LastState {
   copies: number[];
   chosen: number[];

@@ -93,7 +93,7 @@ export function marrowPage(el: HTMLElement) {
             : 'Win a Bone at the Rib cage.',
         ),
         r.seconds ? 'Deadline +' + r.seconds + 's. ' : '',
-        r.extra ? 'Extra copies per win ' + r.extra : '',
+        r.extra ? 'Extra copies per win +' + r.extra + '. ' : '',
 
         h(
           'small.dim',

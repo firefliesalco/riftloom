@@ -95,7 +95,7 @@ export function silverprintPage(el: HTMLElement) {
             : 'Win a Plate at the Lens.',
         ),
         r.seconds ? 'Deadline +' + r.seconds + 's. ' : '',
-        r.extra ? 'Extra copies per win ' + r.extra : '',
+        r.extra ? 'Extra copies per win +' + r.extra + '. ' : '',
         h(
           'button',
           {

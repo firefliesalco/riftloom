@@ -1,3 +1,4 @@
+import { STAT } from '../core/stats.ts';
 import { law } from './laws.ts';
 import type { SR } from '../game/build.ts';
 /** Scaled on the final skill, so the prediction and combat share one calculation. */
@@ -125,25 +126,22 @@ law(
     },
   },
 );
-law(
-  'tw_arc_last0',
-  '#% more Damage if this skill costs at least 8 Mana',
-  0,
-  {},
-);
-law(
-  'tw_arc_last1',
-  '#% more Damage if this skill takes less than .7 seconds',
-  0,
-  {},
-);
-law(
-  'tw_arc_last2',
-  '#% more Damage if this skill has three or more supports',
-  0,
-  {},
-);
-law('tw_arc_last3', '#% more Damage if this skill is melee', 0, {});
+STAT.tw_arc_last0 = {
+  n: '',
+  txt: '#% more Damage if this skill costs at least 8 Mana',
+};
+STAT.tw_arc_last1 = {
+  n: '',
+  txt: '#% more Damage if this skill takes less than .7 seconds',
+};
+STAT.tw_arc_last2 = {
+  n: '',
+  txt: '#% more Damage if this skill has three or more supports',
+};
+STAT.tw_arc_last3 = {
+  n: '',
+  txt: '#% more Damage if this skill has the Cold tag',
+};
 law('a_last0', '#% more Damage per Thread, up to four', 0, {
   sheet: (_h, v, s) => 1 + (Math.min(4, Math.max(0, s.sup.length)) * v) / 100,
 });
@@ -157,7 +155,7 @@ export function lastScale(s: SR) {
   if (s.n.tw_arc_last1 && s.time < 0.7) scale *= 1 + s.n.tw_arc_last1 / 100;
   if (s.n.tw_arc_last2 && s.sup.length >= 3)
     scale *= 1 + s.n.tw_arc_last2 / 100;
-  if (s.n.tw_arc_last3 && s.tags.has('melee'))
+  if (s.n.tw_arc_last3 && s.tags.has('cold'))
     scale *= 1 + s.n.tw_arc_last3 / 100;
   return scale;
 }

@@ -80,7 +80,7 @@ export class Party {
     if(this.host)this.op('lastsync',this.w.lastSites.map(f=>[r2(f.x),r2(f.y),f.st,r2(f.t),f.limit,f.score,f.wave,f.seed]));
   }
   undertowSync(){
-    if(this.host)this.op('undertowsync',this.w.undertowSites.map(f=>[r2(f.x),r2(f.y),f.st,r2(f.t),f.limit,f.score,f.wave,f.seed]));
+    if(this.host)this.op('undertowsync',this.w.undertowSites.map(f=>[r2(f.x),r2(f.y),f.st,r2(f.t),f.limit,f.score,f.wave,f.seed,...f.groups]));
   }
   marrowSync(){
     if(this.host)this.op('marrowsync',this.w.marrowSites.map(f=>[r2(f.x),r2(f.y),f.st,r2(f.t),f.limit,f.score,f.wave,f.seed]));
@@ -261,27 +261,27 @@ export class Party {
       case 'clock': this.readClock(o[1]); break; case 'forge': this.readForge(o[1]); break; case 'patch': this.readPatch(o[1]); break; case 'bed': this.readBed(o[1]); break; case 'stone': this.readStone(o[1]); break; case 'table': this.readTable(o[1]); break; case 'coc': this.readCoc(o[1]); break; case 'ves': this.readVes(o[1]); break; case 'crt': this.readCrt(o[1]); break; case 'fal': this.readFal(o[1]); break; case 'let': this.readLet(o[1]); break; case 'lastsync':
         w.lastSites=arr(o[1],6).filter(Array.isArray).map((a:any)=>({
           x:num(a[0]),y:num(a[1]),st:num(a[2],9,-1,9)|0,t:num(a[3],0,0,120),limit:num(a[4],42,1,120),
-          score:num(a[5],0,0,18)|0,wave:num(a[6],0,0,3)|0,seed:num(a[7],0,0,11)|0,pack:0,left:0,seen:[],previous:''}));
+          score:num(a[5],0,0,18)|0,wave:num(a[6],0,0,3)|0,seed:num(a[7],0,0,11)|0,pack:0,left:0,seen:[]}));
         break;
       case 'undertowsync':
         w.undertowSites=arr(o[1],6).filter(Array.isArray).map((a:any)=>({
           x:num(a[0]),y:num(a[1]),st:num(a[2],9,-1,9)|0,t:num(a[3],0,0,120),limit:num(a[4],42,1,120),
-          score:num(a[5],0,0,18)|0,wave:num(a[6],0,0,3)|0,seed:num(a[7],0,0,11)|0,pack:0,left:0,groups:[],bones:[],seen:[],previous:''}));
+          score:num(a[5],0,0,18)|0,wave:num(a[6],0,0,3)|0,seed:num(a[7],0,0,11)|0,pack:0,left:0,groups:[8,9,10].map(j=>num(a[j],0,0,6)|0),seen:[]}));
         break;
       case 'marrowsync':
         w.marrowSites=arr(o[1],6).filter(Array.isArray).map((a:any)=>({
           x:num(a[0]),y:num(a[1]),st:num(a[2],9,-1,9)|0,t:num(a[3],0,0,120),limit:num(a[4],42,1,120),
-          score:num(a[5],0,0,18)|0,wave:num(a[6],0,0,3)|0,seed:num(a[7],0,0,11)|0,pack:0,left:0,groups:[],bones:[],seen:[],previous:''}));
+          score:num(a[5],0,0,18)|0,wave:num(a[6],0,0,3)|0,seed:num(a[7],0,0,11)|0,pack:0,left:0,bones:[],seen:[]}));
         break;
       case 'silverprintsync':
         w.silverprintSites=arr(o[1],6).filter(Array.isArray).map((a:any)=>({
           x:num(a[0]),y:num(a[1]),st:num(a[2],9,-1,9)|0,t:num(a[3],0,0,120),limit:num(a[4],42,1,120),
-          score:num(a[5],0,0,18)|0,wave:num(a[6],0,0,3)|0,seed:num(a[7],0,0,11)|0,pack:0,left:0,groups:[],bones:[],seen:[],previous:''}));
+          score:num(a[5],0,0,18)|0,wave:num(a[6],0,0,3)|0,seed:num(a[7],0,0,11)|0,pack:0,left:0,seen:[]}));
         break;
       case 'tithehoursync':
         w.tithehourSites=arr(o[1],6).filter(Array.isArray).map((a:any)=>({
           x:num(a[0]),y:num(a[1]),st:num(a[2],9,-1,9)|0,t:num(a[3],0,0,120),limit:num(a[4],42,1,120),
-          score:num(a[5],0,0,18)|0,wave:num(a[6],0,0,3)|0,seed:num(a[7],0,0,11)|0,pack:0,left:0,groups:[],bones:[],seen:[],previous:''}));
+          score:num(a[5],0,0,18)|0,wave:num(a[6],0,0,3)|0,seed:num(a[7],0,0,11)|0,pack:0,left:0,seen:[]}));
         break;
       case 'qui': this.readQui(o[1]); break; case 'dea': this.readDea(o[1]); break; case 'hlt': this.readHlt(o[1]); break; case 'rid': this.readRid(o[1]); break; case 'ins': this.readIns(o[1]); break; case 'din': this.readDin(o[1]); break; case 'vig': this.readVig(o[1]); break; case 'road': this.readRoad(o[1]); break; case 'pen': this.readPen(o[1]); break; case 'umb': this.readUmb(o[1]); break; case 'field': this.readField(o[1]); break; case 'stage': this.readStage(o[1]); break; case 'wreck': this.readWreck(o[1]); break; case 'sea': this.readSea(o[1]); break;
       case 'end': { const win = !!o[1]; if (s.mode === 'zone') { /* a land counts for a guest when it was the next one on their own road */ if (win && s.zone === s.maxZone && !stirred(this.built)) w.conquer(); } else if (s.rift && !s.rift.pin) { const t = s.rift.tier; if (win && !s.rift.floor && s.maxZone >= ZONES.length && t <= s.riftBest + 1) w.chart(t); if (!o[2]) w.emit({ t: 'riftend', win }); } break; }

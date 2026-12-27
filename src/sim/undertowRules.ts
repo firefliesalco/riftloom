@@ -1,3 +1,4 @@
+import { STAT } from '../core/stats.ts';
 import { law } from './laws.ts';
 import type { SR } from '../game/build.ts';
 /** Scaled on the final skill, so the prediction and combat share one calculation. */
@@ -125,20 +126,22 @@ law(
     },
   },
 );
-law('tw_arc_undertow0', '#% more Damage if this skill has a cooldown', 0, {});
-law(
-  'tw_arc_undertow1',
-  '#% more Damage if this skill costs at most 7 Mana',
-  0,
-  {},
-);
-law(
-  'tw_arc_undertow2',
-  '#% more Damage if this skill has increased area',
-  0,
-  {},
-);
-law('tw_arc_undertow3', '#% more Damage if this skill is a spell', 0, {});
+STAT.tw_arc_undertow0 = {
+  n: '',
+  txt: '#% more Damage if this skill has increased duration',
+};
+STAT.tw_arc_undertow1 = {
+  n: '',
+  txt: '#% more Damage if this skill costs at most 7 Mana',
+};
+STAT.tw_arc_undertow2 = {
+  n: '',
+  txt: '#% more Damage if this skill has increased area',
+};
+STAT.tw_arc_undertow3 = {
+  n: '',
+  txt: '#% more Damage if this skill is a spell',
+};
 law('a_undertow0', '#% more Damage per four Mana spent, up to 16 Mana', 0, {
   sheet: (_h, v, s) =>
     1 + (Math.min(4, Math.max(0, Math.floor(s.cost / 4))) * v) / 100,
@@ -149,7 +152,8 @@ law('a_undertow1', '#% more Damage per five skill levels, up to level 20', 0, {
 });
 export function undertowScale(s: SR) {
   let scale = 1;
-  if (s.n.tw_arc_undertow0 && s.cd > 0) scale *= 1 + s.n.tw_arc_undertow0 / 100;
+  if (s.n.tw_arc_undertow0 && s.dur > 1)
+    scale *= 1 + s.n.tw_arc_undertow0 / 100;
   if (s.n.tw_arc_undertow1 && s.cost <= 7)
     scale *= 1 + s.n.tw_arc_undertow1 / 100;
   if (s.n.tw_arc_undertow2 && s.aoe > 1)

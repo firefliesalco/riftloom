@@ -170,4 +170,348 @@ export const LEAGUE_PATCH_NOTES: LeaguePatchNotes[] = [
       },
     ],
   },
+
+  {
+    "id": "last",
+    "ver": "0.26.0",
+    "title": "Riftloom 0.26.0 — Chalk & Last",
+    "col": "#eab073",
+    "icon": "last",
+    "summary": "A tailor cuts the empty space between two pieces of armour and asks you to wear it.",
+    "sections": [
+      {
+        "heading": "Chalk & Last Challenge League",
+        "items": [
+          "New heroes may start here or in Eternal. Characters from The Waxwork Archive now count as Eternal. Equipment, skills and earned pieces remain on those heroes.",
+          "From level 22, look for the Last in ordinary league zones. Your hero approaches it automatically. The trial begins within seven metres.",
+          "Each wave carries chalk for 12 seconds. Defeat nine marked enemies for a bonus. Cut to the quality of the matching equipped slot. A middle gusset matches either neighbour of its own grain.",
+          "Three waves of six arrive nine seconds apart. Hold out for at least 27 seconds and clear all three within 42 seconds. Death or timeout ends the attempt.",
+          "Each point advances the offered Pattern by one place around a circle of twelve. The HUD shows the current offer and countdown. A clear pays at least one copy and a Mote.",
+          "Score 9 or higher to earn a second copy. In tier 4 or higher Rifts, this also gives a 40% base chance to find a Copper Thimble."
+        ]
+      },
+      {
+        "heading": "Your Fittings",
+        "items": [
+          "Open Forge and select Fittings. Fit up to three different patterns. Each equipped match adds 2% more damage. At 10 quality it adds another 2%. Each adjacent pair of the same grain adds 3%.",
+          "Three copies of a Pattern refine it automatically. Later copies go into a reserve of up to 99. Spend 3 to choose your next high-score reward. Changing the request costs nothing until delivery.",
+          "Party members have separate reserves, requests and collections."
+        ]
+      },
+      {
+        "heading": "Playing Without a Plan",
+        "items": [
+          "The first piece fits itself. Your hero compares combinations on every win and favours stats suited to their class. Your first manual change stops automatic placement permanently.",
+          "Compare arrangements shows changes in Damage, Life, Ward and Toughness. You can run paired trials against a Boss and a pack without changing equipment."
+        ]
+      },
+      {
+        "heading": "New Rift Boss · Foreman Stitch",
+        "items": [
+          "From Rift tier 26. Your hero evades telegraphed attacks automatically.",
+          "A row of offset cuts follows the flattened ring. Both flanks stay open."
+        ]
+      },
+      {
+        "heading": "New Convergence · The Barefoot King",
+        "items": [
+          "Spend four Copper Thimbles to open this fight. You can lower the Strength when you return.",
+          "The final stitches alternate above and below you. All attacks are telegraphed. The Boss remains vulnerable."
+        ]
+      },
+      {
+        "heading": "The Rift Chart and Callings",
+        "items": [
+          "The Waxwork Archive leaves the challenge slot. Its encounter can still appear in Rifts.",
+          "Welt Gate · 30% more chance for a Last.",
+          "A Spare Pattern · 30% chance to receive another Pattern.",
+          "Counter Tools · 6 more seconds at the Last.",
+          "Gusset Toll · 50% more chance for a Copper Thimble.",
+          "The Cobbler. Find a Last in every ordinary Rift. Higher ranks bring more Pattern copies.",
+          "Complete five encounters to earn a Deed."
+        ]
+      },
+      {
+        "heading": "Interface and Fixes",
+        "items": [
+          "The Fittings panel previews pair benefits and prices. The score display follows the next reward as enemies die.",
+          "Fixed overlapping branches on the Rift Chart. Each group of six now has a separate radius.",
+          "The Meridian no longer pulses. Your three Bearings choose a permanent alignment. Opposing North and South grant 7% more Damage and 18% increased Ward. East and West grant +25% Critical Damage and 5% increased Speed. Zenith and Nadir grant 12% increased Minion Speed and 6% more Damage. No opposition grants 7% increased Life and +6% to all Resistances.",
+          "Living Seals no longer warm up or burst on a timer. Two Soft Seals grant 10% increased Speed and 8% increased Movement Speed. Two Hard grant 10% more Damage and 15% increased Armour. Two Gilded grant +22% Critical Damage and 18% increased Rarity. Three distinct Tempers grant 7% more Damage and 5% increased Life."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "undertow",
+    "ver": "0.27.0",
+    "title": "Riftloom 0.27.0 — The Undertow",
+    "col": "#45dfda",
+    "icon": "undertow",
+    "summary": "The drowned post office delivers parcels only along rivers you have personally sunk.",
+    "sections": [
+      {
+        "heading": "The Undertow Challenge League",
+        "items": [
+          "New heroes may start here or in Eternal. Characters from Chalk & Last now count as Eternal. Equipment, skills and earned pieces remain on those heroes.",
+          "From level 23, look for the Diving bell in ordinary league zones. Your hero approaches it automatically. The trial begins within seven metres.",
+          "Free a trapped diver automatically by clearing all six captors within 12 seconds of their arrival. Each rescue earns one point. Chain three docks by depth. Descending routes increase salvage, uphill journeys strengthen your cargo instead.",
+          "Three waves of six arrive nine seconds apart. Hold out for at least 27 seconds and clear all three within 42 seconds. Death or timeout ends the attempt.",
+          "Each point advances the offered Manifest by one place around a circle of twelve. The HUD shows the current offer and countdown. A clear pays at least one copy and a Mote.",
+          "Score 2 or higher to earn a second copy. In tier 4 or higher Rifts, this also gives a 40% base chance to find a Waterlogged Fare."
+        ]
+      },
+      {
+        "heading": "Your Salvage",
+        "items": [
+          "Open World and select Salvage. Plot up to three distinct docks. Each descent adds one manifest at victory. Each climb adds 5% more damage. Equal depths grant 4% increased Life. Three cargo types add 5% more damage.",
+          "Three copies of a Manifest refine it automatically. Later copies go into a reserve of up to 99. Spend 4 to choose your next high-score reward. Changing the request costs nothing until delivery.",
+          "Party members have separate reserves, requests and collections."
+        ]
+      },
+      {
+        "heading": "Playing Without a Plan",
+        "items": [
+          "The first piece fits itself. Your hero compares combinations on every win and favours stats suited to their class. Your first manual change stops automatic placement permanently.",
+          "Compare arrangements shows changes in Damage, Life, Ward and Toughness. You can run paired trials against a Boss and a pack without changing equipment."
+        ]
+      },
+      {
+        "heading": "New Rift Boss · Ferryman Rusk",
+        "items": [
+          "From Rift tier 27. Your hero evades telegraphed attacks automatically.",
+          "The whirlpool widens as it turns. Its centre stays clear."
+        ]
+      },
+      {
+        "heading": "New Convergence · The Sea Below",
+        "items": [
+          "Spend four Waterlogged Fares to open this fight. You can lower the Strength when you return.",
+          "The final spiral starts underfoot and unwinds towards the wall. All attacks are telegraphed. The Boss remains vulnerable."
+        ]
+      },
+      {
+        "heading": "The Rift Chart and Callings",
+        "items": [
+          "Chalk & Last leaves the challenge slot. Its encounter can still appear in Rifts.",
+          "Jetty Gate · 30% more chance for a Diving bell.",
+          "A Spare Manifest · 30% chance to receive another Manifest.",
+          "Towpath Tools · 6 more seconds at the Diving bell.",
+          "Shoal Toll · 50% more chance for a Waterlogged Fare.",
+          "The Diver. Find a Diving bell in every ordinary Rift. Higher ranks bring more Manifest copies.",
+          "Complete five encounters to earn a Deed."
+        ]
+      },
+      {
+        "heading": "Interface and Fixes",
+        "items": [
+          "The Salvage panel previews pair benefits and prices. The score display follows the next reward as enemies die."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "marrow",
+    "ver": "0.28.0",
+    "title": "Riftloom 0.28.0 — Borrowed Bones",
+    "col": "#c5ef89",
+    "icon": "marrow",
+    "summary": "A creature without a skeleton borrows yours. Lend individual bones and keep its better",
+    "sections": [
+      {
+        "heading": "Borrowed Bones Challenge League",
+        "items": [
+          "New heroes may start here or in Eternal. Characters from The Undertow now count as Eternal. Equipment, skills and earned pieces remain on those heroes.",
+          "From level 24, look for the Rib cage in ordinary league zones. Your hero approaches it automatically. The trial begins within seven metres.",
+          "Every set of three different bones earns a point. Fallen enemies supply one bone each in any order. Only bones collected in the first 27 seconds score. Join a skull, spine and tail. Matching joints transmit force, mixed species make room for a second heart.",
+          "Three waves of six arrive nine seconds apart. Hold out for at least 27 seconds and clear all three within 42 seconds. Death or timeout ends the attempt.",
+          "Each point advances the offered Bone by one place around a circle of twelve. The HUD shows the current offer and countdown. A clear pays at least one copy and a Mote.",
+          "Score 4 or higher to earn a second copy. In tier 4 or higher Rifts, this also gives a 40% base chance to find a Milk Tooth."
+        ]
+      },
+      {
+        "heading": "Your Skeleton",
+        "items": [
+          "Open Passives and select Skeleton. Choose one bone from each row. Matching species on adjacent joints add 6% more damage each. Three species give 10% increased Life and 6% more damage. Mixed joints grant 5% increased Speed.",
+          "Three copies of a Bone refine it automatically. Later copies go into a reserve of up to 99. Spend 3 to choose your next high-score reward. Changing the request costs nothing until delivery.",
+          "Party members have separate reserves, requests and collections."
+        ]
+      },
+      {
+        "heading": "Playing Without a Plan",
+        "items": [
+          "The first piece fits itself. Your hero compares combinations on every win and favours stats suited to their class. Your first manual change stops automatic placement permanently.",
+          "Compare arrangements shows changes in Damage, Life, Ward and Toughness. You can run paired trials against a Boss and a pack without changing equipment."
+        ]
+      },
+      {
+        "heading": "New Rift Boss · Doctor Sinew",
+        "items": [
+          "From Rift tier 28. Your hero evades telegraphed attacks automatically.",
+          "Short and long teeth alternate. The rim stays open."
+        ]
+      },
+      {
+        "heading": "New Convergence · A Thousand Knees",
+        "items": [
+          "Spend four Milk Tooths to open this fight. You can lower the Strength when you return.",
+          "A third attack scatters bones to alternating sides. All attacks are telegraphed. The Boss remains vulnerable."
+        ]
+      },
+      {
+        "heading": "The Rift Chart and Callings",
+        "items": [
+          "The Undertow leaves the challenge slot. Its encounter can still appear in Rifts.",
+          "Beak Gate · 30% more chance for a Rib cage.",
+          "A Spare Bone · 30% chance to receive another Bone.",
+          "Scapula Tools · 6 more seconds at the Rib cage.",
+          "Sternum Toll · 50% more chance for a Milk Tooth.",
+          "The Anatomist. Find a Rib cage in every ordinary Rift. Higher ranks bring more Bone copies.",
+          "Complete five encounters to earn a Deed."
+        ]
+      },
+      {
+        "heading": "Interface and Fixes",
+        "items": [
+          "The Skeleton panel previews pair benefits and prices. The score display follows the next reward as enemies die."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "silverprint",
+    "ver": "0.29.0",
+    "title": "Riftloom 0.29.0 — The Negative",
+    "col": "#d899ff",
+    "icon": "silverprint",
+    "summary": "The photographer keeps the light. You keep an impression of everything missing from your",
+    "sections": [
+      {
+        "heading": "The Negative Challenge League",
+        "items": [
+          "New heroes may start here or in Eternal. Characters from Borrowed Bones now count as Eternal. Equipment, skills and earned pieces remain on those heroes.",
+          "From level 25, look for the Lens in ordinary league zones. Your hero approaches it automatically. The trial begins within seven metres.",
+          "Your lens develops two plates per wave. Each flash bulb defeated within ten seconds of spawning exposes one plate automatically. Develop the absent colours of your gear. A short exposure favours plain gear. Overexposure inverts the requirement.",
+          "Three waves of six arrive nine seconds apart. Hold out for at least 27 seconds and clear all three within 42 seconds. Death or timeout ends the attempt.",
+          "Each point advances the offered Plate by one place around a circle of twelve. The HUD shows the current offer and countdown. A clear pays at least one copy and a Mote.",
+          "Score 3 or higher to earn a second copy. In tier 4 or higher Rifts, this also gives a 40% base chance to find a Glass Eye."
+        ]
+      },
+      {
+        "heading": "Your Darkroom",
+        "items": [
+          "Open Forge and select Darkroom. Expose up to three plates. Below the rarity threshold each grants 4% more damage. Use Invert to require at least that rarity instead. Three distinct thresholds grant 6% more damage.",
+          "Three copies of a Plate refine it automatically. Later copies go into a reserve of up to 99. Spend 4 to choose your next high-score reward. Changing the request costs nothing until delivery.",
+          "Party members have separate reserves, requests and collections."
+        ]
+      },
+      {
+        "heading": "Playing Without a Plan",
+        "items": [
+          "The first piece fits itself. Your hero compares combinations on every win and favours stats suited to their class. Your first manual change stops automatic placement permanently.",
+          "Compare arrangements shows changes in Damage, Life, Ward and Toughness. You can run paired trials against a Boss and a pack without changing equipment."
+        ]
+      },
+      {
+        "heading": "New Rift Boss · Mister Grey",
+        "items": [
+          "From Rift tier 29. Your hero evades telegraphed attacks automatically.",
+          "The left and right edges light up first. The middle develops last."
+        ]
+      },
+      {
+        "heading": "New Convergence · The Unseen Sitter",
+        "items": [
+          "Spend four Glass Eyes to open this fight. You can lower the Strength when you return.",
+          "An oval exposure develops around the place you were standing. All attacks are telegraphed. The Boss remains vulnerable."
+        ]
+      },
+      {
+        "heading": "The Rift Chart and Callings",
+        "items": [
+          "Borrowed Bones leaves the challenge slot. Its encounter can still appear in Rifts.",
+          "Amber Gate · 30% more chance for a Lens.",
+          "A Spare Plate · 30% chance to receive another Plate.",
+          "Pearl Tools · 6 more seconds at the Lens.",
+          "Sepia Toll · 50% more chance for a Glass Eye.",
+          "The Printer. Find a Lens in every ordinary Rift. Higher ranks bring more Plate copies.",
+          "Complete five encounters to earn a Deed."
+        ]
+      },
+      {
+        "heading": "Interface and Fixes",
+        "items": [
+          "The Darkroom panel previews pair benefits and prices. The score display follows the next reward as enemies die."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "tithehour",
+    "ver": "0.30.0",
+    "title": "Riftloom 0.30.0 — The Tithe of Hours",
+    "col": "#ff8c8c",
+    "icon": "tithehour",
+    "summary": "Time is collected in kind. Strike three hours from a day and the taxman has to live",
+    "sections": [
+      {
+        "heading": "The Tithe of Hours Challenge League",
+        "items": [
+          "New heroes may start here or in Eternal. Characters from The Negative now count as Eternal. Equipment, skills and earned pieces remain on those heroes.",
+          "From level 26, look for the Sundial in ordinary league zones. Your hero approaches it automatically. The trial begins within seven metres.",
+          "Each enemy defeated within seven seconds of its own wave earns one hour. Reserve the difficult watches of a twelve hour dial. Well spaced hours increase returns. Neighbours buy time for slow builds.",
+          "Three waves of six arrive nine seconds apart. Hold out for at least 27 seconds and clear all three within 42 seconds. Death or timeout ends the attempt.",
+          "Each point advances the offered Hour by one place around a circle of twelve. The HUD shows the current offer and countdown. A clear pays at least one copy and a Mote.",
+          "Score 14 or higher to earn a second copy. In tier 4 or higher Rifts, this also gives a 40% base chance to find a Overdue Minute."
+        ]
+      },
+      {
+        "heading": "Your Hours",
+        "items": [
+          "Open World and select Hours. Select up to three hours. Adjacent hours extend the deadline by 4 seconds per pair. Opposite hours grant 8% more damage per pair. Three watches grant 6% more damage and double the final piece.",
+          "Three copies of a Hour refine it automatically. Later copies go into a reserve of up to 99. Spend 5 to choose your next high-score reward. Changing the request costs nothing until delivery.",
+          "Party members have separate reserves, requests and collections."
+        ]
+      },
+      {
+        "heading": "Playing Without a Plan",
+        "items": [
+          "The first piece fits itself. Your hero compares combinations on every win and favours stats suited to their class. Your first manual change stops automatic placement permanently.",
+          "Compare arrangements shows changes in Damage, Life, Ward and Toughness. You can run paired trials against a Boss and a pack without changing equipment."
+        ]
+      },
+      {
+        "heading": "New Rift Boss · Auditor Pike",
+        "items": [
+          "From Rift tier 30. Your hero evades telegraphed attacks automatically.",
+          "The dial sweeps in two ranks with gaps between the strikes."
+        ]
+      },
+      {
+        "heading": "New Convergence · The Missing Day",
+        "items": [
+          "Spend four Overdue Minutes to open this fight. You can lower the Strength when you return.",
+          "A second hand winds in from the perimeter and finishes underfoot. All attacks are telegraphed. The Boss remains vulnerable."
+        ]
+      },
+      {
+        "heading": "The Rift Chart and Callings",
+        "items": [
+          "The Negative leaves the challenge slot. Its encounter can still appear in Rifts.",
+          "Matins Gate · 30% more chance for a Sundial.",
+          "A Spare Hour · 30% chance to receive another Hour.",
+          "Noon Tools · 6 more seconds at the Sundial.",
+          "Vespers Toll · 50% more chance for a Overdue Minute.",
+          "The Keeper. Find a Sundial in every ordinary Rift. Higher ranks bring more Hour copies.",
+          "Complete five encounters to earn a Deed."
+        ]
+      },
+      {
+        "heading": "Interface and Fixes",
+        "items": [
+          "The Hours panel previews pair benefits and prices. The score display follows the next reward as enemies die."
+        ]
+      }
+    ]
+  }
 ];

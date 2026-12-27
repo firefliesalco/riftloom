@@ -34,6 +34,7 @@ Supper Deep Cut{n27}|3|n22|+tw_arc_tithehour3 6
 Supper Proof{n28}|3|n26|%damage 10
 Supper Return{n29}|3|n27|%speed 3
 Supper Signature{n210}|1|n29|+tw_arc_tithehour3 23; %crit -20
+Chime Precision{edge0}|1|n04|+critmulti 18; %speed -4
 `,
   tithehourskill1: `
 Cockcrow Opening{n00}|3|-|%damage 9
@@ -69,6 +70,7 @@ Closing Deep Cut{n27}|3|n22|+tw_arc_tithehour3 6
 Closing Proof{n28}|3|n26|%damage 10
 Closing Return{n29}|3|n27|%speed 3
 Closing Signature{n210}|1|n29|+tw_arc_tithehour3 23; %crit -20
+Chime Precision{edge0}|1|n04|+critmulti 18; %speed -4
 `,
   tithehourskill2: `
 Breakfast Opening{n00}|3|-|%life 3
@@ -89,5 +91,8 @@ Curfew Tools{n22}|3|n20|%minionspeed 3
 Curfew Angle{n23}|3|n21|%minionlife 6
 Curfew Wide Cut{n24}|3|n21|%movespeed 2
 Curfew Price{n25}|1|n23|+a_tithehour0 1; %cost 5
+Chime Discipline{edge0}|1|n04|%cost -7; %speed -3
+Chime Resolve{edge1}|1|n14|+critmulti 14; %crit -10
+Chime Rhythm{edge2}|1|n24|%speed 7; %cost 8
 `,
 };

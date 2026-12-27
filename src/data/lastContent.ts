@@ -246,7 +246,7 @@ export function threadLast(P: typeof import('../data/supports.ts').P) {
     115,
     '',
     'flat tw_arc_last3 22~37; inc damage 9~14',
-    'More damage when the skill is melee.',
+    'More damage when the skill has the Cold tag.',
     'aura hex movement trigger',
   );
 }

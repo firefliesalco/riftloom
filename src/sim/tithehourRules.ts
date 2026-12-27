@@ -1,3 +1,4 @@
+import { STAT } from '../core/stats.ts';
 import { law } from './laws.ts';
 import type { SR } from '../game/build.ts';
 /** Scaled on the final skill, so the prediction and combat share one calculation. */
@@ -135,30 +136,22 @@ law(
     },
   },
 );
-law(
-  'tw_arc_tithehour0',
-  '#% more Damage if this skill takes half a second or less',
-  0,
-  {},
-);
-law(
-  'tw_arc_tithehour1',
-  '#% more Damage if this skill has a cooldown of one second or longer',
-  0,
-  {},
-);
-law(
-  'tw_arc_tithehour2',
-  '#% more Damage if this skill occupies the first slot',
-  0,
-  {},
-);
-law(
-  'tw_arc_tithehour3',
-  '#% more Damage if this skill is level 15 or higher',
-  0,
-  {},
-);
+STAT.tw_arc_tithehour0 = {
+  n: '',
+  txt: '#% more Damage if this skill takes half a second or less',
+};
+STAT.tw_arc_tithehour1 = {
+  n: '',
+  txt: '#% more Damage if this skill occupies the second slot',
+};
+STAT.tw_arc_tithehour2 = {
+  n: '',
+  txt: '#% more Damage if this skill occupies the first slot',
+};
+STAT.tw_arc_tithehour3 = {
+  n: '',
+  txt: '#% more Damage if this skill is level 15 or higher',
+};
 law('a_tithehour0', '#% more Damage per 50 Critical Damage, up to 200', 0, {
   sheet: (_h, v, s) =>
     1 + (Math.min(4, Math.max(0, Math.floor(s.cm / 50))) * v) / 100,
@@ -171,7 +164,7 @@ export function tithehourScale(s: SR) {
   let scale = 1;
   if (s.n.tw_arc_tithehour0 && s.time <= 0.5)
     scale *= 1 + s.n.tw_arc_tithehour0 / 100;
-  if (s.n.tw_arc_tithehour1 && s.cd >= 1)
+  if (s.n.tw_arc_tithehour1 && s.slot === 1)
     scale *= 1 + s.n.tw_arc_tithehour1 / 100;
   if (s.n.tw_arc_tithehour2 && s.slot === 0)
     scale *= 1 + s.n.tw_arc_tithehour2 / 100;

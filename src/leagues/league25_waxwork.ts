@@ -138,7 +138,7 @@ export const leagueWaxworkArchive: LeagueModule = {
     name: 'The Waxwork Archive',
     icon: 'sealwax',
     col: COL,
-    line: 'A Wax Brazier melts in every zone, waiting for an impression. Slay the Wax-Cast guardians while the wax is warm, and press three Living Seals onto your hero that melt and recast themselves as you fight.',
+    line: 'A Wax Brazier melts in every zone, waiting for an impression. Slay the Wax-Cast guardians while the wax is warm, and press three Living Seals onto your hero whose Tempers set the law of the Charter.',
   },
   bossId: 'waxarchivist',
   forgeTabId: 'wax',
@@ -147,7 +147,7 @@ export const leagueWaxworkArchive: LeagueModule = {
     1,
     'sealwax',
     'The Waxwork Archive',
-    'A Wax Brazier softens in every zone of The Waxwork Archive (and in Rifts). Approaching lights the Brazier and raises Wax-Cast Effigies from the warm tallow. Slay them before the wax cools to claim Sealing Wax and unlock new Moulds. In Forge > Seals, press up to three Living Seals onto your Charter (Crown, Heart, and Edge). When all three Seals are pressed, casting warms your Charter until it bursts in a blazing Grand Impression. In Rifts, completed Braziers can leave a Royal Signet to face The Wax Archivist.',
+    'A Wax Brazier softens in every zone of The Waxwork Archive (and in Rifts). Approaching lights the Brazier and raises Wax-Cast Effigies from the warm tallow. Slay them before the wax cools to claim Sealing Wax and unlock new Moulds. In Forge > Seals, press up to three Living Seals onto your Charter (Crown, Heart, and Edge). When all three Seals are pressed, the majority Temper gives a lasting bonus, or use three different Tempers to balance the Charter. In Rifts, completed Braziers can leave a Royal Signet to face The Wax Archivist.',
   ],
 
   getIcons: ({ te, he, ie, ht }) => ({
@@ -493,23 +493,24 @@ export const leagueWaxworkArchive: LeagueModule = {
     }
     if (st.charter.every(Boolean)) {
       parts.push('inc damage 14; flat res_all 4');
+      const styles = new Set(st.charter.map(s => s!.temper));
+      if (styles.size === 3) parts.push('more damage 7; inc life 5');
+      else {
+        const majority = st.charter.find(a => st.charter.filter(b => b!.temper === a!.temper).length >= 2)!.temper;
+        parts.push(majority === 'soft' ? 'inc speed 10; inc movespeed 8' :
+          majority === 'hard' ? 'more damage 10; inc armour 15' : 'flat critmulti 22; inc rarity 18');
+      }
     }
     return parts.join('; ');
   },
 
-  getWorldDynamicMods: (world) => {
-    const rt = world.L?.waxRt;
-    if (rt && rt.warmUntil > world.time) {
-      return `more damage ${12 + rt.power * 2}; inc movespeed 10`;
-    }
-    return '';
-  },
+  getWorldDynamicMods: () => '',
 
   onZoneSpawn: (world, { isRift, roll, loom, pickPack, ln, _ }) => {
     if (world.s.rift?.pin === 'country' && isRift) return;
     if (world.lvl < 1) return;
     // Active league 0.25.0 spawns in EVERY zone for Waxwork Archive heroes!
-    const baseChance = ln('wax', world.s) ? 1 : isRift ? 0.16 : 0.35;
+    const baseChance = ln('wax', world.s) ? 1 : isRift ? 0.10 : 0;
     const count = roll(baseChance + loom('wax'));
     for (let k = 0; k < count; k++) {
       const p = pickPack() || _.pick(world.map.packs);
@@ -530,28 +531,6 @@ export const leagueWaxworkArchive: LeagueModule = {
     if (world.guest) return;
     const save = world.s;
     const st = getWaxState(save);
-
-    // Living Seals Grand Impression combat loop
-    if (st.charter.every(Boolean) && !world.h.dead) {
-      const rt = (world.L.waxRt ??= { lastCasts: 0, warmUntil: -9, power: 3 });
-      const totalCasts = (world.useN || []).reduce((a: number, b: number) => a + (b || 0), 0);
-      const softCount = st.charter.filter((s) => s?.temper === 'soft').length;
-      const needed = Math.max(5, 10 - softCount * 2);
-      if (totalCasts >= rt.lastCasts + needed && world.mons.some((m: any) => !m.dead && m.awake)) {
-        rt.lastCasts = totalCasts;
-        rt.power = st.charter.reduce((a, b) => a + (b?.rank || 1), 0);
-        rt.warmUntil = world.time + 5;
-        world.dirty = true;
-        const primaryEl = MOULDS[st.charter[0]!.mould].el;
-        const proc = world.proc(0.75 + rt.power * 0.11, primaryEl, 'wax_impression');
-        world.emit({ t: 'waxburst', x: world.h.x, y: world.h.y, r: 5.5, col: MOULDS[st.charter[0]!.mould].col });
-        if (proc) {
-          for (const m of [...world.near(world.h.x, world.h.y, 5.5)]) {
-            if (!m.dead && m.awake && !m.under) world.hit(proc, m, 1, { proc: 1 });
-          }
-        }
-      }
-    }
 
     // Zone Wax Brazier encounter loop
     for (const br of world.braziers || []) {
@@ -680,7 +659,7 @@ export const leagueWaxworkArchive: LeagueModule = {
         { style: 'max-width:960px' },
         fn(
           'sealwax',
-          'Press up to three Living Seals onto your Charter. Each Seal carries a Mould and a Wax Temper (Soft for speed & faster bursts, Hard for raw power, Gilded for crit & rarity). With all three pressed, casting warms your Charter into a blazing Grand Impression.'
+          'Press up to three Living Seals onto your Charter. Each Seal carries a Mould and a Wax Temper (Soft for speed, Hard for raw power, Gilded for crit & rarity). With all three pressed, the majority decides the Charter. Two Soft give 10% increased Speed and 8% increased Movement Speed. Two Hard give 10% more Damage and 15% increased Armour. Two Gilded give +22% Critical Damage and 18% increased Rarity. Three different Tempers give 7% more Damage and 5% increased Life.'
         ),
         u(
           'div.row',
@@ -784,7 +763,7 @@ export const leagueWaxworkArchive: LeagueModule = {
               u(
                 'div.dim',
                 { style: 'margin-top:4px;font-size:13px' },
-                'All three Seals are pressed onto your Charter (+14% Damage, +4% all Resistances). Every few skill uses your Charter erupts in a blazing Waxburst and grants Warmth (+more Damage & +10% Move Speed for 5s).'
+                'All three Seals are pressed onto your Charter (+14% Damage, +4% all Resistances). Your Temper bonus applies continuously while all three slots are filled.'
               )
             )
           : null

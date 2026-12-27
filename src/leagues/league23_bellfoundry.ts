@@ -471,7 +471,7 @@ export const leagueBellfoundry: LeagueModule = {
   onZoneSpawn: (world, { isRift, roll, loom, pickPack, ln, _ }) => {
     if (world.s.rift?.pin === 'country' && isRift) return;
     if (world.lvl < 2) return;
-    const baseChance = ln('bell', world.s) ? 1 : isRift ? 0.14 : 0.25;
+    const baseChance = ln('bell', world.s) ? 1 : isRift ? 0.10 : 0;
     const count = roll(baseChance + loom('bell'));
     for (let k = 0; k < count; k++) {
       const p = pickPack() || _.pick(world.map.packs);

@@ -123,7 +123,7 @@ export const leagueSaltMeridian: LeagueModule = {
     4,
     'compass',
     'The Salt Meridian',
-    'Survey Stones lay lines of three Salt Cairns across zones and Rifts. Approaching begins a Survey: clear the Tidebound pack at each cairn before the sea washes the line away to claim Sea Salt and unlock directional Bearings. In Forge > Meridian, plot up to three Bearings onto your Salt Chart. Plotting three distinct Bearings forms a True Triangle, pulsing a Triangulated Sight mark onto nearby Bosses and Rares. In Rifts, completed Surveys can yield a Drowned Sextant to face The Meridian Keeper.',
+    'Survey Stones lay lines of three Salt Cairns across zones and Rifts. Approaching begins a Survey: clear the Tidebound pack at each cairn before the sea washes the line away to claim Sea Salt and unlock directional Bearings. In Forge > Meridian, plot up to three Bearings onto your Salt Chart. Plotting three distinct Bearings forms a True Triangle, granting a lasting bonus based on opposite points. In Rifts, completed Surveys can yield a Drowned Sextant to face The Meridian Keeper.',
   ],
 
   getIcons: ({ te, he, ie, ht }) => ({
@@ -431,7 +431,7 @@ export const leagueSaltMeridian: LeagueModule = {
       }
     }
     if (!Object.keys(st.bearings).length) st.bearings = { north: 1, east: 1 };
-    st.plotted = [...new Set((st.plotted || []).filter((k) => !!st.bearings[k]))].slice(0, 3);
+    st.plotted = [...new Set((Array.isArray(st.plotted) ? st.plotted : []).filter((k) => !!st.bearings[k]))].slice(0, 3);
     st.charted = Number.isFinite(st.charted) ? st.charted : 0;
     return fixed;
   },
@@ -444,22 +444,21 @@ export const leagueSaltMeridian: LeagueModule = {
     }
     if (st.plotted.length === 3) {
       parts.push('inc crit 20; flat cull 5; inc movespeed 6');
+      const has = (a:string,b:string) => st.plotted.includes(a) && st.plotted.includes(b);
+      if (has('north','south')) parts.push('more damage 7; inc ward 18');
+      else if (has('east','west')) parts.push('flat critmulti 25; inc speed 5');
+      else if (has('zenith','nadir')) parts.push('inc minionspeed 12; more damage 6');
+      else parts.push('inc life 7; flat res_all 6');
     }
     return parts.join('; ');
   },
 
-  getWorldDynamicMods: (world) => {
-    const rt = world.L?.saltRt;
-    if (rt && rt.sightUntil > world.time) {
-      return 'more damage 12; flat critmulti 20';
-    }
-    return '';
-  },
+  getWorldDynamicMods: () => '',
 
   onZoneSpawn: (world, { isRift, roll, loom, pickPack, ln, _ }) => {
     if (world.s.rift?.pin === 'country' && isRift) return;
     if (world.lvl < 3) return;
-    const baseChance = ln('salt', world.s) ? 1 : isRift ? 0.14 : 0.25;
+    const baseChance = ln('salt', world.s) ? 1 : isRift ? 0.10 : 0;
     const count = roll(baseChance + loom('survey'));
     for (let k = 0; k < count; k++) {
       const p = pickPack() || _.pick(world.map.packs);
@@ -484,20 +483,6 @@ export const leagueSaltMeridian: LeagueModule = {
     if (world.guest) return;
     const save = world.s;
     const st = getSaltState(save);
-
-    // True Triangle periodic Triangulated Sight pulse in combat
-    if (st.plotted.length === 3 && !world.h.dead) {
-      const rt = (world.L.saltRt ??= { nextPulse: 0, sightUntil: -9 });
-      if (world.time >= rt.nextPulse) {
-        const elite = world.mons.find((m: any) => !m.dead && m.awake && m.rar >= 2);
-        if (elite) {
-          rt.nextPulse = world.time + 7.5;
-          rt.sightUntil = world.time + 4.5;
-          world.dirty = true;
-          world.emit({ t: 'saltcairn', x: elite.x, y: elite.y, col: COL });
-        }
-      }
-    }
 
     // Zone Survey Stone encounter loop
     for (const s of world.surveys || []) {
@@ -644,7 +629,7 @@ export const leagueSaltMeridian: LeagueModule = {
         { style: 'max-width:960px' },
         fn(
           'compass',
-          'Plot up to three directional Bearings onto your Salt Chart. Plotting three Bearings completes a True Triangle, granting +20% Crit Chance, 5% Cull, +6% Movement Speed, and periodic Triangulated Sight against Rares and Bosses.'
+          'Plot up to three directional Bearings onto your Salt Chart. Plotting three Bearings completes a True Triangle, granting +20% Crit Chance, 5% Cull, +6% Movement Speed, plus one fixed alignment. North + South gives 7% more Damage and 18% increased Ward. East + West gives +25% Critical Damage and 5% increased Speed. Zenith + Nadir gives 12% increased Minion Speed and 6% more Damage. No opposites gives 7% increased Life and +6% to all Resistances.'
         ),
         u(
           'div.row',
@@ -719,7 +704,7 @@ export const leagueSaltMeridian: LeagueModule = {
               u(
                 'div.dim',
                 { style: 'margin-top:4px;font-size:13px' },
-                'All three points of your Meridian Chart are fixed (+20% Crit Chance, 5% Cull, +6% Move Speed, and Triangulated Sight pulsing +12% more Damage & +20% Crit Multi against Elites).'
+                'All three points of your Meridian Chart are fixed (+20% Crit Chance, 5% Cull, +6% Move Speed, and a permanent alignment while plotted).'
               )
             )
           : null

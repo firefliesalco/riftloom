@@ -1,3 +1,4 @@
+import {treasureUndertow} from "../data/undertowContent.ts";
 import {treasureLast} from "../data/lastContent.ts";
 import { EXT } from '../leagues/index.ts'; import { ECHO_DEFS, ECHO_KINDS } from '../sim/echoes.ts'; import '../sim/echoes2.ts'; import '../sim/myths.ts'; import { AURAS } from '../sim/chase.ts'; import '../sim/bonds.ts'; import '../sim/turns.ts'; import '../sim/glass.ts';
 import './skills.ts'; import { M } from '../core/stats.ts';
@@ -675,11 +676,38 @@ C('organ', 'everystop', 'Every Stop Pulled Out', 'amulet_str', 'flat spirit 22~3
   joinery | inc recovery 45~65 ?au_joinery
   usury | inc cost -35~-50 ?au_usury
   lastskill2 | more damage 11~15 ?au_lastskill2
+  undertowskill2 | more damage 11~15 ?au_undertowskill2
   panehalo | inc wardregen 100~150 ?au_panehalo`);
 { const got = [...UNIQUES.thefirsteye.pool!, ...UNIQUES.everystop.pool!].map(p => p.id); for (const a of AURAS) if (got.filter(q => q === a).length !== 1) throw new Error('an Aura without a line of its own: ' + a); }
 EXT.registerUniques({ Z: U, mr: F, Ar: Y, Ce: UNIQUES });
 
 treasureLast(U,C);
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+treasureUndertow(U,C);
 
 
 

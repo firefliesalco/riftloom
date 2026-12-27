@@ -1,3 +1,4 @@
+import {knotUndertow} from "../data/undertowContent.ts";
 import {knotLast} from "../data/lastContent.ts";
 import type { Col } from './supports.ts';
 /** ORIGINAL SYSTEM: Threads care about their neighbours. Two same-coloured Threads side by side harmonise,
@@ -103,5 +104,9 @@ export function knotsOf(sup: (string | null)[]): Knot[] {
 }
 
 knotLast(K);
+
+
+
+knotUndertow(K);
 
 

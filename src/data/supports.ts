@@ -1,3 +1,5 @@
+import {threadUndertow} from "../data/undertowContent.ts";
+import '../sim/undertowRules.ts';
 import {threadLast} from "../data/lastContent.ts";
 import '../sim/lastRules.ts';
 import './train.ts'; import './cards.ts'; import './lines.ts'; import { M } from '../core/stats.ts';
@@ -190,6 +192,10 @@ P('heavyhead', 'Heavy Head', 'r', 'hammer', 7, 118, '', 'more damage 18~30; inc 
 
 for (const s of Object.values(SUPPORTS)) if (s.lvl > 5) s.lvl = Math.round(5 + (s.lvl - 5) * 1.9);
 threadLast(P);
+
+
+
+threadUndertow(P);
 
 
 

@@ -1,3 +1,4 @@
+import {rememberUndertow} from "../data/undertowContent.ts";
 import {rememberLast} from "../data/lastContent.ts";
 /** The Echoes of the leagues: two for each, in the order the leagues came. Like all Echoes they stand on their own, so a hero who never touched the league can use them */
 import { R, clamp, dist } from '../core/rng.ts'; import type { El } from '../core/stats.ts'; import type { Mon } from './types.ts'; import type { SR } from '../game/build.ts'; import type { World } from './world.ts';
@@ -71,5 +72,9 @@ setKind('form'); E('verbose', 'Verbose', 'any', 24, 50, 'scroll', 'spell attack'
 setKind('kill'); E('epilogue', 'Epilogued', 'off', 26, 52, 'quill', 'kill area', '20~36', 'The slain have the last word: all within 3.5 metres take #% of the Damage that you dealt to them in their last 3 seconds', .006, { dmg(w, _v, m, d, sr) { if (!sr) return; const q = on(m); if (w.time - (q.epT || -9) > 3) { q.epO = 0; q.epS = 0; q.epT = w.time; } else if (w.time - q.epT > 1.5 && !q.epH) { q.epH = 1; q.epO = q.epS; q.epS = 0; } else if (w.time - q.epT > 2.9) { q.epH = 0; q.epO = q.epS; q.epS = 0; q.epT = w.time; } q.epS += Math.min(d, m.hp); }, kill(w, v, m) { const q = m.law, d = (q?.epS || 0) + (q?.epO || 0); if (!d || !every(w, 'epilogue', .1)) return; w.emit({ t: 'burst', x: m.x, y: m.y, r: 3.5, el: mel(w) }); for (const k of [...w.near(m.x, m.y, 3.5)]) if (k !== m) share(w, k, d * v / 100, mel(w)); } });
 
 setKind('time');rememberLast(E);
+
+
+
+setKind('time');rememberUndertow(E);
 
 

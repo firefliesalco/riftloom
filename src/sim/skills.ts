@@ -1,3 +1,4 @@
+import {castUndertow} from './undertowCasts.ts';
 import {castLast} from './lastCasts.ts';
 import { R, dist } from '../core/rng.ts';
 import type { SR } from '../game/build.ts';
@@ -16,6 +17,7 @@ export function exec(w: World, sr: SR, src: Src, tx: number, ty: number, t: Mon 
   const area = (x: number, y: number, r: number, mu: number, fx = 'boom', o: any = {}) => { w.emit({ t: fx, x, y, r, el, ...o }); const f = n.tw_firststrike; void f; for (const m of w.near(x, y, r)) w.hit(sr, m, mu, { mx: x, my: y }); w.areaAfter(sr, x, y, r, mu); };
   const casc = (f: (x: number, y: number, mu: number, k: number) => void, x: number, y: number, step: number) => { f(x, y, 1, 0); if (n.cascade) for (let i = 1; i <= n.cascade; i++) { const s = i % 2 ? 1 : -1, k = Math.ceil(i / 2) * step * s; w.after(.12 * i, () => f(x + Math.cos(a) * k, y + Math.sin(a) * k, 1, i)); } };
   if(sr.id==='lastskill0'||sr.id==='lastskill1')castLast(w,sr,sx,sy,tx,ty,mul);
+  if(sr.id==='undertowskill0'||sr.id==='undertowskill1')castUndertow(w,sr,sx,sy,tx,ty,mul);
   if (NEW_ACTS.has(d.act)) { act(w, sr, sx, sy, src.who, tx, ty, t, mul); return; }
   switch (d.act) {
     case 'brand': case 'glaive': case 'cry': case 'tether': case 'prism': case 'corpse': art(w, sr, sx, sy, src.who, tx, ty, t, mul); return;

@@ -48,6 +48,7 @@ export interface Deed { id: string; name: string; group: string; done: (s: Save)
 export const DEEDS: Deed[] = []; const D = (group: string, id: string, name: string, done: (s: Save) => boolean) => DEEDS.push({ id, name, group, done });
 const seen = (s: Save, k: string) => !!s.x.did?.[k];
 const roll = () => { if (DEEDS.length) return DEEDS;
+  D('Daring','undertowcomplete','Complete five Diving bell encounters',s => (s.x.undertow?.wins || 0)>=5);
   D('Daring','lastcomplete','Complete five Last encounters',s => (s.x.last?.wins || 0)>=5);
   for (const b of Object.values(BOSSES)) if (!b.hidden && !b.omen && b.id !== 'loom') D('Rift Bosses', 'b_' + b.id, b.name, s => seen(s, 'b_' + b.id));
   for (const p of Object.values(PINS)) D('Convergences', 'p_' + p.id, p.name, s => !!s.x.pin?.[p.id]);
@@ -120,3 +121,5 @@ export const scarAt = (id: string, rank: number): Mod[] => at(M(SCARS[id].mods),
 export const scarMods = (s: Save): Mod[] => { const v = s.x.vigil as VigilState | undefined; if (!v?.worn) return []; const n = scarSlots(s); return v.worn.slice(0, n).flatMap(id => id && SCARS[id] && scarN(s, id) ? scarAt(id, scarRank(scarN(s, id))) : []); };
 
 K('joblast','The Cobbler','last','#eab073','Find a Last in every ordinary Rift. Higher ranks bring more Pattern copies.','Pattern and Copper Thimble','Finishing a Last with a high score',{last:100},{lastextra:2},[['Four seconds longer',{lasttime:4}],['20% better Omen chance',{lastomen:20}],['Another 30% chance of a Pattern',{lastextra:30}],['A second Last',{last:100}]]);
+
+K('jobundertow','The Diver','undertow','#45dfda','Find a Diving bell in every ordinary Rift. Higher ranks bring more Manifest copies.','Manifest and Waterlogged Fare','Finishing a Diving bell with a high score',{undertow:100},{undertowextra:2},[['Four seconds longer',{undertowtime:4}],['20% better Omen chance',{undertowomen:20}],['Another 30% chance of a Manifest',{undertowextra:30}],['A second Diving bell',{undertow:100}]]);

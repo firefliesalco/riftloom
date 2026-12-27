@@ -168,3 +168,8 @@ OLD(22, `Welt Gate|last|last:30|30% more chance for a Last
 A Spare Pattern|last|lastextra:30|30% chance to receive another Pattern
 Counter Tools|last|lasttime:6|6 more seconds at the Last
 Gusset Toll|last|lastomen:50|50% more chance for a Copper Thimble`);
+
+OLD(23, `Jetty Gate|undertow|undertow:30|30% more chance for a Diving bell
+A Spare Manifest|undertow|undertowextra:30|30% chance to receive another Manifest
+Towpath Tools|undertow|undertowtime:6|6 more seconds at the Diving bell
+Shoal Toll|undertow|undertowomen:50|50% more chance for a Waterlogged Fare`);

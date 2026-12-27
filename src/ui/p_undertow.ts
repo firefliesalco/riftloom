@@ -1,0 +1,135 @@
+import { undertowHuntPlan } from './p_undertowHunt.ts';
+import { undertowMap } from './p_undertowMap.ts';
+import { undertowPlanner } from './p_undertowPlanner.ts';
+import { G } from './ctx.ts';
+import { h, put, type Kid } from './dom.ts';
+import { M, modText } from '../core/stats.ts';
+import {
+  undertowState,
+  undertowResult,
+  selectUndertow,
+} from '../game/undertow.ts';
+import {
+  undertowPieces as pieces,
+  undertowRule,
+  undertowHunt,
+} from '../data/undertow.ts';
+import { icon } from './icons.ts';
+export function undertowPage(el: HTMLElement) {
+  const s = G.s,
+    a = undertowState(s),
+    r = undertowResult(s);
+  const slot = (i: number) => a.chosen.indexOf(i);
+  const card = (i: number) => {
+    const p = pieces[i],
+      n = a.copies[i],
+      at = slot(i);
+    const blocked = at < 0 && (a.chosen.length === 3 || false);
+    const msg =
+      at >= 0
+        ? 'Remove from ' + (at + 1)
+        : !n
+          ? 'Find at the Diving bell'
+          : blocked
+            ? 'Remove a fitted Manifest first'
+            : 'Fit ' + p.name;
+    return h(
+      'button.collectionPiece',
+      {
+        disabled: !n || blocked,
+        cls: at >= 0 ? 'selected' : '',
+        onclick: () => {
+          if (selectUndertow(s, i)) G.touch();
+        },
+      },
+      h('b', null, i + 1 + ' · ' + p.name),
+      h('small', null, p.trait),
+      h(
+        'span',
+        null,
+        M(n === 3 ? p.refined : p.mods)
+          .map((m) => modText(m))
+          .join(' · '),
+      ),
+      h('small', null, n + '/3 · ' + msg),
+    );
+  };
+  put(
+    el,
+    h(
+      'div.collectionPanel',
+      { style: '--collection:#45dfda' },
+      h(
+        'div.row',
+        null,
+        h('span', {
+          style: 'width:38px;height:38px',
+          html: icon('undertow', '#45dfda', 'ci'),
+        }),
+        h('h2', null, 'The Undertow'),
+      ),
+      h('p', null, undertowHunt),
+      h(
+        'small.dim',
+        null,
+        'Score 2 in three waves for a bonus copy. Clear by the deadline. At tier 4 and above a high score gives a 40% base chance for a Waterlogged Fare.',
+      ),
+      h('p.dim', null, undertowRule),
+      h(
+        'div.card',
+        null,
+        h(
+          'b',
+          null,
+          a.chosen.map((i) => pieces[i].name).join(' → ') ||
+            'Nothing fitted yet',
+        ),
+        r.links.map((q) => h('div.gold', null, q.name)),
+        h(
+          'p',
+          null,
+          r.mods
+            ? M(r.mods)
+                .map((m) => modText(m))
+                .join(' · ')
+            : 'Win a Manifest at the Diving bell.',
+        ),
+        r.seconds ? 'Deadline +' + r.seconds + 's. ' : '',
+        r.extra ? 'Extra copies per win ' + r.extra : '',
+
+        h(
+          'small.dim',
+          null,
+          a.manual
+            ? 'Manual arrangement. Click a fitted piece to remove it.'
+            : 'Automatic until you change a slot. Three copies refine a piece.',
+        ),
+      ),
+      undertowHuntPlan(),
+      undertowMap(),
+      h(
+        'div.collectionGrid',
+        null,
+        pieces.map((_, i) => card(i)),
+      ),
+      undertowPlanner(),
+    ),
+  );
+}
+export function undertowHud(): Kid {
+  const f = G.w.undertowSites.find((f) => f.st === 0);
+  return f
+    ? h(
+        'div',
+        { style: 'color:#45dfda' },
+        'Diving bell · ' +
+          Math.ceil(f.limit - f.t) +
+          's · ' +
+          f.score +
+          '/2 · Wave ' +
+          f.wave +
+          '/3 · ' +
+          pieces[(f.seed + f.score) % 12].name,
+      )
+    : null;
+}

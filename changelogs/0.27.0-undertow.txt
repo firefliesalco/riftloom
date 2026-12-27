@@ -1,0 +1,459 @@
+================================================================================
+RIFTLOOM 0.27.0
+THE UNDERTOW
+Patch Notes
+================================================================================
+
+The drowned post office delivers parcels only along rivers you have personally sunk.
+League focus · Endgame
+
+
+1. The Undertow Challenge League
+---------------------------------------------------------------------------
+* New heroes may start here or in Eternal. Characters from Chalk & Last now count as
+  Eternal. Equipment, skills and earned pieces remain on those heroes.
+* From level 23, look for the Diving bell in ordinary league zones. Your hero approaches
+  it automatically. The trial begins within seven metres.
+* Free a trapped diver automatically by clearing all six captors within 12 seconds of
+  their arrival. Each rescue earns one point. Chain three docks by depth. Descending
+  routes increase salvage, uphill journeys strengthen your cargo instead.
+* Three waves of six arrive nine seconds apart. Hold out for at least 27 seconds and clear
+  all three within 42 seconds. Death or timeout ends the attempt.
+* Each point advances the offered Manifest by one place around a circle of twelve. The HUD
+  shows the current offer and countdown. A clear pays at least one copy and a Mote.
+* Score 2 or higher to earn a second copy. In tier 4 or higher Rifts, this also gives a
+  40% base chance to find a Waterlogged Fare.
+
+
+2. Your Salvage
+---------------------------------------------------------------------------
+* Open World and select Salvage. Plot up to three distinct docks. Each descent adds one
+  manifest at victory. Each climb adds 5% more damage. Equal depths grant 4% increased
+  Life. Three cargo types add 5% more damage.
+* Three copies of a Manifest refine it automatically. Later copies go into a reserve of up
+  to 99. Spend 4 to choose your next high-score reward. Changing the request costs nothing
+  until delivery.
+* Party members have separate reserves, requests and collections.
+
+
+3. The Twelve Manifests
+---------------------------------------------------------------------------
+
+Jetty · depth 1 · ore
+* First copy grants 23% increased Attack Damage.
+* At three copies this becomes 34% increased Attack Damage.
+
+Bilge · depth 2 · ore
+* First copy grants 22% increased Spell Damage.
+* At three copies this becomes 33% increased Spell Damage.
+
+Shingle · depth 3 · ore
+* First copy grants 7% increased Minion Attack and Movement Speed.
+* At three copies this becomes 10% increased Minion Attack and Movement Speed.
+
+Breakwater · depth 4 · ore
+* First copy grants 6% increased Attack and Cast Speed.
+* At three copies this becomes 9% increased Attack and Cast Speed.
+
+Mooring · depth 1 · silk
+* First copy grants +16% to Critical Strike Multiplier.
+* At three copies this becomes +24% to Critical Strike Multiplier.
+
+Towpath · depth 2 · silk
+* First copy grants 5% increased maximum Life.
+* At three copies this becomes 8% increased maximum Life.
+
+Weir · depth 3 · silk
+* First copy grants 13% increased maximum Ward.
+* At three copies this becomes 20% increased maximum Ward.
+
+Shoal · depth 4 · silk
+* First copy grants 16% increased Evasion.
+* At three copies this becomes 24% increased Evasion.
+
+Slipway · depth 1 · spice
+* First copy grants 18% increased Armour.
+* At three copies this becomes 27% increased Armour.
+
+Buoy · depth 2 · spice
+* First copy grants 6% increased Cooldown Recovery Rate.
+* At three copies this becomes 9% increased Cooldown Recovery Rate.
+
+Channel · depth 3 · spice
+* First copy grants 14% increased Rarity of Items found.
+* At three copies this becomes 21% increased Rarity of Items found.
+
+Trench · depth 4 · spice
+* First copy grants 14% increased Area of Effect.
+* At three copies this becomes 21% increased Area of Effect.
+
+
+4. Paired Effects
+---------------------------------------------------------------------------
+* Order matters. Consecutive pieces can make two pairs, sharing the middle piece. Each
+  pair has a cost as well as a benefit.
+
+Ferry Rights · Breakwater then Slipway
+* 26% increased Critical Strike Chance, +8% to Critical Strike Multiplier.
+* The price is 6% increased Mana Cost.
+
+Pressure Lock · Mooring then Buoy
+* 15% increased Area of Effect, 10% increased Spell Damage.
+* The price is 4% reduced Attack and Cast Speed.
+
+Safe Harbour · Towpath then Channel
+* +6% to all Elemental Resistances, 4% increased maximum Life.
+* The price is 8% reduced maximum Ward.
+
+Running Lights · Weir then Trench
+* 27% increased Minion Damage, 4% increased Movement Speed.
+* The price is 14% reduced Critical Strike Chance.
+
+Back Channel · Shoal then Jetty
+* 25% increased Spell Damage, 3% increased Attack and Cast Speed.
+* The price is 10% reduced Attack Damage.
+
+Trawler · Slipway then Bilge
+* 16% increased Rarity of Items found, 6% increased Movement Speed.
+* The price is 3% reduced maximum Life.
+
+Wake Rider · Buoy then Shingle
+* 6% increased Attack and Cast Speed, 5% increased Cooldown Recovery Rate.
+* The price is 8% reduced Area of Effect.
+
+The Dry Berth · Channel then Breakwater
+* 18% increased Armour, 4% increased Attack and Cast Speed.
+* The price is 3% reduced Movement Speed.
+
+Dead Calm · Trench then Mooring
+* 7% increased Movement Speed, 20% increased Evasion.
+* The price is 10% reduced Armour.
+
+Tidal Pool · Jetty then Towpath
+* 18% increased Attack Damage, +10% to Bleed Chance.
+* The price is 10% reduced Spell Damage.
+
+Bottle Mail · Bilge then Weir
+* 7% increased Minion Attack and Movement Speed, 20% increased Minion Life.
+* The price is 8% reduced Attack Damage.
+
+Headwind · Shingle then Shoal
+* 20% increased maximum Ward, 5% increased Cooldown Recovery Rate.
+* The price is 3% reduced maximum Life.
+
+
+5. Playing Without a Plan
+---------------------------------------------------------------------------
+* The first piece fits itself. Your hero compares combinations on every win and favours
+  stats suited to their class. Your first manual change stops automatic placement
+  permanently.
+* Compare arrangements shows changes in Damage, Life, Ward and Toughness. You can run
+  paired trials against a Boss and a pack without changing equipment.
+
+
+6. New Rift Boss · Ferryman Rusk
+---------------------------------------------------------------------------
+* From Rift tier 27. Watch the gaps in the Diving bell and step away from the crossing
+  lines.
+* The whirlpool widens as it turns. Step inside the curve of the next wave.
+
+
+7. New Convergence · The Sea Below
+---------------------------------------------------------------------------
+* Spend four Waterlogged Fares to open this fight. You can lower the Strength when you
+  return.
+* The final spiral starts underfoot and unwinds towards the wall. All attacks are
+  telegraphed. The Boss remains vulnerable.
+
+
+8. New Skills and Aura
+---------------------------------------------------------------------------
+
+Rip Current · Level 23
+* Roll a slow globe through the pack. A rip pulls two flanking currents towards the
+  centre. This secondary Hit deals 24% of base damage once per enemy. Deal 24% more Damage
+  if this skill has a cooldown.
+* spell, area, light, duration
+* Base Damage 5, Mana cost 12, base use time 0.78 seconds.
+
+
+9. Rip Current Specialisation
+---------------------------------------------------------------------------
+* Jetty Opening (3 ranks) · 9% increased Damage.
+* Jetty Lesson (3 ranks) · 4% increased Attack and Cast Speed.
+* Jetty Tools (3 ranks) · 15% increased Critical Strike Chance.
+* Jetty Angle (3 ranks) · 4% reduced Mana Cost.
+* Jetty Wide Cut (3 ranks) · +8% to Critical Strike Multiplier.
+* Jetty Price (1 ranks) · 18% more Damage, 9% reduced Attack and Cast Speed.
+* Jetty Short Way (3 ranks) · 5% increased Attack and Cast Speed, 4% increased Mana Cost.
+* Jetty Deep Cut (3 ranks) · 22% increased Critical Strike Chance, 5% reduced Damage.
+* Jetty Proof (3 ranks) · 8% increased Lightning Damage.
+* Jetty Return (3 ranks) · +6% to Critical Strike Multiplier.
+* Jetty Signature (1 ranks) · 17% more Damage, 21% increased Mana Cost.
+* Mooring Opening (3 ranks) · 6% increased Area of Effect.
+* Mooring Lesson (3 ranks) · 3% increased Attack and Cast Speed.
+* Mooring Tools (3 ranks) · 7% increased Lightning Damage.
+* Mooring Angle (3 ranks) · 7% increased Area of Effect.
+* Mooring Wide Cut (3 ranks) · 5% of base damage added to the second impact of The
+  Undertow skills.
+* Mooring Price (1 ranks) · 30% increased Area of Effect, 9% less Damage.
+* Mooring Short Way (3 ranks) · 6% reduced Mana Cost.
+* Mooring Deep Cut (3 ranks) · 16% increased Critical Strike Chance.
+* Mooring Proof (3 ranks) · 3% increased Attack and Cast Speed.
+* Mooring Return (3 ranks) · 10% increased Damage.
+* Mooring Signature (1 ranks) · 16% more Damage, 20% reduced Area of Effect.
+* Slipway Opening (3 ranks) · 5% more Damage if this skill has a cooldown.
+* Slipway Lesson (3 ranks) · 12% increased Critical Strike Chance.
+* Slipway Tools (3 ranks) · 3% increased Attack and Cast Speed.
+* Slipway Angle (3 ranks) · 8% increased Damage.
+* Slipway Wide Cut (3 ranks) · 6% more Damage if this skill has increased area.
+* Slipway Price (1 ranks) · 25% more Damage if this skill has a cooldown, 18% increased
+  Mana Cost.
+* Slipway Short Way (3 ranks) · 4% reduced Mana Cost.
+* Slipway Deep Cut (3 ranks) · 6% more Damage if this skill is a spell.
+* Slipway Proof (3 ranks) · 10% increased Damage.
+* Slipway Return (3 ranks) · 3% increased Attack and Cast Speed.
+* Slipway Signature (1 ranks) · 23% more Damage if this skill is a spell, 20% reduced
+  Critical Strike Chance.
+
+Sounding Lead · Level 24
+* Drop a weight after a short delay. A heavy sounding weight Hits again on the far bank.
+  This secondary Hit deals 24% of base damage once per enemy. Deal 24% more Damage if this
+  skill costs at most 7 Mana.
+* spell, area, light, duration
+* Base Damage 10, Mana cost 14, base use time 0.87 seconds.
+
+
+10. Sounding Lead Specialisation
+---------------------------------------------------------------------------
+* Bilge Opening (3 ranks) · 9% increased Damage.
+* Bilge Lesson (3 ranks) · 4% increased Attack and Cast Speed.
+* Bilge Tools (3 ranks) · 15% increased Critical Strike Chance.
+* Bilge Angle (3 ranks) · 4% reduced Mana Cost.
+* Bilge Wide Cut (3 ranks) · +8% to Critical Strike Multiplier.
+* Bilge Price (1 ranks) · 18% more Damage, 9% reduced Attack and Cast Speed.
+* Bilge Short Way (3 ranks) · 5% increased Attack and Cast Speed, 4% increased Mana Cost.
+* Bilge Deep Cut (3 ranks) · 22% increased Critical Strike Chance, 5% reduced Damage.
+* Bilge Proof (3 ranks) · 8% increased Lightning Damage.
+* Bilge Return (3 ranks) · +6% to Critical Strike Multiplier.
+* Bilge Signature (1 ranks) · 17% more Damage, 21% increased Mana Cost.
+* Towpath Opening (3 ranks) · 6% increased Area of Effect.
+* Towpath Lesson (3 ranks) · 3% increased Attack and Cast Speed.
+* Towpath Tools (3 ranks) · 7% increased Lightning Damage.
+* Towpath Angle (3 ranks) · 7% increased Area of Effect.
+* Towpath Wide Cut (3 ranks) · 5% of base damage added to the second impact of The
+  Undertow skills.
+* Towpath Price (1 ranks) · 30% increased Area of Effect, 9% less Damage.
+* Towpath Short Way (3 ranks) · 6% reduced Mana Cost.
+* Towpath Deep Cut (3 ranks) · 16% increased Critical Strike Chance.
+* Towpath Proof (3 ranks) · 3% increased Attack and Cast Speed.
+* Towpath Return (3 ranks) · 10% increased Damage.
+* Towpath Signature (1 ranks) · 16% more Damage, 20% reduced Area of Effect.
+* Buoy Opening (3 ranks) · 5% more Damage if this skill costs at most 7 Mana.
+* Buoy Lesson (3 ranks) · 12% increased Critical Strike Chance.
+* Buoy Tools (3 ranks) · 3% increased Attack and Cast Speed.
+* Buoy Angle (3 ranks) · 8% increased Damage.
+* Buoy Wide Cut (3 ranks) · 6% more Damage if this skill has increased area.
+* Buoy Price (1 ranks) · 25% more Damage if this skill costs at most 7 Mana, 18% increased
+  Mana Cost.
+* Buoy Short Way (3 ranks) · 4% reduced Mana Cost.
+* Buoy Deep Cut (3 ranks) · 6% more Damage if this skill is a spell.
+* Buoy Proof (3 ranks) · 10% increased Damage.
+* Buoy Return (3 ranks) · 3% increased Attack and Cast Speed.
+* Buoy Signature (1 ranks) · 23% more Damage if this skill is a spell, 20% reduced
+  Critical Strike Chance.
+
+Air Pocket · Level 23
+* The drowned post office delivers parcels only along rivers you have personally sunk.
+* aura, spell
+* Reserves 30 Spirit. 2–4% more Damage per four Mana spent, up to 16 Mana | 1–2% more
+  Damage per five skill levels, up to level 20
+
+
+11. Air Pocket Specialisation
+---------------------------------------------------------------------------
+* Shingle Opening (3 ranks) · 3% increased maximum Life.
+* Shingle Lesson (3 ranks) · 9% increased Armour.
+* Shingle Tools (3 ranks) · 8% increased Evasion.
+* Shingle Angle (3 ranks) · +2% to all Elemental Resistances.
+* Shingle Wide Cut (3 ranks) · 8% increased maximum Ward.
+* Shingle Price (1 ranks) · 6% increased maximum Life, 8% reduced Damage.
+* Weir Opening (3 ranks) · 2% increased Attack and Cast Speed.
+* Weir Lesson (3 ranks) · 5% increased Damage.
+* Weir Tools (3 ranks) · 10% increased Critical Strike Chance.
+* Weir Angle (3 ranks) · 4% increased Area of Effect.
+* Weir Wide Cut (3 ranks) · +4% to Critical Strike Multiplier.
+* Weir Price (1 ranks) · 7% increased Attack and Cast Speed, 4% reduced Movement Speed.
+* Channel Opening (3 ranks) · 6% increased Lightning Damage.
+* Channel Lesson (3 ranks) · 3% increased Cooldown Recovery Rate.
+* Channel Tools (3 ranks) · 3% increased Minion Attack and Movement Speed.
+* Channel Angle (3 ranks) · 6% increased Minion Life.
+* Channel Wide Cut (3 ranks) · 2% increased Movement Speed.
+* Channel Price (1 ranks) · 1% more Damage per four Mana spent, up to 16 Mana, 5%
+  increased Mana Cost.
+
+
+12. New Threads
+---------------------------------------------------------------------------
+
+Keelhaul · Level 12
+* 22–37% more Damage if this skill has a cooldown. 9–14% increased Damage.
+* Mana multiplier 115%.
+
+Silt · Level 13
+* 22–37% more Damage if this skill costs at most 7 Mana. 9–14% increased Damage.
+* Mana multiplier 115%.
+
+Flotsam · Level 14
+* 22–37% more Damage if this skill has increased area. 9–14% increased Damage.
+* Mana multiplier 115%.
+
+Ballast · Level 15
+* 22–37% more Damage if this skill is a spell. 9–14% increased Damage.
+* Mana multiplier 115%.
+
+
+13. New Knots and Echoes
+---------------------------------------------------------------------------
+
+Safe Passage Knot · Keelhaul then Silt
+* 12% more Damage if this skill has increased area. 6% increased Attack and Cast Speed.
+
+Low Water Knot · Flotsam then Ballast
+* 12% more Damage if this skill is a spell. 9% increased Attack and Cast Speed.
+
+Safe Passage
+* 5–9% more Damage per four Mana spent, up to 16 Mana on skills in odd slots
+* May appear on weapon, gloves, amulet, ring, helm, body, boots, offhand, belt.
+
+Low Water
+* 5–9% more Damage per five skill levels, up to level 20 on skills in even slots
+* May appear on weapon, gloves, amulet, ring, helm, body, boots, offhand, belt.
+
+
+14. New Unique Items
+---------------------------------------------------------------------------
+
+The Jetty Rule · Ring Int
+* Level 26. Found anywhere.
+* 13–21% more Damage while Jetty is fitted
+* +38–58 to maximum Life
+“Jetty. Nobody weighed the empty box.”
+
+Bilge Money · Helm Str
+* Level 30. Found anywhere.
+* 13–21% more Damage with all three Manifest slots full
+* 70–110% increased Armour
+“Bilge. It came back tied in a bow.”
+
+Half a Shingle · Gloves Dex
+* Level 34. Found anywhere.
+* 13–21% more Damage with a Manifest from the last four
+* 7–12% increased Attack and Cast Speed
+“Shingle. The instructions are under your thumb.”
+
+Breakwater House · Body Int
+* Level 38. Found anywhere.
+* 13–21% more Damage with two odd-numbered Manifests
+* 85–150% increased maximum Ward
+“Breakwater. Keep the warm side in.”
+
+Through the Mooring · Boots Str
+* Level 42. Found anywhere.
+* 5–9% more Damage per 10% Critical Chance, up to 40% for spells
+* 18–28% increased Movement Speed
+“Mooring. Six miles. Barely a scratch.”
+
+Absent Towpath · Amulet Dex
+* Level 46. Found anywhere.
+* 5–9% more Damage per second of Cooldown rounded up, up to four for spells
+* +8–14% to all Elemental Resistances
+“Towpath. He wore it to the hearing.”
+
+Weir Road · Belt Str
+* Level 50. Found anywhere.
+* 5–9% more Damage per 50 Critical Damage, up to 200 for spells
+* +45–70 to maximum Life
+“Weir. It whistles through the keyhole.”
+
+Ferryman Rusk’s Allowance · Staff Int
+* Level 76. Drops from Ferryman Rusk.
+* 10–16% more Damage per half duration factor, up to two for spells
+* 80–130% increased Spell Damage
+“Shoal. The owner signed twice.”
+
+Under Slipway · Ring Dex
+* Level 76. Drops from Ferryman Rusk.
+* 10–16% more Damage per Thread, up to four for spells
+* 40–70% increased Critical Strike Chance
+“Slipway. Take the long way home.”
+
+Buoy Without End · Helm Int
+* Level 76. Drops from The Sea Below.
+* 10–16% more Damage per skill tag, up to four for spells
+* 110–155% increased maximum Ward
+“Buoy. It was larger yesterday.”
+
+No More Channel · Body Str
+* Level 76. Drops from The Sea Below.
+* 10–16% more Damage per four Mana spent, up to 16 Mana for spells
+* 100–150% increased Armour
+“Channel. There is room for one more.”
+
+The Last Trench · Amulet Int
+* Level 76. Drops from The Sea Below.
+* 10–16% more Damage per five skill levels, up to level 20 for spells
+* +22–38% to Critical Strike Multiplier
+“Trench. Ask again when the light fails.”
+
+The Manifest They Kept · Gloves Int
+* Level 80. Drops from The Sea Below.
+* 9–16% more Damage per quarter second of use time, up to one second for spells
+* 90–130% increased maximum Ward
+* Rolls four additional modifiers from the twelve Manifest effects.
+
+
+15. New Monsters
+---------------------------------------------------------------------------
+Dock Runner
+* Keeps the Diving bell between its shoulders.
+* Uses melee attacks. Range 1.4 metres.
+Anchor Guard
+* Shoots from the rim of the Diving bell.
+* Uses ranged attacks. Range 7 metres.
+Lantern Eel
+* Jumps first. Counts the Manifests later.
+* Uses leaper attacks. Range 1.4 metres.
+
+
+16. The Rift Chart and Callings
+---------------------------------------------------------------------------
+* Chalk & Last leaves the challenge slot. Its encounter can still appear in Rifts.
+* Jetty Gate · 30% more chance for a Diving bell.
+* A Spare Manifest · 30% chance to receive another Manifest.
+* Towpath Tools · 6 more seconds at the Diving bell.
+* Shoal Toll · 50% more chance for a Waterlogged Fare.
+* The Diver. Find a Diving bell in every ordinary Rift. Higher ranks bring more Manifest
+  copies.
+* Complete five encounters to earn a Deed.
+
+
+17. Skill Balance
+---------------------------------------------------------------------------
+* Level 65 equal-gear clear tests informed the changes. Damage is lower for fast clears
+  and higher for the slower skills in this pass.
+* Emberlance now has 9.951 base Damage (previously 10.7).
+* Soul Seekers now has 20.196 base Damage (previously 18.7).
+* Spirit Choir now has 17.949 base Damage (previously 19.3).
+* Ashserpent now has 28.83 base Damage (previously 31).
+* Siegebolt now has 2.9388 base Damage (previously 3.16).
+* Ebb and Flood now has 1.62 base Damage (previously 1.5).
+* Largesse now has 28.08 base Damage (previously 26).
+* Phalanx now has 1.6092 base Damage (previously 1.49).
+* Antlerburst now has 41.04 base Damage (previously 38).
+
+
+18. Interface and Fixes
+---------------------------------------------------------------------------
+* The Salvage panel previews pair benefits and prices. The score display follows the next
+  reward as enemies die.

@@ -176,4 +176,7 @@ mobs.colossus = () => ({ base: 'golem', own: [
 mobs.lastmob0=()=>({base:'human',add:{head:[cyl(.25,.32,.13,[0,.21,0],S,undefined,5),cone(.12,0.3,[0,.4,0],GL)],armR:[box(.09,0.65,.1,[0,-.68,0],S,[0,0,0.0]),ico(.14,[0,-1,0],GL,undefined,0)]}});
 mobs.lastmob1=()=>({base:'human',add:{head:[cyl(.25,.32,.13,[0,.21,0],S,undefined,5),cone(.12,0.39,[0,.4,0],GL)],armR:[box(.09,0.9,.1,[0,-.68,0],S,[0,0,0.0]),ico(.14,[0,-1,0],GL,undefined,0)]}});
 mobs.lastmob2=()=>({base:'human',add:{head:[cyl(.25,.32,.13,[0,.21,0],S,undefined,5),cone(.12,0.48,[0,.4,0],GL)],armR:[box(.09,1.15,.1,[0,-.68,0],S,[0,0,0.0]),ico(.14,[0,-1,0],GL,undefined,0)]}});
+mobs.undertowmob0=()=>({base:'human',add:{head:[cyl(.25,.32,.13,[0,.21,0],S,undefined,6),cone(.12,0.3,[0,.4,0],GL)],armR:[box(.09,0.65,.1,[0,-.68,0],S,[0,0,0.18]),ico(.14,[0,-1,0],GL,undefined,0)]}});
+mobs.undertowmob1=()=>({base:'human',add:{head:[cyl(.25,.32,.13,[0,.21,0],S,undefined,6),cone(.12,0.39,[0,.4,0],GL)],armR:[box(.09,0.9,.1,[0,-.68,0],S,[0,0,0.18]),ico(.14,[0,-1,0],GL,undefined,0)]}});
+mobs.undertowmob2=()=>({base:'human',add:{head:[cyl(.25,.32,.13,[0,.21,0],S,undefined,6),cone(.12,0.48,[0,.4,0],GL)],armR:[box(.09,1.15,.1,[0,-.68,0],S,[0,0,0.18]),ico(.14,[0,-1,0],GL,undefined,0)]}});
 export const MOBS = new Set(Object.keys(mobs).map(k => 'boss:' + k)); for (const k in mobs) DRESS[k] = mobs[k];

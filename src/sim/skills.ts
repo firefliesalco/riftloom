@@ -1,3 +1,4 @@
+import {castTithehour} from './tithehourCasts.ts';
 import {castSilverprint} from './silverprintCasts.ts';
 import {castMarrow} from './marrowCasts.ts';
 import {castUndertow} from './undertowCasts.ts';
@@ -22,6 +23,7 @@ export function exec(w: World, sr: SR, src: Src, tx: number, ty: number, t: Mon 
   if(sr.id==='undertowskill0'||sr.id==='undertowskill1')castUndertow(w,sr,sx,sy,tx,ty,mul);
   if(sr.id==='marrowskill0'||sr.id==='marrowskill1')castMarrow(w,sr,sx,sy,tx,ty,mul);
   if(sr.id==='silverprintskill0'||sr.id==='silverprintskill1')castSilverprint(w,sr,sx,sy,tx,ty,mul);
+  if(sr.id==='tithehourskill0'||sr.id==='tithehourskill1')castTithehour(w,sr,sx,sy,tx,ty,mul);
   if (NEW_ACTS.has(d.act)) { act(w, sr, sx, sy, src.who, tx, ty, t, mul); return; }
   switch (d.act) {
     case 'brand': case 'glaive': case 'cry': case 'tether': case 'prism': case 'corpse': art(w, sr, sx, sy, src.who, tx, ty, t, mul); return;

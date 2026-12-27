@@ -13,6 +13,7 @@ export function callings(el: HTMLElement) {
       h('button', { cls: on ? '' : 'pri', style: 'margin-top:8px', onclick: () => { C.on = on ? null : c.id; G.sfx('node'); G.draw(); } }, on ? 'Following. Click to stop' : 'Follow')); })), C.on ? h('p.note', { style: 'margin-top:10px' }, 'It takes effect from the next Rift on.') : null);
 }
 const FXN: Record<string, (v: number) => string> = {
+ tithehour:v=>v+'% chance for a Sundial', tithehourextra:v=>v+'% chance of a spare Hour', tithehourtime:v=>v+' extra seconds at the Sundial', tithehouromen:v=>v+'% better Overdue Minute chance',
  silverprint:v=>v+'% chance for a Lens', silverprintextra:v=>v+'% chance of a spare Plate', silverprinttime:v=>v+' extra seconds at the Lens', silverprintomen:v=>v+'% better Glass Eye chance',
  marrow:v=>v+'% chance for a Rib cage', marrowextra:v=>v+'% chance of a spare Bone', marrowtime:v=>v+' extra seconds at the Rib cage', marrowomen:v=>v+'% better Milk Tooth chance',
  undertow:v=>v+'% chance for a Diving bell', undertowextra:v=>v+'% chance of a spare Manifest', undertowtime:v=>v+' extra seconds at the Diving bell', undertowomen:v=>v+'% better Waterlogged Fare chance',

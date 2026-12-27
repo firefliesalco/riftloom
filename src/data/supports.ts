@@ -1,3 +1,5 @@
+import {threadTithehour} from "../data/tithehourContent.ts";
+import '../sim/tithehourRules.ts';
 import {threadSilverprint} from "../data/silverprintContent.ts";
 import '../sim/silverprintRules.ts';
 import {threadMarrow} from "../data/marrowContent.ts";
@@ -208,6 +210,10 @@ threadMarrow(P);
 
 
 threadSilverprint(P);
+
+
+
+threadTithehour(P);
 
 
 

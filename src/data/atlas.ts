@@ -183,3 +183,8 @@ OLD(25, `Amber Gate|silverprint|silverprint:30|30% more chance for a Lens
 A Spare Plate|silverprint|silverprintextra:30|30% chance to receive another Plate
 Pearl Tools|silverprint|silverprinttime:6|6 more seconds at the Lens
 Sepia Toll|silverprint|silverprintomen:50|50% more chance for a Glass Eye`);
+
+OLD(26, `Matins Gate|tithehour|tithehour:30|30% more chance for a Sundial
+A Spare Hour|tithehour|tithehourextra:30|30% chance to receive another Hour
+Noon Tools|tithehour|tithehourtime:6|6 more seconds at the Sundial
+Vespers Toll|tithehour|tithehouromen:50|50% more chance for a Overdue Minute`);

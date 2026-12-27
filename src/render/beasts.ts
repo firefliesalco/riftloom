@@ -185,4 +185,7 @@ mobs.marrowmob2=()=>({base:'human',add:{head:[cyl(.25,.32,.13,[0,.21,0],S,undefi
 mobs.silverprintmob0=()=>({base:'human',add:{head:[cyl(.25,.32,.13,[0,.21,0],S,undefined,8),cone(.12,0.3,[0,.4,0],GL)],armR:[box(.09,0.65,.1,[0,-.68,0],S,[0,0,0.54]),ico(.14,[0,-1,0],GL,undefined,0)]}});
 mobs.silverprintmob1=()=>({base:'human',add:{head:[cyl(.25,.32,.13,[0,.21,0],S,undefined,8),cone(.12,0.39,[0,.4,0],GL)],armR:[box(.09,0.9,.1,[0,-.68,0],S,[0,0,0.54]),ico(.14,[0,-1,0],GL,undefined,0)]}});
 mobs.silverprintmob2=()=>({base:'human',add:{head:[cyl(.25,.32,.13,[0,.21,0],S,undefined,8),cone(.12,0.48,[0,.4,0],GL)],armR:[box(.09,1.15,.1,[0,-.68,0],S,[0,0,0.54]),ico(.14,[0,-1,0],GL,undefined,0)]}});
+mobs.tithehourmob0=()=>({base:'human',add:{head:[cyl(.25,.32,.13,[0,.21,0],S,undefined,9),cone(.12,0.3,[0,.4,0],GL)],armR:[box(.09,0.65,.1,[0,-.68,0],S,[0,0,0.72]),ico(.14,[0,-1,0],GL,undefined,0)]}});
+mobs.tithehourmob1=()=>({base:'human',add:{head:[cyl(.25,.32,.13,[0,.21,0],S,undefined,9),cone(.12,0.39,[0,.4,0],GL)],armR:[box(.09,0.9,.1,[0,-.68,0],S,[0,0,0.72]),ico(.14,[0,-1,0],GL,undefined,0)]}});
+mobs.tithehourmob2=()=>({base:'human',add:{head:[cyl(.25,.32,.13,[0,.21,0],S,undefined,9),cone(.12,0.48,[0,.4,0],GL)],armR:[box(.09,1.15,.1,[0,-.68,0],S,[0,0,0.72]),ico(.14,[0,-1,0],GL,undefined,0)]}});
 export const MOBS = new Set(Object.keys(mobs).map(k => 'boss:' + k)); for (const k in mobs) DRESS[k] = mobs[k];

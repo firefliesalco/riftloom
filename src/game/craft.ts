@@ -22,6 +22,7 @@ C('omen_lastfinal','Copper Thimble',0,70,'#eab073','last','Four open the Converg
 C('omen_undertowfinal','Waterlogged Fare',0,70,'#45dfda','undertow','Four open the Convergence of undertowfinal in the World panel.');
 C('omen_marrowfinal','Milk Tooth',0,70,'#c5ef89','marrow','Four open the Convergence of marrowfinal in the World panel.');
 C('omen_silverprintfinal','Glass Eye',0,70,'#d899ff','silverprint','Four open the Convergence of silverprintfinal in the World panel.');
+C('omen_tithehourfinal','Overdue Minute',0,70,'#ff8c8c','tithehour','Four open the Convergence of tithehourfinal in the World panel.');
 EXT.registerCurrencies({ Ca: C, $n: CUR });
 C('tally', 'Tally', 0, 34, '#e8c070', 'tallystick', 'What the House counts in. Pays back what you have borrowed, and buys what others owe. From Counting Tables.');
 C('silk', 'Silk', 0, 22, '#d8b8ff', 'silk', 'What a Cocoon is made of. A skill is wrapped in it to change its Nature, and gives it back. See Skills > Natures.');

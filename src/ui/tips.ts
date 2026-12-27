@@ -26,6 +26,7 @@ export function itemCard(s: Save, i: Item): HTMLElement {
   if (d.arm || d.eva || d.ward) K.push(h('div', null, d.arm ? ['Armour ', h('b', null, d.arm), '  '] : null, d.eva ? ['Evasion ', h('b', null, d.eva), '  '] : null, d.ward ? ['Ward ', h('b', null, d.ward)] : null)); if (d.block) K.push(h('div', null, 'Block ', h('b', null, d.block + '%')));
   const runes = i.runes?.length ? i.runes : null; const rw = runes ? runewordOf(i.runes!, b.slot, i.sock || 0) : undefined; const u = i.uniq ? UNIQUES[i.uniq] : null;
   return h('div.itemSheet', null,
+   i.uniq?.startsWith('tithehour') && /^tithehour(\d+item|myth)$/.test(i.uniq)?h('small',{style:'color:#ff8c8c'},'The Tithe of Hours · World > Hours'):null,
    i.uniq?.startsWith('silverprint') && /^silverprint(\d+item|myth)$/.test(i.uniq)?h('small',{style:'color:#d899ff'},'The Negative · Forge > Darkroom'):null,
    i.uniq?.startsWith('marrow') && /^marrow(\d+item|myth)$/.test(i.uniq)?h('small',{style:'color:#c5ef89'},'Borrowed Bones · Passives > Skeleton'):null,
    i.uniq?.startsWith('undertow') && /^undertow(\d+item|myth)$/.test(i.uniq)?h('small',{style:'color:#45dfda'},'The Undertow · World > Salvage'):null,

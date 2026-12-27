@@ -1,0 +1,465 @@
+================================================================================
+RIFTLOOM 0.30.0
+THE TITHE OF HOURS
+Patch Notes
+================================================================================
+
+Time is collected in kind. Strike three hours from a day and the taxman has to live
+  through them.
+League focus · Endgame
+
+
+1. The Tithe of Hours Challenge League
+---------------------------------------------------------------------------
+* New heroes may start here or in Eternal. Characters from The Negative now count as
+  Eternal. Equipment, skills and earned pieces remain on those heroes.
+* From level 26, look for the Sundial in ordinary league zones. Your hero approaches it
+  automatically. The trial begins within seven metres.
+* Each enemy defeated within seven seconds of its own wave earns one hour. Reserve the
+  difficult watches of a twelve hour dial. Well spaced hours increase returns. Neighbours
+  buy time for slow builds.
+* Three waves of six arrive nine seconds apart. Hold out for at least 27 seconds and clear
+  all three within 42 seconds. Death or timeout ends the attempt.
+* Each point advances the offered Hour by one place around a circle of twelve. The HUD
+  shows the current offer and countdown. A clear pays at least one copy and a Mote.
+* Score 14 or higher to earn a second copy. In tier 4 or higher Rifts, this also gives a
+  40% base chance to find a Overdue Minute.
+
+
+2. Your Hours
+---------------------------------------------------------------------------
+* Open World and select Hours. Select up to three hours. Adjacent hours extend the
+  deadline by 4 seconds per pair. Opposite hours grant 8% more damage per pair. Three
+  watches grant 6% more damage and double the final piece.
+* Three copies of a Hour refine it automatically. Later copies go into a reserve of up to
+  99. Spend 5 to choose your next high-score reward. Changing the request costs nothing
+  until delivery.
+* Party members have separate reserves, requests and collections.
+
+
+3. The Twelve Hours
+---------------------------------------------------------------------------
+
+Matins · 1 o’clock · first watch
+* First copy grants 6% increased Attack and Cast Speed.
+* At three copies this becomes 9% increased Attack and Cast Speed.
+
+Cockcrow · 2 o’clock · first watch
+* First copy grants 23% increased Spell Damage.
+* At three copies this becomes 34% increased Spell Damage.
+
+Breakfast · 3 o’clock · first watch
+* First copy grants 8% increased Minion Attack and Movement Speed.
+* At three copies this becomes 12% increased Minion Attack and Movement Speed.
+
+Opening · 4 o’clock · first watch
+* First copy grants 6% increased maximum Life.
+* At three copies this becomes 9% increased maximum Life.
+
+Market · 5 o’clock · second watch
+* First copy grants 16% increased maximum Ward.
+* At three copies this becomes 24% increased maximum Ward.
+
+Noon · 6 o’clock · second watch
+* First copy grants 19% increased Minion Life.
+* At three copies this becomes 28% increased Minion Life.
+
+Siesta · 7 o’clock · second watch
+* First copy grants 11% increased Area of Effect.
+* At three copies this becomes 16% increased Area of Effect.
+
+Vespers · 8 o’clock · second watch
+* First copy grants 30% increased Critical Strike Chance.
+* At three copies this becomes 45% increased Critical Strike Chance.
+
+Supper · 9 o’clock · third watch
+* First copy grants 7% increased Movement Speed.
+* At three copies this becomes 10% increased Movement Speed.
+
+Closing · 10 o’clock · third watch
+* First copy grants +13% to Critical Strike Multiplier.
+* At three copies this becomes +20% to Critical Strike Multiplier.
+
+Curfew · 11 o’clock · third watch
+* First copy grants 14% increased Rarity of Items found.
+* At three copies this becomes 21% increased Rarity of Items found.
+
+Midnight · 12 o’clock · third watch
+* First copy grants 6% increased Cooldown Recovery Rate.
+* At three copies this becomes 9% increased Cooldown Recovery Rate.
+
+
+4. Paired Effects
+---------------------------------------------------------------------------
+* Order matters. Consecutive pieces can make two pairs, sharing the middle piece. Each
+  pair has a cost as well as a benefit.
+
+Half Past · Matins then Siesta
+* 27% increased Minion Damage, 4% increased Movement Speed.
+* The price is 14% reduced Critical Strike Chance.
+
+Last Orders · Cockcrow then Vespers
+* 25% increased Spell Damage, 3% increased Attack and Cast Speed.
+* The price is 10% reduced Attack Damage.
+
+No Lunch · Breakfast then Supper
+* 16% increased Rarity of Items found, 6% increased Movement Speed.
+* The price is 3% reduced maximum Life.
+
+Double Shift · Opening then Closing
+* 6% increased Attack and Cast Speed, 5% increased Cooldown Recovery Rate.
+* The price is 8% reduced Area of Effect.
+
+Quiet Hours · Market then Curfew
+* 18% increased Armour, 4% increased Attack and Cast Speed.
+* The price is 3% reduced Movement Speed.
+
+Sunday Best · Noon then Midnight
+* 7% increased Movement Speed, 20% increased Evasion.
+* The price is 10% reduced Armour.
+
+Curtain Call · Siesta then Vespers
+* 18% increased Attack Damage, +10% to Bleed Chance.
+* The price is 10% reduced Spell Damage.
+
+Early Closing · Vespers then Supper
+* 7% increased Minion Attack and Movement Speed, 20% increased Minion Life.
+* The price is 8% reduced Attack Damage.
+
+Bank Holiday · Supper then Closing
+* 20% increased maximum Ward, 5% increased Cooldown Recovery Rate.
+* The price is 3% reduced maximum Life.
+
+Night Watch · Closing then Curfew
+* 26% increased Critical Strike Chance, +8% to Critical Strike Multiplier.
+* The price is 6% increased Mana Cost.
+
+First Light · Curfew then Midnight
+* 15% increased Area of Effect, 10% increased Spell Damage.
+* The price is 4% reduced Attack and Cast Speed.
+
+Late Fee · Midnight then Matins
+* +6% to all Elemental Resistances, 4% increased maximum Life.
+* The price is 8% reduced maximum Ward.
+
+
+5. Playing Without a Plan
+---------------------------------------------------------------------------
+* The first piece fits itself. Your hero compares combinations on every win and favours
+  stats suited to their class. Your first manual change stops automatic placement
+  permanently.
+* Compare arrangements shows changes in Damage, Life, Ward and Toughness. You can run
+  paired trials against a Boss and a pack without changing equipment.
+
+
+6. New Rift Boss · Auditor Pike
+---------------------------------------------------------------------------
+* From Rift tier 30. Watch the gaps in the Sundial and step away from the crossing lines.
+* Watch the sweep of the dial. The two ranks of strikes leave gaps between them.
+
+
+7. New Convergence · The Missing Day
+---------------------------------------------------------------------------
+* Spend four Overdue Minutes to open this fight. You can lower the Strength when you
+  return.
+* A second hand winds in from the perimeter and finishes underfoot. All attacks are
+  telegraphed. The Boss remains vulnerable.
+
+
+8. New Skills and Aura
+---------------------------------------------------------------------------
+
+Arrears · Level 26
+* Drop a weight after a short delay. A second payment lands where the target was standing.
+  This secondary Hit deals 24% of base damage once per enemy. Deal 24% more Damage if this
+  skill takes half a second or less.
+* spell, area, fire, duration
+* Base Damage 10, Mana cost 14, base use time 0.87 seconds.
+
+
+9. Arrears Specialisation
+---------------------------------------------------------------------------
+* Matins Opening (3 ranks) · 9% increased Damage.
+* Matins Lesson (3 ranks) · 4% increased Attack and Cast Speed.
+* Matins Tools (3 ranks) · 15% increased Critical Strike Chance.
+* Matins Angle (3 ranks) · 4% reduced Mana Cost.
+* Matins Wide Cut (3 ranks) · +8% to Critical Strike Multiplier.
+* Matins Price (1 ranks) · 18% more Damage, 9% reduced Attack and Cast Speed.
+* Matins Short Way (3 ranks) · 5% increased Attack and Cast Speed, 4% increased Mana Cost.
+* Matins Deep Cut (3 ranks) · 22% increased Critical Strike Chance, 5% reduced Damage.
+* Matins Proof (3 ranks) · 8% increased Fire Damage.
+* Matins Return (3 ranks) · +6% to Critical Strike Multiplier.
+* Matins Signature (1 ranks) · 17% more Damage, 21% increased Mana Cost.
+* Market Opening (3 ranks) · 6% increased Area of Effect.
+* Market Lesson (3 ranks) · 3% increased Attack and Cast Speed.
+* Market Tools (3 ranks) · 7% increased Fire Damage.
+* Market Angle (3 ranks) · 7% increased Area of Effect.
+* Market Wide Cut (3 ranks) · 5% of base damage added to the second impact of The Tithe of
+  Hours skills.
+* Market Price (1 ranks) · 30% increased Area of Effect, 9% less Damage.
+* Market Short Way (3 ranks) · 6% reduced Mana Cost.
+* Market Deep Cut (3 ranks) · 16% increased Critical Strike Chance.
+* Market Proof (3 ranks) · 3% increased Attack and Cast Speed.
+* Market Return (3 ranks) · 10% increased Damage.
+* Market Signature (1 ranks) · 16% more Damage, 20% reduced Area of Effect.
+* Supper Opening (3 ranks) · 5% more Damage if this skill takes half a second or less.
+* Supper Lesson (3 ranks) · 12% increased Critical Strike Chance.
+* Supper Tools (3 ranks) · 3% increased Attack and Cast Speed.
+* Supper Angle (3 ranks) · 8% increased Damage.
+* Supper Wide Cut (3 ranks) · 6% more Damage if this skill occupies the first slot.
+* Supper Price (1 ranks) · 25% more Damage if this skill takes half a second or less, 18%
+  increased Mana Cost.
+* Supper Short Way (3 ranks) · 4% reduced Mana Cost.
+* Supper Deep Cut (3 ranks) · 6% more Damage if this skill is level 15 or higher.
+* Supper Proof (3 ranks) · 10% increased Damage.
+* Supper Return (3 ranks) · 3% increased Attack and Cast Speed.
+* Supper Signature (1 ranks) · 23% more Damage if this skill is level 15 or higher, 20%
+  reduced Critical Strike Chance.
+
+Deadline · Level 27
+* Roll a slow globe through the pack. The last two ticks form a pair of crossing hands.
+  This secondary Hit deals 24% of base damage once per enemy. Deal 24% more Damage if this
+  skill has a cooldown of one second or longer.
+* spell, area, fire, duration
+* Base Damage 5, Mana cost 12, base use time 0.78 seconds.
+
+
+10. Deadline Specialisation
+---------------------------------------------------------------------------
+* Cockcrow Opening (3 ranks) · 9% increased Damage.
+* Cockcrow Lesson (3 ranks) · 4% increased Attack and Cast Speed.
+* Cockcrow Tools (3 ranks) · 15% increased Critical Strike Chance.
+* Cockcrow Angle (3 ranks) · 4% reduced Mana Cost.
+* Cockcrow Wide Cut (3 ranks) · +8% to Critical Strike Multiplier.
+* Cockcrow Price (1 ranks) · 18% more Damage, 9% reduced Attack and Cast Speed.
+* Cockcrow Short Way (3 ranks) · 5% increased Attack and Cast Speed, 4% increased Mana
+  Cost.
+* Cockcrow Deep Cut (3 ranks) · 22% increased Critical Strike Chance, 5% reduced Damage.
+* Cockcrow Proof (3 ranks) · 8% increased Fire Damage.
+* Cockcrow Return (3 ranks) · +6% to Critical Strike Multiplier.
+* Cockcrow Signature (1 ranks) · 17% more Damage, 21% increased Mana Cost.
+* Noon Opening (3 ranks) · 6% increased Area of Effect.
+* Noon Lesson (3 ranks) · 3% increased Attack and Cast Speed.
+* Noon Tools (3 ranks) · 7% increased Fire Damage.
+* Noon Angle (3 ranks) · 7% increased Area of Effect.
+* Noon Wide Cut (3 ranks) · 5% of base damage added to the second impact of The Tithe of
+  Hours skills.
+* Noon Price (1 ranks) · 30% increased Area of Effect, 9% less Damage.
+* Noon Short Way (3 ranks) · 6% reduced Mana Cost.
+* Noon Deep Cut (3 ranks) · 16% increased Critical Strike Chance.
+* Noon Proof (3 ranks) · 3% increased Attack and Cast Speed.
+* Noon Return (3 ranks) · 10% increased Damage.
+* Noon Signature (1 ranks) · 16% more Damage, 20% reduced Area of Effect.
+* Closing Opening (3 ranks) · 5% more Damage if this skill has a cooldown of one second or
+  longer.
+* Closing Lesson (3 ranks) · 12% increased Critical Strike Chance.
+* Closing Tools (3 ranks) · 3% increased Attack and Cast Speed.
+* Closing Angle (3 ranks) · 8% increased Damage.
+* Closing Wide Cut (3 ranks) · 6% more Damage if this skill occupies the first slot.
+* Closing Price (1 ranks) · 25% more Damage if this skill has a cooldown of one second or
+  longer, 18% increased Mana Cost.
+* Closing Short Way (3 ranks) · 4% reduced Mana Cost.
+* Closing Deep Cut (3 ranks) · 6% more Damage if this skill is level 15 or higher.
+* Closing Proof (3 ranks) · 10% increased Damage.
+* Closing Return (3 ranks) · 3% increased Attack and Cast Speed.
+* Closing Signature (1 ranks) · 23% more Damage if this skill is level 15 or higher, 20%
+  reduced Critical Strike Chance.
+
+Time Enough · Level 26
+* Time is collected in kind. Strike three hours from a day and the taxman has to live
+  through them.
+* aura, spell
+* Reserves 30 Spirit. 2–4% more Damage per 50 Critical Damage, up to 200 | 1–2% more
+  Damage per half duration factor, up to two
+
+
+11. Time Enough Specialisation
+---------------------------------------------------------------------------
+* Breakfast Opening (3 ranks) · 3% increased maximum Life.
+* Breakfast Lesson (3 ranks) · 9% increased Armour.
+* Breakfast Tools (3 ranks) · 8% increased Evasion.
+* Breakfast Angle (3 ranks) · +2% to all Elemental Resistances.
+* Breakfast Wide Cut (3 ranks) · 8% increased maximum Ward.
+* Breakfast Price (1 ranks) · 6% increased maximum Life, 8% reduced Damage.
+* Siesta Opening (3 ranks) · 2% increased Attack and Cast Speed.
+* Siesta Lesson (3 ranks) · 5% increased Damage.
+* Siesta Tools (3 ranks) · 10% increased Critical Strike Chance.
+* Siesta Angle (3 ranks) · 4% increased Area of Effect.
+* Siesta Wide Cut (3 ranks) · +4% to Critical Strike Multiplier.
+* Siesta Price (1 ranks) · 7% increased Attack and Cast Speed, 4% reduced Movement Speed.
+* Curfew Opening (3 ranks) · 6% increased Fire Damage.
+* Curfew Lesson (3 ranks) · 3% increased Cooldown Recovery Rate.
+* Curfew Tools (3 ranks) · 3% increased Minion Attack and Movement Speed.
+* Curfew Angle (3 ranks) · 6% increased Minion Life.
+* Curfew Wide Cut (3 ranks) · 2% increased Movement Speed.
+* Curfew Price (1 ranks) · 1% more Damage per 50 Critical Damage, up to 200, 5% increased
+  Mana Cost.
+
+
+12. New Threads
+---------------------------------------------------------------------------
+
+Advance · Level 12
+* 22–37% more Damage if this skill takes half a second or less. 9–14% increased Damage.
+* Mana multiplier 115%.
+
+Interest Free · Level 13
+* 22–37% more Damage if this skill has a cooldown of one second or longer. 9–14% increased
+  Damage.
+* Mana multiplier 115%.
+
+Overtime · Level 14
+* 22–37% more Damage if this skill occupies the first slot. 9–14% increased Damage.
+* Mana multiplier 115%.
+
+Recess · Level 15
+* 22–37% more Damage if this skill is level 15 or higher. 9–14% increased Damage.
+* Mana multiplier 115%.
+
+
+13. New Knots and Echoes
+---------------------------------------------------------------------------
+
+Borrowed Noon Knot · Advance then Interest Free
+* 12% more Damage if this skill occupies the first slot. 6% increased Cooldown Recovery
+  Rate.
+
+Leap Year Knot · Overtime then Recess
+* 12% more Damage if this skill is level 15 or higher. 9% increased Cooldown Recovery
+  Rate.
+
+Borrowed Noon
+* 5–9% more Damage per 50 Critical Damage, up to 200 on skills in odd slots
+* May appear on weapon, gloves, amulet, ring, helm, body, boots, offhand, belt.
+
+Leap Year
+* 5–9% more Damage per half duration factor, up to two on skills in even slots
+* May appear on weapon, gloves, amulet, ring, helm, body, boots, offhand, belt.
+
+
+14. New Unique Items
+---------------------------------------------------------------------------
+
+The Matins Rule · Ring Int
+* Level 26. Found anywhere.
+* 13–21% more Damage while Matins is fitted
+* +38–58 to maximum Life
+“Matins. Nobody weighed the empty box.”
+
+Cockcrow Money · Helm Str
+* Level 30. Found anywhere.
+* 13–21% more Damage with all three Hour slots full
+* 70–110% increased Armour
+“Cockcrow. It came back tied in a bow.”
+
+Half a Breakfast · Gloves Dex
+* Level 34. Found anywhere.
+* 13–21% more Damage with a Hour from the last four
+* 7–12% increased Attack and Cast Speed
+“Breakfast. The instructions are under your thumb.”
+
+Opening House · Body Int
+* Level 38. Found anywhere.
+* 13–21% more Damage with two odd-numbered Hours
+* 85–150% increased maximum Ward
+“Opening. Keep the warm side in.”
+
+Through the Market · Boots Str
+* Level 42. Found anywhere.
+* 5–9% more Damage per four Mana spent, up to 16 Mana for attacks or minions
+* 18–28% increased Movement Speed
+“Market. Six miles. Barely a scratch.”
+
+Absent Noon · Amulet Dex
+* Level 46. Found anywhere.
+* 5–9% more Damage per five skill levels, up to level 20 for attacks or minions
+* +8–14% to all Elemental Resistances
+“Noon. He wore it to the hearing.”
+
+Siesta Road · Belt Str
+* Level 50. Found anywhere.
+* 5–9% more Damage per quarter second of use time, up to one second for attacks or minions
+* +45–70 to maximum Life
+“Siesta. It whistles through the keyhole.”
+
+Auditor Pike’s Allowance · Staff Int
+* Level 76. Drops from Auditor Pike.
+* 10–16% more Damage per slot up to and including this skill, up to four for attacks or
+  minions
+* 80–130% increased Spell Damage
+“Vespers. The owner signed twice.”
+
+Under Supper · Ring Dex
+* Level 76. Drops from Auditor Pike.
+* 10–16% more Damage per 10% Critical Chance, up to 40% for attacks or minions
+* 40–70% increased Critical Strike Chance
+“Supper. Take the long way home.”
+
+Closing Without End · Helm Int
+* Level 76. Drops from The Missing Day.
+* 10–16% more Damage per second of Cooldown rounded up, up to four for attacks or minions
+* 110–155% increased maximum Ward
+“Closing. It was larger yesterday.”
+
+No More Curfew · Body Str
+* Level 76. Drops from The Missing Day.
+* 10–16% more Damage per 50 Critical Damage, up to 200 for attacks or minions
+* 100–150% increased Armour
+“Curfew. There is room for one more.”
+
+The Last Midnight · Amulet Int
+* Level 76. Drops from The Missing Day.
+* 10–16% more Damage per half duration factor, up to two for attacks or minions
+* +22–38% to Critical Strike Multiplier
+“Midnight. Ask again when the light fails.”
+
+The Hour They Kept · Gloves Int
+* Level 80. Drops from The Missing Day.
+* 9–16% more Damage per Thread, up to four for attacks or minions
+* 90–130% increased maximum Ward
+* Rolls four additional modifiers from the twelve Hour effects.
+
+
+15. New Monsters
+---------------------------------------------------------------------------
+Minute Hand
+* Keeps the Sundial between its shoulders.
+* Uses melee attacks. Range 1.4 metres.
+Debt Collector
+* Shoots from the rim of the Sundial.
+* Uses ranged attacks. Range 7 metres.
+Late Arrival
+* Jumps first. Counts the Hours later.
+* Uses leaper attacks. Range 1.4 metres.
+
+
+16. The Rift Chart and Callings
+---------------------------------------------------------------------------
+* The Negative leaves the challenge slot. Its encounter can still appear in Rifts.
+* Matins Gate · 30% more chance for a Sundial.
+* A Spare Hour · 30% chance to receive another Hour.
+* Noon Tools · 6 more seconds at the Sundial.
+* Vespers Toll · 50% more chance for a Overdue Minute.
+* The Keeper. Find a Sundial in every ordinary Rift. Higher ranks bring more Hour copies.
+* Complete five encounters to earn a Deed.
+
+
+17. Skill Balance
+---------------------------------------------------------------------------
+* Level 65 equal-gear clear tests informed the changes. Damage is lower for fast clears
+  and higher for the slower skills in this pass.
+* Maelstrom now has 0.728 base Damage (previously 0.7).
+* Gravebloom now has 82.16 base Damage (previously 79).
+* Wyrdbarrage now has 18.528 base Damage (previously 19.3).
+* Twincoils now has 11.904 base Damage (previously 12.4).
+* Slagfall now has 24.96 base Damage (previously 24).
+* Chain Letter now has 18.432 base Damage (previously 19.2).
+* Table Silver now has 1.768 base Damage (previously 1.7).
+* Counterweight now has 54.08 base Damage (previously 52).
+* Bloodletting now has 0.9792 base Damage (previously 1.02).
+
+
+18. Interface and Fixes
+---------------------------------------------------------------------------
+* The Hours panel previews pair benefits and prices. The score display follows the next
+  reward as enemies die.

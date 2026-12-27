@@ -1,3 +1,4 @@
+import {knotTithehour} from "../data/tithehourContent.ts";
 import {knotSilverprint} from "../data/silverprintContent.ts";
 import {knotMarrow} from "../data/marrowContent.ts";
 import {knotUndertow} from "../data/undertowContent.ts";
@@ -118,5 +119,9 @@ knotMarrow(K);
 
 
 knotSilverprint(K);
+
+
+
+knotTithehour(K);
 
 

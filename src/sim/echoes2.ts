@@ -1,3 +1,4 @@
+import {rememberTithehour} from "../data/tithehourContent.ts";
 import {rememberSilverprint} from "../data/silverprintContent.ts";
 import {rememberMarrow} from "../data/marrowContent.ts";
 import {rememberUndertow} from "../data/undertowContent.ts";
@@ -86,5 +87,9 @@ setKind('time');rememberMarrow(E);
 
 
 setKind('time');rememberSilverprint(E);
+
+
+
+setKind('time');rememberTithehour(E);
 
 

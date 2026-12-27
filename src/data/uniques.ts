@@ -1,3 +1,4 @@
+import {treasureTithehour} from "../data/tithehourContent.ts";
 import {treasureSilverprint} from "../data/silverprintContent.ts";
 import {treasureMarrow} from "../data/marrowContent.ts";
 import {treasureUndertow} from "../data/undertowContent.ts";
@@ -681,6 +682,7 @@ C('organ', 'everystop', 'Every Stop Pulled Out', 'amulet_str', 'flat spirit 22~3
   undertowskill2 | more damage 11~15 ?au_undertowskill2
   marrowskill2 | more damage 11~15 ?au_marrowskill2
   silverprintskill2 | more damage 11~15 ?au_silverprintskill2
+  tithehourskill2 | more damage 11~15 ?au_tithehourskill2
   panehalo | inc wardregen 100~150 ?au_panehalo`);
 { const got = [...UNIQUES.thefirsteye.pool!, ...UNIQUES.everystop.pool!].map(p => p.id); for (const a of AURAS) if (got.filter(q => q === a).length !== 1) throw new Error('an Aura without a line of its own: ' + a); }
 EXT.registerUniques({ Z: U, mr: F, Ar: Y, Ce: UNIQUES });
@@ -764,6 +766,32 @@ treasureMarrow(U,C);
 
 
 treasureSilverprint(U,C);
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+treasureTithehour(U,C);
 
 
 

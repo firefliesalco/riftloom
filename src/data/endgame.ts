@@ -48,6 +48,7 @@ export interface Deed { id: string; name: string; group: string; done: (s: Save)
 export const DEEDS: Deed[] = []; const D = (group: string, id: string, name: string, done: (s: Save) => boolean) => DEEDS.push({ id, name, group, done });
 const seen = (s: Save, k: string) => !!s.x.did?.[k];
 const roll = () => { if (DEEDS.length) return DEEDS;
+  D('Daring','tithehourcomplete','Complete five Sundial encounters',s => (s.x.tithehour?.wins || 0)>=5);
   D('Daring','silverprintcomplete','Complete five Lens encounters',s => (s.x.silverprint?.wins || 0)>=5);
   D('Daring','marrowcomplete','Complete five Rib cage encounters',s => (s.x.marrow?.wins || 0)>=5);
   D('Daring','undertowcomplete','Complete five Diving bell encounters',s => (s.x.undertow?.wins || 0)>=5);
@@ -129,3 +130,5 @@ K('jobundertow','The Diver','undertow','#45dfda','Find a Diving bell in every or
 K('jobmarrow','The Anatomist','marrow','#c5ef89','Find a Rib cage in every ordinary Rift. Higher ranks bring more Bone copies.','Bone and Milk Tooth','Finishing a Rib cage with a high score',{marrow:100},{marrowextra:2},[['Four seconds longer',{marrowtime:4}],['20% better Omen chance',{marrowomen:20}],['Another 30% chance of a Bone',{marrowextra:30}],['A second Rib cage',{marrow:100}]]);
 
 K('jobsilverprint','The Printer','silverprint','#d899ff','Find a Lens in every ordinary Rift. Higher ranks bring more Plate copies.','Plate and Glass Eye','Finishing a Lens with a high score',{silverprint:100},{silverprintextra:2},[['Four seconds longer',{silverprinttime:4}],['20% better Omen chance',{silverprintomen:20}],['Another 30% chance of a Plate',{silverprintextra:30}],['A second Lens',{silverprint:100}]]);
+
+K('jobtithehour','The Keeper','tithehour','#ff8c8c','Find a Sundial in every ordinary Rift. Higher ranks bring more Hour copies.','Hour and Overdue Minute','Finishing a Sundial with a high score',{tithehour:100},{tithehourextra:2},[['Four seconds longer',{tithehourtime:4}],['20% better Omen chance',{tithehouromen:20}],['Another 30% chance of a Hour',{tithehourextra:30}],['A second Sundial',{tithehour:100}]]);

@@ -1,3 +1,4 @@
+import {knotLast} from "../data/lastContent.ts";
 import type { Col } from './supports.ts';
 /** ORIGINAL SYSTEM: Threads care about their neighbours. Two same-coloured Threads side by side harmonise,
  *  and specific ordered pairs tie a named Knot with its own power. */
@@ -6,7 +7,7 @@ export const HARMONY: Record<Col, { name: string; mods: string }> = {
   r: { name: 'Crimson Harmony', mods: 'more damage 6' }, g: { name: 'Viridian Harmony', mods: 'more speed 5; inc projspeed 8' }, b: { name: 'Cobalt Harmony', mods: 'inc aoe 9; inc cdr 6; inc cost -6' }, w: { name: 'Pale Harmony', mods: 'more damage 5; more speed 3' },
 };
 export const KNOTS: Knot[] = [];
-const K = (id: string, name: string, seq: string, mods: string, desc: string) => { KNOTS.push({ id, name, seq: seq.split('>'), mods, desc }); };
+export const K = (id: string, name: string, seq: string, mods: string, desc: string) => { KNOTS.push({ id, name, seq: seq.split('>'), mods, desc }); };
 K('hydra', 'Hydra Knot', 'volley>forking', 'flat fork 1; flat proj 1', 'Cut one, get two.');
 K('prism', 'Kaleidoscope Knot', 'shatterglass>ricochet', 'flat split 3; flat chain 1', 'Shards that bounce.');
 K('comet', 'Comet Knot', 'longshot>homecoming', 'flat farshot 30; more damage 12 projectile', 'The return trip counts too.');
@@ -100,3 +101,7 @@ K('stream', 'Stream of Consciousness Knot', 'italics>runon', 'flat tw_runon 1.5;
 export function knotsOf(sup: (string | null)[]): Knot[] {
   const out: Knot[] = []; for (const k of KNOTS) for (let i = 0; i + k.seq.length <= sup.length; i++) if (k.seq.every((s, j) => sup[i + j] === s)) { out.push(k); break; } return out;
 }
+
+knotLast(K);
+
+

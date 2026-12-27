@@ -1,0 +1,466 @@
+================================================================================
+RIFTLOOM 0.26.0
+CHALK & LAST
+Patch Notes
+================================================================================
+
+A tailor cuts the empty space between two pieces of armour and asks you to wear it.
+League focus · Crafting
+
+
+1. Chalk & Last Challenge League
+---------------------------------------------------------------------------
+* New heroes may start here or in Eternal. Characters from The Waxwork Archive now count
+  as Eternal. Equipment, skills and earned pieces remain on those heroes.
+* From level 22, look for the Last in ordinary league zones. Your hero approaches it
+  automatically. The trial begins within seven metres.
+* Win outlines by killing inside the chalk circle. Cut to the quality of the matching
+  equipped slot. A middle gusset matches either neighbour of its own grain.
+* Three waves of six arrive nine seconds apart. Hold out for at least 27 seconds and clear
+  all three within 42 seconds. Death or timeout ends the attempt.
+* Each point advances the offered Pattern by one place around a circle of twelve. The HUD
+  shows the current offer and countdown. A clear pays at least one copy and a Mote.
+* Score 9 or higher to earn a second copy. In tier 4 or higher Rifts, this also gives a
+  40% base chance to find a Copper Thimble.
+
+
+2. Your Fittings
+---------------------------------------------------------------------------
+* Open Forge and select Fittings. Fit up to three different patterns. Each equipped match
+  adds 2% more damage. At 10 quality it adds another 2%. Each adjacent pair of the same
+  grain adds 3%.
+* Three copies of a Pattern refine it automatically. Later copies go into a reserve of up
+  to 99. Spend 3 to choose your next high-score reward. Changing the request costs nothing
+  until delivery.
+* Party members have separate reserves, requests and collections.
+
+
+3. The Twelve Patterns
+---------------------------------------------------------------------------
+
+Welt · weapon · cross grain
+* First copy grants 6% increased Attack and Cast Speed.
+* At three copies this becomes 9% increased Attack and Cast Speed.
+
+Eyelet · helm · bias grain
+* First copy grants 24% increased Spell Damage.
+* At three copies this becomes 36% increased Spell Damage.
+
+Foxing · body · straight grain
+* First copy grants 9% increased Minion Attack and Movement Speed.
+* At three copies this becomes 14% increased Minion Attack and Movement Speed.
+
+Insole · gloves · cross grain
+* First copy grants +14% to Critical Strike Multiplier.
+* At three copies this becomes +21% to Critical Strike Multiplier.
+
+Heel · boots · bias grain
+* First copy grants 14% increased maximum Ward.
+* At three copies this becomes 21% increased maximum Ward.
+
+Counter · belt · straight grain
+* First copy grants 18% increased Minion Life.
+* At three copies this becomes 27% increased Minion Life.
+
+Lining · ring1 · cross grain
+* First copy grants 12% increased Area of Effect.
+* At three copies this becomes 18% increased Area of Effect.
+
+Gusset · ring2 · bias grain
+* First copy grants 7% increased Cooldown Recovery Rate.
+* At three copies this becomes 10% increased Cooldown Recovery Rate.
+
+Vamp · amulet · straight grain
+* First copy grants 7% increased Movement Speed.
+* At three copies this becomes 10% increased Movement Speed.
+
+Toe · offhand · cross grain
+* First copy grants 22% increased Attack Damage.
+* At three copies this becomes 33% increased Attack Damage.
+
+Tongue · weapon · bias grain
+* First copy grants +5% to all Elemental Resistances.
+* At three copies this becomes +8% to all Elemental Resistances.
+
+Buckle · body · straight grain
+* First copy grants 6% increased maximum Life.
+* At three copies this becomes 9% increased maximum Life.
+
+
+4. Paired Effects
+---------------------------------------------------------------------------
+* Order matters. Consecutive pieces can make two pairs, sharing the middle piece. Each
+  pair has a cost as well as a benefit.
+
+Iron Stitch · Welt then Insole
+* 18% increased Armour, 4% increased Attack and Cast Speed.
+* The price is 3% reduced Movement Speed.
+
+Windproof · Eyelet then Heel
+* 7% increased Movement Speed, 20% increased Evasion.
+* The price is 10% reduced Armour.
+
+Red Sole · Foxing then Counter
+* 18% increased Attack Damage, +10% to Bleed Chance.
+* The price is 10% reduced Spell Damage.
+
+Soft Shoulder · Insole then Lining
+* 7% increased Minion Attack and Movement Speed, 20% increased Minion Life.
+* The price is 8% reduced Attack Damage.
+
+The Split Seam · Heel then Gusset
+* 20% increased maximum Ward, 5% increased Cooldown Recovery Rate.
+* The price is 3% reduced maximum Life.
+
+Threadbare · Counter then Vamp
+* 26% increased Critical Strike Chance, +8% to Critical Strike Multiplier.
+* The price is 6% increased Mana Cost.
+
+Broken Needle · Lining then Toe
+* 15% increased Area of Effect, 10% increased Spell Damage.
+* The price is 4% reduced Attack and Cast Speed.
+
+Extra Pocket · Gusset then Tongue
+* +6% to all Elemental Resistances, 4% increased maximum Life.
+* The price is 8% reduced maximum Ward.
+
+Inside Out · Vamp then Buckle
+* 27% increased Minion Damage, 4% increased Movement Speed.
+* The price is 14% reduced Critical Strike Chance.
+
+The Good Coat · Toe then Welt
+* 25% increased Spell Damage, 3% increased Attack and Cast Speed.
+* The price is 10% reduced Attack Damage.
+
+Hard Wearing · Tongue then Eyelet
+* 16% increased Rarity of Items found, 6% increased Movement Speed.
+* The price is 3% reduced maximum Life.
+
+Backstitch · Buckle then Foxing
+* 6% increased Attack and Cast Speed, 5% increased Cooldown Recovery Rate.
+* The price is 8% reduced Area of Effect.
+
+
+5. Playing Without a Plan
+---------------------------------------------------------------------------
+* The first piece fits itself. Your hero compares combinations on every win and favours
+  stats suited to their class. Your first manual change stops automatic placement
+  permanently.
+* Compare arrangements shows changes in Damage, Life, Ward and Toughness. You can run
+  paired trials against a Boss and a pack without changing equipment.
+
+
+6. New Rift Boss · Foreman Stitch
+---------------------------------------------------------------------------
+* From Rift tier 26. Watch the gaps in the Last and step away from the crossing lines.
+* A row of offset cuts follows the flattened ring. Leave the seam to either side.
+
+
+7. New Convergence · The Barefoot King
+---------------------------------------------------------------------------
+* Spend four Copper Thimbles to open this fight. You can lower the Strength when you
+  return.
+* The final stitches alternate above and below you. All attacks are telegraphed. The Boss
+  remains vulnerable.
+
+
+8. New Skills and Aura
+---------------------------------------------------------------------------
+
+Pinwheel · Level 22
+* Scatter a ring around your feet. A second ring catches foes along the hem at 2 to 4
+  metres. This secondary Hit deals 24% of base damage once per enemy. Deal 24% more Damage
+  if this skill costs at least 8 Mana.
+* spell, area, cold
+* Base Damage 24, Mana cost 9, base use time 0.62 seconds.
+
+
+9. Pinwheel Specialisation
+---------------------------------------------------------------------------
+* Welt Opening (3 ranks) · 9% increased Damage.
+* Welt Lesson (3 ranks) · 4% increased Attack and Cast Speed.
+* Welt Tools (3 ranks) · 15% increased Critical Strike Chance.
+* Welt Angle (3 ranks) · 4% reduced Mana Cost.
+* Welt Wide Cut (3 ranks) · +8% to Critical Strike Multiplier.
+* Welt Price (1 ranks) · 18% more Damage, 9% reduced Attack and Cast Speed.
+* Welt Short Way (3 ranks) · 5% increased Attack and Cast Speed, 4% increased Mana Cost.
+* Welt Deep Cut (3 ranks) · 22% increased Critical Strike Chance, 5% reduced Damage.
+* Welt Proof (3 ranks) · 8% increased Cold Damage.
+* Welt Return (3 ranks) · +6% to Critical Strike Multiplier.
+* Welt Signature (1 ranks) · 17% more Damage, 21% increased Mana Cost.
+* Heel Opening (3 ranks) · 6% increased Area of Effect.
+* Heel Lesson (3 ranks) · 3% increased Attack and Cast Speed.
+* Heel Tools (3 ranks) · 7% increased Cold Damage.
+* Heel Angle (3 ranks) · 7% increased Area of Effect.
+* Heel Wide Cut (3 ranks) · 5% of base damage added to the second impact of Chalk & Last
+  skills.
+* Heel Price (1 ranks) · 30% increased Area of Effect, 9% less Damage.
+* Heel Short Way (3 ranks) · 6% reduced Mana Cost.
+* Heel Deep Cut (3 ranks) · 16% increased Critical Strike Chance.
+* Heel Proof (3 ranks) · 3% increased Attack and Cast Speed.
+* Heel Return (3 ranks) · 10% increased Damage.
+* Heel Signature (1 ranks) · 16% more Damage, 20% reduced Area of Effect.
+* Vamp Opening (3 ranks) · 5% more Damage if this skill costs at least 8 Mana.
+* Vamp Lesson (3 ranks) · 12% increased Critical Strike Chance.
+* Vamp Tools (3 ranks) · 3% increased Attack and Cast Speed.
+* Vamp Angle (3 ranks) · 8% increased Damage.
+* Vamp Wide Cut (3 ranks) · 6% more Damage if this skill has three or more supports.
+* Vamp Price (1 ranks) · 25% more Damage if this skill costs at least 8 Mana, 18%
+  increased Mana Cost.
+* Vamp Short Way (3 ranks) · 4% reduced Mana Cost.
+* Vamp Deep Cut (3 ranks) · 6% more Damage if this skill is melee.
+* Vamp Proof (3 ranks) · 10% increased Damage.
+* Vamp Return (3 ranks) · 3% increased Attack and Cast Speed.
+* Vamp Signature (1 ranks) · 23% more Damage if this skill is melee, 20% reduced Critical
+  Strike Chance.
+
+Seam Ripper · Level 23
+* Send nine overlapping fractures ahead. The needle returns through the targets it passed.
+  This secondary Hit deals 24% of base damage once per enemy. Deal 24% more Damage if this
+  skill takes less than .7 seconds.
+* spell, area, cold
+* Base Damage 28, Mana cost 11, base use time 0.8 seconds.
+
+
+10. Seam Ripper Specialisation
+---------------------------------------------------------------------------
+* Eyelet Opening (3 ranks) · 9% increased Damage.
+* Eyelet Lesson (3 ranks) · 4% increased Attack and Cast Speed.
+* Eyelet Tools (3 ranks) · 15% increased Critical Strike Chance.
+* Eyelet Angle (3 ranks) · 4% reduced Mana Cost.
+* Eyelet Wide Cut (3 ranks) · +8% to Critical Strike Multiplier.
+* Eyelet Price (1 ranks) · 18% more Damage, 9% reduced Attack and Cast Speed.
+* Eyelet Short Way (3 ranks) · 5% increased Attack and Cast Speed, 4% increased Mana Cost.
+* Eyelet Deep Cut (3 ranks) · 22% increased Critical Strike Chance, 5% reduced Damage.
+* Eyelet Proof (3 ranks) · 8% increased Cold Damage.
+* Eyelet Return (3 ranks) · +6% to Critical Strike Multiplier.
+* Eyelet Signature (1 ranks) · 17% more Damage, 21% increased Mana Cost.
+* Counter Opening (3 ranks) · 6% increased Area of Effect.
+* Counter Lesson (3 ranks) · 3% increased Attack and Cast Speed.
+* Counter Tools (3 ranks) · 7% increased Cold Damage.
+* Counter Angle (3 ranks) · 7% increased Area of Effect.
+* Counter Wide Cut (3 ranks) · 5% of base damage added to the second impact of Chalk &
+  Last skills.
+* Counter Price (1 ranks) · 30% increased Area of Effect, 9% less Damage.
+* Counter Short Way (3 ranks) · 6% reduced Mana Cost.
+* Counter Deep Cut (3 ranks) · 16% increased Critical Strike Chance.
+* Counter Proof (3 ranks) · 3% increased Attack and Cast Speed.
+* Counter Return (3 ranks) · 10% increased Damage.
+* Counter Signature (1 ranks) · 16% more Damage, 20% reduced Area of Effect.
+* Toe Opening (3 ranks) · 5% more Damage if this skill takes less than .7 seconds.
+* Toe Lesson (3 ranks) · 12% increased Critical Strike Chance.
+* Toe Tools (3 ranks) · 3% increased Attack and Cast Speed.
+* Toe Angle (3 ranks) · 8% increased Damage.
+* Toe Wide Cut (3 ranks) · 6% more Damage if this skill has three or more supports.
+* Toe Price (1 ranks) · 25% more Damage if this skill takes less than .7 seconds, 18%
+  increased Mana Cost.
+* Toe Short Way (3 ranks) · 4% reduced Mana Cost.
+* Toe Deep Cut (3 ranks) · 6% more Damage if this skill is melee.
+* Toe Proof (3 ranks) · 10% increased Damage.
+* Toe Return (3 ranks) · 3% increased Attack and Cast Speed.
+* Toe Signature (1 ranks) · 23% more Damage if this skill is melee, 20% reduced Critical
+  Strike Chance.
+
+Good Measure · Level 22
+* A tailor cuts the empty space between two pieces of armour and asks you to wear it.
+* aura, spell
+* Reserves 30 Spirit. 2–4% more Damage per Thread, up to four | 1–2% more Damage per skill
+  tag, up to four
+
+
+11. Good Measure Specialisation
+---------------------------------------------------------------------------
+* Foxing Opening (3 ranks) · 3% increased maximum Life.
+* Foxing Lesson (3 ranks) · 9% increased Armour.
+* Foxing Tools (3 ranks) · 8% increased Evasion.
+* Foxing Angle (3 ranks) · +2% to all Elemental Resistances.
+* Foxing Wide Cut (3 ranks) · 8% increased maximum Ward.
+* Foxing Price (1 ranks) · 6% increased maximum Life, 8% reduced Damage.
+* Lining Opening (3 ranks) · 2% increased Attack and Cast Speed.
+* Lining Lesson (3 ranks) · 5% increased Damage.
+* Lining Tools (3 ranks) · 10% increased Critical Strike Chance.
+* Lining Angle (3 ranks) · 4% increased Area of Effect.
+* Lining Wide Cut (3 ranks) · +4% to Critical Strike Multiplier.
+* Lining Price (1 ranks) · 7% increased Attack and Cast Speed, 4% reduced Movement Speed.
+* Tongue Opening (3 ranks) · 6% increased Cold Damage.
+* Tongue Lesson (3 ranks) · 3% increased Cooldown Recovery Rate.
+* Tongue Tools (3 ranks) · 3% increased Minion Attack and Movement Speed.
+* Tongue Angle (3 ranks) · 6% increased Minion Life.
+* Tongue Wide Cut (3 ranks) · 2% increased Movement Speed.
+* Tongue Price (1 ranks) · 1% more Damage per Thread, up to four, 5% increased Mana Cost.
+
+
+12. New Threads
+---------------------------------------------------------------------------
+
+Baste · Level 12
+* 22–37% more Damage if this skill costs at least 8 Mana. 9–14% increased Damage.
+* Mana multiplier 115%.
+
+Pinking · Level 13
+* 22–37% more Damage if this skill takes less than .7 seconds. 9–14% increased Damage.
+* Mana multiplier 115%.
+
+Overlock · Level 14
+* 22–37% more Damage if this skill has three or more supports. 9–14% increased Damage.
+* Mana multiplier 115%.
+
+Darning · Level 15
+* 22–37% more Damage if this skill is melee. 9–14% increased Damage.
+* Mana multiplier 115%.
+
+
+13. New Knots and Echoes
+---------------------------------------------------------------------------
+
+Cut Twice Knot · Baste then Pinking
+* 12% more Damage if this skill has three or more supports. 6% increased Area of Effect.
+
+Shoe Money Knot · Overlock then Darning
+* 12% more Damage if this skill is melee. 9% increased Area of Effect.
+
+Cut Twice
+* 5–9% more Damage per Thread, up to four on skills in odd slots
+* May appear on weapon, gloves, amulet, ring, helm, body, boots, offhand, belt.
+
+Shoe Money
+* 5–9% more Damage per skill tag, up to four on skills in even slots
+* May appear on weapon, gloves, amulet, ring, helm, body, boots, offhand, belt.
+
+
+14. New Unique Items
+---------------------------------------------------------------------------
+
+The Welt Rule · Ring Int
+* Level 26. Found anywhere.
+* 13–21% more Damage while Welt is fitted
+* +38–58 to maximum Life
+“Welt. Nobody weighed the empty box.”
+
+Eyelet Money · Helm Str
+* Level 30. Found anywhere.
+* 13–21% more Damage with all three Pattern slots full
+* 70–110% increased Armour
+“Eyelet. It came back tied in a bow.”
+
+Half a Foxing · Gloves Dex
+* Level 34. Found anywhere.
+* 13–21% more Damage with a Pattern from the last four
+* 7–12% increased Attack and Cast Speed
+“Foxing. The instructions are under your thumb.”
+
+Insole House · Body Int
+* Level 38. Found anywhere.
+* 13–21% more Damage with two odd-numbered Patterns
+* 85–150% increased maximum Ward
+“Insole. Keep the warm side in.”
+
+Through the Heel · Boots Str
+* Level 42. Found anywhere.
+* 5–9% more Damage per quarter second of use time, up to one second for attacks
+* 18–28% increased Movement Speed
+“Heel. Six miles. Barely a scratch.”
+
+Absent Counter · Amulet Dex
+* Level 46. Found anywhere.
+* 5–9% more Damage per slot up to and including this skill, up to four for attacks
+* +8–14% to all Elemental Resistances
+“Counter. He wore it to the hearing.”
+
+Lining Road · Belt Str
+* Level 50. Found anywhere.
+* 5–9% more Damage per 10% Critical Chance, up to 40% for attacks
+* +45–70 to maximum Life
+“Lining. It whistles through the keyhole.”
+
+Foreman Stitch’s Allowance · Staff Int
+* Level 76. Drops from Foreman Stitch.
+* 10–16% more Damage per second of Cooldown rounded up, up to four for attacks
+* 80–130% increased Spell Damage
+“Gusset. The owner signed twice.”
+
+Under Vamp · Ring Dex
+* Level 76. Drops from Foreman Stitch.
+* 10–16% more Damage per 50 Critical Damage, up to 200 for attacks
+* 40–70% increased Critical Strike Chance
+“Vamp. Take the long way home.”
+
+Toe Without End · Helm Int
+* Level 76. Drops from The Barefoot King.
+* 10–16% more Damage per half duration factor, up to two for attacks
+* 110–155% increased maximum Ward
+“Toe. It was larger yesterday.”
+
+No More Tongue · Body Str
+* Level 76. Drops from The Barefoot King.
+* 10–16% more Damage per Thread, up to four for attacks
+* 100–150% increased Armour
+“Tongue. There is room for one more.”
+
+The Last Buckle · Amulet Int
+* Level 76. Drops from The Barefoot King.
+* 10–16% more Damage per skill tag, up to four for attacks
+* +22–38% to Critical Strike Multiplier
+“Buckle. Ask again when the light fails.”
+
+The Pattern They Kept · Gloves Int
+* Level 80. Drops from The Barefoot King.
+* 9–16% more Damage per four Mana spent, up to 16 Mana for attacks
+* 90–130% increased maximum Ward
+* Rolls four additional modifiers from the twelve Pattern effects.
+
+
+15. New Monsters
+---------------------------------------------------------------------------
+Needle Clerk
+* Keeps the Last between its shoulders.
+* Uses melee attacks. Range 1.4 metres.
+Wooden Model
+* Shoots from the rim of the Last.
+* Uses ranged attacks. Range 7 metres.
+Heel Hound
+* Jumps first. Counts the Patterns later.
+* Uses leaper attacks. Range 1.4 metres.
+
+
+16. The Rift Chart and Callings
+---------------------------------------------------------------------------
+* The Waxwork Archive leaves the challenge slot. Its encounter can still appear in Rifts.
+* Welt Gate · 30% more chance for a Last.
+* A Spare Pattern · 30% chance to receive another Pattern.
+* Counter Tools · 6 more seconds at the Last.
+* Gusset Toll · 50% more chance for a Copper Thimble.
+* The Cobbler. Find a Last in every ordinary Rift. Higher ranks bring more Pattern copies.
+* Complete five encounters to earn a Deed.
+
+
+17. Skill Balance
+---------------------------------------------------------------------------
+* Level 65 equal-gear clear tests informed the changes. Damage is lower for fast clears
+  and higher for the slower skills in this pass.
+* Hailspine now has 5.487 base Damage (previously 5.9).
+* Raise Boneguard now has 25.11 base Damage (previously 27).
+* Kindlebrand now has 20.844 base Damage (previously 19.3).
+* Oathcry now has 25.164 base Damage (previously 23.3).
+* Grim Reaping now has 3.4344 base Damage (previously 3.18).
+* Millstone now has 35.34 base Damage (previously 38).
+* Second Hand now has 1.5552 base Damage (previously 1.44).
+* House of Cards now has 34.41 base Damage (previously 37).
+* Resonance now has 18.36 base Damage (previously 17).
+
+
+18. Interface and Fixes
+---------------------------------------------------------------------------
+* The Fittings panel previews pair benefits and prices. The score display follows the next
+  reward as enemies die.
+* Fixed overlapping branches on the Rift Chart. Each group of six now has a separate
+  radius.
+* The Meridian no longer pulses. Your three Bearings choose a permanent alignment.
+  Opposing North and South grant 7% more Damage and 18% increased Ward. East and West
+  grant +25% Critical Damage and 5% increased Speed. Zenith and Nadir grant 12% increased
+  Minion Speed and 6% more Damage. No opposition grants 7% increased Life and +6% to all
+  Resistances.
+* Living Seals no longer warm up or burst on a timer. Two Soft Seals grant 10% increased
+  Speed and 8% increased Movement Speed. Two Hard grant 10% more Damage and 15% increased
+  Armour. Two Gilded grant +22% Critical Damage and 18% increased Rarity. Three distinct
+  Tempers grant 7% more Damage and 5% increased Life.

@@ -24,6 +24,7 @@ export const LEAGUES: League[] = [
   { id: 'cards', ver: '0.20.0', name: 'The Long Game', icon: 'cards', col: '#ff6a80', line: 'There is a table in every zone, with three cards on it. Win them, put them into a deck, and it plays poker for you while you fight. The better the hand, the better you are.' },
   { id: 'draft', ver: '0.21.0', name: 'The Final Draft', icon: 'quill', col: '#a8c8ff', line: 'A Pen writes on the ground in every zone. Strike out its Words, and write your own on what you wear. Whatever it says there comes true.' },
   ...EXT.getLeagues(),
+  { id: 'last', ver: '0.26.0', name: 'Chalk & Last', icon: 'last', col: '#eab073', line: 'A tailor cuts the empty space between two pieces of armour and asks you to wear it. Win outlines by killing inside the chalk circle. Cut to the quality of the matching equipped slot. A middle gusset matches either neighbour of its own grain.' },
 ];
 export const NOW = LEAGUES[LEAGUES.length - 1];
 /** Heroes are made either in the current league or in Eternal, and share nothing with those of the other. `s.x.lg` says where one was made. Once its

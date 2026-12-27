@@ -1,9 +1,11 @@
+import {threadLast} from "../data/lastContent.ts";
+import '../sim/lastRules.ts';
 import './train.ts'; import './cards.ts'; import './lines.ts'; import { M } from '../core/stats.ts';
 export type Col = 'r' | 'g' | 'b' | 'w';
 export interface SupportDef { id: string; name: string; col: Col; icon: string; mods: string; desc: string; cost: number; need?: string[]; not?: string[]; lvl: number; incompat?: string[] }
 export const SUPPORTS: Record<string, SupportDef> = {};
 // need: skill must have at least one of these tags
-const P = (id: string, name: string, col: Col, icon: string, lvl: number, cost: number, need: string, mods: string, desc: string, not = '') => { M(mods); SUPPORTS[id] = { id, name, col, icon, lvl, cost, need: need ? need.split(' ') : undefined, not: not ? not.split(' ') : undefined, mods, desc }; };
+export const P = (id: string, name: string, col: Col, icon: string, lvl: number, cost: number, need: string, mods: string, desc: string, not = '') => { M(mods); SUPPORTS[id] = { id, name, col, icon, lvl, cost, need: need ? need.split(' ') : undefined, not: not ? not.split(' ') : undefined, mods, desc }; };
 // ---- projectile
 P('volley', 'Volley Thread', 'g', 'volley', 1, 120, 'projectile chaining', 'flat proj 2; more damage -22~-10', 'Two more of everything you throw.');
 P('greatervolley', 'Greater Volley', 'g', 'volley2', 24, 145, 'projectile chaining', 'flat proj 4; more damage -36~-24', 'Fill the air.');
@@ -187,6 +189,10 @@ P('inlay', 'Inlay', 'b', 'prism', 14, 120, '', 'flat gain_phys_fire 6~10; flat g
 P('heavyhead', 'Heavy Head', 'r', 'hammer', 7, 118, '', 'more damage 18~30; inc crit -70; inc damage 5~15', 'You do not aim it. You let go of it.', 'aura hex halo minion trigger movement');
 
 for (const s of Object.values(SUPPORTS)) if (s.lvl > 5) s.lvl = Math.round(5 + (s.lvl - 5) * 1.9);
+threadLast(P);
+
+
+
 export const SUPPORT_LIST = Object.values(SUPPORTS);
 /** a Hex deals no damage of its own, so only Threads that shape the casting do anything for it */
 const HEX_THREADS = new Set(['patience', 'stockpile', 'widening', 'lingering', 'quickening', 'reverb', 'exemplar', 'frugality']);

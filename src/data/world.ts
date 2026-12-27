@@ -1,10 +1,11 @@
+import {populateLast} from "../data/lastContent.ts";
 import { GUESTS } from './feast.ts'; import type { El } from '../core/stats.ts';
 export type Shape = 'imp' | 'human' | 'brute' | 'quad' | 'spider' | 'float' | 'blob' | 'bat' | 'worm' | 'golem' | 'tree' | 'robed' | 'spire';
 export type AiKind = 'melee' | 'ranged' | 'caster' | 'charger' | 'exploder' | 'summoner' | 'leaper' | 'healer';
 export interface MonDef { /** behaviour beyond its AI, see sim/traits.ts */ trait?: 'dome' | 'burrow' | 'spire' | 'candle' | 'egg' | 'sapling' | 'unpick'; /** what it falls apart into, and how many */ into?: [string, number]; note?: string; id: string; name: string; shape: Shape; col: string; col2: string; glow: string; size: number; hp: number; dmg: number; speed: number; rate: number; range: number; ai: AiKind; el: El; armour?: number; res?: Partial<Record<El, number>>; pack: [number, number]; weap?: string }
 export const MONS: Record<string, MonDef> = {};
 const GUEST_DYE: Record<string, [string, string]> = { voss: ['#4a1a5a', '#e0c0f0'], dray: ['#3a4a3a', '#d8c890'], krone: ['#5a4410', '#fff0c0'], maddock: ['#d8dce4', '#8a2030'], wren: ['#2a4a2a', '#c8b890'], linnet: ['#f0e8d8', '#c09a50'], twins: ['#c85a8a', '#e8f0ff'], grigor: ['#e8e0d0', '#a03a1a'], halloran: ['#1a1a2a', '#e8e8f4'], cinder: ['#a01a1a', '#ffc080'], piet: ['#2a4a7a', '#f0e8c0'], nobody: ['#2a2630', '#5a5468'] };
-const D = (id: string, name: string, shape: Shape, ai: AiKind, el: El, col: string, col2: string, glow: string, size: number, hp: number, dmg: number, speed: number, rate: number, range: number, pack: [number, number], o: Partial<MonDef> = {}) => { MONS[id] = { id, name, shape, ai, el, col, col2, glow, size, hp, dmg, speed, rate, range, pack, ...o }; };
+export const D = (id: string, name: string, shape: Shape, ai: AiKind, el: El, col: string, col2: string, glow: string, size: number, hp: number, dmg: number, speed: number, rate: number, range: number, pack: [number, number], o: Partial<MonDef> = {}) => { MONS[id] = { id, name, shape, ai, el, col, col2, glow, size, hp, dmg, speed, rate, range, pack, ...o }; };
 D('husk', 'Shambling Husk', 'human', 'melee', 'phys', '#6d6a55', '#4a3b2e', '#c8d46a', 1, 1, 1, 2.6, 1.1, 1.3, [4, 8]);
 D('gnaw', 'Moor Gnawer', 'quad', 'melee', 'phys', '#5a4638', '#2e241f', '#ff5a3c', .85, .65, .75, 5, .85, 1.2, [5, 10]);
 D('thornling', 'Thornling', 'imp', 'ranged', 'phys', '#4d6b3a', '#2d3a20', '#b9ff5a', .8, .7, .8, 3, 1.7, 7, [3, 6]);
@@ -122,7 +123,7 @@ D('kept', 'What Was Kept', 'golem', 'melee', 'void', '#2a2430', '#e8e0d0', '#ffc
 D('vessel', 'The Vessel', 'spire', 'melee', 'phys', '#e8e4dc', '#4a6aa8', '#ffcf5a', 1.6, 34, .01, 0, 9, .1, [1, 1], { note: 'It has been broken before. Look how much gold there is on it.' });
 D('egg', 'Ninefold Egg', 'blob', 'melee', 'void', '#c9c2d8', '#7a6f94', '#c86aff', .75, 1, .5, 0, 3, 1, [1, 1], { trait: 'egg', note: 'Hatches into three Tomb Crawlers unless it is broken first.' });
 D('rootling', 'Rootling', 'tree', 'melee', 'void', '#4a5a2c', '#6aa03a', '#9dff4a', .7, 1, .5, 0, 3, 1, [1, 1], { trait: 'sapling', note: 'Feeds Rootmother Vael for nine seconds, unless it is cut down.' });
-export type BossAtk = 'noose' | 'magma' | 'choir' | 'saplings' | 'eye' | 'unpick' | 'slam' | 'volley' | 'charge' | 'rain' | 'summon' | 'nova' | 'sweep' | 'spiral' | 'ringwave' | 'cage' | 'cross' | 'mirrorcast' | 'shift' | 'candles' | 'dive' | 'eggs' | 'pounce' | 'waves' | 'gather' | 'sunder' | 'panes' | 'pour' | 'hounds' | 'antlers' | 'lightsout' | 'blacksuns' | 'mourn' | 'ranks' | 'siege' | 'limelight' | 'traps' | 'curtains' | 'broadside' | 'maelstrom' | 'reach' | 'hands' | 'recall' | 'strikes' | 'slabs' | 'trough' | 'rivers' | 'mould' | 'grid' | 'chainline' | 'follow' | 'erase' | 'redraw' | 'fumes' | 'lancets' | 'heartbeat' | 'delirium' | 'score' | 'canon' | 'fortissimo' | 'writ' | 'chains' | 'interest' | 'foreclose' | 'dustfall' | 'lampout' | 'instar' | 'crockfall' | 'mosaic' | 'crackle' | 'gatherin' | 'winestream' | 'knifeout' | 'turntable' | 'carve' | 'orrery' | 'reckon' | 'constel' | 'blackout' | 'corridor' | 'chequer' | 'wallsin' | 'floorboards' | 'bossexpress' | 'punchcard' | 'steamjets' | 'junction' | 'dealfan' | 'cardwall' | 'foursuits' | 'redline' | 'dictation' | 'bigdot';
+export type BossAtk = 'noose' | 'magma' | 'choir' | 'saplings' | 'eye' | 'unpick' | 'slam' | 'volley' | 'charge' | 'rain' | 'summon' | 'nova' | 'sweep' | 'spiral' | 'ringwave' | 'cage' | 'cross' | 'mirrorcast' | 'shift' | 'candles' | 'dive' | 'eggs' | 'pounce' | 'waves' | 'gather' | 'sunder' | 'panes' | 'pour' | 'hounds' | 'antlers' | 'lightsout' | 'blacksuns' | 'mourn' | 'ranks' | 'siege' | 'limelight' | 'traps' | 'curtains' | 'broadside' | 'maelstrom' | 'reach' | 'hands' | 'recall' | 'strikes' | 'slabs' | 'trough' | 'rivers' | 'mould' | 'grid' | 'chainline' | 'follow' | 'erase' | 'redraw' | 'fumes' | 'lancets' | 'heartbeat' | 'delirium' | 'score' | 'canon' | 'fortissimo' | 'writ' | 'chains' | 'interest' | 'foreclose' | 'dustfall' | 'lampout' | 'instar' | 'crockfall' | 'mosaic' | 'crackle' | 'gatherin' | 'winestream' | 'knifeout' | 'turntable' | 'carve' | 'orrery' | 'reckon' | 'constel' | 'blackout' | 'corridor' | 'chequer' | 'wallsin' | 'floorboards' | 'bossexpress' | 'punchcard' | 'steamjets' | 'junction' | 'dealfan' | 'cardwall' | 'foursuits' | 'redline' | 'dictation' | 'lastarc'|'lastcut'|'lastpress'|'bigdot';
 export interface BossDef { id: string; name: string; title: string; shape: Shape; col: string; col2: string; glow: string; size: number; hp: number; dmg: number; speed: number; el: El; atks: BossAtk[]; adds: string; weap?: string; armour?: number; /** met only in Rifts, from this Tier on */ tier?: number; /** two bodies: the id of the other */ pair?: string; /** never picked by itself */ hidden?: boolean; /** a Convergence, opened with Omens and never found in a Rift */ omen?: boolean; note?: string }
 export const BOSSES: Record<string, BossDef> = {};
 export const BOSS = (id: string, name: string, title: string, shape: Shape, el: El, col: string, col2: string, glow: string, size: number, hp: number, dmg: number, speed: number, atks: BossAtk[], adds: string, weap?: string) => { BOSSES[id] = { id, name, title, shape, el, col, col2, glow, size, hp, dmg, speed, atks, adds, weap, armour: 1.5 }; }; const B = BOSS;
@@ -239,3 +240,15 @@ export const monDmg = (l: number) => 4.54 * (1 + .16 * (l - 1)) * Math.pow(1.026
 /** the highest level of a hero, of a monster and of an item, and the highest Rift Tier */ export const CAP = 200; /** the old way to level 100 is stretched over all 200 */ const pace = (l: number) => 1 + (l - 1) * 99 / 199;
 export const monXp = (l: number) => { const u = pace(l); return 5 * (1 + .55 * Math.min(1, Math.max(0, u - 20) / 15)) * (1 + .3 * (u - 1)) * Math.pow(1.055, u - 1); };
 export const xpFor = (l: number) => { const u = pace(l); return Math.round(70 * Math.pow(u, 1.55) * Math.pow(1.088, u - 1) * (u > 70 ? Math.pow(1.07, u - 70) : 1) * .476502); };
+
+populateLast(D,B,BOSSES);
+
+
+
+
+
+
+
+
+
+

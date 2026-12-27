@@ -18,6 +18,7 @@ C('latch', 'Latchkey', 0, 30, '#7fe0b0', 'latchkey', 'Opens one door inside an i
 C('coal', 'Coal', 0, 38, '#ffb648', 'coal', 'The Night Train burns two for each Carriage. From the halts where it stops. See World > The Night Train.');
 C('ink', 'Ink', 0, 26, '#c8b8ff', 'inkpot', 'Marks a card in your deck. Comes with every card you win. See Passives > Deck.');
 C('lead', 'Lead', 0, 28, '#a8c8ff', 'quill', 'Writes a Line on an item. Comes with every Word you win. See Forge > Lines.');
+C('omen_lastfinal','Copper Thimble',0,70,'#eab073','last','Four open the Convergence of lastfinal in the World panel.');
 EXT.registerCurrencies({ Ca: C, $n: CUR });
 C('tally', 'Tally', 0, 34, '#e8c070', 'tallystick', 'What the House counts in. Pays back what you have borrowed, and buys what others owe. From Counting Tables.');
 C('silk', 'Silk', 0, 22, '#d8b8ff', 'silk', 'What a Cocoon is made of. A skill is wrapped in it to change its Nature, and gives it back. See Skills > Natures.');

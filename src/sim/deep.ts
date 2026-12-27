@@ -1,3 +1,4 @@
+import {attackLast} from './lastAttacks.ts';
 /** Bosses met only in Rifts, each from a certain Tier on. Every one puts a question to a build: many small targets, a foe that leaves
  *  the field, a clock to beat, two bodies that must fall together. */
 import { burdened } from '../data/whole.ts'; import { R, dist } from '../core/rng.ts'; import type { World } from './world.ts'; import type { Mon } from './types.ts'; import type { BossAtk } from '../data/world.ts'; import { RISEN, sapTick, signAtk, signTick } from './signs.ts';
@@ -41,6 +42,7 @@ function dive(w: World, m: Mon, wait = .5) { const h = w.h, p = w.map.near(h.x +
 const plant = (w: World, m: Mon, k: string, x: number, y: number, hp: number) => { const p = w.map.near(x, y), e = w.mk(k, p.x, p.y, 0, m.pack); e.awake = e.minion = e.noloot = true; e.max = e.hp = m.max * hp; e.dmg = m.dmg * .28; e.spawnT = .45; w.emit({ t: 'raise', x: p.x, y: p.y, el: m.el }); return e; };
 export function deepAtk(w: World, m: Mon, atk: BossAtk, ph: number, cast: (t: number, k: string) => void) {
   if (signAtk(w, m, atk, ph, cast, plant)) return; const h = w.h, D = m.dmg, el = m.el;
+  if(attackLast(w,m,atk,cast))return;
   if (atk === 'panes') { const P = () => w.mons.filter(k => k.fam === 'pane' && !k.dead); const live = P().length; cast(1, 'boss'); const s = R.range(0, 6.28), n = Math.max(0, 4 + ph - live); for (let i = 0; i < n; i++) plant(w, m, 'pane', w.h.x + Math.cos(s + i / n * 6.283) * 5, w.h.y + Math.sin(s + i / n * 6.283) * 5, .009);
     for (let k = 0; k < 2; k++) w.after(1.1 + k * 1.7, () => { if (m.dead) return; let x = m.x, y = m.y; const L = P(); while (L.length) { L.sort((a, b) => dist(a.x, a.y, x, y) - dist(b.x, b.y, x, y)); const q = L.shift()!, d = dist(q.x, q.y, x, y); if (d > .5) w.tele(x, y, 0, 1.25, m.el, m.dmg * 1.1, m, { shape: 'line', ang: Math.atan2(q.y - y, q.x - x), len: d, w: .55 }); x = q.x; y = q.y; } }); return; }
   if (atk === 'limelight') { /* it falls where you were a moment ago, again and again, and then once more, hard */ cast(.8, 'boss'); const n = 5 + ph * 2; for (let i = 0; i < n; i++) w.after(i * .42, () => { if (!m.dead && !w.h.dead && !(m.stun > 0)) { w.tele(w.h.x, w.h.y, 1.7, .95, 'light', D * .7, m); w.emit({ t: 'spot', x: w.h.x, y: w.h.y, dur: .95 }); } }); w.after(n * .42 + .2, () => { if (!m.dead && !(m.stun > 0)) w.tele(w.h.x, w.h.y, 3.6, 1.3, 'light', D * 1.35, m); }); return; }

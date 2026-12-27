@@ -1,10 +1,11 @@
+import {treasureLast} from "../data/lastContent.ts";
 import { EXT } from '../leagues/index.ts'; import { ECHO_DEFS, ECHO_KINDS } from '../sim/echoes.ts'; import '../sim/echoes2.ts'; import '../sim/myths.ts'; import { AURAS } from '../sim/chase.ts'; import '../sim/bonds.ts'; import '../sim/turns.ts'; import '../sim/glass.ts';
 import './skills.ts'; import { M } from '../core/stats.ts';
 import type { EqSlot, Slot } from './items.ts';
 export interface Unique { id: string; name: string; base: string; lvl: number; mods: string; lore: string; w: number; boss?: string; /** 0 Unique, 1 Fabled, 2 Mythic */ g: 0 | 1 | 2; /** Rift Tier and Peril it needs before it can drop */ tier?: number; peril?: number; /** the lines it may carry besides its own, and the chance of a third. A copy remembers its own in Item.var, joined by + */ pool?: { id: string; mods: string; /** the group or suit it belongs to */ g?: string }[]; third?: number; /** how many it draws, two unless said otherwise */ lines?: number; /** it draws one from every group instead */ each?: boolean }
 export const UNIQUES: Record<string, Unique> = {};
 /** base = family_attr ; the tier is picked from level */
-const U = (id: string, name: string, base: string, lvl: number, w: number, mods: string, lore: string, boss?: string) => { M(mods); if (UNIQUES[id]) throw new Error('two Uniques called ' + id); UNIQUES[id] = { id, name, base, lvl, w, mods, lore, boss, g: 0 }; };
+export const U = (id: string, name: string, base: string, lvl: number, w: number, mods: string, lore: string, boss?: string) => { M(mods); if (UNIQUES[id]) throw new Error('two Uniques called ' + id); UNIQUES[id] = { id, name, base, lvl, w, mods, lore, boss, g: 0 }; };
 const F = (id: string, name: string, base: string, lvl: number, w: number, mods: string, lore: string) => { U(id, name, base, lvl, w, mods, lore); UNIQUES[id].g = 1; };
 const Y = (id: string, name: string, base: string, lvl: number, tier: number, peril: number, w: number, mods: string, lore: string) => { U(id, name, base, lvl, w, mods, lore); Object.assign(UNIQUES[id], { g: 2, tier, peril }); };
 // weapons
@@ -415,7 +416,7 @@ const OFF: Slot[] = ['weapon', 'gloves', 'amulet', 'ring'], DEFS: Slot[] = ['hel
 for (const e of ECHO_DEFS) { M(e.mods); ECHOES[e.id] = { id: e.id, name: e.name, slots: PLACES[e.sl], lvl: e.lvl, w: e.w, icon: e.icon, mods: e.mods, tags: e.tags.split(' '), kind: e.kind }; }
 
 // ---- the Mythic of every other Convergence. Its own lines are always there. The rest are drawn from its pool, so copies differ. What the laws do is written in sim/chase.ts
-const C = (boss: string, id: string, name: string, base: string, mods: string, lore: string, pool: string, o: { lines?: number; third?: number; each?: boolean } = {}) => { Y(id, name, base, 80, 0, 0, 0, mods, lore); const P = pool.split('\n').map(q => q.trim()).filter(Boolean).map(q => { const [k, m, g] = q.split('|').map(z => z.trim()); if (M(m).length !== 1) throw new Error('one Modifier to a line: ' + q); return { id: k, mods: m, ...(g ? { g } : {}) }; }); if (new Set(P.map(p => p.id)).size !== P.length) throw new Error('two lines called alike on ' + name); Object.assign(UNIQUES[id], { boss, third: .05, pool: P, ...o }); };
+export const C = (boss: string, id: string, name: string, base: string, mods: string, lore: string, pool: string, o: { lines?: number; third?: number; each?: boolean } = {}) => { Y(id, name, base, 80, 0, 0, 0, mods, lore); const P = pool.split('\n').map(q => q.trim()).filter(Boolean).map(q => { const [k, m, g] = q.split('|').map(z => z.trim()); if (M(m).length !== 1) throw new Error('one Modifier to a line: ' + q); return { id: k, mods: m, ...(g ? { g } : {}) }; }); if (new Set(P.map(p => p.id)).size !== P.length) throw new Error('two lines called alike on ' + name); Object.assign(UNIQUES[id], { boss, third: .05, pool: P, ...o }); };
 C('mirror', 'bothsides', 'Both Sides of the Glass', 'helm_dex', 'inc evasion 110~150; flat attrs 20~35', 'He asked which of them was the reflection. Neither would say.', `
   edge | flat mir_edge 45~70
   iron | flat mir_iron 45~70
@@ -673,6 +674,33 @@ C('organ', 'everystop', 'Every Stop Pulled Out', 'amulet_str', 'flat spirit 22~3
   manners | more evasion 45~65 ?au_manners
   joinery | inc recovery 45~65 ?au_joinery
   usury | inc cost -35~-50 ?au_usury
+  lastskill2 | more damage 11~15 ?au_lastskill2
   panehalo | inc wardregen 100~150 ?au_panehalo`);
 { const got = [...UNIQUES.thefirsteye.pool!, ...UNIQUES.everystop.pool!].map(p => p.id); for (const a of AURAS) if (got.filter(q => q === a).length !== 1) throw new Error('an Aura without a line of its own: ' + a); }
 EXT.registerUniques({ Z: U, mr: F, Ar: Y, Ce: UNIQUES });
+
+treasureLast(U,C);
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

@@ -163,3 +163,8 @@ The Back Room|joker|dealer:40,jokers:60,aces:50|40% more chance for a Dealer’s
 EXT.registerLoomNodes({ ko: OLD, zl: ATLAS, S3: ATLAS_BY });
 export function atlasMods(_s: Save): Mod[] { return []; }
 export { M };
+
+OLD(22, `Welt Gate|last|last:30|30% more chance for a Last
+A Spare Pattern|last|lastextra:30|30% chance to receive another Pattern
+Counter Tools|last|lasttime:6|6 more seconds at the Last
+Gusset Toll|last|lastomen:50|50% more chance for a Copper Thimble`);

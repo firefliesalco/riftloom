@@ -174,7 +174,7 @@ export const leagueBellfoundry: LeagueModule = {
     );
   },
 
-  registerModifiers: ({ B, me, ee, _ }) => {
+  registerModifiers: ({ B, me, ee }) => {
     B(
       'u_bellrope',
       'Every fourth skill use tolls a bronze shockwave around you for #% Damage as Lightning and breaks Enemy Poise',
@@ -203,7 +203,7 @@ export const leagueBellfoundry: LeagueModule = {
       0.0018,
       {
         hit(t: any, _e: number, n: any, i: any) {
-          if ((i?.hit?.light > 0 || n.stun > 0 || n.shock > 0) && ee(t, 'u_carillon', 0.4)) {
+          if ((n.stun > 0 || n.shockT > 0) && ee(t, 'u_carillon', 0.4)) {
             const st = me(t, 'u_carillon_m', () => new Map<number, number>());
             for (const m of t.near(n.x, n.y, 4.5)) {
               st.set(m.id, t.time + 4);
@@ -243,12 +243,12 @@ export const leagueBellfoundry: LeagueModule = {
       'Critical Strikes with Area skills deal #% more Damage while no Enemy is within 3 metres of you',
       0.0022,
       {
-        pre(t: any, e: number, _n: any, i: any) {
-          if (!i?.tags?.includes('area')) return 1;
+        pre(t: any, e: number, _n: any, i: any, _o: any, crit: boolean) {
+          if (!crit || !i?.tags?.has('area')) return 1;
           for (const m of t.near(t.h.x, t.h.y, 3)) {
             if (!m.dead && m.awake) return 1;
           }
-          return _.next() < 0.5 || t.L.lastCrit > t.time - 2 ? 1 + e / 100 : 1;
+          return 1 + e / 100;
         },
       }
     );
@@ -346,79 +346,6 @@ export const leagueBellfoundry: LeagueModule = {
       },
     });
 
-    Ph.vesperbell = [
-      'bronze|Thick Bronze|3|-|inc damage 12; inc aoe 6',
-      'peal|Double Peal|1|bronze|flat echo 1; more damage -18; inc speed 12',
-      'arc|Copper Arc|2|bronze|flat shock 18; flat shockblast 6',
-      'knell|Tolling Knell|1|arc|flat conv_light_void 50; flat cull 6; more damage 14',
-      'after|Reverberation|2|peal|flat aftershock 25; inc aoe 10',
-      'silent|Quiet Before|1|after|more damage 30 ?still; flat seals 1',
-      'path00|Choir Study|2|-|inc speed 4',
-      'path01|Choir Practice|2|path00|inc cost -5',
-      'path02|Choir Reach|2|path00|inc damage 9',
-      'path03|Choir Focus|2|path01|inc crit 12',
-      'path04|Choir Weight|2|path01|flat critmulti 6',
-      'path05|Choir Edge|2|path02|inc damage 12; inc cost 4',
-      'path06|Choir Mastery|1|path02|more damage 14; inc speed -7',
-      'path10|Chord Study|2|-|inc crit 14',
-      'path11|Chord Practice|2|path10|flat critmulti 5',
-      'path12|Chord Reach|2|path10|inc speed 3',
-      'path13|Chord Focus|2|path11|inc cost -3',
-      'path14|Chord Weight|2|path11|inc damage 8',
-      'path15|Chord Edge|2|path12|inc crit 20; inc speed -3',
-      'path16|Chord Mastery|1|path12|flat critmulti 22; inc cost 10',
-      'path20|Spire Study|2|-|inc aoe 6',
-      'path21|Spire Practice|2|path20|inc damage 8',
-      'path22|Spire Reach|2|path20|flat shock 12',
-      'path23|Spire Focus|2|path21|inc speed 3',
-      'path24|Spire Weight|2|path21|inc cost -4',
-      'path25|Spire Edge|2|path22|inc damage 12; inc speed -4',
-      'path26|Spire Mastery|1|path22|inc aoe 26; more damage -6',
-      'path30|Carillon Study|2|-|inc cost -4',
-      'path31|Carillon Practice|2|path30|inc damage 7',
-      'path32|Carillon Reach|2|path30|inc speed 4',
-      'path33|Carillon Focus|2|path31|flat shock 12',
-      'path34|Carillon Weight|2|path31|inc crit 10',
-      'path35|Carillon Edge|2|path32|flat critmulti 7',
-      'path36|Carillon Mastery|1|path32|inc speed 16; inc cost 18',
-    ].join('\n');
-
-    Ph.clapperstrike = [
-      'iron|Heavy Clapper|3|-|inc damage 12; flat stunhit 20',
-      'crack|Cracked Bell|2|iron|flat aftershock 22; inc aoe 8',
-      'forge|Hot Pour|1|iron|flat conv_phys_fire 60; flat ignite 30; inc damage 16',
-      'thunder|Thunderhead|1|iron|flat conv_phys_light 60; flat shock 30; inc speed 10',
-      'echo|Ringing Blow|1|crack|flat echo 1; more damage -20; flat stunhit 40',
-      'quell|Quell the Choir|1|forge,thunder|more damage 24; flat expose 6',
-      'path00|Hammer Study|2|-|inc speed 4',
-      'path01|Hammer Practice|2|path00|inc cost -5',
-      'path02|Hammer Reach|2|path00|inc damage 9',
-      'path03|Hammer Focus|2|path01|inc crit 12',
-      'path04|Hammer Weight|2|path01|flat critmulti 6',
-      'path05|Hammer Edge|2|path02|inc damage 12; inc cost 4',
-      'path06|Hammer Mastery|1|path02|more damage 14; inc speed -7',
-      'path10|Anvil Study|2|-|inc crit 14',
-      'path11|Anvil Practice|2|path10|flat critmulti 5',
-      'path12|Anvil Reach|2|path10|inc speed 3',
-      'path13|Anvil Focus|2|path11|inc cost -3',
-      'path14|Anvil Weight|2|path11|inc damage 8',
-      'path15|Anvil Edge|2|path12|inc crit 20; inc speed -3',
-      'path16|Anvil Mastery|1|path12|flat critmulti 22; inc cost 10',
-      'path20|Striker Study|2|-|inc aoe 6',
-      'path21|Striker Practice|2|path20|inc damage 8',
-      'path22|Striker Reach|2|path20|flat stunhit 18',
-      'path23|Striker Focus|2|path21|inc speed 3',
-      'path24|Striker Weight|2|path21|inc cost -4',
-      'path25|Striker Edge|2|path22|inc damage 12; inc speed -4',
-      'path26|Striker Mastery|1|path22|inc aoe 26; more damage -6',
-      'path30|Foundry Study|2|-|inc cost -4',
-      'path31|Foundry Practice|2|path30|inc damage 7',
-      'path32|Foundry Reach|2|path30|inc speed 4',
-      'path33|Foundry Focus|2|path31|flat stunhit 18',
-      'path34|Foundry Weight|2|path31|inc crit 10',
-      'path35|Foundry Edge|2|path32|flat critmulti 7',
-      'path36|Foundry Mastery|1|path32|inc speed 16; inc cost 18',
-    ].join('\n');
   },
 
   registerBosses: ({ Ft, Vn, Ke }) => {
@@ -544,7 +471,7 @@ export const leagueBellfoundry: LeagueModule = {
     }
   },
 
-  onWorldStep: (world, dt, { dist, _ }) => {
+  onWorldStep: (world, dt, { dist, _, loom }) => {
     if (world.guest) return;
     const save = world.s;
     const st = getBellState(save);
@@ -570,15 +497,18 @@ export const leagueBellfoundry: LeagueModule = {
         } else if (currentBell.trigger === 'kills' && (world.killed || 0) >= rt.lastKills + 4) {
           rt.lastKills = world.killed || 0;
           triggerNow = true;
-        } else if (currentBell.trigger === 'crit' && world.time - (world.L.bellCritT || -9) >= 3.2) {
+        } else if (currentBell.trigger === 'crit' && world.h.critT > 3.85 && world.time - (world.L.bellCritT || -9) >= 3) {
           world.L.bellCritT = world.time;
           triggerNow = true;
-        } else if (currentBell.trigger === 'hurt' && world.h.hp < world.hero.life * 0.92 && world.time - (world.L.bellHurtT || -9) >= 3.5) {
+        } else if (currentBell.trigger === 'hurt' && world.h.hurtT > 3.85 && world.time - (world.L.bellHurtT || -9) >= 3.5) {
           world.L.bellHurtT = world.time;
           triggerNow = true;
         }
       }
       if (triggerNow) {
+        /* the next Bell counts from its own first stroke */
+        rt.lastCasts = totalCasts;
+        rt.lastKills = world.killed || 0;
         rt.nextToll = world.time + 1.1;
         const tone = TONES[currentBell.tone];
         const p = world.proc(0.45 + currentBell.rank * 0.14, tone.el, 'bell_peal');
@@ -637,7 +567,7 @@ export const leagueBellfoundry: LeagueModule = {
           b.st = 9;
           world.held = null;
           st.rung++;
-          const payMult = 1 + ((world.s.atlas ? 0 : 0) + (world.s.mode === 'rift' ? 0.35 : 0));
+          const payMult = (world.s.mode === 'rift' ? 1.35 : 1) * (1 + loom('bellpay'));
           const metal = Math.max(2, Math.round((2 + Math.floor(world.lvl / 14)) * payMult));
           save.cur.bellmetal = (save.cur.bellmetal || 0) + metal;
           const locked = TONE_KEYS.filter((k) => !st.tones.includes(k));
@@ -648,7 +578,7 @@ export const leagueBellfoundry: LeagueModule = {
             unlockedName = TONES[pick].name;
           }
           let omenDropped = false;
-          if (world.s.mode === 'rift' && _.chance(0.28)) {
+          if (world.s.mode === 'rift' && _.chance(0.28 * (1 + loom('bellomen')))) {
             save.cur.omen_bellfounder = (save.cur.omen_bellfounder || 0) + 1;
             omenDropped = true;
           }

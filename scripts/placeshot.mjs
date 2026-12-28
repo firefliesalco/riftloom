@@ -1,0 +1,4 @@
+// node scripts/placeshot.mjs : the five league places side by side -> shots/_places.jpg
+import { spawnSync } from 'child_process'; import fs from 'fs'; const S = fs.readFileSync('scripts/fixtures/arcanist_45.json', 'utf8');
+fs.writeFileSync('shots/_pl.json', JSON.stringify([{ name: 'places', w: 1700, h: 900, wait: 3500, n: 1, js: `(()=>{const g=window.__loom;document.querySelector('#create')?.remove();const s=${S};g.start(s);g.G.open('');const w=g.w;w.mons=[];w.events=[];w.allies=[];const L=['last','undertow','marrow','silverprint','tithehour'];L.forEach((k,i)=>{const p={x:w.h.x+(i-2)*3.3+1,y:w.h.y-(i-2)*3.3-1};w[k+'Sites']=[{x:p.x,y:p.y,st:-1,t:0,wave:0,score:3,left:0,pack:1,limit:40,seen:[],groups:[],seed:0}];});w.tick=()=>{w.fx.length=0;};return 'places'})()` }]));
+spawnSync('node', ['scripts/shot.mjs', 'shots/_pl.json'], { stdio: 'inherit', timeout: 60000 }); fs.unlinkSync('shots/_pl.json');

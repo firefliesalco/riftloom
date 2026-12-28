@@ -1,5 +1,5 @@
 import { STAT } from '../core/stats.ts';
-import { law } from './laws.ts';
+import { law, cooldowns } from './laws.ts';
 import type { SR } from '../game/build.ts';
 /** Scaled on the final skill, so the prediction and combat share one calculation. */
 law('u_last0', '#% more Damage while Welt is fitted', 0, {
@@ -59,31 +59,31 @@ law(
   {
     sheet: (_h, v, s, save) => {
       return s.tags.has('attack')
-        ? 1 + (v * Math.min(4, Math.max(0, Math.floor(s.crit / 10)))) / 100
+        ? 1 + (v * Math.min(4, Math.max(0, Math.floor(s.crit * 10 + 1e-6)))) / 100
         : 1;
     },
   },
 );
 law(
   'u_last7',
-  '#% more Damage per second of Cooldown rounded up, up to four for attacks',
+  '#% more Damage per skill with a Cooldown in your slots, up to four, for spells',
   0,
   {
     sheet: (_h, v, s, save) => {
-      return s.tags.has('attack')
-        ? 1 + (v * Math.min(4, Math.max(0, Math.ceil(s.cd)))) / 100
-        : 1;
+      if (!(s.tags.has('spell'))) return 1;
+      const n = cooldowns(save);
+      return 1 + (v * Math.min(4, n)) / 100;
     },
   },
 );
 law(
   'u_last8',
-  '#% more Damage per 50 Critical Damage, up to 200 for attacks',
+  '#% more Damage per 50% Critical Damage above 150%, up to four times for attacks',
   0,
   {
     sheet: (_h, v, s, save) => {
       return s.tags.has('attack')
-        ? 1 + (v * Math.min(4, Math.max(0, Math.floor(s.cm / 50)))) / 100
+        ? 1 + (v * Math.min(4, Math.max(0, Math.floor((s.cm - 1.5) * 2 + 1e-6)))) / 100
         : 1;
     },
   },

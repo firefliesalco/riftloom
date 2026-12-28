@@ -1,8 +1,8 @@
 /** Knacks: what skill trees add to a skill. Each is a trigger and an effect ("Critical Strikes" + "leave a rift"), and any two can be put together.
  *  The stat is x_<trigger>_<effect>. They belong to skill trees alone. */
-import { STAT } from '../core/stats.ts'; import { R, clamp, dist } from '../core/rng.ts'; import type { SR } from '../game/build.ts'; import type { Mon } from './types.ts'; import type { World } from './world.ts';
+import { STAT } from '../core/stats.ts'; import { R, clamp, dist } from '../core/rng.ts'; import { burstAll, byFrag, create, embedded, stick } from './fragments.ts'; import { glowing, isTied, tie } from './ways.ts'; import type { SR } from '../game/build.ts'; import type { Mon } from './types.ts'; import type { World } from './world.ts';
 import { again, arc, blast, crowd, free, freeze, line, pool, prc, ring, some, spikes, star, stun, type CastC, type HitO } from './laws.ts';
-export interface Knack { cd: Record<string, number>; n: number; use: number; fast: number; fastT: number; next: number; hitT: number; hits: Set<number> }
+export interface Knack { cd: Record<string, number>; n: number; use: number; fast: number; fastT: number; next: number; hitT: number; hits: Set<number>; /** when it was last used, and whether that was long ago */ last?: number; rested?: boolean }
 export interface KnackOf { t: string; e: string; v: number; id: string }
 interface Trig { txt: string; /** seconds between two of them */ gap: number; one?: boolean; on: 'hit' | 'kill' | 'cast' | 'hurt'; f?: (w: World, m: Mon, sr: SR, o: HitO, crit: boolean) => boolean; c?: (w: World, sr: SR, c: CastC, k: Knack) => boolean; /** how often, for the sheet: times a second, given hits a second and uses a second */ rate: (x: SR, hps: number, ups: number) => number }
 const P = (a: number, h: number) => clamp(a * h, 0, 1) * .7; const far = (x: SR) => x.def.ai.range > 6 ? .7 : .12;
@@ -30,6 +30,20 @@ export const TRIGS: Record<string, Trig> = {
   ward: { txt: 'Uses while you have Ward', gap: .8, on: 'cast', c: w => w.h.ward > 0, rate: (_x, _h, u) => Math.min(1.2, u) * .4 },
   fresh: { txt: 'Uses in the first 4 seconds of a fight', gap: .5, on: 'cast', c: w => w.time - w.fightT0 < 4, rate: (_x, _h, u) => Math.min(2, u) * .4 },
   other: { txt: 'Uses that follow a different skill', gap: .5, on: 'cast', c: (w, sr) => !!w.L.lastUse && w.L.lastUse !== sr.id, rate: (_x, _h, u) => Math.min(1, u) * .25 },
+  // the cues that came with the Knots of data/bonds.ts
+  stn: { txt: 'Hits on Stunned Enemies', gap: .5, on: 'hit', f: (_w, m) => m.stun > 0, rate: (_x, h) => Math.min(2, h) * .15 },
+  hexd: { txt: 'Hits on Hexed Enemies', gap: .8, on: 'hit', f: (_w, m) => { for (const _ in m.hexes) return true; return false; }, rate: (_x, h) => Math.min(1.2, h) * .5 },
+  chl: { txt: 'Hits on Chilled Enemies', gap: .7, on: 'hit', f: (_w, m) => m.chillT > 0 || m.frz > 0, rate: (x, h) => Math.min(1.4, h) * (x.hit.cold > 0 ? .7 : .15) },
+  sick: { txt: 'Hits on Enemies with two different Ailments', gap: .7, on: 'hit', f: (_w, m) => +(m.ign.t > 0) + +(m.shockT > 0) + +(m.chillT > 0 || m.frz > 0) + +(m.bleeds.length > 0) + +(m.pois.length > 0) > 1, rate: (_x, h) => Math.min(1.4, h) * .3 },
+  run: { txt: 'Hits on Enemies that are moving', gap: .8, on: 'hit', f: (_w, m) => m.moving || Math.hypot(m.kx, m.ky) > .4, rate: (_x, h) => Math.min(1.2, h) * .45 },
+  wall: { txt: 'Hits on Enemies beside a wall', gap: .7, on: 'hit', f: (w, m) => { for (let i = 0; i < 8; i++) if (!w.map.ok(m.x + Math.cos(i * .785) * 1.6, m.y + Math.sin(i * .785) * 1.6)) return true; return false; }, rate: (_x, h) => Math.min(1.4, h) * .25 },
+  dry: { txt: 'Uses below 35% Mana', gap: .8, on: 'cast', c: w => w.h.mana < w.hero.mana * .35, rate: (_x, _h, u) => Math.min(1.2, u) * .3 },
+  rest: { txt: 'The first use after 3 seconds without one', gap: 0, one: true, on: 'cast', c: (_w, _s, _c, k) => !!k.rested, rate: () => .15 },
+  calm: { txt: 'Uses when nothing has Hit you for 3 seconds', gap: .8, on: 'cast', c: w => w.h.hurtT <= 1, rate: (_x, _h, u) => Math.min(1.2, u) * .5 },
+  frg: { txt: 'Hits on Enemies within 2 metres of a Fragment', gap: .7, on: 'hit', f: (w, m) => byFrag(w, m.x, m.y, 2), rate: (x, h) => Math.min(1.4, h) * (x.n?.frag ? .7 : .15) },
+  emb: { txt: 'Hits on Enemies with something Embedded in them', gap: .7, on: 'hit', f: (w, m) => embedded(w, m) > 0, rate: (x, h) => Math.min(1.4, h) * (x.n?.embed || x.def.act === 'pin' ? .8 : .1) },
+  tied: { txt: 'Hits on Tied Enemies', gap: .7, on: 'hit', f: (w, m) => isTied(w, m), rate: (x, h) => Math.min(1.4, h) * (x.n?.w_tie ? .5 : .1) },
+  glw: { txt: 'Uses while the Afterglow of another skill is on you', gap: .8, on: 'cast', c: (w, sr) => glowing(w, sr.id) > 0, rate: (_x, _h, u) => Math.min(1.2, u) * .35 },
   hurt: { txt: 'Being Hit', gap: 1, one: true, on: 'hurt', rate: () => .4 },
 };
 const on0 = (m: Mon) => { const q = (m.law ??= {}); if (q.fl) return false; q.fl = 1; return true; };
@@ -73,12 +87,21 @@ export const EFFS: Record<string, Eff> = {
   quick: { txt: 'take{s} # seconds off every Cooldown', w: 0, up: .03, do: (w, _s, v) => { for (let i = 0; i < w.cds.length; i++) if (w.cds[i] > 0 && !(w.cut[i] > 0)) w.cds[i] -= v; } },
   draw: { txt: 'draw{s} in Enemies within # metres', w: 0, up: .01, solid: true, do: (w, _s, v, x, y) => shove(w, x, y, v, -5) },
   shove: { txt: 'throw{s} back Enemies within # metres', w: 0, solid: true, do: (w, _s, v) => shove(w, w.h.x, w.h.y, v, 9) },
+  trap: { txt: 'bury{s} a charge for 6 seconds, which bursts under the first Enemy near it for #% Damage', w: .012, do: (w, sr, v, x, y) => { const z = w.zone('trapk', x, y, 2.3, 6, null, sr.el, 0, {}); w.zones.push(z); const look = () => { if (z.t >= z.dur) return; if (w.nearest(x, y, 1.1, null, false)) { z.t = z.dur; blast(w, sr, v, sr.el, x, y, 2.3, 'boom', { big: 1 }); } else w.after(.15, look); }; w.after(.4, look); } },
+  boomer: { txt: 'throw{s} a blade that flies out and back, for #% Damage each way', w: .018, do: (w, sr, v, x, y) => { const p = prc(w, v, sr.el, sr); if (!p) return; const h = w.h; w.shoot(p, h.x, h.y, Math.atan2(y - h.y, x - h.x), { speed: 15, life: .55, r: .45, kind: 'blade', pierce: 99, ret: 1 }); } },
+  infect: { txt: "pass{es} the Enemy's Ailments on to # others within 5 metres", w: 0, up: .025, solid: true, do: (w, _s, v, x, y, m) => { const t = near0(w, x, y, m); if (!t) return; let c = 0; for (const o of w.near(t.x, t.y, 5)) { if (o === t || o.dead) continue; if (c >= v) break; let any = false; if (t.ign.t > 0 && o.ign.dps * o.ign.t < t.ign.dps * t.ign.t) { o.ign = { ...t.ign }; any = true; } for (const k of ['bleeds', 'pois'] as const) if (t[k].length > o[k].length) { o[k] = t[k].map(q => ({ ...q })); any = true; } if (t.shockT > 0 && !(o.shockT > 0)) { o.shock = t.shock; o.shockT = t.shockT; any = true; } if (t.chillT > 0 && !(o.chillT > 0)) { o.chill = t.chill; o.chillT = t.chillT; any = true; } if (any) { c++; w.emit({ t: 'bolt', x0: t.x, y0: t.y, x1: o.x, y1: o.y, el: 'void', w: .4 }); } } } },
+  linger: { txt: 'make{s} the Ailments on the Enemy last # seconds longer', w: 0, up: .03, do: (w, _s, v, x, y, m) => { const t = near0(w, x, y, m); if (!t) return; if (t.ign.t > 0) t.ign.t = Math.min(12, t.ign.t + v); if (t.shockT > 0) t.shockT = Math.min(12, t.shockT + v); if (t.chillT > 0) t.chillT = Math.min(12, t.chillT + v); for (const L of [t.bleeds, t.pois]) for (const q of L) q.t = Math.min(12, q.t + v); } },
+  hexon: { txt: 'make{s} the Hexes on Enemies within 4 metres last # seconds longer', w: 0, up: .02, do: (w, _s, v, x, y) => { for (const t of w.near(x, y, 4)) for (const k in t.hexes) t.hexes[k].t = Math.min(20, t.hexes[k].t + v); } },
+  leave: { txt: 'create{s} # Fragments', w: .03, solid: true, do: (w, sr, v, x, y) => create(w, sr, x, y, v, 1.4) },
+  pop: { txt: 'burst{s} all Fragments within 5 metres, each for #% Damage', w: .011, do: (w, sr, v, x, y) => { const p = prc(w, v, sr.el, sr); if (p) burstAll(w, p, x, y, 5, 1); } },
+  stick: { txt: 'Embed{s} a shard in the Enemy, which goes off a second later for #% Damage', w: .011, do: (w, sr, v, x, y, m) => { const t = near0(w, x, y, m), p = prc(w, v, sr.el, sr); if (t && p) stick(w, p, t); } },
+  tie: { txt: 'Tie{s} up to 4 Enemies within 5 metres together for 4 seconds, and they share #% of the Damage from Hits', w: 0, up: .003, do: (w, _s, v, x, y, m) => { const t = near0(w, x, y, m); if (t) tie(w, t, v); } },
   cull: { txt: 'slay{s} ordinary Enemies left below #% Life', w: 0, up: .005, do: (w, sr, v, _x, _y, m) => { if (m && !m.dead && m.rar < 2 && m.hp < m.max * v / 100) { w.emit({ t: 'cull', x: m.x, y: m.y }); w.kill(m, sr); } } },
 };
 function shove(w: World, x: number, y: number, r: number, f: number) { w.emit({ t: f < 0 ? 'vortex' : 'nova', x, y, r, el: f < 0 ? 'void' : 'phys' }); for (const m of w.near(x, y, r)) if (m.rar < 3) { const d = dist(m.x, m.y, x, y); if (d < .4) continue; const q = f < 0 ? Math.min(-f, d * 1.4) * -1 * 1.6 : f; m.kx += (m.x - x) / d * q; m.ky += (m.y - y) / d * q; } }
 /** one second's worth of a skill, whatever its pace */
 const base = (sr: SR) => sr.dot ? sr.dot * .8 : sr.total * (sr.minion ? 1.6 : clamp(.7 / Math.max(.1, sr.time), 1, 3.5));
-for (const t in TRIGS) for (const e in EFFS) STAT[`x_${t}_${e}`] = { n: '', txt: `${TRIGS[t].txt} ${EFFS[e].txt.replace('{s}', TRIGS[t].one ? 's' : '')}` };
+for (const t in TRIGS) for (const e in EFFS) STAT[`x_${t}_${e}`] = { n: '', txt: `${TRIGS[t].txt} ${EFFS[e].txt.replace('{s}', TRIGS[t].one ? 's' : '').replace('{es}', TRIGS[t].one ? 'es' : '')}` };
 export const knacksOf = (n: Record<string, number>): KnackOf[] | undefined => { const o: KnackOf[] = []; for (const id in n) if (id[0] === 'x' && id[1] === '_') { const [, t, e] = id.split('_'); o.push({ t, e, v: EFFS[e].solid && e !== 'frz' && e !== 'stun' ? Math.round(n[id]) : n[id], id }); } return o.length ? o : undefined; };
 const knack = (w: World, id: string): Knack => w.K[id] ??= { cd: {}, n: 0, use: 0, fast: 0, fastT: 0, next: 0, hitT: 0, hits: new Set() };
 /** a share of a skill, as something that hits on its own and sets off nothing more */
@@ -86,13 +109,13 @@ export function scrap(w: World, sr: SR, v: number, el = sr.el): SR | null {
   const key = 'x' + sr.id + sr.slot + '_' + v + el; const c = w.procs.get(key); if (c) return c; const b = base(sr); if (!(b > 0)) return null; const hit = { phys: 0, light: 0, cold: 0, fire: 0, void: 0 }; hit[el] = b * v / 100;
   const r: SR = { ...sr, el, hit, total: hit[el], dot: 0, k: undefined, splice: undefined, minion: undefined, tags: new Set([...sr.tags, 'proc']), n: { shatter: sr.n.shatter || 0, spread: sr.n.spread || 0, pen: sr.n.pen || 0, cull: sr.n.cull || 0 }, leech: sr.leech * .5, slot: -1 }; w.procs.set(key, r); return r;
 }
-function fire(w: World, sr: SR, q: KnackOf, x: number, y: number, m: Mon | null) { const k = knack(w, sr.id), g = TRIGS[q.t].gap; if (g && (k.cd[q.id] ?? -9) > w.time - g) return; k.cd[q.id] = w.time; EFFS[q.e].do(w, sr, q.v, x, y, m, k); }
+function fire(w: World, sr: SR, q: KnackOf, x: number, y: number, m: Mon | null) { const k = knack(w, sr.id), g = Math.max(TRIGS[q.t].gap, q.e === 'again' ? .5 : 0) /* a use may not call itself without end */; if (g && (k.cd[q.id] ?? -9) > w.time - g) return; k.cd[q.id] = w.time; EFFS[q.e].do(w, sr, q.v, x, y, m, k); }
 export function knackHit(w: World, sr: SR, m: Mon, crit: boolean, o: HitO) { const did: Record<string, boolean> = {}; for (const q of sr.k!) { const t = TRIGS[q.t]; if (t.on !== 'hit') continue; if (did[q.t] ??= t.f!(w, m, sr, o, crit)) fire(w, sr, q, m.x, m.y, m); } }
 /** the burst of an Enemy that a Lens has glazed */
 export function unglaze(w: World, m: Mon) { const g = m.law?.gz as { p: SR } | undefined; if (!g) return; m.law!.gz = undefined; const x = m.x, y = m.y; w.after(.05, () => { w.emit({ t: 'shatter', x, y, r: 2.2 }); for (const k of [...w.near(x, y, 2.2)]) w.hit(g.p, k, 1, { proc: 1, mx: x, my: y }); }); }
 export function knackKill(w: World, sr: SR | null, m: Mon) { if (m.law?.gz) unglaze(w, m); if (sr?.k) for (const q of sr.k) if (q.t === 'kill') fire(w, sr, q, m.x, m.y, null); }
 export function knackHurt(w: World, m: Mon | null) { for (const x of w.hero.skills) if (x?.k) for (const q of x.k) if (q.t === 'hurt') fire(w, x, q, m ? m.x : w.h.x, m ? m.y : w.h.y, m); }
-export function knackCast(w: World, x: SR, _i: number, c: CastC) { const k = knack(w, x.id); k.use++; if (k.next) { c.mul *= 1 + k.next / 100; k.next = 0; w.emit({ t: 'vow', x: w.h.x, y: w.h.y, el: x.el }); } for (const q of x.k!) { const t = TRIGS[q.t]; if (t.on === 'cast' && t.c!(w, x, c, k)) fire(w, x, q, c.tx, c.ty, c.t); } }
+export function knackCast(w: World, x: SR, _i: number, c: CastC) { const k = knack(w, x.id); k.use++; k.rested = w.time - (k.last ?? -9) > 3; k.last = w.time; if (k.next) { c.mul *= 1 + k.next / 100; k.next = 0; w.emit({ t: 'vow', x: w.h.x, y: w.h.y, el: x.el }); } for (const q of x.k!) { const t = TRIGS[q.t]; if (t.on === 'cast' && t.c!(w, x, c, k)) fire(w, x, q, c.tx, c.ty, c.t); } }
 export const knackPace = (w: World, x: SR) => { const k = w.K[x.id]; return k && k.fastT > w.time ? 1 / (1 + k.fast / 100) : 1; };
 export const knackPre = (w: World, sr: SR, m: Mon, _o: HitO) => m.mk && m.mk.t > w.time && m.mk.id === sr.id ? 1 + m.mk.v / 100 : 1;
 /** what they add to a skill's sheet DPS, as a share of it */

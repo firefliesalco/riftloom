@@ -16,7 +16,7 @@ const BEARINGS: Record<
     name: 'North Bearing',
     el: 'cold',
     col: '#8ee6ff',
-    mod: (r) => `inc damage ${7 + r * 4} cold; inc ward ${8 + r * 5}; flat chilleff ${10 + r * 5}`,
+    mod: (r) => `inc damage ${7 + r * 4} cold; inc ward ${8 + r * 5}; inc chilleff ${10 + r * 5}`,
     desc: (r) => `+${7 + r * 4}% Cold Damage, +${8 + r * 5}% Ward, +${10 + r * 5}% Chill effect`,
   },
   east: {
@@ -177,18 +177,18 @@ export const leagueSaltMeridian: LeagueModule = {
 
     B(
       'u_saltboots',
-      'Killing a Chilled or Frozen Enemy grants #% increased Movement Speed and Skill Speed for 3 seconds',
+      'Killing a Chilled or Frozen Enemy quickens you for 3 seconds: skills are used #% faster, and you walk faster by as much',
       0.0018,
       {
         kill(t: any, _e: number, n: any) {
-          if (n?.chill > 0 || n?.freeze > 0) {
+          if (n?.chillT > 0 || n?.frz > 0) {
             const st = me(t, 'u_saltboots', () => ({ till: -9 }));
+            if (st.till <= t.time) t.dirty = true;
             st.till = t.time + 3;
           }
         },
-        pre(t: any, e: number) {
-          const st = t.L.u_saltboots;
-          return st && st.till > t.time ? 1 + e / 200 : 1;
+        pace(t: any, e: number) {
+          return (t.L.u_saltboots?.till ?? -9) > t.time ? 1 / (1 + e / 100) : 1;
         },
       }
     );
@@ -199,7 +199,7 @@ export const leagueSaltMeridian: LeagueModule = {
       0.002,
       {
         pre(t: any, e: number, n: any, i: any) {
-          if (!n || !i?.tags?.includes('projectile')) return 1;
+          if (!n || !i?.tags?.has('projectile')) return 1;
           const d = Math.hypot(n.x - t.h.x, n.y - t.h.y);
           return d >= 6 ? 1 + e / 100 : 1;
         },
@@ -230,7 +230,7 @@ export const leagueSaltMeridian: LeagueModule = {
       0.003,
       {
         pre(t: any, e: number, _n: any, i: any) {
-          if (!i?.tags?.includes('spell')) return 1;
+          if (!i?.tags?.has('spell')) return 1;
           const plotted = t.s?.x?.salt?.plotted?.length || 0;
           return plotted ? 1 + (e * plotted) / 100 : 1;
         },
@@ -264,7 +264,7 @@ export const leagueSaltMeridian: LeagueModule = {
       'wand_int',
       42,
       50,
-      'flat u_leadline 22~32; inc damage 55~85 spell; flat projspeed 20~35',
+      'flat u_leadline 22~32; inc damage 55~85 spell; inc projspeed 20~35',
       'Sixteen fathoms, and the knot still wet.'
     );
     Z(
@@ -304,7 +304,7 @@ export const leagueSaltMeridian: LeagueModule = {
       dmg: 28,
       crit: 7,
       p: { steps: 7, r: 1.35, gap: 1.35, delay: 0.065 },
-      base: 'flat freeze 18; flat chilleff 25',
+      base: 'flat freeze 18; inc chilleff 25',
       ai: {
         range: 7.5,
         keep: 4.5,
@@ -337,79 +337,6 @@ export const leagueSaltMeridian: LeagueModule = {
       },
     });
 
-    Ph.tideline = [
-      'brine|Salt Brine|3|-|inc damage 12; inc aoe 7',
-      'surge|King Tide|1|brine|flat echo 1; more damage -16; inc aoe 14',
-      'frost|Hoar Shelf|2|brine|flat freeze 16; flat shatter 15',
-      'abyss|Deep Water|1|frost|flat conv_cold_void 60; flat poison 28; inc damage 14',
-      'undertow|Undertow|2|surge|flat pull 2.5; flat expose 6',
-      'calm|Slack Water|1|undertow|more damage 26 ?moving; inc speed 12',
-      'path00|Breaker Study|2|-|inc speed 4',
-      'path01|Breaker Practice|2|path00|inc cost -5',
-      'path02|Breaker Reach|2|path00|inc damage 9',
-      'path03|Breaker Focus|2|path01|inc crit 12',
-      'path04|Breaker Weight|2|path01|flat critmulti 6',
-      'path05|Breaker Edge|2|path02|inc damage 12; inc cost 4',
-      'path06|Breaker Mastery|1|path02|more damage 14; inc speed -7',
-      'path10|Saltwater Study|2|-|inc crit 14',
-      'path11|Saltwater Practice|2|path10|flat critmulti 5',
-      'path12|Saltwater Reach|2|path10|inc speed 3',
-      'path13|Saltwater Focus|2|path11|inc cost -3',
-      'path14|Saltwater Weight|2|path11|inc damage 8',
-      'path15|Saltwater Edge|2|path12|inc crit 20; inc speed -3',
-      'path16|Saltwater Mastery|1|path12|flat critmulti 22; inc cost 10',
-      'path20|Rime Study|2|-|inc aoe 6',
-      'path21|Rime Practice|2|path20|inc damage 8',
-      'path22|Rime Reach|2|path20|flat freeze 12',
-      'path23|Rime Focus|2|path21|inc speed 3',
-      'path24|Rime Weight|2|path21|inc cost -4',
-      'path25|Rime Edge|2|path22|inc damage 12; inc speed -4',
-      'path26|Rime Mastery|1|path22|inc aoe 26; more damage -6',
-      'path30|Foam Study|2|-|inc cost -4',
-      'path31|Foam Practice|2|path30|inc damage 7',
-      'path32|Foam Reach|2|path30|inc speed 4',
-      'path33|Foam Focus|2|path31|flat freeze 12',
-      'path34|Foam Weight|2|path31|inc crit 10',
-      'path35|Foam Edge|2|path32|flat critmulti 7',
-      'path36|Foam Mastery|1|path32|inc speed 16; inc cost 18',
-    ].join('\n');
-
-    Ph.meridianarc = [
-      'brass|True Bearing|3|-|inc damage 11; flat projspeed 12',
-      'twin|Twin Needles|1|brass|flat proj 2; more damage -10; flat pierce 1',
-      'sight|Long Sight|2|brass|flat farshot 18; inc crit 16',
-      'star|Star Fix|1|sight|flat conv_void_cold 55; flat homing 1; inc damage 12',
-      'forked|Crossed Lines|1|twin|flat fork 1; flat ret 1; more damage -8',
-      'fix|Triangulate|1|star,forked|flat critmulti 24; flat cull 6',
-      'path00|Needle Study|2|-|inc speed 4',
-      'path01|Needle Practice|2|path00|inc cost -5',
-      'path02|Needle Reach|2|path00|inc damage 9',
-      'path03|Needle Focus|2|path01|inc crit 12',
-      'path04|Needle Weight|2|path01|flat critmulti 6',
-      'path05|Needle Edge|2|path02|inc damage 12; inc cost 4',
-      'path06|Needle Mastery|1|path02|more damage 14; inc speed -7',
-      'path10|Compass Study|2|-|inc crit 14',
-      'path11|Compass Practice|2|path10|flat critmulti 5',
-      'path12|Compass Reach|2|path10|inc speed 3',
-      'path13|Compass Focus|2|path11|inc cost -3',
-      'path14|Compass Weight|2|path11|inc damage 8',
-      'path15|Compass Edge|2|path12|inc crit 20; inc speed -3',
-      'path16|Compass Mastery|1|path12|flat critmulti 22; inc cost 10',
-      'path20|Horizon Study|2|-|flat projspeed 6',
-      'path21|Horizon Practice|2|path20|inc damage 8',
-      'path22|Horizon Reach|2|path20|flat projspeed 15',
-      'path23|Horizon Focus|2|path21|inc speed 3',
-      'path24|Horizon Weight|2|path21|inc cost -4',
-      'path25|Horizon Edge|2|path22|inc damage 12; inc speed -4',
-      'path26|Horizon Mastery|1|path22|flat projspeed 26; more damage -6',
-      'path30|Sextant Study|2|-|inc cost -4',
-      'path31|Sextant Practice|2|path30|inc damage 7',
-      'path32|Sextant Reach|2|path30|inc speed 4',
-      'path33|Sextant Focus|2|path31|flat projspeed 15',
-      'path34|Sextant Weight|2|path31|inc crit 10',
-      'path35|Sextant Edge|2|path32|flat critmulti 7',
-      'path36|Sextant Mastery|1|path32|inc speed 16; inc cost 18',
-    ].join('\n');
   },
 
   registerBosses: ({ Ft, Vn, Ke }) => {
@@ -509,7 +436,11 @@ export const leagueSaltMeridian: LeagueModule = {
     return parts.join('; ');
   },
 
-  getWorldDynamicMods: () => '',
+  /** the walking half of Salt-Crust Greaves. The other half is in how long a use takes */
+  getWorldDynamicMods: (world) =>
+    (world.L?.u_saltboots?.till ?? -9) > world.time && world.hero?.n?.u_saltboots
+      ? `inc movespeed ${Math.round(world.hero.n.u_saltboots)}`
+      : '',
 
   onZoneSpawn: (world, { isRift, roll, loom, pickPack, ln, _ }) => {
     if (world.s.rift?.pin === 'country' && isRift) return;
@@ -535,7 +466,7 @@ export const leagueSaltMeridian: LeagueModule = {
     }
   },
 
-  onWorldStep: (world, dt, { dist, _ }) => {
+  onWorldStep: (world, dt, { dist, _, loom }) => {
     if (world.guest) return;
     const save = world.s;
     const st = getSaltState(save);
@@ -577,7 +508,7 @@ export const leagueSaltMeridian: LeagueModule = {
           s.st = 9;
           world.held = null;
           st.charted++;
-          const saltGain = Math.max(2, Math.round((2 + Math.floor(world.lvl / 14)) * (world.s.mode === 'rift' ? 1.35 : 1)));
+          const saltGain = Math.max(2, Math.round((2 + Math.floor(world.lvl / 14)) * (world.s.mode === 'rift' ? 1.35 : 1) * (1 + loom('saltpay'))));
           save.cur.seasalt = (save.cur.seasalt || 0) + saltGain;
           const locked = BEARING_KEYS.filter((k) => !st.bearings[k]);
           let learned = '';
@@ -587,7 +518,7 @@ export const leagueSaltMeridian: LeagueModule = {
             learned = BEARINGS[pick].name;
           }
           let omenDropped = false;
-          if (world.s.mode === 'rift' && _.chance(0.28)) {
+          if (world.s.mode === 'rift' && _.chance(0.28 * (1 + loom('saltomen')))) {
             save.cur.omen_saltwarden = (save.cur.omen_saltwarden || 0) + 1;
             omenDropped = true;
           }

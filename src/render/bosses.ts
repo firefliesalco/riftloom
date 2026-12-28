@@ -135,46 +135,76 @@ export const DRESS: Record<string, () => Dress> = {
     body: [ico(.72, [0, .2, 0], P, undefined, 3), tor(.92, .022, [0, .2, 0], GL, [1.35, .2, 0], 40), tor(1.12, .014, [0, .2, 0], GL, [1.75, -.3, 0], 40), ...round(9, (a, i) => box(.09, .2 + (i % 3) * .08, .05, [Math.cos(a) * 1.02, .2 + Math.sin(a * 2) * .2, Math.sin(a) * 1.02], S, [a, a * 1.7, .4])), ...round(5, a => box(.05, .3, .05, [Math.cos(a + .5) * .85, .7 + Math.sin(a * 3) * .16, Math.sin(a + .5) * .85], GL, [a, 0, .7]))],
     head: [...both(s => ico(.06, [s * .12, .02, .3], GL, [1.6, .5, 1], 0))] } }),
   // the dealer: a high collar, a wide hat, a fan of cards in each hand
-  lastmaster:()=>({base:'human',add:{
-   body:[cyl(.38,.59,.85,[0,-.32,0],P,undefined,6),box(.22,.63,.12,[0,.12,.23],S)],
-   head:[...Array.from({length:4},(_,j)=>{const a=j*6.283/4;return cone(.11,0.4,[.32*Math.cos(a),.4,.32*Math.sin(a)],GL,[.35*Math.sin(a),0,-.35*Math.cos(a)])})],
-   armR:[cyl(.075,.09,1.76,[0,-.55,0],S),ico(.27,[0,.33,0],GL,undefined,0)]}}),
-  lastfinal:()=>({base:'human',add:{
-   body:[cyl(.38,.59,.85,[0,-.32,0],P,undefined,6),box(.22,.63,.12,[0,.12,.23],S)],
-   head:[...Array.from({length:5},(_,j)=>{const a=j*6.283/5;return cone(.11,0.8200000000000001,[.32*Math.cos(a),.4,.32*Math.sin(a)],GL,[.35*Math.sin(a),0,-.35*Math.cos(a)])})],
-   armR:[cyl(.075,.09,1.76,[0,-.55,0],S),ico(.27,[0,.33,0],GL,undefined,0)]}}),
-  undertowmaster:()=>({base:'human',add:{
-   body:[cyl(.38,.59,.85,[0,-.32,0],P,undefined,7),box(.22,.63,.12,[0,.12,.23],S)],
-   head:[...Array.from({length:5},(_,j)=>{const a=j*6.283/5;return cone(.11,0.4,[.32*Math.cos(a),.4,.32*Math.sin(a)],GL,[.35*Math.sin(a),0,-.35*Math.cos(a)])})],
-   armR:[cyl(.075,.09,1.76,[0,-.55,0],S),ico(.27,[0,.33,0],GL,undefined,0)]}}),
-  undertowfinal:()=>({base:'human',add:{
-   body:[cyl(.38,.59,.85,[0,-.32,0],P,undefined,7),box(.22,.63,.12,[0,.12,.23],S)],
-   head:[...Array.from({length:6},(_,j)=>{const a=j*6.283/6;return cone(.11,0.8200000000000001,[.32*Math.cos(a),.4,.32*Math.sin(a)],GL,[.35*Math.sin(a),0,-.35*Math.cos(a)])})],
-   armR:[cyl(.075,.09,1.76,[0,-.55,0],S),ico(.27,[0,.33,0],GL,undefined,0)]}}),
-  marrowmaster:()=>({base:'human',add:{
-   body:[cyl(.38,.59,.85,[0,-.32,0],P,undefined,8),box(.22,.63,.12,[0,.12,.23],S)],
-   head:[...Array.from({length:6},(_,j)=>{const a=j*6.283/6;return cone(.11,0.4,[.32*Math.cos(a),.4,.32*Math.sin(a)],GL,[.35*Math.sin(a),0,-.35*Math.cos(a)])})],
-   armR:[cyl(.075,.09,1.76,[0,-.55,0],S),ico(.27,[0,.33,0],GL,undefined,0)]}}),
-  marrowfinal:()=>({base:'human',add:{
-   body:[cyl(.38,.59,.85,[0,-.32,0],P,undefined,8),box(.22,.63,.12,[0,.12,.23],S)],
-   head:[...Array.from({length:7},(_,j)=>{const a=j*6.283/7;return cone(.11,0.8200000000000001,[.32*Math.cos(a),.4,.32*Math.sin(a)],GL,[.35*Math.sin(a),0,-.35*Math.cos(a)])})],
-   armR:[cyl(.075,.09,1.76,[0,-.55,0],S),ico(.27,[0,.33,0],GL,undefined,0)]}}),
-  silverprintmaster:()=>({base:'human',add:{
-   body:[cyl(.38,.59,.85,[0,-.32,0],P,undefined,9),box(.22,.63,.12,[0,.12,.23],S)],
-   head:[...Array.from({length:7},(_,j)=>{const a=j*6.283/7;return cone(.11,0.4,[.32*Math.cos(a),.4,.32*Math.sin(a)],GL,[.35*Math.sin(a),0,-.35*Math.cos(a)])})],
-   armR:[cyl(.075,.09,1.76,[0,-.55,0],S),ico(.27,[0,.33,0],GL,undefined,0)]}}),
-  silverprintfinal:()=>({base:'human',add:{
-   body:[cyl(.38,.59,.85,[0,-.32,0],P,undefined,9),box(.22,.63,.12,[0,.12,.23],S)],
-   head:[...Array.from({length:8},(_,j)=>{const a=j*6.283/8;return cone(.11,0.8200000000000001,[.32*Math.cos(a),.4,.32*Math.sin(a)],GL,[.35*Math.sin(a),0,-.35*Math.cos(a)])})],
-   armR:[cyl(.075,.09,1.76,[0,-.55,0],S),ico(.27,[0,.33,0],GL,undefined,0)]}}),
-  tithehourmaster:()=>({base:'human',add:{
-   body:[cyl(.38,.59,.85,[0,-.32,0],P,undefined,10),box(.22,.63,.12,[0,.12,.23],S)],
-   head:[...Array.from({length:8},(_,j)=>{const a=j*6.283/8;return cone(.11,0.4,[.32*Math.cos(a),.4,.32*Math.sin(a)],GL,[.35*Math.sin(a),0,-.35*Math.cos(a)])})],
-   armR:[cyl(.075,.09,1.76,[0,-.55,0],S),ico(.27,[0,.33,0],GL,undefined,0)]}}),
-  tithehourfinal:()=>({base:'human',add:{
-   body:[cyl(.38,.59,.85,[0,-.32,0],P,undefined,10),box(.22,.63,.12,[0,.12,.23],S)],
-   head:[...Array.from({length:9},(_,j)=>{const a=j*6.283/9;return cone(.11,0.8200000000000001,[.32*Math.cos(a),.4,.32*Math.sin(a)],GL,[.35*Math.sin(a),0,-.35*Math.cos(a)])})],
-   armR:[cyl(.075,.09,1.76,[0,-.55,0],S),ico(.27,[0,.33,0],GL,undefined,0)]}}),
+  // the foreman: apron, a tape round his neck, pins in his sleeve, and shears as tall as he is
+  lastmaster: () => ({ base: 'human', add: {
+    body: [box(.44, .56, .3, [0, .02, 0], P), box(.4, .92, .05, [0, -.32, .19], S, [-.06, 0, 0]), box(.18, .16, .03, [.08, -.2, .23], P), ...both(s => box(.04, .5, .02, [s * .13, .12, .2], GL, [0, 0, s * .08])), tor(.2, .03, [0, .34, .02], GL, [1.4, 0, 0], 14), ...[0, 1, 2, 3, 4].map(i => box(.06, .012, .03, [.13, .22 - i * .09, .22], P)), ico(.09, [-.27, .3, .06], S, [1, .7, 1], 1), ...round(5, (a, i) => cyl(.006, .006, .13, [-.27 + Math.cos(a) * .05, .4, .06 + Math.sin(a) * .05], GL, undefined, 3))],
+    head: [cyl(.17, .2, .12, [0, .2, -.02], P, [-.1, 0, 0], 12), box(.3, .02, .16, [0, .16, .16], S, [.2, 0, 0]), ...both(s => tor(.055, .012, [s * .075, .04, .19], GL, undefined, 10)), cone(.05, .22, [0, -.12, .16], S, [2.8, 0, 0], 5)],
+    armL: [box(.16, .1, .34, [0, -.78, .16], S), ico(.11, [0, -.74, .3], S, [.9, 1, 1.2], 1), box(.05, .2, .06, [0, -.88, .02], S)],
+    armR: [box(.07, 1.05, .035, [-.05, -1.12, .1], S, [0, 0, .11]), box(.07, 1.05, .035, [.05, -1.12, .1], S, [0, 0, -.11]), box(.018, .95, .04, [0, -1.12, .12], GL), ico(.05, [0, -.8, .12], GL, undefined, 1), ...both(s => tor(.11, .028, [s * .1, -.5, .1], P, undefined, 12))] } }),
+  // the king: ermine to the ground, a crown that slipped, and the one pair of shoes he never got, going round him
+  lastfinal: () => ({ base: 'human', add: {
+    body: [cone(.62, 1.05, [0, -.36, -.06], P, undefined, 14), ...round(14, (a, i) => ico(.09, [Math.cos(a) * .58, -.82, -.06 + Math.sin(a) * .58], S, [1, .8, 1], 0)), ...round(9, a => ico(.11, [Math.cos(a) * .27, .36, Math.sin(a) * .22], S, [1, .75, 1], 1)), ...both(s => box(.07, .9, .04, [s * .09, -.2, .3], S, [-.3, 0, s * -.05])), box(.13, .16, .04, [0, .2, .24], GL), ...round(6, (a, i) => ico(.022, [Math.cos(a + .5) * .52, -.6 + (i % 2) * .22, Math.sin(a + .5) * .46], S, undefined, 0))],
+    head: [tor(.19, .035, [.03, .2, 0], S, [1.4, .16, 0], 16), ...round(7, (a, i) => cone(.04, i % 2 ? .12 : .2, [.03 + Math.cos(a) * .19, .28 + Math.cos(a) * .03, Math.sin(a) * .19], S, undefined, 4)), ...round(4, a => ico(.025, [.03 + Math.cos(a) * .2, .21, Math.sin(a) * .2], GL, undefined, 0)), cone(.11, .34, [0, -.16, .13], S, [2.95, 0, 0], 8), ...both(s => ico(.026, [s * .07, .05, .19], GL, undefined, 0))],
+    armR: [cyl(.024, .024, 1.7, [0, -.62, .08], S, undefined, 6), box(.1, .1, .26, [0, .3, .14], P), ico(.085, [0, .3, .28], P, [.8, .8, 1.3], 1), box(.05, .15, .05, [0, .2, .04], P), tor(.06, .013, [0, .36, .06], GL, [1.57, 0, 0], 10)] },
+    own: [part('orbit', 0, .35, 0, ...both(s => [box(.12, .09, .3, [s * .98, 0, 0], S), ico(.085, [s * .98, .01, .17], S, [.8, .7, 1.4], 1), box(.05, .1, .05, [s * .98, -.05, -.11], S), tor(.05, .014, [s * .98, .07, -.07], GL, [1.57, 0, 0], 9), ico(.03, [s * .98, .07, .1], GL, undefined, 0)]))] }),
+  // the ferryman: oilskins, a brimmed hat, a lantern, and an oar with weed on it
+  undertowmaster: () => ({ base: 'human', add: {
+    body: [cone(.48, .98, [0, -.32, 0], P, undefined, 9), box(.44, .42, .3, [0, .14, 0], P), tor(.27, .055, [0, .3, 0], S, [1.4, 0, 0], 12), ...[0, 1, 2, 3].map(i => ico(.026, [.05, .18 - i * .14, .21 + i * .035], GL, undefined, 0)), tor(.17, .03, [-.28, -.22, .22], S, [0, .4, .2], 12), tor(.17, .03, [-.28, -.27, .25], S, [.2, .4, .2], 12)],
+    head: [cone(.2, .24, [0, .28, -.03], P, [-.12, 0, 0], 10), cyl(.33, .36, .03, [0, .17, -.05], P, [-.14, 0, 0], 16), ...fan(6, .75, a => { const g = cone(.03, .32, [0, -.16, 0], S, [3.14, 0, 0], 4); g.rotateZ(a * .5); g.translate(a * .13, -.06, .15); return g; }), ...both(s => ico(.026, [s * .07, .05, .18], GL, undefined, 0))],
+    armL: [tor(.05, .012, [0, -.7, .1], S, undefined, 8), cyl(.09, .11, .22, [0, -.88, .1], S, undefined, 6), ico(.085, [0, -.88, .1], GL, undefined, 1), cone(.12, .1, [0, -.74, .1], S, undefined, 6)],
+    armR: [cyl(.028, .028, 2.1, [0, -.55, .1], S, undefined, 6), box(.2, .62, .035, [0, .68, .1], S), box(.02, .54, .045, [0, .68, .1], P), ...[0, 1, 2].map(i => box(.03, .3 + i * .08, .015, [-.08 + i * .08, .3 - i * .05, .13], GL, [.1, 0, i * .12 - .1]))] } }),
+  // the sea below: a bell of black water with something lit inside it, and arms that go down a long way
+  undertowfinal: () => ({ base: 'float', add: {
+    body: [ico(.78, [0, .26, 0], P, [1, .72, 1], 3), ...round(8, a => { const g = tor(.8, .02, [0, 0, 0], S, undefined, 12, 1.45); g.scale(1, .72, 1); g.rotateY(a); g.translate(0, .26, 0); return g; }), tor(.74, .06, [0, .12, 0], S, [1.57, 0, 0], 26), tor(.62, .018, [0, .62, 0], GL, [1.57, 0, 0], 26), tor(.36, .014, [0, .86, 0], GL, [1.57, 0, 0], 20), ...round(16, (a, i) => { const L = .8 + (i % 4) * .22, x = Math.cos(a) * (.4 + (i % 2) * .22), z = Math.sin(a) * (.4 + (i % 2) * .22); return [rod([x, .1, z], [x * 1.25, .1 - L * .5, z * 1.25], .05, .032, S), rod([x * 1.25, .1 - L * .5, z * 1.25], [x * .95, .1 - L, z * .95], .032, .006, i % 3 ? S : GL)]; }), ...round(12, (a, i) => ico(.03 + (i % 3) * .012, [Math.cos(a) * .77, .3 + (i % 3) * .1, Math.sin(a) * .77], GL, undefined, 0))],
+    head: [ico(.19, [0, .06, .52], S, [1.3, 1, .5], 2), ico(.12, [0, .06, .6], GL, [1.2, .9, .4], 2), box(.03, .18, .04, [0, .06, .66], P), ...both(s => [ico(.05, [s * .32, .16, .52], GL, undefined, 0), ico(.034, [s * .44, .02, .46], GL, undefined, 0)])] } }),
+  // the doctor: a beaked mask, a coat of pockets, a bone saw, and a spare arm on his back
+  marrowmaster: () => ({ base: 'human', add: {
+    body: [box(.44, .6, .3, [0, 0, 0], P), cone(.46, .8, [0, -.44, 0], P, undefined, 8), ...both(s => [0, 1, 2].map(i => cyl(.018, .018, .3 - i * .05, [s * .11, .2 - i * .11, .18 + i * .008], S, [0, 0, s * 1.15], 5))), cyl(.026, .026, .46, [0, .08, .19], S, undefined, 5), ...[0, 1, 2].map(i => cyl(.03, .024, .16, [-.18 + i * .12, -.34, .3], i === 1 ? GL : S, [.12, 0, 0], 6)), box(.42, .05, .06, [0, -.27, .23], S), rod([.2, .3, -.18], [.62, .74, -.22], .045, .035, S), rod([.62, .74, -.22], [.74, .3, .16], .035, .025, S), ...[-1, 0, 1].map(i => rod([.74, .3, .16], [.74 + i * .07, .14, .27], .014, .006, S, 4))],
+    head: [cyl(.26, .27, .025, [0, .2, 0], P, [-.05, 0, 0], 14), cyl(.17, .19, .24, [0, .32, -.01], P, [-.05, 0, 0], 12), rod([0, .01, .13], [0, -.14, .52], .095, .012, S, 7), ...both(s => [tor(.055, .015, [s * .075, .06, .17], P, undefined, 10), ico(.042, [s * .075, .06, .17], GL, [1, 1, .4], 1)])],
+    armL: [cyl(.045, .035, .42, [0, -.86, .12], S, [1.3, 0, 0], 6), ...both(s => ico(.055, [s * .035, -.91, .33], S, undefined, 0)), ...both(s => ico(.05, [s * .035, -.82, -.08], S, undefined, 0))],
+    armR: [box(.02, .2, .82, [0, -.85, .5], S), ...Array.from({ length: 9 }, (_, i) => cone(.03, .07, [0, -.97, .16 + i * .085], GL, [3.14, 0, 0], 3)), box(.05, .22, .08, [0, -.82, .06], P)] } }),
+  // knees and nothing else: a knot of folded legs that walks on whichever is nearest
+  marrowfinal: () => ({ base: 'spider', add: {
+    body: [ico(.32, [0, .16, -.05], P, [1.1, .9, 1.2], 1), ...round(13, (a, i) => { const r = .34 + (i % 3) * .08, y = .12 + (i % 4) * .12, x = Math.cos(a) * r, z = Math.sin(a) * r - .05, X = Math.cos(a) * (r + .34), Z = Math.sin(a) * (r + .34) - .05; return [rod([x * .5, y, z * .5], [X, y + .4, Z], .055, .045, S), ico(.09, [X, y + .42, Z], S, [1, 1.1, 1], 1), ico(.04, [X * 1.09, y + .44, Z * 1.09], GL, undefined, 0), rod([X, y + .4, Z], [X * 1.12, y - .08, Z * 1.12], .042, .018, S)]; }), ...[0, 1, 2, 3, 4].map(i => { const g = tor(.25 - i * .02, .022, [0, 0, 0], S, undefined, 12, 4.4); g.rotateZ(2.5); g.translate(0, .28, .26 - i * .15); return g; })],
+    head: [ico(.15, [0, .1, .06], S, [1, 1.05, 1], 1), box(.16, .06, .1, [0, -.04, .13], S), ...both(s => [ico(.045, [s * .06, .1, .18], P, undefined, 1), ico(.022, [s * .06, .1, .215], GL, undefined, 0)]), ...[-2, -1, 0, 1, 2].map(i => box(.018, .045, .02, [i * .03, -.075, .18], S))] } }),
+  // the photographer: head and shoulders under the black cloth, and the camera is looking at you
+  silverprintmaster: () => ({ base: 'human', add: {
+    body: [box(.42, .62, .28, [0, -.02, 0], P), cone(.42, .7, [0, -.42, 0], P, undefined, 10), box(.14, .48, .03, [0, .06, .16], S), ...both(s => ico(.02, [s * .035, .06, .18], GL, undefined, 0)), box(.24, .2, .14, [.3, -.3, .1], S), ...[0, 1, 2].map(i => box(.17, .22, .012, [.3, -.17 + i * .012, .06 + i * .045], i === 1 ? GL : P, [0, 0, i * .1 - .1]))],
+    head: [box(.36, .3, .3, [0, .1, .08], S), box(.4, .035, .34, [0, .27, .08], P), ...[0, 1, 2].map(i => box(.27 - i * .025, .24 - i * .025, .05, [0, .1, .25 + i * .055], P)), cyl(.09, .1, .12, [0, .1, .43], S, [1.57, 0, 0], 14), ico(.072, [0, .1, .49], GL, [1, 1, .45], 2), tor(.09, .016, [0, .1, .49], P, undefined, 16), ...rags(.27, .56, 7, P).map(g => { g.translate(0, .2, -.1); return g; })],
+    armL: [cyl(.022, .022, .42, [0, -.72, .1], S, undefined, 6), box(.34, .035, .14, [0, -.5, .1], S), ico(.1, [0, -.41, .1], GL, [1.4, .7, .7], 1)],
+    armR: [box(.035, .035, .05, [0, -.74, .12], S), ico(.05, [0, -.8, .12], S, undefined, 1), ...[0, 1, 2, 3].map(i => rod([i * .05, -.82 - i * .1, .12], [(i + 1) * .05, -.92 - i * .1, .12], .012, .012, P, 4))] } }),
+  // the sitter: a fine frame, a velvet chair, and clothes that keep the shape of somebody
+  silverprintfinal: () => ({ base: 'robed', add: {
+    body: [...both(s => box(.09, 1.9, .1, [s * .74, .34, -.3], S)), box(1.57, .1, .1, [0, 1.3, -.3], S), box(1.57, .1, .1, [0, -.62, -.3], S), box(1.4, 1.84, .02, [0, .34, -.34], P), ...both(s => [ico(.11, [s * .74, 1.3, -.28], S, undefined, 1), ico(.11, [s * .74, -.62, -.28], S, undefined, 1), box(.018, 1.8, .02, [s * .67, .34, -.24], GL)]), box(.018, .02, .02, [0, 1.23, -.24], GL), tor(.2, .045, [0, .5, 0], S, [1.5, 0, 0], 14), ...round(7, a => cone(.06, .2, [Math.cos(a) * .2, .44, Math.sin(a) * .17], S, [2.6 * Math.sin(a), 0, -2.6 * Math.cos(a)], 4)), ...[0, 1, 2].map(i => ico(.03, [0, .3 - i * .14, .27 + i * .02], GL, undefined, 0))],
+    head: [tor(.17, .02, [0, .1, .02], GL, [0, 0, 0], 22), cyl(.29, .29, .025, [0, .3, -.02], S, [-.12, 0, .1], 16), cyl(.17, .18, .2, [.01, .41, -.03], S, [-.12, 0, .1], 14), cyl(.186, .186, .045, [0, .335, -.02], GL, [-.12, 0, .1], 14), tor(.045, .012, [.07, .1, .13], GL, undefined, 12), rod([.07, .055, .13], [.15, -.22, .13], .006, .006, GL, 3)] } }),
+  // the auditor: sleeve garters, an hourglass on his back, a ledger, and a pen like a spear
+  tithehourmaster: () => ({ base: 'human', add: {
+    body: [box(.42, .62, .28, [0, 0, 0], P), box(.3, .56, .02, [0, .02, .155], S), cone(.4, .6, [0, -.44, 0], P, undefined, 8), ...both(s => tor(.05, .012, [s * .1, -.1, .17], GL, undefined, 10)), rod([-.1, -.14, .18], [.1, -.14, .18], .007, .007, GL, 3), ...both(s => cone(.2, .3, [0, .28 + s * .16, -.34], GL, [s > 0 ? 3.14 : 0, 0, 0], 10)), ...both(s => cyl(.24, .24, .045, [0, .28 + s * .33, -.34], S, undefined, 12)), ...round(4, a => cyl(.018, .018, .64, [Math.cos(a) * .2, .28, -.34 + Math.sin(a) * .2], S, undefined, 5))],
+    head: [cyl(.2, .22, .05, [0, .17, 0], S, [-.05, 0, 0], 12), box(.34, .016, .2, [0, .15, .14], GL, [.25, 0, 0]), ...both(s => tor(.05, .01, [s * .07, .04, .19], S, undefined, 10)), box(.05, .02, .02, [0, .045, .19], S), ...both(s => cone(.05, .16, [s * .16, .04, .02], S, [0, 0, s * -1.9], 5))],
+    armL: [box(.3, .4, .08, [.02, -.82, .16], S, [-.9, 0, .1]), box(.26, .36, .09, [.02, -.815, .165], P, [-.9, 0, .1]), box(.2, .015, .02, [.02, -.76, .22], GL, [-.9, 0, .1]), box(.2, .015, .02, [.02, -.83, .15], GL, [-.9, 0, .1])],
+    armR: [cyl(.026, .03, 1.7, [0, -.6, .1], P, undefined, 7), cone(.06, .3, [0, -1.56, .1], S, [3.14, 0, 0], 5), ico(.022, [0, -1.72, .1], GL, undefined, 0), ...fan(9, .5, (a, k) => { const g = box(.018, .5 - k * .2, .01, [0, .25, 0], S); g.rotateZ(a); g.translate(0, .1, .1); return g; })] } }),
+  // the missing day: a clock with the middle torn out of it, and the hours still trying to go round
+  tithehourfinal: () => ({ base: 'float', add: {
+    body: [tor(.95, .075, [0, .28, 0], S, undefined, 34, 4.9), tor(.8, .02, [0, .28, .04], GL, undefined, 34, 4.5), ...Array.from({ length: 12 }, (_, i) => i).filter(i => i !== 3).map(i => { const a = i / 12 * TAU, g = box(i % 3 ? .035 : .06, i % 3 ? .13 : .22, .05, [0, .82, .03], i % 3 ? S : GL); g.rotateZ(a); g.translate(0, .28, 0); return g; }), ico(.3, [0, .28, -.02], P, [1, 1, .5], 2), ...round(9, (a, i) => { const g = cone(.09, .42 + (i % 3) * .12, [0, .42, 0], P, undefined, 4); g.rotateZ(a + .2); g.translate(0, .28, -.08); return g; }), ...fan(5, .8, (a, k) => { const g = box(.12, .75 - k * .25, .025, [0, -.4, 0], P); g.rotateZ(a); g.translate(a * .2, -.05, -.05); return g; }), ...[0, 1, 2, 3, 4].map(i => box(.05 + (i % 2) * .05, .06, .05, [.8 + i * .09, .74 - i * .19, .05 + (i % 2) * .1], i % 2 ? GL : S, [i, i * 2, .4]))],
+    head: [ico(.1, [0, -.06, .16], GL, [1, 1, .5], 1), tor(.15, .025, [0, -.06, .14], S, undefined, 16), ...both(s => { const g = box(.05, s > 0 ? .62 : .42, .03, [0, s > 0 ? .3 : .2, 0], S); g.rotateZ(s > 0 ? -.5 : 1.35); g.translate(0, -.06, .2); return g; }), ...both(s => { const g = cone(.07, .14, [0, s > 0 ? .66 : .46, 0], GL, undefined, 4); g.rotateZ(s > 0 ? -.5 : 1.35); g.translate(0, -.06, .2); return g; })] },
+    own: [part('orbit', 0, .3, 0, ...round(6, (a, i) => box(.16, .2, .03, [Math.cos(a) * 1.35, Math.sin(a * 2) * .14, Math.sin(a) * 1.35], i % 2 ? S : GL, [0, -a + 1.57, .2])))] }),
+  // the founder: a bell for a body, cracked down the front, the fire still in it, and its clapper for a club
+  bellfounder: () => ({ base: 'golem', add: {
+    body: [cyl(.36, .5, .42, [0, .5, 0], P, undefined, 18), cyl(.5, .58, .5, [0, .05, 0], P, undefined, 18), cyl(.58, .82, .34, [0, -.36, 0], P, undefined, 18), tor(.82, .06, [0, -.52, 0], S, [1.57, 0, 0], 24), tor(.585, .03, [0, -.18, 0], S, [1.57, 0, 0], 22), tor(.5, .03, [0, .3, 0], S, [1.57, 0, 0], 22), box(.045, .34, .06, [.05, .22, .55], GL, [.1, 0, .22]), box(.05, .32, .06, [.02, -.06, .59], GL, [.15, 0, -.2]), box(.055, .34, .06, [.1, -.36, .74], GL, [.5, 0, .28]), ...both(s => [box(.34, .16, .4, [s * .58, .55, 0], S, [0, 0, s * -.22]), cone(.07, .22, [s * .66, .72, 0], S, [0, 0, s * -.3], 5)]), ...round(10, (a, i) => ico(.04, [Math.cos(a) * .7, -.42, Math.sin(a) * .7], S, undefined, 0))],
+    head: [cyl(.13, .25, .3, [0, .14, 0], S, undefined, 12), tor(.11, .045, [0, .36, 0], S, undefined, 12), box(.3, .05, .06, [0, .06, .21], GL), ...both(s => box(.05, .2, .06, [s * .15, .02, .2], P))],
+    armR: [cyl(.07, .06, 1.25, [0, -1.0, .12], S, undefined, 8), ico(.27, [0, -1.66, .12], S, [1, 1.15, 1], 1), tor(.27, .035, [0, -1.66, .12], GL, [1.57, 0, 0], 16)],
+    armL: [cyl(.2, .26, .2, [0, -.86, .06], P, undefined, 10), ico(.17, [0, -.8, .06], GL, [1, .5, 1], 1)] } }),
+  // the keeper of the meridian: salt to the knees, a sextant for a face, and the ranging pole still in hand
+  saltwarden: () => ({ base: 'robed', add: {
+    body: [...round(13, (a, i) => { const r = .5 + (i % 2) * .1, h = .3 + (i * 7 % 5) * .09; return spike(.09, h, Math.cos(a) * r, -.5, Math.sin(a) * r, a, .25 + (i % 3) * .12, i % 4 ? S : GL, 5); }), box(.62, .08, .34, [0, .44, 0], S), ...rags(.4, .75, 8, P), tor(.3, .03, [0, .1, .2], S, [.15, 0, 0], 22), tor(.22, .01, [0, .1, .23], GL, [.15, 0, 0], 22), ...round(8, (a, i) => { const g = cone(.026, i % 2 ? .12 : .24, [0, .12, 0], i % 2 ? S : GL, undefined, 4); g.rotateZ(a); g.rotateX(.15); g.translate(0, .1, .23); return g; }), ...both(s => [rod([s * .2, .42, -.2], [s * .5, -.5, -.36], .02, .02, S), ico(.06, [s * .5, -.53, -.36], S, [1, 1.6, 1], 0)])],
+    head: [tor(.26, .026, [0, .02, .16], S, [0, 0, 3.67], 18, 2.1), rod([0, .3, .12], [-.2, -.12, .16], .018, .018, S, 5), rod([0, .3, .12], [.2, -.12, .16], .018, .018, S, 5), rod([0, .3, .13], [.06, -.22, .18], .02, .012, GL, 5), cyl(.045, .055, .26, [0, .1, .24], S, [1.57, 0, 0], 10), ico(.045, [0, .1, .38], GL, undefined, 1), cone(.24, .36, [0, .3, -.06], P, [-.25, 0, 0], 9)],
+    armR: [cyl(.028, .028, 2.2, [0, -.42, .08], S, undefined, 6), ...[0, 1, 2, 3].map(i => cyl(.034, .034, .2, [0, .56 - i * .42, .08], i % 2 ? GL : P, undefined, 6)), ico(.09, [0, .74, .08], GL, [1, 1.5, 1], 0)] } }),
+  // the archivist: running wax, five borrowed faces, and a seal still hot
+  waxarchivist: () => ({ base: 'robed', add: {
+    body: [...round(15, (a, i) => { const L = .3 + (i * 5 % 7) * .09; return cyl(.05, .024, L, [Math.cos(a) * .5, .02 - L * .4, Math.sin(a) * .47], S, undefined, 6); }), tor(.43, .07, [0, -.12, 0], S, [1.57, 0, 0], 18), ...fan(5, 1.15, (a, k) => { const x = Math.sin(a) * .58, y = .72 - k * .3, g = [ico(.125, [0, 0, 0], S, [.85, 1.15, .4], 1), ...both(s => ico(.021, [s * .043, .025, .045], P, undefined, 0)), box(.05, .012, .02, [0, -.06, .047], P)]; g.forEach(q => { q.rotateZ(-a * .5); q.translate(x, y, -.26); }); return g; }), ...both(s => candle(s * .4, .42, 0, .2, .05)), ico(.15, [0, .1, .28], GL, [1, 1, .35], 1), tor(.15, .035, [0, .1, .28], S, undefined, 14)],
+    head: [ico(.17, [0, .06, .04], S, [.95, 1.2, .8], 2), ...both(s => ico(.03, [s * .06, .08, .16], GL, undefined, 0)), box(.07, .012, .02, [0, -.03, .165], P), ...candle(0, .22, 0, .2, .07), ...round(7, (a, i) => cyl(.028, .012, .14 + (i % 3) * .05, [Math.cos(a) * .15, .14 - (i % 3) * .03, .02 + Math.sin(a) * .13], S, undefined, 5))],
+    armR: [cyl(.05, .06, .8, [0, -.78, .1], P, undefined, 8), cyl(.2, .22, .12, [0, -1.22, .1], S, undefined, 14), cyl(.19, .19, .03, [0, -1.295, .1], GL, undefined, 14)],
+    armL: [box(.3, .36, .02, [0, -.82, .16], S, [-.5, 0, .1]), ...[0, 1, 2].map(i => box(.2, .012, .02, [0, -.74 - i * .08, .21 - i * .04], P, [-.5, 0, .1])), ico(.045, [.08, -.98, .1], GL, [1, 1, .5], 0)] } }),
   dealer: () => ({ base: 'human', add: {
     body: [box(.46, .6, .3, [0, -.02, 0], P), cone(.56, .8, [0, -.42, 0], P, undefined, 11), box(.18, .5, .03, [0, .02, .17], S), ...both(s => box(.3, .44, .04, [s * .3, .42, -.08], P, [0, s * .5, s * -.3])), ...both(s => box(.26, .38, .02, [s * .3, .42, -.05], GL, [0, s * .5, s * -.3])), ...round(8, a => box(.2, .3, .015, [Math.cos(a) * .48, -.58, Math.sin(a) * .48], S, [0, -a + 1.57, 0]))],
     head: [cyl(.62, .62, .035, [0, .2, 0], P, [.08, 0, .1], 18), cyl(.25, .3, .36, [0, .4, 0], P, [.08, 0, .1], 14), cyl(.305, .305, .08, [0, .26, 0], GL, [.08, 0, .1], 14), box(.16, .24, .015, [.26, .44, .08], S, [0, 0, -.35]), ...both(s => ico(.035, [s * .08, .05, .2], GL, [1.5, .6, 1], 0))],

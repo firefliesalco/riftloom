@@ -11,7 +11,7 @@ export const NEW_LEAGUES: LeagueModule[] = [
   leagueWaxworkArchive,
 ];
 
-let selectedPatchId = 'tithehour';
+let selectedPatchId = 'v031';
 
 export function installRiftloomExtensions(): RiftloomExtRegistry {
   const ext: RiftloomExtRegistry = {

@@ -4,6 +4,8 @@
  */
 import { INTERVAL, M, STAT, WHOLE, type El } from '../core/stats.ts'; import { R, dist } from '../core/rng.ts';
 import { scrap } from './knacks.ts'; import type { World } from './world.ts'; import type { Ally, Mon, Proj } from './types.ts'; import type { Hero, SR } from '../game/build.ts'; import type { Save } from '../game/state.ts'; import type { Compound } from '../data/fever.ts';
+/** each skill's own Cooldown, filled in by build.ts: importing the skills here would load them before their stats exist */ export const CDS: Record<string, number> = {};
+export const cooldowns = (s: Save) => s.slots.filter(q => q.skill && CDS[q.skill]).length;
 export interface HitO { proc?: number; dist?: number; mx?: number; my?: number; minion?: Ally; quiet?: boolean; /** how many other Enemies the projectile has struck already */ thru?: number }
 export interface CastC { mul: number; tx: number; ty: number; t: Mon | null; /** seconds the use takes */ T: number }
 export interface HurtC { d: number; el: El; m: Mon | null; /** before anything reduced it */ raw: number }
@@ -58,13 +60,13 @@ export function spikes(w: World, id: Tag, v: number, el: El, x: number, y: numbe
 export function ring(w: World, id: Tag, v: number, el: El, x: number, y: number, n: number, kind: string, o: any = {}) { const p = prc(w, v, el, id); if (!p) return; const a0 = R.range(0, 6.28); for (let i = 0; i < n; i++) w.shoot(p, x, y, a0 + i / n * 6.283, { speed: 13, life: .7, r: .28, kind, ...o }); }
 export function pool(w: World, id: Tag, v: number, el: El, x: number, y: number, r: number, dur: number, kind = 'ground', o: any = {}) { const p = prc(w, v, el, id); if (p) w.zones.push(w.zone(kind, x, y, r * Math.min(1.6, p.aoe), dur, p, el, p.total, o)); }
 /** use a skill again, for free, from anywhere. Never casts, summons or moves the hero */
-const FREE = new Set(['minion', 'halo', 'hex', 'aura', 'dash', 'leap', 'cry']);
-export const free = (x: SR) => !x.bad && x.total > 0 && !FREE.has(x.def.act);
+const FREE = new Set(['minion', 'halo', 'hex', 'aura', 'dash', 'leap', 'cry', 'util']);
+/* a skill of which only so many can stand would lose a whole one to the lesser copy */ export const free = (x: SR) => !x.bad && x.total > 0 && !FREE.has(x.def.act) && !(x.def.p.max > 0);
 export function again(w: World, x: SR, v: number, sx: number, sy: number, tx: number, ty: number, t: Mon | null, dl = .12) { if (free(x)) w.after(dl, () => w.recast(x, sx, sy, tx, ty, t, v / 100)); }
 export const crowd = (w: World, m: Mon, r: number) => { let n = -1; for (const _ of w.near(m.x, m.y, r)) n++; return Math.max(0, n); };
 export const slay = (m: Mon) => m.rar < 2 && !m.boss;
 export const freeze = (w: World, m: Mon, t: number) => { if (m.frzImm > 0 && m.rar >= 2) return; const q = m.rar === 3 ? t * .3 : m.rar === 2 ? t * .6 : t; m.frz = Math.max(m.frz, q); m.frzImm = q + (m.rar >= 2 ? 5 : 1.5); m.wind = 0; m.charge = null; w.emit({ t: 'freeze', x: m.x, y: m.y, r: m.r }); };
-export const stun = (w: World, m: Mon, t: number) => { if ((m.stunOk || 0) > w.time) return; /* Rare Enemies and Bosses are not stunned by a trick: it costs them Poise */ if (m.rar >= 2) { const q = (m.rar === 3 ? .35 : .6) * [0, 0, .3, .2][m.rar] * Math.min(1.5, t); if (m.wear) m.wear += q; else m.wear = q; return; } m.stun = t; m.stunOk = w.time + m.stun + 1.5; m.wind = 0; w.emit({ t: 'stun', x: m.x, y: m.y, r: m.r }); };
+export const stun = (w: World, m: Mon, t: number) => { if ((m.stunOk || 0) > w.time) return; /* Rare Enemies and Bosses are not stunned by a trick: it costs them Poise */ if (m.rar >= 2) { /* one trick at a time: many small ones would keep a Boss Broken for good */ const L = (m.law ??= {}) as any; if (L.jar > w.time) return; L.jar = w.time + 2.5; const q = (m.rar === 3 ? .35 : .6) * [0, 0, .3, .2][m.rar] * Math.min(1.5, t); if (m.wear) m.wear += q; else m.wear = q; return; } m.stun = t; m.stunOk = w.time + m.stun + 1.5; m.wind = 0; w.emit({ t: 'stun', x: m.x, y: m.y, r: m.r }); };
 export const say = (w: World, x: number, y: number, v: string, c: string) => w.emit({ t: 'num', x, y, v, c, s: .85 });
 export const some = (w: World, r: number, k = 1): Mon[] => { const a = [...w.near(w.h.x, w.h.y, r)].filter(m => m.awake && !m.dead && !m.under); const o: Mon[] = []; while (o.length < k && a.length) o.push(a.splice(R.int(0, a.length - 1), 1)[0]); return o; };
 /** what a law remembers about one enemy */ export const on = (m: Mon): Record<string, any> => (m.law ??= {});

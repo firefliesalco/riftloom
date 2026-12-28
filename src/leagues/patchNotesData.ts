@@ -513,5 +513,95 @@ export const LEAGUE_PATCH_NOTES: LeaguePatchNotes[] = [
         ]
       }
     ]
+  },
+  {
+    "id": "v031",
+    "ver": "0.31.0",
+    "title": "Riftloom 0.31.0 — A Place for Everything",
+    "col": "#ffd76a",
+    "icon": "anvil",
+    "summary": "Every skill tree is new, idle skills can serve others, and every craft has a job of its own.",
+    "sections": [
+      {
+        "heading": "Before You Continue",
+        "items": [
+          "All points in skill trees are given back once, to be spent on the new trees. Skill levels, items, materials and passives stay as they are. Saved builds keep everything but their skill trees."
+        ]
+      },
+      {
+        "heading": "Skill Trees",
+        "items": [
+          "The trees of all skills have been remade. Every point now changes how the skill works. No point only raises a number. Skills deal more Damage per level to make up for it.",
+          "What a tree gives to you and not to the skill is now an Afterglow. It lasts for 4 seconds after each use, or for as long as a Minion of that skill lives.",
+          "Some skills now Tie the Enemies they Hit. Tied Enemies share a part of the Damage that Hits deal to any one of them.",
+          "The Emberlance has been redesigned from the ground up."
+        ]
+      },
+      {
+        "heading": "Fragments, Embedded and Held",
+        "items": [
+          "Hits can break Fragments off an Enemy: Coal, Rime, Spark, Splinter or Gloom Fragments, by the element of the skill. They burn on the ground, and any skill can gather or burst them, whichever skill left them.",
+          "Embedded projectiles stay in the Enemy and go off together. Held uses wait above your head and are let go at once.",
+          "Tactics has new conditions for Fragments, Embedded projectiles, Ties and Afterglows."
+        ]
+      },
+      {
+        "heading": "Attendants",
+        "items": [
+          "From level 12, a skill in a slot can attend another one. It is not used itself and costs no Mana. Instead it lends the other skill something of its own nature, which grows with its level. Press Attend beside a skill."
+        ]
+      },
+      {
+        "heading": "Nine Utility Skills",
+        "items": [
+          "Glass Guard (level 7) takes 60% of the Damage meant for you, until it breaks.",
+          "Straw Man (level 8) draws your Enemies away and goes up in flames.",
+          "Lodestone (level 9) sends all your Fragments to one Enemy, where they burst.",
+          "Quarry (level 10) names an Enemy that takes 15% more Damage from your skills.",
+          "Muster (level 11) sends all Minions leaping at the Enemy, healed and faster.",
+          "Wellspring (level 13) restores Life and Mana while you stand in it.",
+          "Pass the Burden (level 14) hands the Ailments of one Enemy to 4 others.",
+          "Second Thoughts (level 16) puts you back where you stood 3 seconds ago.",
+          "Long Shadow (level 20) makes ground, Fragments, Hexes and Ailments last longer."
+        ]
+      },
+      {
+        "heading": "Crafting",
+        "items": [
+          "Forge > Overview is new. It lists every craft: what it does, what it keeps, when to use it and how certain it is. Pick an item to see which crafts it asks for next.",
+          "The pages of the Forge stand in four rows: Affixes, Powers, Uniques and Beside gear. The Craft page goes step by step.",
+          "Essences now give one exact affix at the highest Tier the item allows. The Forge names it before you pay. It used to be any affix of that kind.",
+          "Modulation now turns one affix of your choice into another of the same kind. Its Tier and number stay. It no longer raises or lowers a Tier.",
+          "Every new Lodger now has a Quirk, and Quirks come only from Lodgers. \"Get to know\" gives an affix a Quirk and no longer raises its Tier.",
+          "Automation can modulate, and has a new recipe that does so."
+        ]
+      },
+      {
+        "heading": "Threads and Knots",
+        "items": [
+          "Every Thread now knots with about a tenth of all others. There are 1,973 Knots. The first Thread says when, the second says what happens.",
+          "The Knots page can be searched, also by Thread.",
+          "Nine new Threads: Leavings, Gleaning, Flashpoint, Set in Deep, Bated Breath, Livery, Bindweed, Turncoat and Long Goodbye."
+        ]
+      },
+      {
+        "heading": "Uniques and Bosses",
+        "items": [
+          "Seven new Uniques: The Cinder Purse, Glazier's Allsorts, The Pincushion, The Held Tongue, The Butler's Bell, The Evening Coat and The Cobbler's Knot.",
+          "Three new Mythics: The Last Peal, The Lowest Tide and Every Name in Wax. They belong to the Bosses of the Bellfoundry, the Salt Meridian and the Waxwork Archive.",
+          "Ten Bosses and five landmarks of the leagues from 0.23.0 to 0.30.0 have a look of their own."
+        ]
+      },
+      {
+        "heading": "Fixes",
+        "items": [
+          "Four Uniques could crash the game.",
+          "Fifteen effects from 0.26.0 to 0.30.0 never did anything, because they read your Critical Strikes wrongly.",
+          "Fast projectiles could fly past an Enemy without a Hit.",
+          "The Proving Ground counted Damage over an Area twice.",
+          "A Lodger could be thrown out although the new one did not fit, and the affix was lost."
+        ]
+      }
+    ]
   }
 ];

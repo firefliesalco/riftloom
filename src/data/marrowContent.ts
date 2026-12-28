@@ -256,15 +256,15 @@ export function knotMarrow(K: typeof import('../data/knots.ts').K) {
     'marrowtie0',
     'The Other Leg Knot',
     'marrow0thread>marrow1thread',
-    'flat tw_arc_marrow2 12; inc crit 6',
-    'Nobody weighed the empty box.',
+    'flat x_bld_stun 10; flat x_hurt_gash 10',
+    "It holds. Do not run on it.",
   );
   K(
     'marrowtie1',
     'Fossil Record Knot',
     'marrow2thread>marrow3thread',
-    'flat tw_arc_marrow3 12; inc crit 9',
-    'The instructions are under your thumb.',
+    'flat x_move_shade 10; flat x_far_hasten 10',
+    "Blow across the end, and something old answers.",
   );
 }
 export function populateMarrow(
@@ -329,11 +329,11 @@ export function populateMarrow(
   B(
     'marrowmaster',
     'Doctor Sinew',
-    'Rib cage of Wishbone',
+    'Lender of Last Bones',
     'human',
     'phys',
-    '#342739',
-    '#c5ef89',
+    '#2d3a2c',
+    '#d8d2b4',
     '#c5ef89',
     2.1,
     75,
@@ -349,12 +349,12 @@ export function populateMarrow(
   B(
     'marrowfinal',
     'A Thousand Knees',
-    'Rib cage of Wishbone',
-    'human',
+    'Which Bends and Bends',
+    'spider',
     'phys',
-    '#342739',
-    '#c5ef89',
-    '#c5ef89',
+    '#4a2f33',
+    '#d6cba8',
+    '#d9ff9a',
     2.6,
     270,
     2.7,

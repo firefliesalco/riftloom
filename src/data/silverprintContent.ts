@@ -193,7 +193,7 @@ silverprint4 | inc life 6
 silverprint5 | inc ward 18
 silverprint6 | flat critmulti 14
 silverprint7 | inc armour 18
-silverprint8 | inc rarity 16
+silverprint8 | flat expose 7
 silverprint9 | inc speed 5
 silverprint10 | inc cdr 6
 silverprint11 | flat res_all 6`,
@@ -255,15 +255,15 @@ export function knotSilverprint(K: typeof import('../data/knots.ts').K) {
     'silverprinttie0',
     'Perfect Darkness Knot',
     'silverprint0thread>silverprint1thread',
-    'flat tw_arc_silverprint2 12; inc duration 6',
-    'Nobody weighed the empty box.',
+    'flat x_still_mist 10; flat x_sixth_gray 10',
+    "Leave it in the dark long enough and it shows itself.",
   );
   K(
     'silverprinttie1',
     'Proof Sheet Knot',
     'silverprint2thread>silverprint3thread',
-    'flat tw_arc_silverprint3 12; inc duration 9',
-    'The instructions are under your thumb.',
+    'flat x_calm_mark 10; flat x_full_jolt 10',
+    "Twelve tries, and in every one she has moved.",
   );
 }
 export function populateSilverprint(
@@ -328,12 +328,12 @@ export function populateSilverprint(
   B(
     'silverprintmaster',
     'Mister Grey',
-    'Lens of Umber',
+    'Please Hold Still',
     'human',
     'void',
-    '#342739',
-    '#d899ff',
-    '#d899ff',
+    '#24202c',
+    '#9a8f86',
+    '#e6c4ff',
     2.1,
     75,
     2.7,
@@ -354,12 +354,12 @@ export function populateSilverprint(
   B(
     'silverprintfinal',
     'The Unseen Sitter',
-    'Lens of Umber',
-    'human',
+    'Taken Three Times, Never Seen',
+    'robed',
     'void',
-    '#342739',
-    '#d899ff',
-    '#d899ff',
+    '#2a1c3a',
+    '#a88f5a',
+    '#e2b0ff',
     2.6,
     270,
     2.7,
@@ -393,7 +393,7 @@ export function rememberSilverprint(E: typeof import('../sim/echoes.ts').E) {
     {
       sheet: (_h, v, s) =>
         s.slot % 2 === 0
-          ? 1 + (v * Math.min(4, Math.max(0, Math.floor(s.crit / 10)))) / 100
+          ? 1 + (v * Math.min(4, Math.max(0, Math.floor(s.crit * 10 + 1e-6)))) / 100
           : 1,
     },
   );

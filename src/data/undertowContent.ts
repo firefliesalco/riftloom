@@ -195,7 +195,7 @@ undertow6 | inc ward 13
 undertow7 | inc evasion 16
 undertow8 | inc armour 18
 undertow9 | inc cdr 6
-undertow10 | inc rarity 14
+undertow10 | flat pen 6
 undertow11 | inc aoe 14`,
     { lines: 4 },
   );
@@ -255,15 +255,15 @@ export function knotUndertow(K: typeof import('../data/knots.ts').K) {
     'undertowtie0',
     'Safe Passage Knot',
     'undertow0thread>undertow1thread',
-    'flat tw_arc_undertow2 12; inc speed 6',
-    'Nobody weighed the empty box.',
+    'flat x_pack_mist 10; flat x_dry_draw 10',
+    "The water is only brown if you look at it.",
   );
   K(
     'undertowtie1',
     'Low Water Knot',
     'undertow2thread>undertow3thread',
-    'flat tw_arc_undertow3 12; inc speed 9',
-    'The instructions are under your thumb.',
+    'flat x_kill_stun 10; flat x_rest_boomer 10',
+    "It went down slowly, and then the rest of the ship did.",
   );
 }
 export function populateUndertow(
@@ -328,12 +328,12 @@ export function populateUndertow(
   B(
     'undertowmaster',
     'Ferryman Rusk',
-    'Diving bell of Mooring',
+    'Who Rows for Whoever Pays',
     'human',
     'light',
-    '#342739',
-    '#45dfda',
-    '#45dfda',
+    '#23424a',
+    '#8a7a52',
+    '#7ff2e2',
     2.1,
     75,
     2.7,
@@ -348,12 +348,12 @@ export function populateUndertow(
   B(
     'undertowfinal',
     'The Sea Below',
-    'Diving bell of Mooring',
-    'human',
+    'What the Rivers Were Hiding',
+    'float',
     'light',
-    '#342739',
-    '#45dfda',
-    '#45dfda',
+    '#0d2c3a',
+    '#1f6d78',
+    '#5ff5e6',
     2.6,
     270,
     2.7,

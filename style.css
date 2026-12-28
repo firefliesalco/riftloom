@@ -247,3 +247,24 @@ button:focus-visible{outline:2px solid #ffdb8c;outline-offset:2px}
 .collectionPiece small {color:#cec1df}
 .collectionPiece.selected {border-color:var(--collection);background:linear-gradient(135deg,#30243f,#181729)}
 .collectionPiece:disabled {opacity:.72}
+/* those who attend another skill stand back in the bar; what an Afterglow grants */
+.sb.att span{opacity:.5;filter:saturate(.7)}.sb.att::after{content:'';position:absolute;right:3px;top:3px;width:7px;height:7px;border-radius:50%;background:#ffe2a0;box-shadow:0 0 6px #ffe2a0}.glow{color:#ffdf9a}
+/* the Forge: pages in labelled rows, and what each craft is for */
+.forgeRows { display:grid; gap:4px; margin:8px 0 10px }
+.forgeRows > div { display:grid; grid-template-columns:78px minmax(0,1fr); align-items:center; gap:6px }
+.forgeRows > div > span { font-size:12px; color:#b7a9d2 }
+.forgeRows .seg { display:flex; flex-wrap:wrap; justify-self:start; max-width:100% }
+.forgeRows .seg button { flex:0 1 auto; white-space:nowrap; padding:5px 9px; font-size:12.5px }
+.craftnote { border-left:3px solid #888; background:#17122480; padding:7px 10px; margin:0 0 10px; border-radius:0 7px 7px 0; font-size:13px; line-height:1.45 }
+.craftnote b,.craftcard .when b { color:#ffe3a8; font-weight:600 }
+.sure { display:inline-block; border:1px solid; border-radius:9px; padding:0 6px; margin-right:7px; font-size:11px; line-height:16px; white-space:nowrap }
+.pathhead { display:flex; flex-wrap:wrap; gap:2px 10px; align-items:baseline; margin:14px 0 6px }
+.pathhead h4 { margin:0 }
+.craftgrid { display:grid; gap:7px; grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr)) }
+.craftcard { display:grid; gap:4px; align-content:start; text-align:left; font-size:12.8px; line-height:1.4; padding:8px 10px; border-left:3px solid; white-space:normal }
+.craftcard[aria-disabled] { cursor:default }
+.craftcard .when { color:#cfc3e4 }
+.craftcard .sure { margin:0 }
+.nextrow { display:grid; grid-template-columns:26px minmax(0,1fr); gap:9px; align-items:center; width:100%; text-align:left; margin-top:5px; padding:6px 8px; font-size:13px; white-space:normal }
+.nextrow.first { border-color:#ffd98a88; background:#2b2216 }
+.pk small.fx { display:block; color:#cfc3e4; line-height:1.3 }

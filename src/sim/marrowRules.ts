@@ -30,12 +30,12 @@ law('u_marrow3', '#% more Damage with two odd-numbered Bones', 0, {
 });
 law(
   'u_marrow4',
-  '#% more Damage per 50 Critical Damage, up to 200 for all skills',
+  '#% more Damage per 50% Critical Damage above 150%, up to four times for all skills',
   0,
   {
     sheet: (_h, v, s, save) => {
       return true
-        ? 1 + (v * Math.min(4, Math.max(0, Math.floor(s.cm / 50)))) / 100
+        ? 1 + (v * Math.min(4, Math.max(0, Math.floor((s.cm - 1.5) * 2 + 1e-6)))) / 100
         : 1;
     },
   },
@@ -117,7 +117,7 @@ law(
   {
     sheet: (_h, v, s, save) => {
       return true
-        ? 1 + (v * Math.min(4, Math.max(0, Math.floor(s.crit / 10)))) / 100
+        ? 1 + (v * Math.min(4, Math.max(0, Math.floor(s.crit * 10 + 1e-6)))) / 100
         : 1;
     },
   },
@@ -156,7 +156,7 @@ export function marrowScale(s: SR) {
     scale *= 1 + s.n.tw_arc_marrow0 / 100;
   if (s.n.tw_arc_marrow1 && s.tags.has('chaining'))
     scale *= 1 + s.n.tw_arc_marrow1 / 100;
-  if (s.n.tw_arc_marrow2 && s.crit >= 15) scale *= 1 + s.n.tw_arc_marrow2 / 100;
+  if (s.n.tw_arc_marrow2 && s.crit >= 0.15) scale *= 1 + s.n.tw_arc_marrow2 / 100;
   if (s.n.tw_arc_marrow3 && s.time >= 0.8)
     scale *= 1 + s.n.tw_arc_marrow3 / 100;
   return scale;

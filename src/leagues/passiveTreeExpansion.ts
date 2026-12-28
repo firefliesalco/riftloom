@@ -1,3 +1,4 @@
+import { tidyTree } from './treeTidy.ts';
 export type RawPassiveNode = [
   number, // x
   number, // y
@@ -54,7 +55,7 @@ const SECTOR_CLUSTERS: Record<string, ClusterTemplate[]> = {
       notables: [
         { name: 'Kilnheart', mods: 'inc damage 28 fire; flat igniteblast 8; flat pen 4', icon: 'wildfire' },
         { name: 'White Cinder', mods: 'more damage 6 fire; flat prolif 1; inc aoe 10', icon: 'fire' },
-        { name: 'Draught of Embers', mods: 'inc damage 24 fire; flat ailspeed 10; inc duration 12', icon: 'wildfire' },
+        { name: 'Draught of Embers', mods: 'inc damage 24 fire; inc ailspeed 10; inc duration 12', icon: 'wildfire' },
       ],
       sec: 'I',
     },
@@ -65,7 +66,7 @@ const SECTOR_CLUSTERS: Record<string, ClusterTemplate[]> = {
       smallIcon: 'cold',
       notables: [
         { name: 'Rime Crown', mods: 'inc damage 28 cold; flat shatter 14; flat pen 4', icon: 'freeze' },
-        { name: 'Still Winter', mods: 'more damage 6 cold; flat chilleff 20; inc ward 12', icon: 'cold' },
+        { name: 'Still Winter', mods: 'more damage 6 cold; inc chilleff 20; inc ward 12', icon: 'cold' },
         { name: 'Black Frost', mods: 'inc damage 26 cold; flat freeze 18; inc aoe 12', icon: 'freeze' },
       ],
       sec: 'I',
@@ -77,7 +78,7 @@ const SECTOR_CLUSTERS: Record<string, ClusterTemplate[]> = {
       smallIcon: 'light',
       notables: [
         { name: 'Fulmination', mods: 'inc damage 28 light; flat shockblast 8; flat pen 4', icon: 'zap' },
-        { name: 'Live Wire', mods: 'more damage 6 light; inc speed 6; flat shockeff 18', icon: 'shock' },
+        { name: 'Live Wire', mods: 'more damage 6 light; inc speed 6; inc shockeff 18', icon: 'shock' },
         { name: 'Step Potential', mods: 'inc damage 24 light; flat chain 1; inc crit 16', icon: 'zap' },
       ],
       sec: 'I',
@@ -151,7 +152,7 @@ const SECTOR_CLUSTERS: Record<string, ClusterTemplate[]> = {
       smallMods: 'inc damage 10 dot; flat poison 6',
       smallIcon: 'venom',
       notables: [
-        { name: 'Black Bile', mods: 'inc damage 30 dot; flat ailspeed 12; flat spread 1', icon: 'contagion' },
+        { name: 'Black Bile', mods: 'inc damage 30 dot; inc ailspeed 12; flat spread 1', icon: 'contagion' },
         { name: 'Slow Ruin', mods: 'more damage 6 dot; inc duration 18; flat poison 18', icon: 'swiftdot' },
         { name: 'Bitter Sap', mods: 'inc damage 26 dot; flat expose 6; inc aoe 12', icon: 'venom' },
       ],
@@ -201,7 +202,7 @@ const SECTOR_CLUSTERS: Record<string, ClusterTemplate[]> = {
       notables: [
         { name: 'Dipped Seal', mods: 'inc ward 24; inc damage 24 dot; flat wardkill 8', icon: 'aura_ward' },
         { name: 'Smoke Trail', mods: 'inc duration 16; inc movespeed 6; flat dodge 4', icon: 'mirage' },
-        { name: 'Quiet Pyre', mods: 'more damage 6 dot; flat ailspeed 10; flat res_all 5', icon: 'swiftdot' },
+        { name: 'Quiet Pyre', mods: 'more damage 6 dot; inc ailspeed 10; flat res_all 5', icon: 'swiftdot' },
       ],
       sec: 'ID',
     },
@@ -211,12 +212,12 @@ const SECTOR_CLUSTERS: Record<string, ClusterTemplate[]> = {
     {
       name: 'True Bearing',
       smallName: 'Long Shot',
-      smallMods: 'inc damage 10 projectile; flat projspeed 8',
+      smallMods: 'inc damage 10 projectile; inc projspeed 8',
       smallIcon: 'arrows',
       notables: [
         { name: 'Meridian Line', mods: 'flat pierce 2 projectile; inc damage 26 projectile; flat farshot 14', icon: 'pierce' },
         { name: 'Crosswind', mods: 'flat proj 1; more damage -6; inc speed 10', icon: 'volley' },
-        { name: 'Dead Reckoning', mods: 'inc damage 28 projectile; flat projspeed 20; inc crit 18', icon: 'arrows' },
+        { name: 'Dead Reckoning', mods: 'inc damage 28 projectile; inc projspeed 20; inc crit 18', icon: 'arrows' },
       ],
       sec: 'D',
     },
@@ -240,7 +241,7 @@ const SECTOR_CLUSTERS: Record<string, ClusterTemplate[]> = {
       notables: [
         { name: 'Trade Wind', mods: 'inc speed 12; inc movespeed 10; inc evasion 20', icon: 'swift' },
         { name: 'Quickening', mods: 'inc cdr 12; inc speed 8; flat surgekill 14', icon: 'cdr' },
-        { name: 'Squall Line', mods: 'inc speed 10; inc damage 22 attack; flat projspeed 16', icon: 'haste' },
+        { name: 'Squall Line', mods: 'inc speed 10; inc damage 22 attack; inc projspeed 16', icon: 'haste' },
       ],
       sec: 'D',
     },
@@ -251,7 +252,7 @@ const SECTOR_CLUSTERS: Record<string, ClusterTemplate[]> = {
       smallIcon: 'fork',
       notables: [
         { name: 'Shattered Flight', mods: 'flat fork 1; flat chain 1; inc damage 18 projectile', icon: 'chain' },
-        { name: 'Homeward Bolt', mods: 'flat ret 1; inc damage 22 projectile; flat projspeed 16', icon: 'return' },
+        { name: 'Homeward Bolt', mods: 'flat ret 1; inc damage 22 projectile; inc projspeed 16', icon: 'return' },
         { name: 'Skimming Stone', mods: 'flat chain 1; inc speed 8; inc crit 22', icon: 'fork' },
       ],
       sec: 'D',
@@ -275,7 +276,7 @@ const SECTOR_CLUSTERS: Record<string, ClusterTemplate[]> = {
       smallIcon: 'cold',
       notables: [
         { name: 'Brine Edge', mods: 'flat conv_phys_cold 40; inc damage 24 cold; flat freeze 14', icon: 'tocold' },
-        { name: 'Sea Fog', mods: 'inc evasion 26; flat chilleff 20; flat dodge 4', icon: 'cold' },
+        { name: 'Sea Fog', mods: 'inc evasion 26; inc chilleff 20; flat dodge 4', icon: 'cold' },
         { name: 'Driftwood', mods: 'inc speed 10; inc damage 22 projectile; flat res_cold 18', icon: 'swift' },
       ],
       sec: 'D',
@@ -291,7 +292,7 @@ const SECTOR_CLUSTERS: Record<string, ClusterTemplate[]> = {
       notables: [
         { name: 'Open Vein', mods: 'inc damage 28 melee; flat bleed 22; flat bleedburst 8', icon: 'bleed' },
         { name: 'Whirling Steel', mods: 'inc speed 10; inc aoe 14; inc damage 20 melee', icon: 'spin' },
-        { name: 'Serrated Sweep', mods: 'inc damage 26 melee; flat bleed 16; flat ailspeed 10', icon: 'slash' },
+        { name: 'Serrated Sweep', mods: 'inc damage 26 melee; flat bleed 16; inc ailspeed 10', icon: 'slash' },
       ],
       sec: 'SD',
     },
@@ -482,7 +483,7 @@ const OUTER_KEYSTONES: KeystoneTemplate[] = [
   { name: 'Arc Welder', mods: 'more damage 22 light; flat chain 1; more cost 20', icon: 'zap', desc: 'Draw lethal current straight from your own reserves.', sec: 'I' },
   { name: 'Palimpsest', mods: 'flat echo 1; inc cdr 18; more damage -14', icon: 'echo', desc: 'Every ink-stroke repeats in the margin beneath it.', sec: 'I' },
   // Int-Dex (6)
-  { name: 'Void Ledger', mods: 'more damage 22 dot; flat ailspeed 20; more damage -15 hit', icon: 'contagion', desc: 'What matters is not the blow, but what lingers after.', sec: 'ID' },
+  { name: 'Void Ledger', mods: 'more damage 22 dot; inc ailspeed 20; flat nocrit 1', icon: 'contagion', desc: 'What matters is not the blow, but what lingers after.', sec: 'ID' },
   { name: 'Iron Choir', mods: 'more damage 22 minion; flat minions 1; more damage -15 spell', icon: 'legion', desc: 'Hand your voice to the host that marches before you.', sec: 'ID' },
   { name: 'Black Seal', mods: 'flat hexmax 1; inc hexeff 28; more life -12', icon: 'hex_frail', desc: 'Bind an extra writ in wax paid with your own blood.', sec: 'ID' },
   { name: 'Carrion Loom', mods: 'flat minionexplode 35; inc aoe 20; inc minionlife -20', icon: 'pact', desc: 'Weave brittle servants meant to break in glory.', sec: 'ID' },
@@ -494,7 +495,7 @@ const OUTER_KEYSTONES: KeystoneTemplate[] = [
   { name: 'Unblinking Eye', mods: 'flat critmulti 45; inc crit 40; inc evasion -25', icon: 'critdmg', desc: 'Never flinch; every blow seeks the weak seam.', sec: 'D' },
   { name: 'High Watermark', mods: 'inc speed 20; inc movespeed 15; more cost 25', icon: 'haste', desc: 'Move with the surge and pay its full price.', sec: 'D' },
   { name: 'Ricochet Charter', mods: 'flat fork 1; flat ret 1; more damage -12 projectile', icon: 'return', desc: 'Fill the air with returning shards rather than one lance.', sec: 'D' },
-  { name: 'Trade Winds', mods: 'flat proj 2; flat projspeed 25; more damage -14', icon: 'volley', desc: 'Fan every volley wide across the meridian.', sec: 'D' },
+  { name: 'Trade Winds', mods: 'flat proj 2; inc projspeed 25; more damage -14', icon: 'volley', desc: 'Fan every volley wide across the meridian.', sec: 'D' },
   // Str-Dex (6)
   { name: 'Crimson Tithe', mods: 'flat bleed 40; flat bleedburst 16; more life -10', icon: 'bleed', desc: 'Spill your own vitality to open deeper wounds.', sec: 'SD' },
   { name: 'Riot of Steel', mods: 'inc speed 22; flat splash 1; inc aoe -18', icon: 'spin', desc: 'Tighten your arcs until the blade blurs.', sec: 'SD' },
@@ -511,7 +512,7 @@ const OUTER_KEYSTONES: KeystoneTemplate[] = [
   { name: 'Granite Heart', mods: 'more life 18; flat maxgrit 3; inc speed -10', icon: 'heart', desc: 'Endure the long siege rather than race it.', sec: 'S' },
   // Str-Int (6)
   { name: 'Sovereign Mantle', mods: 'inc auraeff 28; flat spirit 25; more life -10', icon: 'aura_eye', desc: 'Pour your vitality into the banners overhead.', sec: 'SI' },
-  { name: 'Belfry Sentinel', mods: 'flat totemmax 1; inc damage 30 totem; more damage -15 hit', icon: 'totem', desc: 'Let carved pillars carry the sermon in your stead.', sec: 'SI' },
+  { name: 'Belfry Sentinel', mods: 'flat totemmax 1; flat totemyou 25', icon: 'totem', desc: 'Let carved pillars carry the sermon in your stead.', sec: 'SI' },
   { name: 'Gilded Bulwark', mods: 'flat block 10 ?shield; flat spellblock 10; inc movespeed -10', icon: 'shield', desc: 'Become a walking nave of hammered brass.', sec: 'SI' },
   { name: 'Storm Choir', mods: 'flat shock 35; flat shockblast 16; flat res_cold -15', icon: 'tolight', desc: 'Call the thunder into every bronze fixture.', sec: 'SI' },
   { name: 'Triune Seal', mods: 'more damage 18 ele; flat maxres 3; more cost 22', icon: 'unbound', desc: 'Balance all three elements at steep arcane expense.', sec: 'SI' },
@@ -1367,4 +1368,5 @@ export function expandPassiveTree(lU: RawPassiveNode[], cU: RawClusterMeta[]): v
       }
     }
   }
+  tidyTree(lU, cU, baseCount);
 }

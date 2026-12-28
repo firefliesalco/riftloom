@@ -195,7 +195,7 @@ tithehour6 | inc aoe 11
 tithehour7 | inc crit 30
 tithehour8 | inc movespeed 7
 tithehour9 | flat critmulti 13
-tithehour10 | inc rarity 14
+tithehour10 | inc duration 18
 tithehour11 | inc cdr 6`,
     { lines: 4 },
   );
@@ -255,15 +255,15 @@ export function knotTithehour(K: typeof import('../data/knots.ts').K) {
     'tithehourtie0',
     'Borrowed Noon Knot',
     'tithehour0thread>tithehour1thread',
-    'flat tw_arc_tithehour2 12; inc cdr 6',
-    'Nobody weighed the empty box.',
+    'flat x_fresh_mind 10; flat x_calm_swell 10',
+    "Payable at noon, which has been moved.",
   );
   K(
     'tithehourtie1',
     'Leap Year Knot',
     'tithehour2thread>tithehour3thread',
-    'flat tw_arc_tithehour3 12; inc cdr 9',
-    'The instructions are under your thumb.',
+    'flat x_third_mend 10; flat x_rest_again 10',
+    "One day too many. They took it back.",
   );
 }
 export function populateTithehour(
@@ -328,12 +328,12 @@ export function populateTithehour(
   B(
     'tithehourmaster',
     'Auditor Pike',
-    'Sundial of Market',
+    'Collector of Small Change and Hours',
     'human',
     'fire',
-    '#342739',
-    '#ff8c8c',
-    '#ff8c8c',
+    '#4a2a30',
+    '#d9c7a4',
+    '#ff9c8c',
     2.1,
     75,
     2.7,
@@ -348,12 +348,12 @@ export function populateTithehour(
   B(
     'tithehourfinal',
     'The Missing Day',
-    'Sundial of Market',
-    'human',
+    'Between Tuesday and Wednesday',
+    'float',
     'fire',
-    '#342739',
-    '#ff8c8c',
-    '#ff8c8c',
+    '#2c1822',
+    '#b0895a',
+    '#ff8c7a',
     2.6,
     270,
     2.7,
@@ -382,12 +382,12 @@ export function rememberTithehour(E: typeof import('../sim/echoes.ts').E) {
     'tithehour',
     'damage',
     '5~9',
-    '#% more Damage per 50 Critical Damage, up to 200 on skills in odd slots',
+    '#% more Damage per 50% Critical Damage above 150%, up to four times on skills in odd slots',
     0,
     {
       sheet: (_h, v, s) =>
         s.slot % 2 === 0
-          ? 1 + (v * Math.min(4, Math.max(0, Math.floor(s.cm / 50)))) / 100
+          ? 1 + (v * Math.min(4, Math.max(0, Math.floor((s.cm - 1.5) * 2 + 1e-6)))) / 100
           : 1,
     },
   );

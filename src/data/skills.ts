@@ -1,3 +1,4 @@
+import { teachUtility } from './utility.ts';
 import {teachTithehour} from "../data/tithehourContent.ts";
 import '../sim/tithehourRules.ts';
 import {teachSilverprint} from "../data/silverprintContent.ts";
@@ -8,8 +9,8 @@ import {teachUndertow} from "../data/undertowContent.ts";
 import '../sim/undertowRules.ts';
 import {teachLast} from "../data/lastContent.ts";
 import '../sim/lastRules.ts';
-import '../sim/customs.ts'; import '../leagues/laws.ts'; import '../sim/fevers.ts'; import '../sim/hymn.ts'; import '../sim/owed.ts'; import '../sim/moult.ts'; import '../sim/seams.ts'; import '../sim/feasts.ts'; import '../sim/figures.ts'; import '../sim/household.ts'; import '../sim/steam.ts'; import '../sim/cards.ts'; import '../sim/lines.ts'; import { STAT, SKN, COUNTS, M, type El } from '../core/stats.ts'; import { DEALS, EL0 } from '../sim/echoes.ts'; import '../sim/words.ts'; import '../sim/knacks.ts'; import '../sim/glass.ts'; import '../sim/beasts.ts'; import '../sim/eclipse.ts'; import '../sim/oldwar.ts'; import '../sim/crowns.ts'; import '../sim/reef.ts'; import '../sim/cogs.ts'; import '../sim/tempers.ts';
-export type Act = 'proj' | 'chain' | 'meteor' | 'nova' | 'orb' | 'vortex' | 'rain' | 'beam' | 'rot' | 'minion' | 'slash' | 'spin' | 'slam' | 'strike' | 'halo' | 'wave' | 'dash' | 'aura' | 'hex' | 'brand' | 'glaive' | 'cry' | 'tether' | 'prism' | 'corpse' | 'sentry' | 'wall' | 'storm' | 'reap' | 'leap' | 'snipe' | 'snare' | 'lash' | 'pillar' | 'barrage' | 'spray' | 'swarm' | 'spear' | 'hew' | 'pin' | 'flicker' | 'mill' | 'tide' | 'coil' | 'lensray' | 'splinter' | 'antler' | 'blacksun' | 'phalanx' | 'shatterpoint' | 'marionette' | 'finale' | 'ship' | 'anchor' | 'pend' | 'hand' | 'letter' | 'cross' | 'deal' | 'tower' | 'express' | 'piston' | 'doors' | 'haunt' | 'comet' | 'ebb' | 'silver' | 'chalice' | 'urn' | 'tile' | 'lantern' | 'shed' | 'coins' | 'balance' | 'fork' | 'arpeggio' | 'vial' | 'letting' | 'enclose' | 'upheave' | 'pour' | 'chorus';
+import '../sim/customs.ts'; import '../leagues/laws.ts'; import '../sim/fevers.ts'; import '../sim/hymn.ts'; import '../sim/owed.ts'; import '../sim/moult.ts'; import '../sim/seams.ts'; import '../sim/feasts.ts'; import '../sim/figures.ts'; import '../sim/household.ts'; import '../sim/steam.ts'; import '../sim/cards.ts'; import '../sim/lines.ts'; import { STAT, SKN, COUNTS, M, type El } from '../core/stats.ts'; import { DEALS, EL0 } from '../sim/echoes.ts'; import '../sim/words.ts'; import '../sim/knacks.ts'; import '../sim/glass.ts'; import '../sim/beasts.ts'; import '../sim/eclipse.ts'; import '../sim/fragrules.ts'; import '../sim/wayrules.ts'; import '../sim/oldwar.ts'; import '../sim/crowns.ts'; import '../sim/reef.ts'; import '../sim/cogs.ts'; import '../sim/tempers.ts';
+export type Act = 'proj' | 'chain' | 'meteor' | 'nova' | 'orb' | 'vortex' | 'rain' | 'beam' | 'rot' | 'minion' | 'slash' | 'spin' | 'slam' | 'strike' | 'halo' | 'wave' | 'dash' | 'aura' | 'hex' | 'brand' | 'glaive' | 'cry' | 'tether' | 'prism' | 'corpse' | 'sentry' | 'wall' | 'storm' | 'reap' | 'leap' | 'snipe' | 'snare' | 'lash' | 'pillar' | 'barrage' | 'spray' | 'swarm' | 'spear' | 'hew' | 'pin' | 'flicker' | 'mill' | 'tide' | 'coil' | 'lensray' | 'splinter' | 'antler' | 'blacksun' | 'phalanx' | 'shatterpoint' | 'marionette' | 'finale' | 'ship' | 'anchor' | 'pend' | 'hand' | 'letter' | 'cross' | 'deal' | 'tower' | 'express' | 'piston' | 'doors' | 'haunt' | 'comet' | 'ebb' | 'silver' | 'chalice' | 'urn' | 'tile' | 'lantern' | 'shed' | 'coins' | 'balance' | 'util' | 'fork' | 'arpeggio' | 'vial' | 'letting' | 'enclose' | 'upheave' | 'pour' | 'chorus';
 export interface SkillDef {
   id: string; name: string; act: Act; el: El; tags: string[]; desc: string; icon: string;
   /** seconds per use before speed; cooldown; mana cost at level 1 */
@@ -27,6 +28,36 @@ export interface SkillDef {
 }
 export const T = (id: string, txt: string) => { /* two skills sharing one name would show each other's words */ if (STAT[id]) throw new Error('named twice: ' + id); STAT[id] = { n: '', txt }; };
 T('tw_embers', 'Explosions scatter # embers that burst nearby');
+// Fragments, Embedding and Holding belong to every skill: sim/fragments.ts
+T('frag', 'Hits create # Fragment{s} beside the Enemy, at most every half second');
+T('fragmax', '+# to the number of Fragments you can have at once');
+T('fragpow', 'Fragments it creates deal #% more Damage, lying there and bursting');
+T('fraggather', 'Gathers up to # Fragment{s} on the way to its target, each projectile for itself. Each one adds 20% Damage');
+T('fragmix', 'Every second Fragment it creates is of a random kind, and each further kind among those it gathers adds #% Damage');
+T('fragburst', 'Hits burst all Fragments within 4 metres, each for #% Damage');
+T('fraghearth', 'While you stand within 3 metres of a Fragment, this skill is used #% faster and its Mana comes back to you');
+T('fragwalk', 'Fragments it creates creep toward Enemies and burst on touching one, for #% Damage');
+T('fragarc', 'Fragments it creates are joined to the next one within 7 metres. What passes between them takes #% Damage a second');
+T('embed', 'Projectiles stay Embedded in the Enemy instead of Hitting it. A second later they go off together, for #% more Damage');
+T('embedpack', 'Embedded projectiles deal #% more Damage for each other one in the same Enemy, up to 12');
+T('embedjump', 'If the Enemy dies first, what is Embedded in it leaps to the nearest one within 7 metres');
+T('embedfrag', 'Going off, Embedded projectiles leave a Fragment each, up to #');
+T('hold', 'Uses are Held above you. The fifth lets all of them go at once, each projectile dealing #% more Damage');
+T('holdself', 'While fewer than four uses are Held, another with # projectile{s} is Held by itself every 2 seconds');
+T('groundburst', 'Hits set off all elemental ground of yours within 5 metres, whichever skill laid it: each patch bursts for #% Damage');
+// the Emberlance, from sim/ember.ts
+T('em_merge', 'All lances of a use are thrown as one great lance: each one merged into it adds #% Damage and makes it larger');
+T('em_sky', 'Lances fall from the sky onto the target, over walls and whoever stands in front. The detonation has #% more radius');
+T('em_rain', '# small lances follow each one down, dealing 35% Damage');
+T('em_breath', 'The throw itself burns everything within 3 metres in front of you for #% Damage');
+T('em_catch', 'Each lance that returns to your hand adds a lance to your next use, up to #. On the way back lances detonate with 40% less radius');
+T('em_comet', 'Lances grow as they fly: up to #% more Damage and 60% more radius after 9 metres');
+T('em_draw', 'Before each detonation the air rushes in and drags Enemies and Fragments toward it, from up to # metres outside');
+T('em_shape', 'Detonates forward instead of in a circle: a tongue of flame 7 metres long, for #% more Damage');
+T('em_feed', 'Detonating on an Ignited Enemy uses up #% of the Ignite Damage still to come, and deals it to everybody in the detonation at once');
+T('em_pyre', 'Whatever this skill slays throws a lance of its own at another Enemy, for #% Damage');
+T('em_rime', 'Detonating on a Frozen Enemy ends the Freeze and deals #% more Damage to it');
+T('em_hole', 'The detonation opens a Rift that drags in Enemies and Fragments for 1.5 seconds, dealing #% Damage a second');
 T('tw_wall', 'Leaves a burning trail along its flight path (# seconds)');
 T('tw_orbspawn', '#% chance for the final target to spawn a Tempest Orb');
 T('tw_rehit', 'Can strike the same Enemy again after # other targets');
@@ -164,7 +195,7 @@ S({ id: 'fatespear', name: 'Fatespear', act: 'spear', el: 'phys', tags: ['attack
 
 // ------------------------------------------------ the third book
 S({ id: 'cinderhew', name: 'Cinderhew', act: 'hew', el: 'fire', tags: ['attack', 'melee', 'area', 'fire', 'slam'], icon: 'hew', lvl: 9, weapon: 'melee', desc: 'Two quick cuts and a felling blow. The third brings the blade down for 130% more Damage on everything around the place it lands.', use: .8, cd: 0, cost: 6, dmg: 1.13, crit: 0, p: { r: 2.5, fin: 2.3, fr: 2.4 }, base: 'flat conv_phys_fire 60; flat ignite 20', ai: { range: 2, keep: 0, pick: 'dense', note: 'Stays on one group so that no felling blow is wasted.' } });
-S({ id: 'rimeneedle', name: 'Rimeneedle', act: 'pin', el: 'cold', tags: ['attack', 'projectile', 'bow', 'area', 'cold'], icon: 'needles', lvl: 11, weapon: 'bow', desc: 'Loose two needles of ice that stay in the wound. The fifth to land in the same enemy bursts them all.', use: .6, cd: 0, cost: 5, dmg: 0.81, crit: 0, p: { count: 2, speed: 24, r: .24, life: .55, br: 2.3, burst: 2.6 }, base: 'flat conv_phys_cold 70; flat freeze 6', ai: { range: 9, keep: 6, pick: 'strong', note: 'Keeps to one enemy until the needles in it burst.' } });
+S({ id: 'rimeneedle', name: 'Rimeneedle', act: 'pin', el: 'cold', tags: ['attack', 'projectile', 'bow', 'area', 'cold'], icon: 'needles', lvl: 11, weapon: 'bow', desc: 'Loose two needles of ice that stay Embedded in the wound. The fifth to land in the same enemy bursts them all.', use: .6, cd: 0, cost: 5, dmg: 0.81, crit: 0, p: { count: 2, speed: 24, r: .24, life: .55, br: 2.3, burst: 2.6 }, base: 'flat conv_phys_cold 70; flat freeze 6', ai: { range: 9, keep: 6, pick: 'strong', note: 'Keeps to one enemy until the needles in it burst.' } });
 S({ id: 'thunderstep', name: 'Thunderstep', act: 'flicker', el: 'light', tags: ['attack', 'melee', 'area', 'light'], icon: 'flicker', lvl: 13, weapon: 'melee', desc: 'Become the spark. You strike four times in one breath, each time beside another enemy, and stop where the last one stood.', use: .9, cd: 0, cost: 11, dmg: 0.41, crit: 0, p: { n: 4, reach: 6, side: 40 }, base: 'flat conv_phys_light 60; flat shock 12', ai: { range: 6, keep: 0, pick: 'dense', note: 'Leaps in from a distance and never stands still for long.' } });
 S({ id: 'millstone', name: 'Millstone', act: 'mill', el: 'phys', tags: ['spell', 'area', 'phys', 'duration'], icon: 'millstone', lvl: 12, desc: 'Send a stone rolling. It gains size and weight for as long as it rolls, turns back from walls, and breaks apart at the end. A sixth stone breaks the oldest.', use: .75, cd: 0, cost: 13, dmg: 35.34, crit: 5, p: { r: 1, speed: 5.5, dur: 3, tick: .4, grow: .22, max: 5 }, base: 'flat stunhit 24', ai: { range: 8, keep: 5, pick: 'dense', note: 'Rolled through the thickest group.' } });
 S({ id: 'blacktide', name: 'Blacktide', act: 'tide', el: 'void', tags: ['spell', 'area', 'void', 'duration', 'dot'], icon: 'tide', lvl: 14, desc: 'A pool of night that creeps after your enemies. Every further use feeds it: up to 6 deep, each step wider and 20% more Damage.', use: .55, cd: 0, cost: 12, dmg: 156.0, crit: 0, p: { r: 2.2, dur: 6, speed: 1.6 }, ai: { range: 9, keep: 6, pick: 'dense', note: 'Fed until it is as deep as it goes, then only kept from drying out.' } });
@@ -294,6 +325,7 @@ teachTithehour(S,A);
 
 
 T('tw_tithehourtrace','#% of base damage added to the second impact of The Tithe of Hours skills');
+teachUtility(S as any, T);
 export const ACTIVE = Object.values(SKILLS).filter(s => s.act !== 'aura');
 export const AURAS = Object.values(SKILLS).filter(s => s.act === 'aura');
 /** spell damage growth by gem level */

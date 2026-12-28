@@ -374,6 +374,14 @@ U('falseeyes', 'False Eyes', 'helm_dex', 63, 50, 'flat u_falseeyes 14~20; inc ev
 U('everything', 'Everything at Once', 'staff_int', 77, 46, 'flat u_everything 1; inc damage 110~150 spell; inc speed 10~16 spell; more damage 6~12', 'Egg, worm, coffin, wings. It could not see why one would have to wait.', 'instar');
 U('emptychrysalis', 'The Empty Chrysalis', 'amulet_dex', 75, 46, 'flat u_empty 8~14; inc damage 18~30; flat attrs 15~25', 'Whoever lived here has moved out, and left the door open.', 'instar');
 U('seventeenth', 'The Seventeenth Year', 'ring_int', 76, 46, 'flat u_years 40~56; inc cdr 6~10; inc crit 20~35', 'It counts. You will not hear it count.', 'instar');
+// ---- Fragments, Embedding, Holding: sim/fragments.ts
+U('cinderpurse', 'The Cinder Purse', 'belt_int', 28, 55, 'flat u_pocket 3~5; flat frag 1; flat life 40~70', 'It has a hole in it. That is how they found her, in the end.');
+U('allsorts', 'Glazier\'s Allsorts', 'amulet_int', 46, 50, 'flat u_kinds 12~20; flat frag 1; flat fragmax 6', 'He broke one of everything, to see.');
+U('pincushion', 'The Pincushion', 'quiver_dex', 40, 52, 'flat u_pins 4~6; flat embed 10~18; inc damage 40~70 projectile', 'You may have your arrows back when he is done with them.');
+U('heldtongue', 'The Held Tongue', 'gloves_int', 50, 50, 'flat u_brief 12~20; flat hold 15~25; inc ward 40~70', 'She counted to three. Nobody had told them it would be three.');
+U('butlersbell', 'The Butler’s Bell', 'amulet_int', 30, 50, 'flat u_livery 25~45; inc cdr 8~14; inc mana 15~25', 'It has never been rung twice.');
+U('eveningcoat', 'The Evening Coat', 'body_int', 44, 50, 'flat u_afterlight 4~6; flat u_glow 1~2; inc ward 60~100', 'Still warm from whoever wore it last.');
+U('cobblersknot', 'The Cobbler’s Knot', 'gloves_dex', 34, 52, 'flat u_bindings 14~24; flat w_tie 12~20; inc evasion 50~90', 'It was meant for one pair of shoes.');
 // ---- the Long Eclipse
 U('longnight', 'The Long Night', 'helm_int', 34, 60, 'flat u_ripecast 3~5; inc hexeff 20~35; inc ward 50~80', 'He kept the shutters closed for a year, and when he opened them it had not helped.');
 U('catching', 'It Is Catching', 'focus_int', 42, 50, 'flat u_hexspread 1; inc hexeff 15~28; inc damage 40~65 void', 'You only have to look at it.');
@@ -686,6 +694,39 @@ C('organ', 'everystop', 'Every Stop Pulled Out', 'amulet_str', 'flat spirit 22~3
   panehalo | inc wardregen 100~150 ?au_panehalo`);
 { const got = [...UNIQUES.thefirsteye.pool!, ...UNIQUES.everystop.pool!].map(p => p.id); for (const a of AURAS) if (got.filter(q => q === a).length !== 1) throw new Error('an Aura without a line of its own: ' + a); }
 EXT.registerUniques({ Z: U, mr: F, Ar: Y, Ce: UNIQUES });
+C('bellfounder', 'lastpeal', 'The Last Peal', 'mace_str', 'flat x_stn_nova 45~65; flat stunhit 60~90', 'It was cast to be heard once. They have been listening ever since.', `
+  toll | flat x_third_quake 38~52
+  peal | flat x_sixth_nova 32~44
+  carry | flat x_far_spite 40~56
+  clapper | flat x_crit_stun .5~.8
+  overtone | flat x_shk_arc 26~38
+  hush | flat x_rest_swell 45~65
+  crack | flat x_rare_bare 9~14
+  rope | flat x_hurt_quick .5~.8
+  knell | flat x_kill_star 24~34
+  crowd | flat x_pack_draw 4~6`);
+C('saltwarden', 'lowesttide', 'The Lowest Tide', 'boots_dex', 'flat x_move_rift 26~38; inc movespeed 24~32; inc evasion 90~130', 'Further out than anybody had walked. The ship was there, and the bell, and the table still laid.', `
+  crust | flat x_chl_spikes 26~36
+  brine | flat x_sick_wither 18~26
+  undertow | flat x_run_draw 4~6
+  mirage | flat x_far_gghost 30~42
+  thirst | flat x_dry_sip 9~14
+  glare | flat x_crit_gray 20~28
+  bone | flat x_weak_lance 28~40
+  tracks | flat x_move_hasten 12~17
+  shelter | flat x_calm_shield 7~11
+  storm | flat x_third_jolt 14~20`);
+C('waxarchivist', 'everynameinwax', 'Every Name in Wax', 'focus_int', 'flat x_burn_linger 1.5~2.2; flat x_kill_shade 26~38; inc ward 110~150', 'Press a thumb to the page and it presses back.', `
+  drip | flat x_burn_pool 16~24
+  wick | flat x_brim_scald 40~56
+  seal | flat x_rare_mark 10~15
+  copy | flat x_third_again 45~60
+  thumb | flat x_near_double 26~36
+  melt | flat x_sick_infect 3~4
+  index | flat x_other_mind 55~75
+  shelf | flat x_still_trap 34~48
+  smoke | flat x_burn_mist 16~24
+  cooling | flat x_calm_brace 11~16`);
 
 treasureLast(U,C);
 

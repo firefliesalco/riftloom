@@ -46,7 +46,7 @@ export const COND: Record<string, string> = {
   rampage: 'per 10 Rampage kills, up to 100', ramp100: 'per 100 Rampage, up to 1000', perarmour: 'per 1000 Armour', perevasion: 'per 1000 Evasion', peraura: 'per active Aura', dual: 'while Dual Wielding', shield: 'while holding a Shield', twohand: 'while wielding a Two-Handed Weapon', staff: 'while wielding a Staff', bow: 'while wielding a Bow',
   percandle: 'per Candle burning around you', starved: 'per second since your last Kill, up to 8', lowmana: 'while on Low Mana', perskill: 'per different Skill used Recently', surge: 'during Surge',
   vignited: 'against Ignited Enemies', vfrozen: 'against Frozen Enemies', vchilled: 'against Chilled Enemies', vshocked: 'against Shocked Enemies', vpoisoned: 'against Poisoned Enemies', vbleeding: 'against Bleeding Enemies',
-  brew: 'while a Draught works', fresh: 'during the first 4 seconds of a fight', landed: 'for 3 seconds after a Movement Skill', fullmana: 'above 85% Mana', vstunned: 'against Broken Enemies', vpoise: 'against Enemies, in proportion to the Poise they have lost', valone: 'against Enemies standing alone', vcrowd: 'per other Enemy crowding the target, up to 6', vwinding: 'against Enemies about to strike', vmarked: 'against Enemies you have marked',
+  brew: 'while a Draught works', perglow: 'per Afterglow on you', vtied: 'against Tied Enemies', fresh: 'during the first 4 seconds of a fight', landed: 'for 3 seconds after a Movement Skill', fullmana: 'above 85% Mana', vstunned: 'against Broken Enemies', vembedded: 'against Enemies with something Embedded in them', vpoise: 'against Enemies, in proportion to the Poise they have lost', valone: 'against Enemies standing alone', vcrowd: 'per other Enemy crowding the target, up to 6', vwinding: 'against Enemies about to strike', vmarked: 'against Enemies you have marked',
   vhexed: 'against Hexed Enemies', vboss: 'against Rare and Unique Enemies', vfull: 'against Enemies on Full Life', vlow: 'against Enemies on Low Life', vnear: 'against Close Enemies', vfar: 'against Distant Enemies', vperpoison: 'per Poison on Enemy, up to 20', vailing: 'per Ailment on Enemy',
 };
 export const isVictim = (c?: string) => !!c && c[0] === 'v';
@@ -102,7 +102,7 @@ for (const a of convs) for (const b of convs) if (a !== b) {
   STAT[`conv_${a}_${b}`] = { n: '', txt: `#% of ${EL_NAME[a]} Damage Converted to ${EL_NAME[b]}` };
   STAT[`gain_${a}_${b}`] = { n: '', txt: `Gain #% of ${EL_NAME[a]} Damage as extra ${EL_NAME[b]}` };
 }
-const TAGN: Record<string, string> = { phys: 'Physical', fire: 'Fire', cold: 'Cold', light: 'Lightning', void: 'Void', ele: 'Elemental', spell: 'Spell', attack: 'Attack', melee: 'Melee', projectile: 'Projectile', area: 'Area', minion: 'Minion', dot: 'Damage over Time', bow: 'Bow', ignite: 'Ignite', poison: 'Poison', bleed: 'Bleed', totem: 'Totem', duration: 'Duration', channel: 'Channelled', orb: 'Orb', slam: 'Slam', chaining: 'Chaining', trigger: 'Triggered', trap: 'Mine', movement: 'Movement', aura: 'Aura', hex: 'Hex' };
+const TAGN: Record<string, string> = { phys: 'Physical', fire: 'Fire', cold: 'Cold', light: 'Lightning', void: 'Void', ele: 'Elemental', spell: 'Spell', attack: 'Attack', melee: 'Melee', projectile: 'Projectile', area: 'Area', minion: 'Minion', dot: 'Damage over Time', bow: 'Bow', ignite: 'Ignite', poison: 'Poison', bleed: 'Bleed', totem: 'Totem', duration: 'Duration', channel: 'Channelled', orb: 'Orb', slam: 'Slam', chaining: 'Chaining', trigger: 'Triggered', trap: 'Mine', utility: 'Utility', movement: 'Movement', aura: 'Aura', hex: 'Hex' };
 export const tagName = (t: string) => TAGN[t] || (t[0].toUpperCase() + t.slice(1));
 const num = (v: number) => { const a = Math.abs(v); return (a >= 20 || Number.isInteger(+a.toFixed(4)) ? Math.round(a) : +a.toFixed(a < 2 ? 2 : 1)).toString(); };
 
@@ -118,7 +118,7 @@ export function modText(m: Mod, skill?: string | number): string {
   if (cn) s = `${neg ? '-' : '+'}${range} ${Math.abs(m.v2 ?? m.v) === 1 ? cn[0] : cn[1]}${tags.length ? ` for ${tags.join(' ')} Skills` : ''}`;
   else if (m.k === 'flat' && d.txt) {
     const tx = tags.length ? ` for ${tags.join(' ')} Skills` : '';
-    s = neg && d.txt.startsWith('+#') ? d.txt.replace('+#', '-' + range) : d.txt.replace('#', range); if (range === '1') s = ONE.reduce((a, [x, y]) => a.replace(x, y), s); s += tx;
+    s = neg && d.txt.startsWith('+#') ? d.txt.replace('+#', '-' + range) : d.txt.replace('#', range); if (range === '1') s = ONE.reduce((a, [x, y]) => a.replace(x, y), s); /* 'moth{s}', 'cop{y|ies}' */ s = s.replace(/\{(\w*)(?:\|(\w*))?\}/g, (_, x, y) => y === undefined ? (range === '1' ? '' : x) : range === '1' ? x : y); s += tx;
   } else {
     let name = d.n;
     if (m.s === 'damage') name = tags.includes('Damage over Time') ? [...tags.filter(t => t !== 'Damage over Time'), 'Damage over Time'].join(' ') : (tags.join(' ') + ' Damage').trim();

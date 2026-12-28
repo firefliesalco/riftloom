@@ -107,7 +107,7 @@ law(
   {
     sheet: (_h, v, s, save) => {
       return s.tags.has('area')
-        ? 1 + (v * Math.min(4, Math.max(0, Math.floor(s.crit / 10)))) / 100
+        ? 1 + (v * Math.min(4, Math.max(0, Math.floor(s.crit * 10 + 1e-6)))) / 100
         : 1;
     },
   },
@@ -126,12 +126,12 @@ law(
 );
 law(
   'u_silverprint12',
-  '#% more Damage per 50 Critical Damage, up to 200 for area skills',
+  '#% more Damage per 50% Critical Damage above 150%, up to four times for area skills',
   0,
   {
     sheet: (_h, v, s, save) => {
       return s.tags.has('area')
-        ? 1 + (v * Math.min(4, Math.max(0, Math.floor(s.cm / 50)))) / 100
+        ? 1 + (v * Math.min(4, Math.max(0, Math.floor((s.cm - 1.5) * 2 + 1e-6)))) / 100
         : 1;
     },
   },
@@ -154,7 +154,7 @@ STAT.tw_arc_silverprint3 = {
 };
 law('a_silverprint0', '#% more Damage per 10% Critical Chance, up to 40%', 0, {
   sheet: (_h, v, s) =>
-    1 + (Math.min(4, Math.max(0, Math.floor(s.crit / 10))) * v) / 100,
+    1 + (Math.min(4, Math.max(0, Math.floor(s.crit * 10 + 1e-6))) * v) / 100,
 });
 law(
   'a_silverprint1',

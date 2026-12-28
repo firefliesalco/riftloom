@@ -106,6 +106,8 @@ export interface WorldStepCtx {
   _: any;
   oo: () => number;
   ln: (leagueId: string, save: any) => boolean;
+  /** what the Loom of Rifts adds, as a share: 0 outside a Rift */
+  loom: (effect: string) => number;
 }
 
 export interface Render3DCtx {

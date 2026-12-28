@@ -35,7 +35,7 @@ law(
   {
     sheet: (_h, v, s, save) => {
       return s.tags.has('spell')
-        ? 1 + (v * Math.min(4, Math.max(0, Math.floor(s.crit / 10)))) / 100
+        ? 1 + (v * Math.min(4, Math.max(0, Math.floor(s.crit * 10 + 1e-6)))) / 100
         : 1;
     },
   },
@@ -54,12 +54,12 @@ law(
 );
 law(
   'u_undertow6',
-  '#% more Damage per 50 Critical Damage, up to 200 for spells',
+  '#% more Damage per 50% Critical Damage above 150%, up to four times for spells',
   0,
   {
     sheet: (_h, v, s, save) => {
       return s.tags.has('spell')
-        ? 1 + (v * Math.min(4, Math.max(0, Math.floor(s.cm / 50)))) / 100
+        ? 1 + (v * Math.min(4, Math.max(0, Math.floor((s.cm - 1.5) * 2 + 1e-6)))) / 100
         : 1;
     },
   },

@@ -1,4 +1,4 @@
-import {castTithehour} from './tithehourCasts.ts';
+import { emThrow } from './ember.ts'; import { shaped } from './ways.ts'; import { util } from './utility.ts'; import {castTithehour} from './tithehourCasts.ts';
 import {castSilverprint} from './silverprintCasts.ts';
 import {castMarrow} from './marrowCasts.ts';
 import {castUndertow} from './undertowCasts.ts';
@@ -12,7 +12,7 @@ export interface Src { x: number; y: number; who: 'hero' | 'totem' | 'mirage' | 
 /** a volley closes up on a target that stands alone, and opens again for a crowd */
 const lone = (w: World, t: Mon | null, x: number, y: number, s: number) => { if (!t || t.dead || w.count(t.x, t.y, 3.4) > 1) return s; return Math.min(s, 2.2 * Math.atan2(t.r + .15, Math.max(1, dist(x, y, t.x, t.y)))); };
 export function exec(w: World, sr: SR, src: Src, tx: number, ty: number, t: Mon | null, mul = 1): void {
-  const d = sr.def, n = sr.n, p = d.p; const hero = src.who === 'hero';
+  if (sr.w) sr = shaped(w, sr); const d = sr.def, n = sr.n, p = d.p; const hero = src.who === 'hero';
   if (n.totem && (hero || src.who === 'trigger')) { const max = 2 + (n.totemmax || 0); const ex = w.allies.filter(a => a.kind === 'totem' && a.slot === sr.slot); if (ex.length >= max) { w.allyDie(ex[0]); } const a = Math.atan2(ty - src.y, tx - src.x), l = Math.min(3.4, Math.max(1, dist(tx, ty, src.x, src.y) - 2)); const q = w.map.near(src.x + Math.cos(a + (ex.length - .5) * .6) * l, src.y + Math.sin(a + (ex.length - .5) * .6) * l); w.allies.push(ally('totem', q.x, q.y, sr, mul, w.hero.life * .8, 9)); w.emit({ t: 'raise', x: q.x, y: q.y, el: sr.el }); return; }
   if (n.mine && src.who !== 'mine' && src.who !== 'totem') { const k = 1 + (n.proj ? 0 : 0); for (let i = 0; i < k; i++) { const q = w.map.near(tx + R.range(-1.2, 1.2), ty + R.range(-1.2, 1.2)); w.allies.push(ally('mine', q.x, q.y, sr, mul, 1, 6)); w.emit({ t: 'spark', x: q.x, y: q.y, el: sr.el, n: 4 }); } const m = w.allies.filter(a => a.kind === 'mine'); if (m.length > 16) m[0].dead = true; return; }
   const a = Math.atan2(ty - src.y, tx - src.x); const el = sr.el; const sx = src.x, sy = src.y;
@@ -26,10 +26,11 @@ export function exec(w: World, sr: SR, src: Src, tx: number, ty: number, t: Mon 
   if(sr.id==='tithehourskill0'||sr.id==='tithehourskill1')castTithehour(w,sr,sx,sy,tx,ty,mul);
   if (NEW_ACTS.has(d.act)) { act(w, sr, sx, sy, src.who, tx, ty, t, mul); return; }
   switch (d.act) {
+    case 'util': util(w, sr, tx, ty, t, mul, (x, y, mu, hp, dur) => ally('decoy', x, y, sr, mu, hp, dur)); return;
     case 'brand': case 'glaive': case 'cry': case 'tether': case 'prism': case 'corpse': art(w, sr, sx, sy, src.who, tx, ty, t, mul); return;
     case 'proj': {
-      const c = Math.min(28, p.count + (n.proj || 0)); const spread = n.ring ? Math.PI * 2 : lone(w, t, sx, sy, Math.min(2.4, p.spread * (1 + (c - p.count) * .22))); const life = p.life; const sp = p.speed * sr.pspeed; const vol = ++w.vol;
-      for (let i = 0; i < c; i++) { const o = c === 1 ? 0 : n.ring ? i / c * spread : (i / (c - 1) - .5) * spread; const pj = w.shoot(sr, sx + Math.cos(a + o) * .4, sy + Math.sin(a + o) * .4, a + o + (n.ring ? 0 : R.range(-.02, .02)), { speed: sp * R.range(.95, 1.05), life: life * (n.homing ? 1.6 : 1), r: p.r * (mul > 1.5 ? 1.7 : 1), boom: p.boom ? p.boom * (mul > 1.5 ? 1.5 : 1) : 0, homing: !!n.homing, pierce: n.pierce || 0, chain: n.chain || 0, fork: n.fork || 0, ret: n.ret ? 1 : 0, mult: mul, owner: src.who }); pj.vol = vol; } if (d.id === 'galeshot' || d.weapon === 'bow') w.emit({ t: 'shot', x: sx, y: sy, ang: a, el }); return;
+      const em = sr.em || n.hold ? emThrow(w, sr, sx, sy, src.who, a, tx, ty, mul, p.count + (n.proj || 0)) : null; if ((sr.em || n.hold) && !em) return; if (em) mul = em.mul; const c = em ? em.c : Math.min(28, p.count + (n.proj || 0)); const spread = n.ring ? Math.PI * 2 : lone(w, t, sx, sy, Math.min(2.4, p.spread * (1 + ((n.hold ? Math.min(c, p.count + (n.proj || 0)) : c) - p.count) * .22))); const life = p.life; const sp = p.speed * sr.pspeed; const vol = ++w.vol;
+      for (let i = 0; i < c; i++) { const o = c === 1 ? 0 : n.ring ? i / c * spread : (i / (c - 1) - .5) * spread; const pj = w.shoot(sr, sx + Math.cos(a + o) * .4, sy + Math.sin(a + o) * .4, a + o + (n.ring ? 0 : R.range(-.02, .02)), { speed: sp * R.range(.95, 1.05), life: life * (n.homing ? 1.6 : 1), r: p.r * (mul > 1.5 ? 1.7 : 1), boom: p.boom ? p.boom * (mul > 1.5 ? 1.5 : 1) : 0, homing: !!n.homing, pierce: n.pierce || 0, chain: n.chain || 0, fork: n.fork || 0, ret: n.ret ? 1 : 0, mult: mul, owner: src.who }); pj.vol = vol; if (em && em.big > 1) { pj.fat = em.big; pj.r *= em.big; } } if (d.id === 'galeshot' || d.weapon === 'bow') w.emit({ t: 'shot', x: sx, y: sy, ang: a, el }); return;
     }
     case 'chain': {
       const bolts = p.count + (n.proj || 0); const used = new Set<number>(); for (let b = 0; b < bolts; b++) {

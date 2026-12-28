@@ -255,15 +255,15 @@ export function knotLast(K: typeof import('../data/knots.ts').K) {
     'lasttie0',
     'Cut Twice Knot',
     'last0thread>last1thread',
-    'flat tw_arc_last2 12; inc aoe 6',
-    'Nobody weighed the empty box.',
+    'flat x_brim_blades 10; flat x_move_scald 10',
+    "Two passes of the shears, and nobody asked for the second.",
   );
   K(
     'lasttie1',
     'Shoe Money Knot',
     'last2thread>last3thread',
-    'flat tw_arc_last3 12; inc aoe 9',
-    'The instructions are under your thumb.',
+    'flat x_pack_mend 10; flat x_chl_gash 10',
+    "Somebody mended these with what the last customer left behind.",
   );
 }
 export function populateLast(
@@ -328,12 +328,12 @@ export function populateLast(
   B(
     'lastmaster',
     'Foreman Stitch',
-    'Last of Heel',
+    'Every Foot Has Its Price',
     'human',
     'cold',
-    '#342739',
-    '#eab073',
-    '#eab073',
+    '#5a3d2c',
+    '#c99a68',
+    '#ffd9a0',
     2.1,
     75,
     2.7,
@@ -348,12 +348,12 @@ export function populateLast(
   B(
     'lastfinal',
     'The Barefoot King',
-    'Last of Heel',
+    'For Whom No Shoe Was Ever Cut',
     'human',
     'cold',
-    '#342739',
-    '#eab073',
-    '#eab073',
+    '#6a1f33',
+    '#e4d3b0',
+    '#ffc27a',
     2.6,
     270,
     2.7,

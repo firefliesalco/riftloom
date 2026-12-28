@@ -215,7 +215,7 @@ export const leagueWaxworkArchive: LeagueModule = {
       0.002,
       {
         hit(t: any, e: number, n: any, i: any) {
-          if ((i?.hit?.fire > 0 || n?.burn > 0) && t.time > (t.L.u_tallow_cd || -9)) {
+          if (n?.ign?.t > 0 && t.time > (t.L.u_tallow_cd || -9)) {
             t.L.u_tallow_cd = t.time + 0.6;
             t.L.u_tallow_till = t.time + 4;
             if (t.hero.ward > 0) {
@@ -235,7 +235,7 @@ export const leagueWaxworkArchive: LeagueModule = {
       0.0022,
       {
         hit(t: any, _e: number, n: any, i: any) {
-          if (n && (i?.tags?.includes('melee') || i?.tags?.includes('area'))) {
+          if (n && (i?.tags?.has('melee') || i?.tags?.has('area'))) {
             const marks = me(t, 'u_waxmarks', () => new Set<number>());
             marks.add(n.id);
           }
@@ -244,12 +244,13 @@ export const leagueWaxworkArchive: LeagueModule = {
           const marks = t.L.u_waxmarks as Set<number> | undefined;
           if (!marks || !n || !marks.has(n.id)) return;
           marks.delete(n.id);
-          const dmg = Math.max(1, (n.max || 10) * (e / 100));
+          /* a large Enemy pays out less of its Life, as it does for every other explosion */
+          const dmg = Math.max(1, ((n.max || 10) * (e / 100)) / (n.rar === 3 ? 6 : n.rar === 2 ? 2.2 : n.rar === 1 ? 1.4 : 1));
+          const src = t.proc(0.01, 'fire', 'explosion');
           t.emit({ t: 'waxburst', x: n.x, y: n.y, r: 3.4, col: '#ff7a3a' });
           for (const m of [...t.near(n.x, n.y, 3.4)]) {
             if (!m.dead && m.id !== n.id && !m.under) {
-              m.hp -= dmg;
-              if (m.hp <= 0) t.kill(m);
+              t.dmg(m, dmg * t.resMul(m, 'fire', 0), src, 'fire', false);
             }
           }
         },
@@ -269,13 +270,12 @@ export const leagueWaxworkArchive: LeagueModule = {
 
     B(
       'u_charter',
-      'You take #% less Damage while at least one Wax Seal is pressed on your Charter',
+      'You take #% less Damage while a Wax Seal is pressed on your Charter, and every Seal works as if one Rank deeper',
       0.002,
       {
         ehp: 0.015,
-        taken(t: any, e: number) {
-          const hasSeal = (t.s?.x?.wax?.charter || []).some(Boolean);
-          return hasSeal ? Math.max(0.5, 1 - e / 100) : 1;
+        hurt(t: any, e: number, c: any) {
+          if ((t.s?.x?.wax?.charter || []).some(Boolean)) c.d *= Math.max(0.5, 1 - e / 100);
         },
       }
     );
@@ -381,79 +381,6 @@ export const leagueWaxworkArchive: LeagueModule = {
       },
     });
 
-    Ph.moltenseal = [
-      'pour|Heavy Pour|3|-|inc damage 13; inc aoe 8',
-      'double|Double Stamp|1|pour|flat echo 1; more damage -18; flat ground 1.5',
-      'cinder|Hot Tallow|2|pour|flat ignite 22; flat igniteblast 8',
-      'blackwax|Black Sealing Wax|1|cinder|flat conv_fire_void 60; flat poison 30; inc damage 14',
-      'brand|Deep Impression|2|double|flat expose 6; inc duration 18',
-      'royal|Royal Decree|1|brand,blackwax|more damage 28; flat cull 6',
-      'path00|Stamp Study|2|-|inc speed 4',
-      'path01|Stamp Practice|2|path00|inc cost -5',
-      'path02|Stamp Reach|2|path00|inc damage 9',
-      'path03|Stamp Focus|2|path01|inc crit 12',
-      'path04|Stamp Weight|2|path01|flat critmulti 6',
-      'path05|Stamp Edge|2|path02|inc damage 12; inc cost 4',
-      'path06|Stamp Mastery|1|path02|more damage 14; inc speed -7',
-      'path10|Cinder Study|2|-|inc crit 14',
-      'path11|Cinder Practice|2|path10|flat critmulti 5',
-      'path12|Cinder Reach|2|path10|inc speed 3',
-      'path13|Cinder Focus|2|path11|inc cost -3',
-      'path14|Cinder Weight|2|path11|inc damage 8',
-      'path15|Cinder Edge|2|path12|inc crit 20; inc speed -3',
-      'path16|Cinder Mastery|1|path12|flat critmulti 22; inc cost 10',
-      'path20|Crown Study|2|-|inc aoe 6',
-      'path21|Crown Practice|2|path20|inc damage 8',
-      'path22|Crown Reach|2|path20|flat ignite 15',
-      'path23|Crown Focus|2|path21|inc speed 3',
-      'path24|Crown Weight|2|path21|inc cost -4',
-      'path25|Crown Edge|2|path22|inc damage 12; inc speed -4',
-      'path26|Crown Mastery|1|path22|inc aoe 26; more damage -6',
-      'path30|Signet Study|2|-|inc cost -4',
-      'path31|Signet Practice|2|path30|inc damage 7',
-      'path32|Signet Reach|2|path30|inc speed 4',
-      'path33|Signet Focus|2|path31|flat ignite 15',
-      'path34|Signet Weight|2|path31|inc crit 10',
-      'path35|Signet Edge|2|path32|flat critmulti 7',
-      'path36|Signet Mastery|1|path32|inc speed 16; inc cost 18',
-    ].join('\n');
-
-    Ph.waxeffigy = [
-      'wick|Long Wick|3|-|inc damage 12 minion; inc minionlife 14',
-      'host|Wax Host|1|wick|flat minions 2; more damage -8 minion; inc minionspeed 10',
-      'melt|Melting Point|2|wick|flat minionexplode 22; inc aoe 12',
-      'tallow|Bright Tallow|1|melt|flat ignite 35; flat prolif 2; inc damage 14 minion',
-      'gild|Gilded Mould|1|host|flat critmulti 22; inc damage 16 minion',
-      'grand|Living Archive|1|tallow,gild|more damage 24 minion; flat echosummon 1',
-      'path00|Wick Study|2|-|inc minionspeed 4',
-      'path01|Wick Practice|2|path00|inc cost -5',
-      'path02|Wick Reach|2|path00|inc damage 9 minion',
-      'path03|Wick Focus|2|path01|inc minionlife 12',
-      'path04|Wick Weight|2|path01|inc minionlife 6',
-      'path05|Wick Edge|2|path02|inc damage 12 minion; inc cost 4',
-      'path06|Wick Mastery|1|path02|more damage 14 minion; inc minionspeed -7',
-      'path10|Puppet Study|2|-|inc minionlife 14',
-      'path11|Puppet Practice|2|path10|inc minionlife 5',
-      'path12|Puppet Reach|2|path10|inc minionspeed 3',
-      'path13|Puppet Focus|2|path11|inc cost -3',
-      'path14|Puppet Weight|2|path11|inc damage 8 minion',
-      'path15|Puppet Edge|2|path12|inc minionlife 20; inc minionspeed -3',
-      'path16|Puppet Mastery|1|path12|inc minionlife 22; inc cost 10',
-      'path20|Candle Study|2|-|inc aoe 6',
-      'path21|Candle Practice|2|path20|inc damage 8 minion',
-      'path22|Candle Reach|2|path20|inc minionlife 12',
-      'path23|Candle Focus|2|path21|inc minionspeed 3',
-      'path24|Candle Weight|2|path21|inc cost -4',
-      'path25|Candle Edge|2|path22|inc damage 12 minion; inc minionspeed -4',
-      'path26|Candle Mastery|1|path22|inc aoe 26; more damage -6 minion',
-      'path30|Mould Study|2|-|inc cost -4',
-      'path31|Mould Practice|2|path30|inc damage 7 minion',
-      'path32|Mould Reach|2|path30|inc minionspeed 4',
-      'path33|Mould Focus|2|path31|inc minionlife 12',
-      'path34|Mould Weight|2|path31|inc minionlife 10',
-      'path35|Mould Edge|2|path32|inc minionlife 7',
-      'path36|Mould Mastery|1|path32|inc minionspeed 16; inc cost 18',
-    ].join('\n');
   },
 
   registerBosses: ({ Ft, Vn, Ke }) => {
@@ -583,7 +510,7 @@ export const leagueWaxworkArchive: LeagueModule = {
     }
   },
 
-  onWorldStep: (world, dt, { dist, _ }) => {
+  onWorldStep: (world, dt, { dist, _, loom }) => {
     if (world.guest) return;
     const save = world.s;
     const st = getWaxState(save);
@@ -614,7 +541,7 @@ export const leagueWaxworkArchive: LeagueModule = {
         br.st = 9;
         world.held = null;
         st.melted++;
-        const waxGain = Math.max(2, Math.round((3 + Math.floor(world.lvl / 12)) * (world.s.mode === 'rift' ? 1.35 : 1)));
+        const waxGain = Math.max(2, Math.round((3 + Math.floor(world.lvl / 12)) * (world.s.mode === 'rift' ? 1.35 : 1) * (1 + loom('waxpay'))));
         save.cur.sealwax = (save.cur.sealwax || 0) + waxGain;
         const locked = MOULD_KEYS.filter((k) => !st.moulds.includes(k));
         let learned = '';
@@ -624,7 +551,7 @@ export const leagueWaxworkArchive: LeagueModule = {
           learned = MOULDS[pick].name;
         }
         let omenDropped = false;
-        if (world.s.mode === 'rift' && _.chance(0.3)) {
+        if (world.s.mode === 'rift' && _.chance(0.3 * (1 + loom('waxomen')))) {
           save.cur.omen_waxarchivist = (save.cur.omen_waxarchivist || 0) + 1;
           omenDropped = true;
         }

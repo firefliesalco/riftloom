@@ -1,5 +1,6 @@
 import * as T from 'three';
 import type { UndertowSite } from '../sim/undertow.ts';
+import { Centre } from './landmarks.ts';
 export class UndertowLandmark {
   private mesh = new T.InstancedMesh(
     new T.ConeGeometry(0.32, 1.4, 5),
@@ -8,11 +9,12 @@ export class UndertowLandmark {
       roughness: 0.39,
       metalness: 0.43,
       emissive: '#45dfda',
-      emissiveIntensity: 0.48,
+      emissiveIntensity: 0.3,
     }),
     64,
   );
   private matrix = new T.Object3D();
+  private centre: Centre;
   // A friendly rescue marker, never added to the simulation's target list.
   private diver = new T.Group();
   private outfit() {
@@ -60,6 +62,7 @@ export class UndertowLandmark {
     this.diver.visible = false;
   }
   constructor(scene: T.Scene) {
+    this.centre = new Centre(scene, 'undertow');
     this.outfit();
     scene.add(this.diver);
     this.mesh.frustumCulled = false;
@@ -68,6 +71,7 @@ export class UndertowLandmark {
     scene.add(this.mesh);
   }
   draw(sites: UndertowSite[], time: number) {
+    this.centre.draw(sites, time);
     const m = this.matrix;
     let count = 0;
     const rescue = sites.find(
@@ -91,14 +95,14 @@ export class UndertowLandmark {
       const active = f.st === 0;
       for (let i = 0; i < 12 && count < 64; i++) {
         const a = (i * Math.PI) / 6 + (active ? time * 0.25 : 0);
-        const r = 1 + 0.22 * (i % 3);
+        const r = 1.7 + 0.12 * (i % 3);
         m.position.set(
           f.x + Math.cos(a) * r,
           0.9 + 0.28 * Math.sin(3 * a + time),
           f.y + Math.sin(a) * r,
         );
         m.rotation.set(0.35, -a, Math.sin(a));
-        const k = i === (f.score + f.seed) % 12 ? 1.35 : 1;
+        const k = i === (f.score + f.seed) % 12 ? 0.78 : 0.46;
         m.scale.set(k, k, k);
         m.updateMatrix();
         this.mesh.setMatrixAt(count++, m.matrix);

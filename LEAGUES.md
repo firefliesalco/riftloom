@@ -59,6 +59,7 @@ If the idea can be described as "a new currency that gives bonuses", or as a mec
 - There is a cost or a limit that forces a choice: seats, order, adjacency, opposing conditions.
 - It touches older systems (Ailments, Poise, Minions, Cooldowns, Auras, crafting, Rifts) in at least three places.
 - It makes nothing obsolete. Compare it with whichever older system does the nearest thing, and write down why someone still uses that one.
+- **If it changes items, it has a job that no other craft has.** Read `src/data/crafts.ts` first. Taken are: reroll everything (Flux), one exact affix (Essence), another affix of the same kind (Modulation), a chosen affix added once (Shards), special affixes (Lodgers' Quirks), combining items (Sherds), raising a Tier (Dust), numbers (Truth, Unison), an item from nothing (Masterwork), a line of a Unique (Eclipse). Add your own entry there with a `use` text that names a situation in which none of these is the answer, a row in `ROWS`, and a case in `nextcraft.ts`. A page that changes no item goes into the row Beside gear, and says so.
 - It runs without the player doing anything in a fight. Casting is automatic. An automatic arranger does a decent job from the first minute, and stops for good as soon as the player changes something by hand.
 
 **Every skill, Thread and Unique has a rule of its own** that nothing else in the game has. Search the code before you decide.
@@ -135,8 +136,12 @@ Remember the commit before you start: `git rev-parse HEAD`. `depth.mjs` and `not
 **Step 7. Skills, Aura, Threads, Knots, Echoes.**
 - Skills: `S({...})` and `A(...)` in `src/data/skills.ts`. A new behaviour is a new `act`: add it to the type `Act`, to `NEW_ACTS` (`acts.ts`), to `ACTS2` with its code (`acts2.ts`), to value and waiting in `tactics.ts`, and to the estimate `switch (d.act)` in `build.ts`. Attack skills with an element need `conv_phys_<el>` in `base`.
 - Trees: `src/data/spec28.ts`, exported as `NEWER24` and listed in `spec.ts`. The notation is explained at the top of `spec5.ts`. The file must import your data file, or the browser stays empty while the tests pass. About 35 nodes for a skill and 20 for an Aura, with three real directions, several nodes that change behaviour and some with a price.
+- Every node changes how the skill works. Use the Ways (`sim/ways.ts`), Knacks (`sim/knacks.ts`) and Fragments first; `scripts/trees.test.ts` fails on plain numbers, and `scripts/cues.test.ts` on triggers that can never happen. Each skill also needs a line in `LEND` (`data/attend.ts`): what it lends as an Attendant.
 - Threads: `P(...)` in `src/data/supports.ts`. Name in `not` the acts it cannot work with.
 - Knots: `K(id, name, 'first>second', mods, text)` in `src/data/knots.ts`. Each ties two new Threads, or a new one with an old one, and gives something neither has.
+- **Every new Thread needs a line in `src/data/bonds.ts`** (its cues, its acts, two words for names). Then `node scripts/t.mjs scripts/mkknots.ts` ties it to about a tenth of all Threads and leaves the old pairs alone. `scripts/knots.test.ts rules` fails without it.
+- No idea may hang in the air. Before a skill, Thread or Unique invents something, look whether Fragments, Embedding, Holding (`sim/fragments.ts`), Ailments, ground, Rifts, Charges or Hexes can carry it. If something new is needed, give it a name and stats without the skill's own prefix, and let at least two other parts of the game make or change it.
+- A Knot never repeats a stat of its Threads and never only gives numbers. The first Thread says when, the second says what.
 - Echoes: `E(...)` in `src/sim/echoes2.ts`. They must work without the league.
 
 **Step 8. Uniques, monsters, Bosses.**

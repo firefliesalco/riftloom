@@ -1,4 +1,5 @@
 /** What Natures do in a fight, the laws of the league's Uniques, and its Threads. Loaded from data/skills.ts, so nothing here may import loot or world values */
+import { tools } from './ways.ts';
 import { ELS, type El } from '../core/stats.ts'; import { R, dist } from '../core/rng.ts'; import type { World } from './world.ts'; import type { SR } from '../game/build.ts'; import type { Mon } from './types.ts'; import { crowd, every, law, mel, mem, stun } from './laws.ts'; import { NATURES, type MoultState } from '../data/moult.ts';
 type Go = (x: SR, sx: number, sy: number, tx: number, ty: number, t: Mon | null, mul: number) => void; export interface Skin { x: number; y: number; end: number; slot: number; a: number; sr: SR } const clampv = (a: number, b: number, v: number) => Math.max(a, Math.min(b, v)); const near4 = (x: SR) => x.def.ai.range < 4.2;
 export const FLY_CAP = 12, SKIN_MAX = 2, SKIN_T = 6; const PAINT: El[] = ['fire', 'cold', 'light', 'void']; const painted = new WeakMap<SR, Record<string, SR>>();
@@ -64,3 +65,4 @@ law('u_falseeyes', '#% of the Hits meant for you go for the eyes on your wings i
 law('u_empty', 'You can have one more Moulted skill at a time, and Moulted skills deal #% more Damage', .007, { pre: (_w, v, _m, sr) => sr.natured ? 1 + v / 100 : 1 }); law('u_years', 'Every 17 seconds all your Cooldowns are over, and you deal #% more Damage for 5 seconds', .0035, { tick(w, _v, _dt, fight) { if (!fight || !every(w, 'years', 17)) return; w.L.song17 = w.time + 5; for (const i in w.cds) w.cds[i] = 0; w.emit({ t: 'lampflare', x: w.h.x, y: w.h.y, r: 5 }); }, pre: (w, v) => (w.L.song17 || 0) > w.time ? 1 + v / 100 : 1 });
 law('a_gather', 'Every different Enemy that you have Hit in the last 2 seconds adds 3% more Damage to your Hits, up to #%', .007, { hit(w, _v, m, _s, _d, _c, o) { if (o.proc) return; mem(w, 'a_gat', () => new Map<number, number>()).set(m.id, w.time); }, pre(w, v) { const q = mem(w, 'a_gat', () => new Map<number, number>()); let c = 0; for (const [id, t] of q) if (w.time - t < 2) c++; else q.delete(id); return 1 + Math.min(v, c * 3) / 100; } });
 void crowd;
+tools.paint = paint;

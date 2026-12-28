@@ -216,6 +216,16 @@ threadSilverprint(P);
 threadTithehour(P);
 
 
+// ---- Fragments, Embedding, Holding: sim/fragments.ts
+P('leavings', 'Leavings', 'r', 'splinter', 6, 118, 'attack spell', 'flat frag 1; flat fragpow 20~70; more damage -8~2', 'Nothing you hit stays whole.', 'aura hex halo minion cry dash vortex rot swarm tide');
+P('gleaning', 'Gleaning', 'g', 'splinter', 14, 122, 'attack spell', 'flat frag 1; flat fraggather 2~4', 'Every piece is good for one more throw.', 'aura hex halo minion cry dash tether prism vortex rot swarm tide util');
+P('flashpoint', 'Flashpoint', 'r', 'burst', 18, 122, 'attack spell', 'flat frag 1; flat fragburst 16~30', 'It only wants asking twice.', 'aura hex halo minion cry dash tether prism vortex rot swarm tide util');
+P('setindeep', 'Set in Deep', 'g', 'pierce', 12, 120, 'projectile', 'flat embed 8~22; flat embedpack 1~3', 'Leave it in. It is not finished.', 'rain minion strike prism sentry snipe finale deal haunt silver splinter spear pin');
+P('batedbreath', 'Bated Breath', 'b', 'volley2', 22, 124, 'projectile', 'flat hold 16~34; inc aoe 5~20', 'Four times you do nothing. They begin to relax.', 'rain minion strike prism sentry snipe finale deal haunt silver splinter spear pin barrage spray');
+P('livery', 'Livery', 'w', 'crown', 14, 112, 'attack spell', 'flat attendpow 25~70; flat x_other_swell 6~14', 'They all wear your colours now.', 'aura hex util');
+P('bindweed', 'Bindweed', 'g', 'tether', 12, 118, 'attack spell', 'flat w_tie 14~34; more damage -6~4', 'Pull one, and the whole bed comes up.', 'aura hex halo dash vortex rot swarm tide util');
+P('turncoat', 'Turncoat', 'b', 'prism', 18, 122, 'attack spell', 'flat w_turn 12~34; flat x_sick_nova 5~11', 'Whatever they had dressed for, it was not this.', 'aura hex halo minion cry dash vortex rot swarm tide util');
+P('longgoodbye', 'Long Goodbye', 'w', 'halo', 10, 108, 'attack spell', 'flat w_glow 1~3; flat w_shine 8~20', 'He had left an hour ago. The room had not noticed.', 'aura hex');
 
 export const SUPPORT_LIST = Object.values(SUPPORTS);
 /** a Hex deals no damage of its own, so only Threads that shape the casting do anything for it */

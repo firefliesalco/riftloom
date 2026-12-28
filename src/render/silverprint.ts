@@ -1,5 +1,6 @@
 import * as T from 'three';
 import type { SilverprintSite } from '../sim/silverprint.ts';
+import { Centre } from './landmarks.ts';
 export class SilverprintLandmark {
   private mesh = new T.InstancedMesh(
     new T.OctahedronGeometry(0.61),
@@ -8,18 +9,21 @@ export class SilverprintLandmark {
       roughness: 0.39,
       metalness: 0.43,
       emissive: '#d899ff',
-      emissiveIntensity: 0.48,
+      emissiveIntensity: 0.3,
     }),
     64,
   );
   private matrix = new T.Object3D();
+  private centre: Centre;
   constructor(scene: T.Scene) {
+    this.centre = new Centre(scene, 'silverprint');
     this.mesh.frustumCulled = false;
     this.mesh.castShadow = true;
     this.mesh.count = 0;
     scene.add(this.mesh);
   }
   draw(sites: SilverprintSite[], time: number) {
+    this.centre.draw(sites, time);
     const m = this.matrix;
     let count = 0;
     for (const f of sites) {
@@ -34,7 +38,7 @@ export class SilverprintLandmark {
           f.y + Math.sin(a) * r,
         );
         m.rotation.set(time, -a, 0.65);
-        const k = i === (f.score + f.seed) % 12 ? 1.35 : 1;
+        const k = i === (f.score + f.seed) % 12 ? 0.78 : 0.46;
         m.scale.set(k, k, k);
         m.updateMatrix();
         this.mesh.setMatrixAt(count++, m.matrix);

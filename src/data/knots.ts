@@ -1,3 +1,4 @@
+import { knotStrung } from './puppetContent.ts';
 import {knotTithehour} from "../data/tithehourContent.ts";
 import {knotSilverprint} from "../data/silverprintContent.ts";
 import {knotMarrow} from "../data/marrowContent.ts";
@@ -108,6 +109,7 @@ knotUndertow(K);
 knotMarrow(K);
 knotSilverprint(K);
 knotTithehour(K);
+knotStrung(K);
 /* ---- the rest: the first Thread says when, the second says what. See data/bonds.ts; scripts/mkknots.ts chose the pairs, about a tenth of all Threads for each */
 for (const l of PAIRS.trim().split('\n')) { const [id, x, v] = l.split(' '), [a, b] = id.split('>'); if (BONDS[a] && BONDS[b]) KNOTS.push({ id, name: `${BONDS[a].a} ${BONDS[b].b} Knot`, seq: [a, b], mods: `flat x_${x} ${v}`, desc: '' }); }
 const AT = new Map(KNOTS.map(k => [k.seq.join('>'), k])); const WITH = new Map<string, Knot[]>(); for (const k of KNOTS) for (const t of k.seq) WITH.set(t, [...(WITH.get(t) || []), k]);

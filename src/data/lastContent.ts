@@ -38,7 +38,7 @@ export function teachLast(
     use: 0.8,
     cd: 0,
     cost: 11,
-    dmg: 28,
+    dmg: 34,
     crit: 6,
     p: { steps: 9, r: 1.4, gap: 1.1, delay: 0.065 },
     base: 'flat freeze 18; flat tw_arc_last1 24',

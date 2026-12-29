@@ -201,4 +201,8 @@ batedbreath|rest still third|swell lance stick|Bated|Silence
 livery|other third rest|swell hasten quick|Liveried|Household
 bindweed|tied pack kill|tie draw infect|Bound|Bindweed
 turncoat|sick crit third|wither jolt numb|Turned|Coat
-longgoodbye|glw calm rest|shield star again|Belated|Farewell`.trim().split('\n')) { const [id, cue, act, a, b] = l.split('|'); BONDS[id] = { cue: cue.split(' '), act: act.split(' '), a, b }; }
+longgoodbye|glw calm rest|shield star again|Belated|Farewell
+drawstring|tied run pack|draw tie nova|Drawn|Drawstring
+doubleknot|tied emb full|stick stun gash|Knotted|Knot
+sparehands|other glw third|hasten leave swell|Many-Handed|Handful
+loosegrip|still rest far|swell lance bolts|Loose|Grip`.trim().split('\n')) { const [id, cue, act, a, b] = l.split('|'); BONDS[id] = { cue: cue.split(' '), act: act.split(' '), a, b }; }

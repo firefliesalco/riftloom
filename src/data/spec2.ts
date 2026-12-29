@@ -63,15 +63,6 @@ slow|Time Thins|2|pull|inc chilleff 15; flat gain_void_cold 12
 fire|Burning Rim|1|exp|flat conv_void_fire 60; flat ignite 40; flat prolif 2
 ward|Borrowed Mass|2|dur|flat wardkill 6; flat ward 14
 seal|Folded Space|1|cdr|flat seals 1`,
-creepingrot: `
-conc|Concentrated Rot|1|dmg|inc aoe -40; more damage 25; flat x_lone_wither 22
-long|Old Sickness|1|dur|inc duration 60; more damage -12; flat x_calm_wither 22
-crit|Fatal Dose|1|fast|flat x_weak_wither 22
-souls|Restless Dead|2|expl|flat souls 1
-ward|Carrion Shell|2|leech|flat wardkill 5; more damage 5 ?ward
-cold|Cold Rot|1|haste|flat conv_void_cold 100; flat freeze 15; flat shatter 40
-cull|Mercy|2|vir|flat cull 5
-min|Plague Bearers|2|minion|flat echosummon 4; flat minionexplode 14`,
 cinderbeam: `
 lance|Needle of Light|1|dmg|inc aoe -45; more damage 22; flat x_lone_double 38
 still|Rooted Stance|2|ramp|flat x_still_swell 11

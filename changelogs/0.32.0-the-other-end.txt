@@ -1,0 +1,740 @@
+================================================================================
+RIFTLOOM 0.32.0
+THE OTHER END
+Patch Notes
+================================================================================
+
+A puppet hangs in every zone, from strings that go up into nothing. Cut it down and take it
+with you, limb by limb. Its strings are tied to your own skills now, and what they do makes
+it dance.
+League focus: build
+
+
+1. The Other End Challenge League
+---------------------------------------------------------------------------
+* New heroes may start here or in Eternal. Heroes of The Tithe of Hours now belong to
+  Eternal and keep everything.
+* From level 24 there is a Hanging in every zone: four dolls on strings under a crossbar.
+  They come down when you are within 7 metres. You have 45 seconds.
+* Each doll that falls gives those who are left 8% more Damage.
+* When all four are down, a fifth comes down on all its strings: the Limb you have asked
+  for. Cut that down as well and the Limb is yours, with one Catgut.
+* Do all of it within 20 seconds after the first doll fell, and you receive a second copy
+  and a second Catgut.
+* What is the matter with the last doll as it falls decides which Pull its Limb learns. See
+  chapter 4.
+* In parties everybody receives the Limb. Each player has a Puppet of their own.
+
+
+2. Your Puppet
+---------------------------------------------------------------------------
+* Skills > Puppet. It has five Joints: two feet, two hands and a head. Each holds one Limb.
+* Each Limb hangs on a string, and you tie that string to one of your skills. When the
+  skill does what the Pull of the string says, the Limb moves. Then it rests for some
+  seconds.
+* Strings hang in the order of the Joints, and your skills stand in the order of their
+  slots. A string that crosses no other hangs straight: its Limb is 25% stronger.
+* Limbs whose strings cross rest 25% longer, but when one of them is pulled, the other
+  moves as well at 60% strength if it is rested.
+* Several strings may hang on one skill. Each after the first is 30% weaker than the one
+  before.
+* A string can also be tied to a skill that attends another. Then the skill it attends
+  pulls the string, and the Limb is 40% stronger.
+* A Limb has three Grades, at 1, 3 and 7 copies.
+* Damage given in percent of a second means what you deal to one Enemy in a second, as
+  measured in the fight.
+* You can see your Puppet beside your hero, with the strings as you have tied them.
+
+Without effort
+* Until you change something yourself, the Puppet strings itself as well as it can after
+  each Limb you win. "String it for me" brings that back at any time.
+
+
+3. The Eighteen Limbs
+---------------------------------------------------------------------------
+
+Heads
+* Listening Head: The next other Limb to move moves twice, the second time at 60/80/100% of
+  its strength. Rests 5 seconds.
+* Nodding Head: Takes 0.8/1/1.2 seconds off the rest of all other Limbs. Rests 4 seconds.
+* Turning Head: Enemies within 5 metres of the one it looks at take 8/10/12% more Damage
+  for 3 seconds. Rests 8 seconds.
+* Talking Head: Your Afterglows last 1.5/2/2.5 seconds longer, and you gain 3% of your
+  Ward. Rests 6 seconds.
+
+Hands
+* Open Hand: Slaps the Enemy for 45/55/65% of a second's Damage. Rests 3 seconds.
+* Pinching Hand: Breaks 2/3/4 Fragments of its skill's Element off the Enemy. Rests 4
+  seconds.
+* Darning Hand: Ties up to 4 Enemies together, and they share 20/26/32% of the Damage from
+  Hits. Rests 4 seconds.
+* Pinning Hand: Embeds 2/3/4 shards in the Enemy, for 12% Damage each. Rests 4 seconds.
+* Beckoning Hand: Draws in Enemies within 5 metres and strikes them for 14/18/22% of a
+  second's Damage. Rests 6 seconds.
+* Sweeping Hand: Bursts all Fragments within 6 metres of the Enemy, each for 9/12/15%
+  Damage. Rests 4 seconds.
+* Pointing Hand: Your Minions turn on the Enemy and deal 20/26/32% more Damage to it for 3
+  seconds. Rests 5 seconds.
+
+Feet
+* Stamping Foot: Shakes the ground within 3 metres for 28/35/42% of a second's Damage.
+  Rests 4 seconds.
+* Kicking Foot: Everything Embedded in the Enemy goes off at once and deals 30/40/50% more
+  Damage. If there is nothing, it kicks for 25%. Rests 5 seconds.
+* Shuffling Foot: Leaves ground of its skill's Element for 3 seconds, dealing 10/13/16%
+  Damage a second. Rests 5 seconds.
+* Tiptoe: You take 12/15/18% less Damage for 2 seconds. Rests 6 seconds.
+* Dancing Foot: Passes the Enemy's Ailments on to 2/3/4 others within 5 metres. Rests 5
+  seconds.
+* Wooden Heel: Lowers the Enemy's Resistances by 8/10/12% for 4 seconds. Rests 6 seconds.
+* Tripping Foot: Stuns the Enemy for 0.5/0.6/0.7 seconds. Rests 8 seconds.
+
+
+4. The Ten Pulls
+---------------------------------------------------------------------------
+* Every Limb knows the first. It learns one more with each Hanging, one it does not know
+  before any other.
+* Every third use. Every Limb knows it.
+* Critical Strikes. Learnt when a Critical Strike within its last second.
+* Kills. Learnt when another Enemy fell within its last 2 seconds.
+* Hits on Rare Enemies and Bosses. Learnt when it stood for longer than 6 seconds.
+* Two Ailments. Learnt when it had two different Ailments.
+* Fragments. Learnt when a Fragment lay within 2 metres.
+* Embedded. Learnt when something was Embedded in it.
+* Tied. Learnt when it was Tied.
+* Afterglow. Learnt when an Afterglow was on you.
+* Held uses let go. Learnt when Held uses were let go within its last 2 seconds.
+* Catgut teaches a Limb any Pull you choose, for 4 each.
+
+
+5. New Skills
+---------------------------------------------------------------------------
+
+Cat's Cradle (level 24)
+* Five strands stretch across a circle, and each Hits everything it crosses. In the middle
+  all of them meet. Hits Tie Enemies to each other, so that they share Damage.
+* Deals 27 base Damage. Use time 0.85 seconds, 13 Mana.
+
+Shears (level 25)
+* Two blades close from both sides. Whoever stands between them is Hit by both. If an Enemy
+  is Tied, the Tie is cut, and it lashes everybody in it for 60% Damage.
+* Deals 1 times weapon base Damage. Use time 0.8 seconds, 8 Mana.
+
+Loose Ends (level 26, Aura)
+* Everything that hangs off an Enemy is something to pull. Being Tied counts, and something
+  Embedded, and a Fragment close by.
+* Enemies take 5–9% more Damage from you for each that is true of them: Tied, something
+  Embedded, a Fragment within 2 metres
+
+Their trees
+* 32 to 34 points for the two skills and 20 for the Aura. Some of them:
+  - Harp (Cat's Cradle): 4 more strands.
+  - Leave It Up (Cat's Cradle): the strands stay and Hit what they cross twice a second.
+  - Draw It Tight (Cat's Cradle): the strands drag everyone to the middle and Hit again.
+  - Snip Snip (Shears): every third use snips a second time.
+  - Reef Knot (Shears): Ties it cuts stay whole.
+  - Overlap (Shears): more room in which both blades Hit.
+
+As Attendants
+* Cat's Cradle lends Ties after Kills, and Tied Enemies are drawn in. Shears lend a chance
+  to deal double Damage to Tied Enemies.
+
+
+6. New Threads
+---------------------------------------------------------------------------
+
+Drawstring (level 16)
+* Hits Tie the Enemy to up to 3 others within 5 metres for 4 seconds. Tied Enemies share
+  10–20% of the Damage that Hits deal to one of them.
+* When it Ties Enemies they are pulled together, and struck for 18–34% Damage.
+
+Double Knot (level 20)
+* Hits Tie the Enemy to up to 3 others within 5 metres for 4 seconds. Tied Enemies share
+  8–14% of the Damage that Hits deal to one of them.
+* Hits on Tied Enemies Embed a shard in them for 16–30% Damage, at most three times a
+  second.
+
+Spare Hands (level 15)
+* Is used 8–15% faster for each skill that attends it.
+* What Attendants lend to this skill is 10–25% stronger.
+
+Loose Grip (level 24)
+* Uses are Held above you. The fifth lets all of them go at once, each projectile dealing
+  10–22% more Damage.
+* When its Held uses are let go, the next use of every other skill deals 24–46% more
+  Damage.
+
+
+7. New Knots and Echoes
+---------------------------------------------------------------------------
+
+Knots
+* The Hangman's Joke: Drawstring > Double Knot. Hits on Tied Enemies release a ring for
+  24% Damage. Hits on Enemies with something Embedded in them draw in Enemies within 4
+  metres.
+* Many Hands: Spare Hands > Loose Grip. Uses that follow a different skill create 2
+  Fragments. Uses while the Afterglow of another skill is on you add 26% more Damage to
+  its next use.
+* 72 more Knots tie the four new Threads to about a tenth of all others. Search for a
+  Thread in Skills > Knots to see them.
+
+Echoes
+* Rehearsal: A fight begins with the Afterglow of every skill on you, for 6–10 seconds.
+* Slipknot: A Tied Enemy that dies takes 12–20% of its Life from everybody else in the Tie,
+  a quarter of that from Bosses.
+
+
+8. 33 New Unique Items
+---------------------------------------------------------------------------
+* Most of them build on what the skill trees brought in 0.31.0. Each has a rule that is
+  found nowhere else.
+
+For Fragments
+* Dustpan and Brush, Gloves, level 30
+  - A Fragment that bursts has a 25–40% chance to be put back where it lay.
+  - Hits create 1 Fragment beside the Enemy, at most every half second.
+  - 50–90% increased maximum Ward.
+* The Warm Bricks, Body Armour, level 38
+  - You take 3–5% less Damage for each Fragment within 4 metres of you, up to 6.
+  - +4 to the number of Fragments you can have at once.
+  - 90–140% increased Armour.
+* Five Small Drawers, Belt, level 48
+  - When Fragments of three different kinds have burst within 6 seconds, everything within
+    4 metres of the last is struck for 90–140% Damage of each of them.
+  - Every second Fragment it creates is of a random kind, and each further kind among those
+    it gathers adds 15–25% Damage.
+  - +50–80 to maximum Mana.
+* Grit in the Shoe, Boots, level 28
+  - You leave a Fragment behind for every 3–5 metres you walk.
+  - 20–28% increased Movement Speed.
+  - 60–100% increased Evasion.
+* The Glass Eater, Amulet, level 40
+  - Each Fragment that bursts or is gathered restores 0.4–0.8% of your Life, up to 5% a
+    second.
+  - +50–80 to maximum Life.
+  - Hits create 1 Fragment beside the Enemy, at most every half second.
+
+For what is Embedded
+* The Porcupine Coat, Body Armour, level 42
+  - Whoever Hits you from within 6 metres has 2 shards Embedded in them, for 22–36% Damage
+    each, at most twice a second.
+  - 100–150% increased Evasion.
+  - +40–70 to maximum Life.
+* Aunt Hedda's Tweezers, Ring, level 46
+  - What you Embed stays in for 3 seconds instead of one, and deals 35–55% more Damage.
+  - Projectiles stay Embedded in the Enemy instead of Hitting it. A second later they go
+    off together, for 8–14% more Damage.
+  - 25–40% increased Critical Strike Chance.
+* The Long Needle, Bow, level 52
+  - What is Embedded comes out at the other side: it strikes everything within 7 metres
+    behind the Enemy for 40–65% Damage.
+  - 90–140% increased Projectile Damage.
+  - Projectiles stay Embedded in the Enemy instead of Hitting it. A second later they go
+    off together, for 10–18% more Damage.
+* The Loadstone Ring, Ring, level 36
+  - When something Embedded goes off, Enemies within 4 metres are dragged to it and struck
+    for 12–20% Damage.
+  - +30–50 to maximum Mana.
+  - +6–10% to all Elemental Resistances.
+* Chart of Tender Places, Focus, level 44
+  - Every fifth thing Embedded in the same Enemy finds the place: it is Stunned for a
+    second, and its Resistances are 10–16% lower for 5 seconds.
+  - 70–110% increased maximum Ward.
+  - Embedded projectiles deal 1–2% more Damage for each other one in the same Enemy, up to
+    12.
+
+For Held uses
+* The Long Pause, Helmet, level 40
+  - You take 4–7% less Damage for each use you are Holding, up to 6.
+  - Uses are Held above you. The fifth lets all of them go at once, each projectile dealing
+    10–18% more Damage.
+  - 70–110% increased maximum Ward.
+* The Conductor's Baton, Wand, level 50
+  - When Held uses are let go, all other Cooldowns are 0.8–1.4 seconds shorter.
+  - Uses are Held above you. The fifth lets all of them go at once, each projectile dealing
+    14–22% more Damage.
+  - 80–120% increased Spell Damage.
+* The Whole Quiver, Quiver, level 45
+  - For 3 seconds after Held uses are let go, you use skills 18–30% faster.
+  - Uses are Held above you. The fifth lets all of them go at once, each projectile dealing
+    12–20% more Damage.
+  - +40–60 to maximum Life.
+* Sixth Finger, Gloves, level 38
+  - When Held uses are let go, everything within 7 metres of the target is Tied, and shares
+    22–34% of the Damage from Hits.
+  - Uses are Held above you. The fifth lets all of them go at once, each projectile dealing
+    8–14% more Damage.
+  - 60–100% increased Armour.
+
+For Ties
+* Wedding Band, Unclaimed, Ring, level 34
+  - You are Tied as well: while a Tied Enemy is within 8 metres, 14–24% of the Damage meant
+    for you goes to it instead.
+  - Hits Tie the Enemy to up to 3 others within 5 metres for 4 seconds. Tied Enemies share
+    8–12% of the Damage that Hits deal to one of them.
+  - +35–55 to maximum Life.
+* The Hangman's Apprentice, Belt, level 46
+  - Ties take hold of 2–3 more Enemies.
+  - Hits Tie the Enemy to up to 3 others within 5 metres for 4 seconds. Tied Enemies share
+    10–16% of the Damage that Hits deal to one of them.
+  - +50–80 to maximum Life.
+* Bell Pull, Amulet, level 42
+  - Each new Tie rings for somebody: a star falls into the middle of it for 45–75% Damage.
+  - Hits Tie the Enemy to up to 3 others within 5 metres for 4 seconds. Tied Enemies share
+    8–14% of the Damage that Hits deal to one of them.
+  - 25–45% increased Critical Strike Chance.
+* Red Wool, Helmet, level 36
+  - Ties hold for 2–4 seconds longer. Tied Enemies cannot get further than 5 metres from
+    each other.
+  - Hits Tie the Enemy to up to 3 others within 5 metres for 4 seconds. Tied Enemies share
+    10–16% of the Damage that Hits deal to one of them.
+  - 60–100% increased Evasion.
+
+For Afterglows, Attendants and changing Elements
+* Nightlight, Amulet, level 34
+  - Whenever an Afterglow begins, light bursts from you for 40–65% Damage within 5 metres.
+  - 14–22% increased maximum Mana.
+  - +5–9% to all Elemental Resistances.
+* A Good Evening, Boots, level 40
+  - You take 7–12% less Damage and move as much faster for each Afterglow on you, up to 4.
+  - 18–26% increased Movement Speed.
+  - 50–80% increased maximum Ward.
+* The Borrowed Candle, Ring, level 50
+  - Each Afterglow that begins makes all others last 1–2 seconds longer, up to 12 seconds.
+  - 6–10% increased Cooldown Recovery Rate.
+  - +30–50 to maximum Mana.
+* The Footman's Gloves, Gloves, level 44
+  - Every third use of a skill that is attended is used again by its Attendant, from beside
+    you, for 45–75% Damage.
+  - 8–12% increased Cooldown Recovery Rate.
+  - 50–80% increased maximum Ward.
+* Head of the Household, Body Armour, level 52
+  - 6–10% more Damage for each skill that attends another.
+  - 90–140% increased maximum Ward.
+  - +40–60 to maximum Mana.
+* The Weathercock, Helmet, level 48
+  - When a Hit is of another Element than the last one, you deal 16–26% more Damage for 2
+    seconds.
+  - Each use is wholly of the next Element in turn: Fire, Cold, Lightning, Void. It deals
+    6–10% more Damage.
+  - 70–110% increased Armour.
+
+For the Puppet
+* The Carver's Thumb, Gloves, level 42
+  - Crossed strings of your Puppet count as straight, and pull each other along at full
+    strength.
+  - +20–35 to all Attributes.
+  - 6–10% increased Attack and Cast Speed.
+* Paper Crown, Helmet, level 54
+  - When the Head of your Puppet moves, both Hands move with it at 50–80% strength.
+  - +40–60 to maximum Life.
+  - +8–14% to all Elemental Resistances.
+
+Only from Father Dowel
+* The Gouge, Dagger, level 76
+  - The slaps, kicks and stamps of your Puppet deal 9–15% more Damage for each different
+    Limb that has moved in the last 6 seconds.
+  - 90–140% increased Spell Damage.
+  - 8–14% increased Attack and Cast Speed.
+* Shavings, Boots, level 76
+  - Whenever a Limb of your Puppet moves, 1–2 Fragments fall off it.
+  - 22–30% increased Movement Speed.
+  - +60–90 to maximum Life.
+* The Unfinished One, Shield, level 76
+  - For each empty Joint of your Puppet you take 7–11% less Damage and deal half as much
+    more.
+  - 110–160% increased Armour.
+  - +60–90 to maximum Life.
+
+Only from The Hand Above
+* The Upper Hand, Staff, level 76
+  - Hits on a Tied Enemy strike everybody else in its Tie as well, for 22–34% Damage, at
+    most three times a second.
+  - Hits Tie the Enemy to up to 3 others within 5 metres for 4 seconds. Tied Enemies share
+    12–18% of the Damage that Hits deal to one of them.
+  - 110–160% increased Spell Damage.
+* Nothing Attached, Belt, level 76
+  - 18–30% more Damage to Enemies that are not Tied, have nothing Embedded in them and no
+    Fragment within 2 metres.
+  - +60–90 to maximum Life.
+  - 50–80% increased Evasion.
+* Ten Fingers, Gloves, level 76
+  - The Limbs of your Puppet rest 14–22% shorter, and strings on the same skill do not
+    weaken each other.
+  - 80–120% increased Armour.
+  - 8–12% increased Attack and Cast Speed.
+* What Was Holding You Up, Amulet, level 80 (Mythic)
+  - You deal 16–26% more Damage while an Afterglow is on you and an Enemy within 10 metres
+    is Tied.
+  - +10–16% to all Elemental Resistances.
+  - One more line, drawn from ten.
+
+
+9. A New Rift Boss: Father Dowel
+---------------------------------------------------------------------------
+* He carved them all. He waits in Rifts of Tier 31 and higher.
+* Limbs fall on a cross with you in the middle: stand between its arms. Strings come down
+  in seven rows, and one of the two rows beside you is always missing.
+
+
+10. A New Convergence: The Hand Above
+---------------------------------------------------------------------------
+* Cut down a Hanging in one breath in a Rift of Tier 4 or higher, and there is a 35% chance
+  for a Loose End. Four of them open the way.
+* It is the hand at the other end. Besides rows and crosses it closes five fingers around
+  you. The way out is beside the thumb.
+
+
+11. New Monsters
+---------------------------------------------------------------------------
+* Peg Doll: Made from a clothes peg and somebody's good tablecloth.
+* Jumping Jack: Pull the cord and all four limbs go up. Nobody is pulling the cord.
+* Nutcracker: It is not particular about what it cracks.
+* Ventriloquist: The one on its knee does the talking. The one on its knee does everything.
+* They are only found at a Hanging and beside the two Bosses.
+
+
+12. The Tithe of Hours Joins the Core Game
+---------------------------------------------------------------------------
+* Sundials are now found in 10% of Rifts, for every hero. Hours, Bosses and items stay as
+  they were.
+* Four new points on the Rift Chart belong to it.
+* A new Calling, The Puppeteer: a Hanging in every ordinary Rift and more copies of each
+  Limb. Its four ranks give 10 more seconds, a 20% better chance for a Loose End, a 30%
+  chance of another copy, and a second Hanging.
+* A new Deed, Cut down five Hangings, pays a Rift Chart point.
+
+
+13. Change to the Base Game: Ties
+---------------------------------------------------------------------------
+* When a Tied Enemy is slain by more Damage than it needed, half of what was left over runs
+  on along the string. It is shared out among those who are still Tied to it, up to twice
+  the Life of the one that fell.
+* This holds for every Tie from any source, so that big Hits are worth something against a
+  crowd.
+
+
+14. Twelve New Ascendancies
+---------------------------------------------------------------------------
+* Every class now chooses from four Ascendancies instead of two. You can change yours at
+  any time for Dust, as before.
+* The new ones are built on what the skill trees brought: Fragments, Embedding, Holding,
+  Ties, Afterglows, Attendants, and moving or standing still.
+* Each has eight powers and two Crowns. Masks can lend their powers as well.
+
+Arcanist: Shardwright
+* First Crack: Hits create 1 Fragment beside the Enemy, at most every half second. 15%
+  increased Spell Damage.
+* Room on the Shelf: +6 to the number of Fragments you can have at once. Fragments it
+  creates deal 20% more Damage, lying there and bursting.
+* Sweeping Up: Gathers up to 3 Fragments on the way to its target, each projectile for
+  itself. Each one adds 20% Damage.
+* Mixed Drawer: Every second Fragment it creates is of a random kind, and each further kind
+  among those it gathers adds 20% Damage. Penetrates 4% Resistances.
+* Breakage: Hits burst all Fragments within 4 metres, each for 12% Damage.
+* Top Shelf: Every 5 seconds of a fight, up to 10 of your Fragments fly to the strongest
+  Enemy near and burst on it, each for 45% Damage.
+* Pocketful of Edges: Each Fragment that bursts or is gathered gives you 5% more Damage for
+  4 seconds, up to 5 of them.
+* Prism: When a Fragment bursts, a ray of its Element runs from there to the nearest Enemy
+  for 40% Damage, at most 4 times a second.
+* Crown, The Display Case: You deal 2.6% more Damage for each of your Fragments lying on
+  the ground, up to 12.
+* Crown, Broken Weather: Every 2 seconds of a fight something breaks above an Enemy near
+  you: it is struck for 65% Damage, and 2 Fragments of any kind are left there.
+
+Arcanist: Breathkeeper
+* Held Breath: Uses are Held above you. The fifth lets all of them go at once, each
+  projectile dealing 15% more Damage. Skills that throw no projectiles can be Held as well:
+  the fifth use lets all five go at once.
+* Deep Lungs: 25% increased maximum Mana. 30% increased Mana Regeneration.
+* Quiet Room: 20% increased maximum Ward. 20% increased Ward Recharge Rate.
+* Slow Count: Deals 5% more Damage for each second since its last use, up to 5. 25%
+  increased Critical Strike Chance.
+* Long Exhale: When Held uses are let go, a wave goes out from you: 110% Damage within 7
+  metres, and Enemies are pushed back.
+* Bated: You deal 6% more Damage for each use you are Holding, up to 6.
+* In Through the Nose: When Held uses are let go, you gain Ward equal to 14% of your Life
+  and 10% of your Mana.
+* Without Being Asked: While fewer than four uses are Held, another with 1 projectile is
+  Held by itself every 2 seconds.
+* Crown, The Long Count: Every time Held uses are let go, 3 stars fall on Enemies near you
+  for 85% Damage each.
+* Crown, Nobody Breathes: Every 6 seconds of a fight everything holds its breath for 2.5
+  seconds: you deal 75% more Damage, and Enemies less by a quarter.
+
+Gravebinder: Weftwitch
+* First Stitch: Hits Tie the Enemy to up to 3 others within 5 metres for 4 seconds. Tied
+  Enemies share 12% of the Damage that Hits deal to one of them.
+* Family Trouble: 14% more Damage against Tied Enemies.
+* Long Illness: 25% increased Damage over Time. 15% increased Skill Effect Duration.
+* Many Hands: 20% increased Minion Damage. Your Minions turn on whoever it Hits, and deal
+  10% more Damage to them for 3 seconds.
+* What One Has: A new Tie passes every Ailment of one Enemy on to all others in it, and
+  strikes them for 90% Damage.
+* Pull the Threads: Every 3 seconds of a fight you pull at the threads: Tied Enemies near
+  you are dragged to each other and struck for 60% Damage.
+* Shroud: You take 6% less Damage for each Tied Enemy within 10 metres, up to 5.
+* Run in the Family: On death, your Damage over Time spreads to 2 nearby Enemies. Damage
+  beyond what slays an Enemy goes on to the nearest other within 7 metres, 40% of it.
+* Crown, The Whole Cloth: Every second, light runs along the Ties near you and strikes up
+  to 8 Tied Enemies for 38% Damage.
+* Crown, Next of Kin: Enemies with nobody of their own within 5 metres take 38% more Damage
+  from you.
+
+Gravebinder: Barrowkeeper
+* The Favourite: -1 to maximum Minions. 30% more Minion Damage.
+* Fed First: 60% increased Minion Life. 20% increased Armour.
+* Off the Leash: 20% increased Minion Attack and Movement Speed. Your Minions turn on
+  whoever it Hits, and deal 10% more Damage to them for 3 seconds.
+* Shared Grave: Modifiers to Minion Damage also apply to you at 50% value.
+* Sole Heir: Your Minions share 90% more Damage between them: the fewer there are, the more
+  each of them has.
+* Called Back: When a Hit would take more than a tenth of your Life, a Minion steps in
+  front of you and bears 60% of it, at most every 2 seconds.
+* Heavy Hand: Every fourth Hit of your Minions strikes everything within 3 metres for 70%
+  Damage.
+* Mourning: When a Minion of yours is gone, you and all others deal 12% more Damage for 8
+  seconds, up to 3 times.
+* Crown, The Heir: The Minion that has been with you longest deals 110% more Damage.
+* Crown, Under the Barrow: Every 3 seconds of a fight the ground opens under up to 4 of
+  your Minions, and under you: 90% Damage within 3 metres.
+
+Windstalker: Needlewright
+* Barbs: Projectiles stay Embedded in the Enemy instead of Hitting it. A second later they
+  go off together, for 8% more Damage.
+* Steady Fingers: 30% increased Critical Strike Chance. +15% to Critical Strike Multiplier.
+* Thin Points: Penetrates 6% Resistances. 20% increased Projectile Speed.
+* Eye of the Needle: Projectiles seek Enemies. 12% increased Projectile Damage.
+* Passing Stitch: If the Enemy dies first, what is Embedded in it leaps to the nearest one
+  within 7 metres. Going off, Embedded projectiles leave a Fragment each, up to 1.
+* Running Seam: What goes off in an Enemy drives a shard into up to 2 others within 6
+  metres, for 30% Damage.
+* Pins and Needles: Enemies with something Embedded in them deal 22% less Damage to you.
+* Pincushion: Enemies take 6% more Damage from you for each thing Embedded in them, up to
+  6.
+* Crown, The Cushion: Every second, up to 6 Enemies near you with something Embedded in
+  them are struck for 35% Damage, and half as much again for each further thing in them, up
+  to 4.
+* Crown, The Haystack: Every 2 seconds of a fight, needles are driven into up to 3 Enemies
+  near you, the strongest first: Embedded, for 55% Damage each.
+
+Windstalker: Stillhunter
+* Settled: 18% more Damage while stationary.
+* Single Purpose: When a use Hits only one Enemy, it Hits it again for 14% Damage.
+* Long Look: Projectiles deal up to 30% more Damage with distance travelled. 15% increased
+  Damage against Distant Enemies.
+* Soft Boots: 5% chance to phase through a Hit entirely. 30% increased Evasion.
+* Take Aim: You deal 8% more Damage for each second you have stood still, up to 4.
+* Same Place Twice: Each Hit in a row on the same Enemy deals 3% more Damage than the last,
+  up to 10. Another Enemy starts it over.
+* Clean Through: Damage beyond what slays an Enemy goes on to the nearest other within 7
+  metres, 60% of it. Kills Enemies left below 6% Life.
+* Part of the Hedge: After standing still for a second you are hard to make out: you take
+  28% less Damage from everything that does not stand within 4 metres of you.
+* Crown, The Perch: Each second you stand still makes you use skills 7% faster, up to 5
+  seconds.
+* Crown, The Last Thing It Heard: Every second you stand still in a fight, a bolt you do
+  not see coming goes through the strongest Enemy near for 55% Damage.
+
+Bladedancer: Riposteur
+* On Guard: +7% to Block Chance. 4% chance to phase through a Hit entirely.
+* Measure: 40% increased Evasion. 6% increased Attack and Cast Speed.
+* Opening: 14% more Damage if you have been Hit Recently.
+* Small Cuts: Reflects 150 Physical Damage to attackers. 20% increased Physical Damage.
+* Riposte: When you Evade, Block or phase through a Hit, you strike back at once for 130%
+  Damage, at most 3 times a second.
+* Tempo: Each Hit you turn aside makes you use skills 5% faster for 5 seconds, up to 4
+  times.
+* Remise: The next skill you use after a Hit was turned aside deals 45% more Damage.
+* Parry: Every 4 seconds you are ready for one Hit: you take 65% less Damage from it, and
+  it counts as Blocked.
+* Crown, The Salute: Every 6 seconds of a fight you salute the strongest Enemy near. For 5
+  seconds it takes 32% more Damage from you, and deals a third less to you.
+* Crown, Touché: Every third Hit that reaches you or is turned aside is answered by 10
+  blades in all directions, for 60% Damage each.
+
+Bladedancer: Quickchange
+* Change of Step: You never use the same skill twice in a row while another one without a
+  Cooldown is in reach. Your own rules for a skill still hold. Is used 18% faster right
+  after a different skill.
+* Repertoire: 4% more Damage per different Skill used Recently.
+* Carried Over: Each Enemy a use Hits adds 2.5% more Damage to the next use, up to 8
+  Enemies.
+* Light Feet: 10% increased Movement Speed. 4% chance to phase through a Hit entirely.
+* Medley: When you have used three different skills in a row, blades close around the
+  target of the third for 110% Damage within 3.5 metres.
+* Encore: A skill you have not used for 4 seconds is used a second time for 60% Damage.
+* Never Seen Coming: The first Hit of each use of a skill deals 28% more Damage if the use
+  before it was of another skill.
+* Catch Your Breath: Using another skill than the last one restores 1.2% of your Life and
+  Mana, at most twice a second.
+* Crown, The Whole Programme: Every 6 seconds of a fight, the last three different skills
+  you used are all used again, for 100% Damage.
+* Crown, Dancing Partner: Every third skill you use is danced from the other side as well:
+  used again from beyond the target, for 70% Damage.
+
+Juggernaut: Landslide
+* First Stone: 10% increased Movement Speed. 15% increased Damage.
+* Downhill: 14% more Damage while moving.
+* Running Start: 14% more Damage for 3 seconds after a Movement Skill. 12% increased
+  Cooldown Recovery Rate.
+* Thick Hide: 35% increased Armour. 6% increased maximum Life.
+* Trampled: While you move, everything within 2 metres is trampled for 90% Damage, each
+  Enemy once a second.
+* Gathering Weight: Each metre you move makes your next skill deal 7% more Damage, up to 10
+  metres.
+* Ground Gives Way: Where a Movement Skill ends, the ground gives way: 130% Damage within 4
+  metres, and Enemies are Stunned for half a second.
+* Not Stopping: You take 20% less Damage while you move and for 3 seconds afterwards.
+* Crown, The Mountain Comes Along: For every 6 metres you move, a boulder comes down on an
+  Enemy near you for 150% Damage.
+* Crown, Loose Ground: Every 3 seconds of a fight the ground slides away from you in three
+  directions, for 65% Damage, and twice that if you have moved since the last time.
+
+Juggernaut: Drumbearer
+* Marching Order: 15% chance to gain a Fury Charge on Kill. 20% chance to gain a Grit
+  Charge when Hit.
+* Full Voice: +1 to maximum Fury Charges. +1 to maximum Grit Charges. +1 to maximum Insight
+  Charges.
+* Downbeat: Gaining any Charge grants every Charge type (15% chance). 10% increased Damage.
+* Hearts in Step: 40% increased Charge Duration. 5% increased Attack and Cast Speed.
+* Never Out of Time: Every second of a fight there is a 50% chance that you gain a Charge,
+  of the kind you have fewest of.
+* Louder: You deal 3.5% more Damage for each Charge you have, of any kind, up to 12.
+* Drum Roll: A Charge you gain of a kind that is full already is beaten out instead: 80%
+  Damage within 5 metres, at most 3 times a second.
+* Close Ranks: You take 2.5% less Damage for each Charge you have, of any kind, up to 12.
+* Crown, The Great Drum: Every 2 seconds of a fight the great drum sounds: 38% Damage
+  within 6 metres, and half as much again for each kind of Charge you have.
+* Crown, The Anthem: You use skills 8% faster for each kind of Charge you have.
+
+Oathsworn: Castellan
+* Good Staff: What your Attendants lend is 30% stronger.
+* Keys to Every Door: 12% increased Cooldown Recovery Rate. 5% increased Attack and Cast
+  Speed.
+* Household Guard: 25% increased Armour. +5% to Block Chance.
+* Evening Prayers: +15 to Spirit. 8% increased Aura Effect.
+* Full Service: After every fourth use of a skill that is attended, its Attendants take
+  their turn: each is used once itself, for 35% Damage.
+* Fair Wages: A skill deals 9% more Damage for each Attendant it has.
+* Locked Up at Night: You take 5% less Damage for each skill that attends another, up to 4.
+* Making the Rounds: Every 3 seconds of a fight each of your Attendants makes its round:
+  45% Damage of its Element to an Enemy near you and all within 2 metres of it.
+* Crown, Master of the House: Your skills deal 9% more Damage for each place on your skill
+  bar that is empty or holds an Attendant.
+* Crown, Shown the Door: Whoever comes within 3 metres of you is shown the door: 140%
+  Damage, and thrown back. Each Enemy once every 3 seconds.
+
+Oathsworn: Lamplighter
+* Every Lamp Lit: Every skill you use leaves an Afterglow on you. Its Afterglow lasts 1
+  second longer.
+* By Lamplight: Deals 10% more Damage while the Afterglow of another skill is on you.
+* Warm Hands: 6% increased Damage per Afterglow on you.
+* Oil: 10% increased Aura Effect. +15 to Spirit.
+* Left Burning: Every 3 seconds, while an Afterglow is on you in a fight, you leave a lamp
+  behind. For 5 seconds it strikes the nearest Enemy within 7 metres once a second for 60%
+  Damage.
+* Flare: Using a skill whose Afterglow is still on you makes light flare up at its target
+  for 80% Damage, at most twice a second.
+* All Night Long: You regain 0.6% of your Life a second for each Afterglow on you, up to 4.
+* Ring of Light: While 2 or more Afterglows are on you, Enemies within 6 metres take 16%
+  more Damage from you.
+* Crown, The Whole Street: Every 2 seconds of a fight, each Afterglow on you, up to 5,
+  throws its light at an Enemy near for 40% Damage within 2 metres.
+* Crown, The Long Night: You deal 34% more Damage in the first 5 seconds of a fight and
+  after every Kill for 2 seconds.
+
+
+15. Creeping Rot: A New Skill Tree
+---------------------------------------------------------------------------
+* The whole tree is new, with 36 nodes. Points in the old one are given back.
+* The rot now has a life of its own: it ripens, bears fruit, is harvested, goes round, and
+  leaves something behind when its host dies.
+* Ripening: Ripens: deals 4% more Damage for each second it has been in the same Enemy, up
+  to 8 seconds.
+* Fruiting Bodies: After 4 seconds in the same Enemy it bursts out for 75% Damage within
+  2.5 metres, and starts to ripen again.
+* Windfall: Each time it bursts, 1 Fragment falls out of the Enemy.
+* Underfoot: Infected Enemies burst the Fragments they step on, each for 28% Damage.
+* Restless Fruit: Every 2 seconds infected Enemies burst for 28% Damage within 2 metres.
+* Harvest: Can be used on infected Enemies: it tears the old rot out, and 55% of the Damage
+  that was still to come is dealt at once.
+* Second Sowing: A second after each use it happens again on the same spot, for 45% Damage.
+* Thornwort: Every 2 seconds a thorn grows in each infected Enemy: Embedded, for 24%
+  Damage.
+* Layer on Layer: The same Enemy can be infected 1 more time at once. 24% less Damage.
+* Leaden Limbs: Infected Enemies are 2.5% slower for each second the rot has been in them,
+  up to 8 seconds.
+* Two Sickbeds: Every use also lands on a second Enemy at least 2 metres from the first,
+  for 60% Damage.
+* Shared Symptoms: Hits lower Resistances by 6% for 4 seconds.
+* Accursed: 40% chance to inflict your Hexes on Hit.
+* It Is Going Round: Every 2 seconds each infected Enemy infects 1 other within 4 metres.
+  4% less Damage.
+* Contagious: On death, your Damage over Time spreads to 1 nearby Enemy.
+* Carried on the Wind: When an infected Enemy dies, the rot also reaches 1 more Enemy up to
+  12 metres away.
+* Epidemic: Deals 3% more Damage for each Enemy currently afflicted, up to 10.
+* Patient Zero: The strongest Enemy in each use is Patient Zero: it takes 9% more Damage
+  from the rot for each other infected Enemy, up to 8.
+* One Bloodstream: Infected Enemies are Tied to others within 5 metres, and share 18% of
+  the Damage that Hits deal to one of them.
+* Quarantine: Never passes to another Enemy, but deals 55% more Damage.
+* Mercy: Kills Enemies left below 6% Life.
+* Isolation Ward: 50% reduced Area of Effect. 20% more Damage.
+* Spores: Enemies that die infected leave spores for 2.5 seconds. Whoever steps into them
+  is infected.
+* Bad Ground: The ground where you use it stays foul for 4 seconds, and infects whoever
+  steps on it.
+* Ripe Bodies: 22% chance for slain Enemies to Explode for 10% of their Life.
+* Toxin: +35% to Poison Chance.
+* Foul Air: Slain Poisoned Enemies leave a toxic cloud for 1.5 seconds.
+* Rise Again: 18% chance for Enemies that die infected to rise as a Shade. The Hits of your
+  Shades infect.
+* Carriers: Hits of your Minions have a 9% chance to infect.
+* Plague Bearers: Minions Explode on death for 40% of their Life.
+* Grave Company: Your Minions turn on whoever it Hits, and deal 14% more Damage to them for
+  3 seconds.
+* Fever: 100% of Void Damage Converted to Fire. +60% to Ignite Chance. Ignites spread to
+  Enemies within 2 metres.
+* Fever Break: Slain Ignited Enemies erupt for 9% of their Life as Fire.
+* Cold Rot: 100% of Void Damage Converted to Cold. +18% to Freeze Chance. 40% chance for
+  Chilled or Frozen Enemies to Shatter into icy shards on death.
+* Saint's Fire: 100% of Void Damage Converted to Lightning. +45% to Shock Chance. Slain
+  Shocked Enemies discharge Lightning at 3 Enemies.
+* Flesh Rot: 100% of Void Damage Converted to Physical. +60% to Bleed Chance. Slain
+  Bleeding Enemies burst for 8% of their Life as Physical.
+
+
+16. Skill Balance
+---------------------------------------------------------------------------
+* Measured in the same fights for every skill, with the same hero and gear.
+* Tempest Orb: Damage 5.2 to 5.98.
+* Rimewave: Damage 29 to 32.
+* Soultether: Damage 72 to 81.
+* Siegebolt: Damage 2.9388 to 2.7 times that of the weapon.
+* Thornsnare: Damage 2.5168 to 2.82 times that of the weapon.
+* Thunderstep: Damage 0.41 to 0.46 times that of the weapon.
+* Anvil Chorus: Damage 0.4416 to 0.49 times that of the weapon.
+* Chain Letter: Damage 18.432 to 20.
+* Deal Them In: Damage 0.45 to 0.5 times that of the weapon.
+* Seam Ripper: Damage 28 to 34.
+* Arrears: Damage 10 to 11.
+* Deadline: Damage 5 to 5.75.
+* Clapper Strike: Damage 1.28 to 1.51 times that of the weapon.
+* Molten Seal: Damage 9.8 to 12.
+
+
+17. Rules and Interface
+---------------------------------------------------------------------------
+* The Puppet has its own page under Skills. Tap a Joint, then a skill above it: the string
+  is tied. Crossings are marked where the strings meet.
+* What a Limb lacks to move by itself is said on its card, for example when its skill never
+  does what the Pull waits for.
+* While a Hanging lasts, the map shows the dolls that are left, the time, and the time for
+  a second copy.
+* The Damage on your sheet counts the Puppet, but not Limbs that only protect you.
+* The Guide has a page about the Puppet, and the list of Limbs says how each Pull is
+  learnt.
+* Fixed: a skill with another skill spliced into it showed no Attendants circling you.

@@ -1,4 +1,4 @@
-import { REMADE } from './spec29.ts';
+import { REMADE } from './spec29.ts'; import { STRUNG } from './spec30.ts';
 import { UTIL } from './spec28.ts';
 import { EXT } from '../leagues/index.ts'; import { M } from '../core/stats.ts';
 import { S, SKILLS, T } from './skills.ts'; import { MORE } from './spec2.ts'; import { ODD } from './spec3.ts'; import { OUTER } from './spec4.ts'; import { NEWER } from './spec5.ts'; import { NEWER3 } from './spec7.ts'; import { NEWER4 } from './spec8.ts'; import { NEWER5 } from './spec9.ts'; import { NEWER6 } from './spec10.ts'; import { NEWER7 } from './spec11.ts'; import { NEWER8 } from './spec12.ts'; import { NEWER9 } from './spec13.ts'; import { NEWER10 } from './spec14.ts'; import { NEWER11 } from './spec15.ts'; import { NEWER12 } from './spec16.ts'; import { NEWER13 } from './spec17.ts'; import { NEWER14 } from './spec18.ts'; import { NEWER23 } from './spec27.ts'; import { NEWER22 } from './spec26.ts'; import { NEWER21 } from './spec25.ts'; import { NEWER20 } from './spec24.ts'; import { NEWER19 } from './spec23.ts'; import { NEWER18 } from './spec22.ts'; import { NEWER17 } from './spec21.ts'; import { NEWER16 } from './spec20.ts'; import { NEWER15 } from './spec19.ts'; import { NEWER2, OUTER2 } from './spec6.ts';
@@ -169,23 +169,6 @@ hex|Dark Omen|2|pois|flat hexhit 20
 souls|Lost Within|2|dev,pois|flat souls 1
 exp|Weakened Seams|2|dmg|flat expose 6
 grow|Event Cascade|1|two,col|flat burst 20; inc aoe 20`,
-creepingrot: `
-dmg|Virulent|2|-|flat x_pois_venom 1
-vir|Epidemic|3|dmg|flat tw_virulence 3
-fast|Galloping Rot|2|dmg|flat x_kill_hasten 6
-sp|Contagious|4|-|flat spread 1
-rad|Wide Infection|2|sp|flat x_kill_mist 6
-expl|Ripe Bodies|2|sp|flat explode 20
-dur|Slow Decay|2|-|flat x_sick_linger 1.5
-haste|Hasty Rites|2|-|flat w_rush 4
-pois|Toxin|3|dur|flat poison 25
-cloud|Foul Air|2|pois|flat poisoncloud 1.5
-leech|Feast|2|dur|flat lifekill 6; flat wardkill 6
-minion|Rise Again|2|expl,leech|flat echosummon 10
-fire|Fever|1|fast|flat conv_void_fire 100; flat ignite 40; flat igniteblast 8
-phys|Flesh Rot|1|fast|flat conv_void_phys 100; flat bleed 60; flat bleedburst 8
-exp|Weaken|3|haste|flat expose 5
-hex|Accursed|1|exp|flat hexhit 30; inc hexeff 10`,
 cinderbeam: `
 dmg|Focus|2|-|flat x_burn_scald 13
 ramp|Rising Heat|3|dmg|flat tw_ramp 8
@@ -445,7 +428,7 @@ export const specOpen = (n: SpecNode, sp: Record<string, number>) => n.root || n
 export function specHolds(T: SpecNode[], sp: Record<string, number>): boolean { const ok = new Set<string>(), q = T.filter(n => n.root && sp[n.id] > 0); for (const n of q) ok.add(n.id); const by = new Map(T.map(n => [n.id, n])); while (q.length) for (const a of q.pop()!.adj) if (sp[a] > 0 && !ok.has(a)) { ok.add(a); q.push(by.get(a)!); } return Object.keys(sp).every(k => !(sp[k] > 0) || ok.has(k)); }
 for (const k in ODD) src[k] = ODD[k];
 for (const k in MORE) src[k] = (src[k] || '') + (src[k] ? '\n' : '') + MORE[k].trim();
-for (const o of [NEWER, NEWER2, NEWER3, NEWER4, NEWER5, NEWER6, NEWER7, NEWER8, NEWER9, NEWER10, NEWER11, NEWER12, NEWER13, NEWER14, NEWER15, NEWER16, NEWER17, NEWER18, NEWER19, NEWER20, NEWER21, NEWER22, NEWER23, UTIL, REMADE]) for (const k in o) src[k] = expand(o[k]);
+for (const o of [NEWER, NEWER2, NEWER3, NEWER4, NEWER5, NEWER6, NEWER7, NEWER8, NEWER9, NEWER10, NEWER11, NEWER12, NEWER13, NEWER14, NEWER15, NEWER16, NEWER17, NEWER18, NEWER19, NEWER20, NEWER21, NEWER22, NEWER23, UTIL, REMADE, STRUNG]) for (const k in o) src[k] = expand(o[k]);
 for (const o of [OUTER, OUTER2]) for (const k in o) { if (!src[k]) throw new Error('nothing to grow from: ' + k); src[k] = src[k].trim() + '\n' + expand(o[k]); }
 EXT.registerSkills({ st: S as any, Ph: src, Ie: SKILLS, de: T });
 for (const k in SKILLS) if (!src[k]) throw new Error('no tree for ' + k);

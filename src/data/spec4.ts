@@ -154,28 +154,6 @@ Deep Field{zdeepfield}|2|dur|*other mist 17
 Naked{znaked}|1|nocd|*still star 23; %cost 20
 Return Address|2|raise|*full shade 14
 Curvature|2|trav|*third draw 2`,
-creepingrot: `
-Ripe|1|dmg|+tw_fester 45
-Bedfellows{zbedfellows}|2|rad|*pack infect 2
-Night Sweats|2|fire|*other scald 26
-Quiet Ward|2|ward|*kill shield 3
-Wasting{zwasting}|2|crit|*sick bare 8
-Bad Air|2|cloud|*third mist 13
-Rigor|2|cold|*other frz .4
-Contact Tracing|3|sp|%aoe 8; *third mark 5
-Old Wounds|2|phys|*other gash 24
-Second Opinion|2|exp|*third bare 6
-Grave Humour|2|min|*kill shade 6
-Patience of Mould{zpatienceofmoul}|2|long|*still pool 7
-Fast Friends|2|haste|*fresh again 22
-Quarantine{zquarantine}|1|conc|!damage -10; *lone double 38; *lone gash 42
-Marrow Rot|3|vir|+gain_void_phys 6; %damage 6 dot
-Flies|2|expl|*kill bolts 7
-Chronic{zchronic}|2|dur|*third linger 1.5
-Reservoir Host|2|min|*still venom 2
-Gallows Bloom|2|cull|*kill spikes 13
-Sickbed|2|leech|*brim mend 1.4
-Symbiosis|1|leech|+regenpct .8; %damage 20 ?fulllife`,
 cinderbeam: `
 Skipping Light|1|two|+tw_jump 3
 Slow Burn|3|prol|*burn pool 7

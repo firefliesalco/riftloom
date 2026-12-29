@@ -1,4 +1,4 @@
-import {placeTithehour} from './tithehour.ts';
+import {placeTithehour} from './tithehour.ts'; import { placeHang } from './hanging.ts';
 import {placeSilverprint} from './silverprint.ts';
 import {placeMarrow} from './marrow.ts';
 import {placeUndertow} from './undertow.ts';
@@ -9,7 +9,7 @@ export interface Happening { /** a Kiln: who died beside it in this pour, the hu
 export const COFFERS: Record<string, { name: string; col: string }> = { gear: { name: 'Armourer\'s Coffer', col: '#ffd84a' }, thread: { name: 'Weaver\'s Coffer', col: '#6affe0' }, mote: { name: 'Crafter\'s Coffer', col: '#8ab4ff' }, rune: { name: 'Graven Coffer', col: '#ff8a5a' }, cloth: { name: 'Draper\'s Coffer', col: '#c9a0ff' } };
 const TOLLS = 4; const kin = (w: World) => w.s.mode === 'rift' ? THEME_MONS[w.theme] : ZONES[Math.min(w.s.zone, ZONES.length - 1)].mons;
 export function seedEvents(w: World) {
-  w.events = []; w.umbras = []; w.fields = []; w.stages = []; w.wrecks = []; w.clocks = []; w.forges = []; w.patches = []; w.beds = []; w.stones = []; w.tables = []; w.cocoons = []; w.vessels = []; w.courts = []; w.falls = []; w.lets = []; w.halts = []; w.deals = []; w.quills = []; w.tithehourSites=[]; w.silverprintSites=[]; w.marrowSites=[]; w.undertowSites=[]; w.lastSites=[]; w.bells = []; w.surveys = []; w.braziers = []; if (w.s.rift?.pin && w.s.mode === 'rift' && (w.s.rift.pin !== 'country' || w.s.rift.cell?.hand) || w.lvl < 5) return; const rift = w.s.mode === 'rift'; const free = w.map.packs.filter(p => p.d > 12 && !w.shrines.some(s => s.x === p.x && s.y === p.y) && !(w.fracture && w.fracture.x === p.x && w.fracture.y === p.y)); const take = () => free.length ? free.splice(R.int(0, free.length - 1), 1)[0] : null;
+  w.events = []; w.umbras = []; w.fields = []; w.stages = []; w.wrecks = []; w.clocks = []; w.forges = []; w.patches = []; w.beds = []; w.stones = []; w.tables = []; w.cocoons = []; w.vessels = []; w.courts = []; w.falls = []; w.lets = []; w.halts = []; w.deals = []; w.quills = []; w.hangs = []; w.tithehourSites=[]; w.silverprintSites=[]; w.marrowSites=[]; w.undertowSites=[]; w.lastSites=[]; w.bells = []; w.surveys = []; w.braziers = []; if (w.s.rift?.pin && w.s.mode === 'rift' && (w.s.rift.pin !== 'country' || w.s.rift.cell?.hand) || w.lvl < 5) return; const rift = w.s.mode === 'rift'; const free = w.map.packs.filter(p => p.d > 12 && !w.shrines.some(s => s.x === p.x && s.y === p.y) && !(w.fracture && w.fracture.x === p.x && w.fracture.y === p.y)); const take = () => free.length ? free.splice(R.int(0, free.length - 1), 1)[0] : null;
   const fx = (k: string) => rift ? atlasFx(w.s, k) / 100 : 0, many = (p: number) => { let n = Math.floor(p); if (R.chance(p - n)) n++; return n; }, own = calls(w.s).on; const mine = (k: string) => rift && own === k || undefined;
   for (let i = w.lvl >= GLASS_LVL ? many((isNow('glass', w.s) ? 1 : rift ? .1 : 0) + fx('kiln')) : 0; i > 0; i--) { const p = take(); if (p) w.events.push({ call: mine('glazier'), k: 'kiln', x: p.x, y: p.y, on: false, done: false, t: 0, n: 0, pack: 7890 + i, kind: '' }); }
   for (let i = w.lvl >= BEAST_LVL ? many((isNow('beast', w.s) ? 1 : rift ? .1 : 0) + fx('quarry')) : 0; i > 0; i--) { const p = take() || R.pick(w.map.packs); placeQuarry(w, p.x, p.y, i); }
@@ -35,6 +35,7 @@ export function seedEvents(w: World) {
     for(let i=0;i<count;i++){const p=take()||R.pick(w.map.packs);if(p)w.silverprintSites.push(placeSilverprint(w,p.x,p.y,i));}
   }
   if(w.lvl>=26 && (!rift||w.s.rift?.pin!=='country')){
+    for (let i = many((isNow('strung', w.s) ? 1 : rift ? .1 : 0) + fx('strung')) - 1; i >= 0; i--) { const p = take() || R.pick(w.map.packs); if (p) w.hangs.push(placeHang(w, p.x, p.y, i)); }
     const count=many((isNow('tithehour',w.s)?1:rift?.1:0)+fx('tithehour'));
     for(let i=0;i<count;i++){const p=take()||R.pick(w.map.packs);if(p)w.tithehourSites.push(placeTithehour(w,p.x,p.y,i));}
   }

@@ -6,12 +6,12 @@ export interface ClassDef { id: string; name: string; desc: string; str: number;
 export const CLASSES: Record<string, ClassDef> = {};
 export const ASC: Record<string, Asc> = {};
 const C = (d: ClassDef) => { M(d.base); CLASSES[d.id] = d; };
-C({ id: 'arcanist', name: 'Arcanist', desc: 'A scholar of ruin. Fragile, and very loud.', str: 14, dex: 14, int: 32, ang: -90, start: ['emberlance', 'stormweb', 'hailspine', 'winterring'], weapon: 'staff_int_0', base: 'inc damage 12 spell; inc aoe 8', col: '#5a4a9a', cape: '#2a2060', asc: ['stormcaller', 'pyromancer'] });
-C({ id: 'reaver', name: 'Gravebinder', desc: 'Neither the dead nor the dying are finished working.', str: 14, dex: 23, int: 23, ang: -30, start: ['boneguard', 'creepingrot', 'soulseekers'], weapon: 'wand_int_0', offhand: 'focus_int_0', base: 'inc damage 15 dot; more damage 30 minion', col: '#3f5a4a', cape: '#16302a', asc: ['necromancer', 'plaguebearer'] });
-C({ id: 'ranger', name: 'Windstalker', desc: 'Distance is an argument, and the arrows make it.', str: 14, dex: 32, int: 14, ang: 30, start: ['galeshot', 'blightshot', 'skyquiver'], weapon: 'bow_dex_0', offhand: 'quiver_dex_0', base: 'inc damage 12 projectile; inc movespeed 6', col: '#3f6a3a', cape: '#1c3a20', asc: ['deadeye', 'venomancer'] });
-C({ id: 'duelist', name: 'Bladedancer', desc: 'Everything is choreography. Some of it is blood.', str: 23, dex: 23, int: 14, ang: 90, start: ['rendarc', 'maelstrom', 'razorhalo'], weapon: 'sword_dex_0', offhand: 'shield_str_0', base: 'inc speed 6 attack; flat leech 0.3', col: '#8a3038', cape: '#4a1018', asc: ['bloodletter', 'whirlwind'] });
-C({ id: 'juggernaut', name: 'Juggernaut', desc: 'The front line, singular.', str: 32, dex: 14, int: 14, ang: 150, start: ['earthsplitter', 'rendarc', 'maelstrom'], weapon: 'mace_str_0', base: 'inc life 8; inc armour 20', col: '#7a5a30', cape: '#5a2a10', asc: ['warbringer', 'ironbound'] });
-C({ id: 'templar', name: 'Oathsworn', desc: 'Faith, hammered into something with an edge.', str: 23, dex: 14, int: 23, ang: 210, start: ['thunderstrike', 'razorhalo', 'winterring', 'emberlance'], weapon: 'mace_str_0', base: 'inc damage 10 ele; inc auraeff 8', col: '#b09040', cape: '#6a4a10', asc: ['effigist', 'hierophant'] });
+C({ id: 'arcanist', name: 'Arcanist', desc: 'A scholar of ruin. Fragile, and very loud.', str: 14, dex: 14, int: 32, ang: -90, start: ['emberlance', 'stormweb', 'hailspine', 'winterring'], weapon: 'staff_int_0', base: 'inc damage 12 spell; inc aoe 8', col: '#5a4a9a', cape: '#2a2060', asc: ['stormcaller', 'pyromancer', 'shardwright', 'breathkeeper'] });
+C({ id: 'reaver', name: 'Gravebinder', desc: 'Neither the dead nor the dying are finished working.', str: 14, dex: 23, int: 23, ang: -30, start: ['boneguard', 'creepingrot', 'soulseekers'], weapon: 'wand_int_0', offhand: 'focus_int_0', base: 'inc damage 15 dot; more damage 30 minion', col: '#3f5a4a', cape: '#16302a', asc: ['necromancer', 'plaguebearer', 'weftwitch', 'barrowkeeper'] });
+C({ id: 'ranger', name: 'Windstalker', desc: 'Distance is an argument, and the arrows make it.', str: 14, dex: 32, int: 14, ang: 30, start: ['galeshot', 'blightshot', 'skyquiver'], weapon: 'bow_dex_0', offhand: 'quiver_dex_0', base: 'inc damage 12 projectile; inc movespeed 6', col: '#3f6a3a', cape: '#1c3a20', asc: ['deadeye', 'venomancer', 'needlewright', 'stillhunter'] });
+C({ id: 'duelist', name: 'Bladedancer', desc: 'Everything is choreography. Some of it is blood.', str: 23, dex: 23, int: 14, ang: 90, start: ['rendarc', 'maelstrom', 'razorhalo'], weapon: 'sword_dex_0', offhand: 'shield_str_0', base: 'inc speed 6 attack; flat leech 0.3', col: '#8a3038', cape: '#4a1018', asc: ['bloodletter', 'whirlwind', 'riposteur', 'quickchange'] });
+C({ id: 'juggernaut', name: 'Juggernaut', desc: 'The front line, singular.', str: 32, dex: 14, int: 14, ang: 150, start: ['earthsplitter', 'rendarc', 'maelstrom'], weapon: 'mace_str_0', base: 'inc life 8; inc armour 20', col: '#7a5a30', cape: '#5a2a10', asc: ['warbringer', 'ironbound', 'landslide', 'drumbearer'] });
+C({ id: 'templar', name: 'Oathsworn', desc: 'Faith, hammered into something with an edge.', str: 23, dex: 14, int: 23, ang: 210, start: ['thunderstrike', 'razorhalo', 'winterring', 'emberlance'], weapon: 'mace_str_0', base: 'inc damage 10 ele; inc auraeff 8', col: '#b09040', cape: '#6a4a10', asc: ['effigist', 'hierophant', 'castellan', 'lamplighter'] });
 /** 8 nodes: four inner, each leading to an outer one */
 const A = (id: string, name: string, col: string, desc: string, rows: string) => {
   const nodes: AscNode[] = rows.trim().split('\n').map((l, i) => {
@@ -128,3 +128,112 @@ Bastion of Will|inc damage 5 ?perward; flat ward 40
 Condemn|flat hexmax 1; flat hexblast 8
 Fervour|flat insightcrit 15; flat maxinsight 1; inc damage 3 ?perinsight
 Transcendence|more damage 12 ?ward; flat dodge 5`);
+// ------------------------------------------------------------ the third and fourth of every class (0.32). Each stands on one idea the whole game shares; its own rules are in sim/ascend.ts
+A('shardwright', 'Shardwright', '#6fe0cf', 'What breaks is only getting started.', `
+First Crack|flat frag 1; inc damage 15 spell
+Room on the Shelf|flat fragmax 6; flat fragpow 20
+Sweeping Up|flat fraggather 3
+Mixed Drawer|flat fragmix 20; flat pen 4
+Breakage|flat fragburst 12
+Top Shelf|flat as_shelf 45
+Pocketful of Edges|flat as_pocket 5
+Prism|flat as_prism 40`);
+A('breathkeeper', 'Breathkeeper', '#b9a4ff', 'Wait. Wait. Now.', `
+Held Breath|flat hold 15; flat as_alike 1
+Deep Lungs|inc mana 25; inc manaregen 30
+Quiet Room|inc ward 20; inc wardregen 20
+Slow Count|flat windup 5; inc crit 25
+Long Exhale|flat as_exhale 110
+Bated|flat as_bated 6
+In Through the Nose|flat as_inhale 14
+Without Being Asked|flat holdself 1`);
+A('weftwitch', 'Weftwitch', '#c98cff', 'Everyone here is related now.', `
+First Stitch|flat w_tie 12
+Family Trouble|more damage 14 ?vtied
+Long Illness|inc damage 25 dot; inc duration 15
+Many Hands|inc damage 20 minion; flat w_order 10
+What One Has|flat as_fever 90
+Pull the Threads|flat as_loom 60
+Shroud|flat as_shroud 6
+Run in the Family|flat spread 2; flat w_over 40`);
+A('barrowkeeper', 'Barrowkeeper', '#9ed6a4', 'One good servant. Nobody has complained since.', `
+The Favourite|flat minions -1; more damage 30 minion
+Fed First|inc minionlife 60; inc armour 20
+Off the Leash|inc minionspeed 20; flat w_order 10
+Shared Grave|flat minionyou 50
+Sole Heir|flat as_only 90
+Called Back|flat as_calledback 60
+Heavy Hand|flat as_maul 70
+Mourning|flat as_mourning 12`);
+A('needlewright', 'Needlewright', '#e6bd62', 'Small things, left in.', `
+Barbs|flat embed 8
+Steady Fingers|inc crit 30; flat critmulti 15
+Thin Points|flat pen 6; inc projspeed 20
+Eye of the Needle|flat homing 1; inc damage 12 projectile
+Passing Stitch|flat embedjump 1; flat embedfrag 1
+Running Seam|flat as_seam 30
+Pins and Needles|flat as_numbed 22
+Pincushion|flat as_crowded 6`);
+A('stillhunter', 'Stillhunter', '#86b89c', 'One breath. One arrow. One fewer.', `
+Settled|more damage 18 ?still
+Single Purpose|flat w_lone 14
+Long Look|flat farshot 30; inc damage 15 ?vfar
+Soft Boots|flat dodge 5; inc evasion 30
+Take Aim|flat as_aim 8
+Same Place Twice|flat as_follow 3
+Clean Through|flat w_over 60; flat cull 6
+Part of the Hedge|flat as_blind 28`);
+A('riposteur', 'Riposteur', '#ffd09a', 'After you. No, I insist.', `
+On Guard|flat block 7; flat dodge 4
+Measure|inc evasion 40; inc speed 6
+Opening|more damage 14 ?hurt
+Small Cuts|flat thorns 150; inc damage 20 phys
+Riposte|flat as_riposte 130
+Tempo|flat as_tempo 5
+Remise|flat as_remise 45
+Parry|flat as_parry 65`);
+A('quickchange', 'Quickchange', '#ff96d4', 'Nobody has seen the same step twice.', `
+Change of Step|flat as_restless 1; flat w_swift 18
+Repertoire|more damage 4 ?perskill
+Carried Over|flat w_many 2.5
+Light Feet|inc movespeed 10; flat dodge 4
+Medley|flat as_medley 110
+Encore|flat as_encore 60
+Never Seen Coming|flat as_unseen 28
+Catch Your Breath|flat as_breather 1.2`);
+A('landslide', 'Landslide', '#cc9668', 'It started with one step.', `
+First Stone|inc movespeed 10; inc damage 15
+Downhill|more damage 14 ?moving
+Running Start|more damage 14 ?landed; inc cdr 12
+Thick Hide|inc armour 35; inc life 6
+Trampled|flat as_trample 90
+Gathering Weight|flat as_roll 7
+Ground Gives Way|flat as_impact 130
+Not Stopping|flat as_inertia 20`);
+A('drumbearer', 'Drumbearer', '#ff6c5c', 'The march is the weapon.', `
+Marching Order|flat furykill 15; flat grithit 20
+Full Voice|flat maxfury 1; flat maxgrit 1; flat maxinsight 1
+Downbeat|flat chargeall 15; inc damage 10
+Hearts in Step|inc chargedur 40; inc speed 5
+Never Out of Time|flat as_beat 50
+Louder|flat as_march 3.5
+Drum Roll|flat as_volley 80
+Close Ranks|flat as_ranks 2.5`);
+A('castellan', 'Castellan', '#d6c88c', 'The house is in order.', `
+Good Staff|flat as_orders 30
+Keys to Every Door|inc cdr 12; inc speed 5
+Household Guard|inc armour 25; flat block 5
+Evening Prayers|flat spirit 15; inc auraeff 8
+Full Service|flat as_service 35
+Fair Wages|flat as_wages 9
+Locked Up at Night|flat as_locked 5
+Making the Rounds|flat as_rounds 45`);
+A('lamplighter', 'Lamplighter', '#ffe09c', 'Someone has to go round in the dark.', `
+Every Lamp Lit|flat as_wick 1; flat w_glow 1
+By Lamplight|flat w_shine 10
+Warm Hands|inc damage 6 ?perglow
+Oil|inc auraeff 10; flat spirit 15
+Left Burning|flat as_lantern 60
+Flare|flat as_flare 80
+All Night Long|flat as_vigil .6
+Ring of Light|flat as_dusk 16`);

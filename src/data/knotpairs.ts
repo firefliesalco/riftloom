@@ -20,6 +20,7 @@ addedcold>samemould chl_again 16
 addedcold>secondsight chl_gghost 16
 addedcold>shortcut chl_quick 0.4
 addedcold>silverprint3thread third_frz 0.7
+addedcold>sparehands chl_hasten 9
 addedfire>addedvoid burn_venom 1
 addedfire>bluff burn_gghost 16
 addedfire>cutthedeck burn_cull 9
@@ -87,6 +88,7 @@ allin>mirage desp_gghost 38
 allin>onthedot desp_quick 0.4
 allin>pentfury other_swell 20
 allin>slowhand desp_quake 28
+antennae>doubleknot other_stick 51
 antennae>guidingstar other_star 47
 antennae>hairline other_gpane 45
 antennae>hungering other_bolts 20
@@ -116,6 +118,7 @@ balloon>pentfury pack_swell 19
 balloon>soaking third_jolt 14
 balloon>solo pack_lance 22
 balloon>widening third_nova 25
+barbedtine>doubleknot bld_stick 13
 barbedtine>forking bld_blades 6
 barbedtine>handmade sixth_blades 13
 barbedtine>instalments bld_gash 16
@@ -189,6 +192,7 @@ cascading>wildfire pack_infect 3
 cocooned>hurtcast calm_spite 23
 cocooned>last0thread calm_scald 29
 cocooned>longshot calm_lance 18
+cocooned>loosegrip calm_swell 16
 cocooned>quarantine calm_shove 4
 cocooned>tithehour1thread calm_sip 5
 cocooned>totem calm_pool 11
@@ -218,6 +222,7 @@ compoundeye>crossfire crit_arc 17
 compoundeye>footnotes crit_spikes 18
 compoundeye>hangdark crit_rift 12
 compoundeye>insight pack_mind 35
+compoundeye>loosegrip crit_swell 16
 compoundeye>marrow1thread crit_brace 9
 compoundeye>needlepoint crit_lance 18
 compoundeye>sparks crit_bolts 8
@@ -260,6 +265,7 @@ conjunction>lightless third_gbead 24
 conjunction>sparekey other_sip 5
 contagion>compounding sick_wither 24
 contagion>deathpact sick_nova 26
+contagion>drawstring sick_tie 35
 contagion>impurity sick_venom 3
 contagion>leavings sick_leave 4
 contagion>legion sick_shade 13
@@ -269,6 +275,7 @@ contagion>salvage sick_trap 28
 contagion>undertow2thread sick_blades 15
 corpsebloom>balloon kill_star 17
 corpsebloom>cocooned kill_shield 5
+corpsebloom>drawstring kill_draw 5
 corpsebloom>duskreap kill_sun 20
 corpsebloom>goad pack_antler 27
 corpsebloom>leavings kill_leave 4
@@ -391,6 +398,17 @@ detonate>concussion burn_stun 0.7
 detonate>conjunction sixth_sun 29
 detonate>gambler burn_double 14
 detonate>largescale burn_nova 11
+doubleknot>brutality tied_gash 70
+doubleknot>critdmg tied_double 70
+doubleknot>cutthedeck tied_cull 9
+doubleknot>downpayment tied_bare 9
+doubleknot>forking tied_blades 45
+doubleknot>marrow0thread tied_mend 3
+doubleknot>needlepoint emb_lance 70
+doubleknot>opener tied_stun 0.7
+doubleknot>setindeep tied_mark 10
+doubleknot>silverprint3thread tied_frz 0.7
+doubleknot>sparehands emb_hasten 10
 downpayment>coldopen full_star 19
 downpayment>concussion full_stun 0.7
 downpayment>critcast full_again 26
@@ -401,6 +419,16 @@ downpayment>oldgrudge full_spite 23
 downpayment>penetration fresh_mark 10
 downpayment>pointout full_antler 22
 downpayment>sidebet full_mark 9
+drawstring>balloon tied_star 70
+drawstring>bindweed tied_tie 70
+drawstring>concussive tied_stun 0.7
+drawstring>loosegrip tied_swell 20
+drawstring>lowwater tied_sip 5
+drawstring>nightbead tied_gbead 70
+drawstring>salvage tied_trap 70
+drawstring>soaking tied_jolt 14
+drawstring>sparehands tied_hasten 10
+drawstring>undertow tied_rift 53
 duet>crossfire sixth_arc 20
 duet>detonate other_trap 47
 duet>encore other_again 62
@@ -486,6 +514,7 @@ exemplar>onthedot rare_quick 0.4
 exemplar>overcharge rare_jolt 14
 exemplar>secondsight rare_gghost 30
 exposure>compoundeye full_gray 12
+exposure>drawstring full_draw 5
 exposure>footnotes full_spikes 18
 exposure>forking full_blades 11
 exposure>leavings full_leave 4
@@ -521,6 +550,7 @@ flashpoint>addedvoid frg_venom 3
 flashpoint>balloon frg_star 56
 flashpoint>batedbreath frg_swell 20
 flashpoint>concussive frg_stun 0.7
+flashpoint>drawstring frg_draw 5
 flashpoint>hairline frg_gpane 53
 flashpoint>setindeep crit_stick 21
 flashpoint>sparks frg_bolts 24
@@ -541,6 +571,7 @@ footnotes>frugality sixth_sip 5
 footnotes>ironbones pack_brace 9
 footnotes>leavings sixth_leave 4
 forcedmarch>accompaniment move_arc 19
+forcedmarch>doubleknot move_stick 24
 forcedmarch>gleaning third_leave 4
 forcedmarch>homecoming move_boomer 14
 forcedmarch>largescale move_nova 20
@@ -571,6 +602,7 @@ frugality>tithehour3thread dry_mend 3
 frugality>undertow1thread dry_mist 16
 frugality>undertow2thread dry_blades 18
 furycharge>bloodthread kill_mend 3
+furycharge>doubleknot kill_stick 18
 furycharge>feralbond kill_hasten 9
 furycharge>flashpoint kill_pop 18
 furycharge>goad kill_antler 19
@@ -599,6 +631,7 @@ gearing>impurity move_venom 3
 gearing>last1thread move_gash 29
 gearing>metamorphosis move_mist 11
 gearing>mirage move_gghost 28
+gearing>sparehands move_leave 4
 gearing>staccato move_bolts 9
 giantslayer>bloodthread rare_mend 3
 giantslayer>colddish rare_numb 20
@@ -618,6 +651,7 @@ gleaning>metamorphosis frg_mist 28
 gleaning>mirage frg_gghost 70
 gleaning>quickchange frg_hasten 10
 gleaning>runon frg_again 70
+gleaning>sparehands frg_leave 4
 gleaning>staccato frg_quick 0.4
 goad>allin sixth_star 23
 goad>legion sixth_shade 11
@@ -749,6 +783,7 @@ hungering>critdmg lone_double 29
 hungering>duskreap lone_sun 30
 hungering>giantslayer weak_spite 29
 hungering>gravefeed lone_shade 11
+hungering>loosegrip weak_swell 20
 hungering>marrow0thread far_mend 3
 hungering>marrow3thread lone_lance 22
 hungering>setindeep lone_stick 27
@@ -882,6 +917,7 @@ last1thread>quickening move_hasten 10
 last1thread>secondhelping move_mend 3
 last1thread>shatterglass move_gpane 21
 last1thread>sparekey move_sip 5
+last2thread>drawstring third_tie 34
 last2thread>grit third_grit 25
 last2thread>homecoming pack_boomer 16
 last2thread>lowwater third_sip 5
@@ -999,6 +1035,17 @@ longshot>needlepoint far_spikes 18
 longshot>pointout far_antler 22
 longshot>silverprint0thread far_gray 12
 longshot>swiftstring far_quick 0.4
+loosegrip>batedbreath far_stick 21
+loosegrip>doubleknot still_stick 19
+loosegrip>hangdark still_sun 22
+loosegrip>heldbreath still_quake 17
+loosegrip>longshot still_spite 21
+loosegrip>marrow3thread still_shade 9
+loosegrip>quiethours still_numb 20
+loosegrip>shatterglass still_gpane 17
+loosegrip>silverprint0thread still_lance 16
+loosegrip>slowhand far_quake 19
+loosegrip>undertow3thread still_brace 9
 lowwater>bluff dry_gghost 42
 lowwater>homecoming dry_boomer 22
 lowwater>italics dry_lance 30
@@ -1035,6 +1082,7 @@ marrow0thread>packhunt bld_mark 8
 marrow0thread>undertow0thread bld_draw 5
 marrow1thread>bindweed hurt_tie 36
 marrow1thread>deadweight hurt_draw 5
+marrow1thread>doubleknot hurt_stick 32
 marrow1thread>ensemble hurt_shade 14
 marrow1thread>hurtcast hurt_spite 35
 marrow1thread>overcharge hurt_jolt 14
@@ -1196,6 +1244,7 @@ panework>insight sixth_mind 35
 panework>secondfiring sixth_scald 35
 panework>sparkarc chl_arc 10
 parallax>deepfreeze move_frz 0.7
+parallax>drawstring move_draw 5
 parallax>gapfinder run_lance 20
 parallax>gleaning move_leave 4
 parallax>hangdark move_sun 26
@@ -1249,6 +1298,7 @@ pointout>quarantine rare_shove 4
 pointout>silverprint3thread rare_frz 0.7
 pointout>trespass rare_trap 23
 quarantine>deadmanshandle full_hasten 9
+quarantine>doubleknot full_stick 21
 quarantine>elbowroom full_nova 18
 quarantine>grit full_grit 25
 quarantine>lightless full_gbead 17
@@ -1306,6 +1356,7 @@ relapse>secondfiring hurt_scald 44
 relapse>unbound sick_infect 3
 relapse>venom sick_venom 3
 repulse>cascading near_quake 19
+repulse>drawstring near_tie 24
 repulse>grit hurt_grit 25
 repulse>ironbones near_brace 9
 repulse>ringvolley hurt_nova 27
@@ -1380,6 +1431,7 @@ samemould>sidebet third_mark 10
 scorched>addedfire burn_scald 18
 scorched>cocooned burn_shield 5
 scorched>leavings burn_leave 4
+scorched>loosegrip burn_swell 16
 scorched>salvage burn_draw 5
 scorched>silverprint2thread burn_mist 6
 scorched>sparks still_bolts 8
@@ -1413,6 +1465,7 @@ secondsight>handmade crit_spikes 18
 secondsight>insight other_mind 35
 secondsight>panework other_gpane 45
 secondsight>shortcut crit_quick 0.4
+secondsight>sparehands crit_hasten 9
 setindeep>antennae emb_mind 35
 setindeep>compoundeye emb_gray 53
 setindeep>critdmg emb_double 70
@@ -1528,6 +1581,7 @@ solo>bluff lone_gghost 32
 solo>colddish lone_numb 20
 solo>elefocus lone_nova 22
 solo>heldbreath rest_swell 20
+solo>loosegrip lone_bolts 10
 solo>lowwater lone_sip 5
 solo>nightbead lone_gbead 22
 solo>pentfury lone_swell 20
@@ -1546,6 +1600,16 @@ soulharvest>silverprint1thread kill_mist 8
 soulharvest>sparekey kill_sip 5
 soulharvest>staccato weak_quick 0.4
 soulharvest>undertow2thread weak_blades 13
+sparehands>accompaniment glw_arc 24
+sparehands>bluff glw_gghost 36
+sparehands>ensemble glw_shade 13
+sparehands>instalments glw_gash 37
+sparehands>italics glw_lance 26
+sparehands>jointstock glw_jolt 14
+sparehands>livery glw_swell 20
+sparehands>reverb glw_quick 0.4
+sparehands>runningstitch glw_blades 15
+sparehands>runon glw_again 37
 sparekey>accompaniment dry_arc 28
 sparekey>gleaning brim_leave 4
 sparekey>last2thread brim_gash 29
@@ -1587,6 +1651,7 @@ splash>multistrike near_double 23
 splash>repulse near_shove 4
 splash>shatterglass near_gpane 19
 staccato>greatervolley sixth_bolts 10
+staccato>loosegrip sixth_swell 19
 staccato>minionforce sixth_double 28
 staccato>shortcut sixth_shove 4
 staccato>silverprint1thread sixth_mist 12
@@ -1634,6 +1699,7 @@ surgeflow>gravefeed brim_shade 10
 surgeflow>inlay brim_scald 32
 surgeflow>jointstock brim_swell 18
 surgeflow>returnticket brim_boomer 14
+surgeflow>sparehands brim_hasten 10
 surgeflow>widening brim_nova 20
 swiftrot>feralbond pois_gash 16
 swiftrot>furycharge pois_fury 32
@@ -1686,6 +1752,7 @@ tithehour1thread>insight calm_mind 33
 tithehour1thread>jointstock calm_swell 16
 tithehour1thread>overcharge calm_jolt 12
 tithehour1thread>secondsight calm_gghost 25
+tithehour1thread>sparehands calm_leave 4
 tithehour1thread>tithehour3thread calm_mend 3
 tithehour1thread>twincast calm_again 26
 tithehour2thread>accompaniment desp_arc 25
@@ -1789,6 +1856,7 @@ twincast>conjunction third_sun 33
 twincast>duet brim_gghost 28
 twincast>encore third_gghost 35
 twincast>insight third_mind 35
+twincast>sparehands third_leave 4
 twincast>surgeflow third_jolt 14
 unbound>addedvoid sick_rift 18
 unbound>critthread sick_mark 10
@@ -1802,6 +1870,7 @@ unbound>runon sick_again 37
 unbound>sparks sick_arc 24
 unbound>turncoat sixth_wither 24
 undertow0thread>contagion pack_infect 3
+undertow0thread>doubleknot pack_stick 25
 undertow0thread>footnotes hurt_spikes 27
 undertow0thread>impurity pack_venom 3
 undertow0thread>last2thread hurt_gash 39
@@ -1871,6 +1940,7 @@ venom>undertow1thread pois_mist 6
 volley>flashpoint third_pop 29
 volley>largescale third_nova 25
 volley>last1thread third_gash 36
+volley>loosegrip pack_swell 19
 volley>returnticket third_boomer 18
 volley>ricochet third_arc 23
 volley>runningstitch pack_hasten 10
@@ -1879,6 +1949,7 @@ volley>silverprint1thread third_mist 13
 volley>sparkarc third_bolts 12
 widening>concussive third_stun 0.7
 widening>conjunction pack_star 23
+widening>drawstring pack_tie 29
 widening>elbowroom pack_shove 4
 widening>jointstock pack_swell 19
 widening>last0thread pack_scald 35
@@ -1888,6 +1959,7 @@ widening>soaking pack_jolt 14
 widening>sparekey pack_sip 5
 wildfire>compounding burn_wither 24
 wildfire>contagion burn_mist 6
+wildfire>drawstring burn_draw 5
 wildfire>furycharge burn_fury 32
 wildfire>goad burn_antler 14
 wildfire>legion burn_shade 9

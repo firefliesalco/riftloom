@@ -22,6 +22,8 @@ C('omen_lastfinal','Copper Thimble',0,70,'#eab073','last','Four open the Converg
 C('omen_undertowfinal','Waterlogged Fare',0,70,'#45dfda','undertow','Four open the Convergence of undertowfinal in the World panel.');
 C('omen_marrowfinal','Milk Tooth',0,70,'#c5ef89','marrow','Four open the Convergence of marrowfinal in the World panel.');
 C('omen_silverprintfinal','Glass Eye',0,70,'#d899ff','silverprint','Four open the Convergence of silverprintfinal in the World panel.');
+C('catgut', 'Catgut', 0, 24, '#e0a878', 'catgut', 'Teaches a Limb of your Puppet one more Pull. From the Hanging. See Skills > Puppet.');
+C('omen_strungfinal', 'Loose End', 0, 70, '#e0a878', 'strings', 'Four open the Convergence of The Hand Above in the World panel.');
 C('omen_tithehourfinal','Overdue Minute',0,70,'#ff8c8c','tithehour','Four open the Convergence of tithehourfinal in the World panel.');
 EXT.registerCurrencies({ Ca: C, $n: CUR });
 C('tally', 'Tally', 0, 34, '#e8c070', 'tallystick', 'What the House counts in. Pays back what you have borrowed, and buys what others owe. From Counting Tables.');

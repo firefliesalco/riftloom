@@ -37,3 +37,15 @@ crownRow('warbringer', ['cr_fault', 'Faultline', 180], ['cr_weight', 'The Whole 
 crownRow('ironbound', ['cr_answer', 'The Answer', 90], ['cr_iron', 'All That Iron', 28]);
 crownRow('effigist', ['cr_idols', 'Procession of Idols', 120], ['cr_flames', 'Three Flames', 100]);
 crownRow('hierophant', ['cr_dawn', 'The Dawn Kept Back', 320], ['cr_judge', 'The Judgement', 140]);
+crownRow('shardwright', ['cr_vitrine', 'The Display Case', 2.6], ['cr_weather', 'Broken Weather', 65]);
+crownRow('breathkeeper', ['cr_count', 'The Long Count', 85], ['cr_hush', 'Nobody Breathes', 75]);
+crownRow('weftwitch', ['cr_cloth', 'The Whole Cloth', 38], ['cr_kin', 'Next of Kin', 38]);
+crownRow('barrowkeeper', ['cr_heir', 'The Heir', 110], ['cr_barrow', 'Under the Barrow', 90]);
+crownRow('needlewright', ['cr_cushion', 'The Cushion', 35], ['cr_haystack', 'The Haystack', 55]);
+crownRow('stillhunter', ['cr_perch', 'The Perch', 7], ['cr_heard', 'The Last Thing It Heard', 55]);
+crownRow('riposteur', ['cr_salute', 'The Salute', 32], ['cr_touche', 'Touché', 60]);
+crownRow('quickchange', ['cr_programme', 'The Whole Programme', 100], ['cr_partner', 'Dancing Partner', 70]);
+crownRow('landslide', ['cr_mountain', 'The Mountain Comes Along', 150], ['cr_scree', 'Loose Ground', 65]);
+crownRow('drumbearer', ['cr_drum', 'The Great Drum', 38], ['cr_anthem', 'The Anthem', 8]);
+crownRow('castellan', ['cr_master', 'Master of the House', 9], ['cr_door', 'Shown the Door', 140]);
+crownRow('lamplighter', ['cr_street', 'The Whole Street', 40], ['cr_night', 'The Long Night', 34]);

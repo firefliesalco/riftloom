@@ -11,7 +11,7 @@ export const NEW_LEAGUES: LeagueModule[] = [
   leagueWaxworkArchive,
 ];
 
-let selectedPatchId = 'v031';
+let selectedPatchId = 'v032';
 
 export function installRiftloomExtensions(): RiftloomExtRegistry {
   const ext: RiftloomExtRegistry = {

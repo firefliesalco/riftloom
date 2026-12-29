@@ -344,7 +344,7 @@ export const leagueWaxworkArchive: LeagueModule = {
       use: 0.9,
       cd: 0,
       cost: 14,
-      dmg: 9.8,
+      dmg: 12,
       crit: 6,
       p: { delay: 0.72, r: 3.2, count: 1 },
       base: 'flat ground 3.5; flat ignite 40',

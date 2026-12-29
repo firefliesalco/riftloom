@@ -334,7 +334,7 @@ export const leagueBellfoundry: LeagueModule = {
       use: 1.18,
       cd: 0,
       cost: 9,
-      dmg: 1.28,
+      dmg: 1.51,
       crit: 5,
       p: { r: 2.6, fissures: 3, len: 5.4 },
       base: 'flat stunhit 75',

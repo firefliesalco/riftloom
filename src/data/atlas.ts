@@ -188,3 +188,8 @@ OLD(26, `Matins Gate|tithehour|tithehour:30|30% more chance for a Sundial
 A Spare Hour|tithehour|tithehourextra:30|30% chance to receive another Hour
 Noon Tools|tithehour|tithehourtime:6|6 more seconds at the Sundial
 Vespers Toll|tithehour|tithehouromen:50|50% more chance for a Overdue Minute`);
+
+OLD(27, `Another Bar|strings|strung:30|30% more chance for a Hanging
+Box of Limbs|strings|hanglimb:30|30% chance to receive another copy of the Limb
+Long Strings|strings|hangtime:10|10 more seconds at the Hanging
+Loose Weave|strings|hangend:50|50% more chance for a Loose End`);

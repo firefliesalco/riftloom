@@ -603,5 +603,54 @@ export const LEAGUE_PATCH_NOTES: LeaguePatchNotes[] = [
         ]
       }
     ]
+  },
+  {
+    "id": "v032",
+    "ver": "0.32.0",
+    "title": "Riftloom 0.32.0 — The Other End",
+    "col": "#e0a878",
+    "icon": "puppet",
+    "summary": "A puppet hangs in every zone. Cut it down, and tie its strings to your own skills.",
+    "sections": [
+      {
+        "heading": "The Other End Challenge League",
+        "items": [
+          "From level 24 a Hanging waits in every zone. Four dolls drop, and then the Limb you have asked for.",
+          "Cut all of it down within 20 seconds of the first fall for a second copy.",
+          "What is the matter with the last doll as it falls decides which Pull its Limb learns."
+        ]
+      },
+      {
+        "heading": "Your Puppet",
+        "items": [
+          "Skills > Puppet: five Joints, 18 Limbs and ten Pulls. Each string is tied to one of your skills, which pulls it.",
+          "Strings that hang straight make a Limb 25% stronger. Strings that cross pull each other along.",
+          "It strings itself until you change something."
+        ]
+      },
+      {
+        "heading": "Skills, Threads and Items",
+        "items": [
+          "Two skills, Cat's Cradle and Shears, and the Aura Loose Ends.",
+          "Four Threads: Drawstring, Double Knot, Spare Hands and Loose Grip. Two Echoes: Rehearsal and Slipknot.",
+          "33 Uniques, most of them for Fragments, Embedded projectiles, Held uses, Ties, Afterglows and Attendants."
+        ]
+      },
+      {
+        "heading": "Endgame",
+        "items": [
+          "Father Dowel waits in Rifts of Tier 31 and higher.",
+          "Four Loose Ends open the Convergence of The Hand Above.",
+          "The Tithe of Hours joins the core game with four Rift Chart points. A new Calling: The Puppeteer."
+        ]
+      },
+      {
+        "heading": "Balance",
+        "items": [
+          "Damage beyond what slays a Tied Enemy goes on to the others in the Tie, half of it.",
+          "Thirteen weak skills deal 8 to 22% more Damage. Siegebolt deals 8% less."
+        ]
+      }
+    ]
   }
 ];

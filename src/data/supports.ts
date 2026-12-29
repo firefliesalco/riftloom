@@ -1,3 +1,4 @@
+import { threadStrung } from './puppetContent.ts';
 import {threadTithehour} from "../data/tithehourContent.ts";
 import '../sim/tithehourRules.ts';
 import {threadSilverprint} from "../data/silverprintContent.ts";
@@ -214,6 +215,7 @@ threadSilverprint(P);
 
 
 threadTithehour(P);
+threadStrung(P);
 
 
 // ---- Fragments, Embedding, Holding: sim/fragments.ts

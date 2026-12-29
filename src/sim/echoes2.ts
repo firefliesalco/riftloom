@@ -1,3 +1,4 @@
+import { rememberStrung } from './puppetRules.ts';
 import {rememberTithehour} from "../data/tithehourContent.ts";
 import {rememberSilverprint} from "../data/silverprintContent.ts";
 import {rememberMarrow} from "../data/marrowContent.ts";
@@ -90,6 +91,6 @@ setKind('time');rememberSilverprint(E);
 
 
 
-setKind('time');rememberTithehour(E);
+setKind('time');rememberTithehour(E); setKind('void'); rememberStrung(E);
 
 
